@@ -7552,18 +7552,18 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 42.1,
-   "away": 57.9
+   "home": 36.9,
+   "away": 63.1
   },
   "win_prob_band": {
-   "low": 37.0,
-   "high": 42.1,
-   "gtd_count": 1
+   "low": 36.9,
+   "high": 36.9,
+   "gtd_count": 0
   },
-  "expected_margin": -2.8,
+  "expected_margin": -4.73,
   "expected_score": {
-   "home": 110.8,
-   "away": 113.6
+   "home": 109.9,
+   "away": 114.6
   },
   "margin_breakdown": [
    {
@@ -7588,8 +7588,8 @@
    },
    {
     "label": "Absences",
-    "points": 0.91,
-    "detail": "Washington Wizards 3 out (52 min), no change to the rotation, Orlando Magic 5 out (114 min) costs 0.9 pts · Paolo Banchero outside recent rotation: -1.98 pts scoring adjustment · Kevin Porter Jr. outside recent rotation: -0.54 pts scoring adjustment · Izaiyah Nelson out all season, already baked into team rating"
+    "points": -1.02,
+    "detail": "Washington Wizards 4 out (84 min) costs 1.9 pts, Orlando Magic 5 out (114 min) costs 0.9 pts · Paolo Banchero outside recent rotation: -1.98 pts scoring adjustment · Kevin Porter Jr. outside recent rotation: -0.54 pts scoring adjustment · Izaiyah Nelson out all season, already baked into team rating"
    }
   ],
   "ratings": {
@@ -7614,6 +7614,15 @@
   },
   "absences": {
    "home": [
+    {
+     "player": "Anthony Davis",
+     "mpg": 32.1,
+     "nth_out": 1,
+     "value": 9.0,
+     "cost": -1.89,
+     "no_minutes": false,
+     "ppg": 23.3
+    },
     {
      "player": "Tristan Vukcevic",
      "mpg": 13.7,
@@ -7699,15 +7708,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Anthony Davis",
-     "mpg": 32.1,
-     "value": 9.0,
-     "status": "Questionable",
-     "ppg": 23.3
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -7729,19 +7730,6 @@
      "ppg": 17.1,
      "rpg": 2.7,
      "apg": 8.9
-    },
-    {
-     "player": "Anthony Davis",
-     "player_id": 203076,
-     "position": "F",
-     "starter": true,
-     "games": 17,
-     "starts": 17,
-     "start_rate": 100,
-     "mpg": 34.2,
-     "ppg": 25.6,
-     "rpg": 10.1,
-     "apg": 2.0
     },
     {
      "player": "Kyshawn George",
@@ -7786,7 +7774,7 @@
      "player": "AJ Dybantsa",
      "player_id": 1643407,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 15,
      "starts": 0,
      "start_rate": 0,
@@ -7820,6 +7808,19 @@
      "ppg": 4.4,
      "rpg": 2.2,
      "apg": 1.2
+    },
+    {
+     "player": "Bub Carrington",
+     "player_id": 1642267,
+     "position": "G",
+     "starter": false,
+     "games": 18,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 15.5,
+     "ppg": 4.3,
+     "rpg": 1.3,
+     "apg": 1.7
     }
    ],
    "away": [
@@ -7937,10 +7938,10 @@
   "data_through": "2026-11-27",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 1.61,
+   "expected_margin": -0.28,
    "win_prob": {
-    "home": 54.4,
-    "away": 45.6
+    "home": 49.2,
+    "away": 50.8
    }
   },
   "transition_preview": {
@@ -8008,6 +8009,12 @@
     "pick": "ORL",
     "prob": 57.9,
     "reason": "Anthony Black (ORL) now out; Anthony Davis (WAS) now questionable"
+   },
+   {
+    "at": "2026-11-28T16:02-05:00",
+    "pick": "ORL",
+    "prob": 63.1,
+    "reason": "Anthony Davis (WAS) now out"
    }
   ]
  },
