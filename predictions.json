@@ -8623,18 +8623,18 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 62.3,
-   "away": 37.7
+   "home": 57.9,
+   "away": 42.1
   },
   "win_prob_band": {
-   "low": 60.6,
-   "high": 62.3,
-   "gtd_count": 2
+   "low": 57.9,
+   "high": 57.9,
+   "gtd_count": 0
   },
-  "expected_margin": 4.44,
+  "expected_margin": 2.83,
   "expected_score": {
-   "home": 118.4,
-   "away": 113.9
+   "home": 117.6,
+   "away": 114.8
   },
   "margin_breakdown": [
    {
@@ -8659,8 +8659,8 @@
    },
    {
     "label": "Absences",
-    "points": 1.56,
-    "detail": "Chicago Bulls 2 out (57 min) costs 0.2 pts, Indiana Pacers 4 out (85 min) costs 1.7 pts · Tyrese Haliburton outside recent rotation: -1.59 pts scoring adjustment"
+    "points": -0.05,
+    "detail": "Chicago Bulls 3 out (84 min) costs 1.8 pts, Indiana Pacers 4 out (85 min) costs 1.7 pts · Tyrese Haliburton outside recent rotation: -1.59 pts scoring adjustment"
    }
   ],
   "ratings": {
@@ -8702,6 +8702,15 @@
      "cost": -0.96,
      "no_minutes": false,
      "ppg": 18.1
+    },
+    {
+     "player": "Josh Giddey",
+     "mpg": 26.9,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 10.0
     }
    ],
    "away": [
@@ -8744,22 +8753,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Jalen Smith",
-     "mpg": 23.5,
-     "value": 3.1,
-     "status": "Probable",
-     "ppg": 13.6
-    },
-    {
-     "player": "Josh Giddey",
-     "mpg": 26.9,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 10.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -8769,19 +8763,6 @@
     "away": 19
    },
    "home": [
-    {
-     "player": "Josh Giddey",
-     "player_id": 1630581,
-     "position": "G",
-     "starter": true,
-     "games": 18,
-     "starts": 18,
-     "start_rate": 100,
-     "mpg": 28.5,
-     "ppg": 10.4,
-     "rpg": 6.4,
-     "apg": 9.2
-    },
     {
      "player": "Matas Buzelis",
      "player_id": 1641824,
@@ -8838,7 +8819,7 @@
      "player": "Patrick Williams",
      "player_id": 1630172,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 11,
      "starts": 0,
      "start_rate": 0,
@@ -8872,6 +8853,19 @@
      "ppg": 10.2,
      "rpg": 2.9,
      "apg": 2.0
+    },
+    {
+     "player": "Leonard Miller",
+     "player_id": 1631159,
+     "position": "F",
+     "starter": false,
+     "games": 12,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 14.0,
+     "ppg": 5.4,
+     "rpg": 3.2,
+     "apg": 1.0
     }
    ],
    "away": [
@@ -9059,6 +9053,12 @@
     "pick": "CHI",
     "prob": 62.3,
     "reason": "Johnny Furphy (IND) now out; Quenton Jackson (IND) now out; T.J. McConnell (IND) no longer out; Josh Giddey (CHI) now questionable"
+   },
+   {
+    "at": "2026-11-28T18:32-05:00",
+    "pick": "CHI",
+    "prob": 57.9,
+    "reason": "Josh Giddey (CHI) now out; Jalen Smith (CHI) cleared to play"
    }
   ]
  },
