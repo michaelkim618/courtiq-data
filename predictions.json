@@ -4170,28 +4170,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 49.3,
-   "away": 50.7
+   "home": 54.8,
+   "away": 45.2
   },
   "win_prob_band": {
-   "low": 49.3,
-   "high": 51.7,
-   "gtd_count": 1
+   "low": 54.8,
+   "high": 54.8,
+   "gtd_count": 0
   },
-  "expected_margin": -0.24,
+  "expected_margin": 1.7,
   "expected_score": {
-   "home": 109.1,
-   "away": 109.3
+   "home": 110.0,
+   "away": 108.3
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -1.61,
+    "points": 0.37,
     "detail": "Player ratings weighted by projected minutes in the available rotation"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.43,
+    "points": 0.39,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -4248,6 +4248,33 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": true
+    },
+    {
+     "player": "David Jones Garcia",
+     "status": "Out",
+     "mpg": 3.87,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Ja'Kobi Gillespie",
+     "status": "Out",
+     "mpg": 10.85,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Maliq Brown",
+     "status": "Out",
+     "mpg": 1.08,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ],
    "away": [
@@ -4272,15 +4299,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Keldon Johnson",
-     "mpg": 23.7,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 8.8
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -4504,7 +4523,7 @@
   },
   "actual_score": null,
   "actual_winner": null,
-  "model_winner": "Boston Celtics",
+  "model_winner": "San Antonio Spurs",
   "model_correct": null,
   "model_version": "nba-v2.3",
   "data_through": "2026-11-28",
@@ -4517,28 +4536,28 @@
    }
   },
   "transition_preview": {
-   "team": "SAS",
-   "opponent": "BOS",
+   "team": "BOS",
+   "opponent": "SAS",
    "games": [
-    20,
-    19
+    19,
+    20
    ],
-   "scored": 18,
-   "allowed": 14.1,
+   "scored": 10.5,
+   "allowed": 12.1,
    "league": 14.1,
    "supported": false,
-   "steals": 8.2,
-   "stolen_from_opponent": 7.2,
-   "opponent_turnovers": 14.7,
+   "steals": 8.6,
+   "stolen_from_opponent": 7.1,
+   "opponent_turnovers": 13.2,
    "creator": {
-    "player": "Stephon Castle",
+    "player": "Jayson Tatum",
     "guards": [
-     "Dylan Harper",
-     "Devin Vassell"
+     "Derrick White",
+     "Payton Pritchard"
     ],
-    "games": 14,
-    "minutes": 29.7,
-    "assists": 5.8
+    "games": 17,
+    "minutes": 34.7,
+    "assists": 6.7
    }
   },
   "tip_et": "2026-11-29T16:00-05:00",
@@ -4587,6 +4606,12 @@
     "pick": "BOS",
     "prob": 50.7,
     "reason": "Mitchell Robinson (BOS) now out; pick flipped to BOS"
+   },
+   {
+    "at": "2026-11-29T15:02-05:00",
+    "pick": "SAS",
+    "prob": 54.8,
+    "reason": "David Jones Garcia (SAS) now out; Ja'Kobi Gillespie (SAS) now out; Maliq Brown (SAS) now out; Keldon Johnson (SAS) cleared to play; pick flipped to SAS"
    }
   ]
  },
@@ -6451,15 +6476,15 @@
      "ppg": 6.9
     },
     {
-     "player": "Jordan Clarkson",
-     "status": "Probable",
-     "mpg": 11.82,
-     "value": 0.0
-    },
-    {
      "player": "Miles McBride",
      "status": "Probable",
      "mpg": 17.05,
+     "value": 0.0
+    },
+    {
+     "player": "Jordan Clarkson",
+     "status": "Probable",
+     "mpg": 11.82,
      "value": 0.0
     }
    ],
@@ -6948,18 +6973,18 @@
    ],
    "away": [
     {
-     "player": "Bryce Hopkins",
+     "player": "DaRon Holmes II",
      "status": "Out",
-     "mpg": 3.32,
+     "mpg": 1.85,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "DaRon Holmes II",
+     "player": "Bryce Hopkins",
      "status": "Out",
-     "mpg": 1.85,
+     "mpg": 3.32,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -7510,15 +7535,6 @@
      "ppg": 6.9
     },
     {
-     "player": "Julian Reese",
-     "status": "Out",
-     "mpg": 6.27,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
-    },
-    {
      "player": "Jaron Pierre Jr.",
      "status": "Out",
      "mpg": 14.21,
@@ -7531,6 +7547,15 @@
      "player": "Malik Dia",
      "status": "Out",
      "mpg": 4.58,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Julian Reese",
+     "status": "Out",
+     "mpg": 6.27,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
