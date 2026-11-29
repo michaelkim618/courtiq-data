@@ -4017,7 +4017,7 @@
   },
   "tip_et": "2026-11-29T16:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "3:45 PM ET"
   },
   "pick_updates": [
    {
@@ -4561,7 +4561,7 @@
   },
   "tip_et": "2026-11-29T16:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "3:45 PM ET"
   },
   "pick_updates": [
    {
@@ -4713,28 +4713,28 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 34.8,
-   "away": 65.2
+   "home": 33.5,
+   "away": 66.5
   },
   "win_prob_band": {
-   "low": 32.3,
-   "high": 34.8,
-   "gtd_count": 2
+   "low": 33.5,
+   "high": 33.5,
+   "gtd_count": 0
   },
-  "expected_margin": -5.53,
+  "expected_margin": -6.04,
   "expected_score": {
-   "home": 110.3,
-   "away": 115.9
+   "home": 110.1,
+   "away": 116.1
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -5.22,
+    "points": -5.85,
     "detail": "Player ratings weighted by projected minutes in the available rotation"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.74,
+    "points": -0.62,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -4794,6 +4794,15 @@
      "ppg": 15.8
     },
     {
+     "player": "Svi Mykhailiuk",
+     "mpg": 19.5,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 6.7
+    },
+    {
      "player": "Harrison Ingram",
      "status": "Out",
      "mpg": 1.47,
@@ -4834,20 +4843,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Svi Mykhailiuk",
-     "status": "Questionable",
-     "mpg": 24.87,
-     "value": 0.0
-    },
-    {
-     "player": "Mo Bamba",
-     "status": "Questionable",
-     "mpg": 23.91,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -4936,19 +4932,6 @@
      "apg": 0.9
     },
     {
-     "player": "Svi Mykhailiuk",
-     "player_id": 1629004,
-     "position": "G",
-     "starter": false,
-     "games": 20,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 20.1,
-     "ppg": 7.2,
-     "rpg": 2.5,
-     "apg": 1.6
-    },
-    {
      "player": "Brice Sensabaugh",
      "player_id": 1641729,
      "position": "F",
@@ -4960,6 +4943,19 @@
      "ppg": 10.6,
      "rpg": 3.6,
      "apg": 1.6
+    },
+    {
+     "player": "Josh Okogie",
+     "player_id": 1629006,
+     "position": "G",
+     "starter": false,
+     "games": 19,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 17.9,
+     "ppg": 3.9,
+     "rpg": 2.7,
+     "apg": 1.0
     }
    ],
    "away": [
@@ -5148,6 +5144,12 @@
     "pick": "PHX",
     "prob": 65.2,
     "reason": "Model v2.3: available-player minutes and comparable rotation form"
+   },
+   {
+    "at": "2026-11-29T15:47-05:00",
+    "pick": "PHX",
+    "prob": 66.5,
+    "reason": "Svi Mykhailiuk (UTA) now out; Mo Bamba (UTA) cleared to play"
    }
   ]
  },
