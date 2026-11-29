@@ -5717,28 +5717,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 75.7,
-   "away": 24.3
+   "home": 74.2,
+   "away": 25.8
   },
   "win_prob_band": {
-   "low": 72.0,
-   "high": 76.9,
-   "gtd_count": 3
+   "low": 72.1,
+   "high": 74.2,
+   "gtd_count": 1
   },
-  "expected_margin": 9.83,
+  "expected_margin": 9.17,
   "expected_score": {
-   "home": 114.7,
-   "away": 104.9
+   "home": 114.4,
+   "away": 105.2
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 3.81,
+    "points": 2.55,
     "detail": "Player ratings weighted by projected minutes in the available rotation"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 1.28,
+    "points": 1.39,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -5753,12 +5753,12 @@
    },
    {
     "label": "Missing Rotation Scorers",
-    "points": 1.98,
+    "points": 2.52,
     "detail": "Confirmed absences outside the rated rotation"
    },
    {
     "label": "Tier 1 Absence Adjustment",
-    "points": -0.97,
+    "points": -1.02,
     "detail": "Additional Tier 1 cost after the rotation effect"
    }
   ],
@@ -5803,6 +5803,15 @@
      "ppg": 17.4
     },
     {
+     "player": "Duncan Robinson",
+     "mpg": 28.3,
+     "nth_out": 1,
+     "value": 3.7,
+     "cost": -0.77,
+     "no_minutes": false,
+     "ppg": 16.3
+    },
+    {
      "player": "Ebuka Okorie",
      "mpg": 8.4,
      "nth_out": 1,
@@ -5829,8 +5838,16 @@
      "value": 9.4,
      "cost": -1.98,
      "no_minutes": false,
-     "ppg": 20.8,
-     "source": "espn"
+     "ppg": 20.8
+    },
+    {
+     "player": "Kevin Porter Jr.",
+     "mpg": 31.8,
+     "nth_out": 2,
+     "value": 2.6,
+     "cost": -0.54,
+     "no_minutes": false,
+     "ppg": 16.7
     },
     {
      "player": "Noah Penda",
@@ -5839,8 +5856,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 3.9,
-     "source": "espn"
+     "ppg": 3.9
     },
     {
      "player": "Jonathan Isaac",
@@ -5849,8 +5865,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 2.9,
-     "source": "espn"
+     "ppg": 2.9
     },
     {
      "player": "Izaiyah Nelson",
@@ -5858,29 +5873,22 @@
      "nth_out": 2,
      "value": 0.0,
      "cost": -0.0,
-     "no_minutes": true,
-     "source": "espn"
+     "no_minutes": true
+    },
+    {
+     "player": "Colin Castleton",
+     "status": "Out",
+     "mpg": 0.73,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Duncan Robinson",
-     "mpg": 28.3,
-     "value": 3.7,
-     "status": "Doubtful",
-     "ppg": 16.3
-    }
-   ],
+   "home": [],
    "away": [
-    {
-     "player": "Kevin Porter Jr.",
-     "mpg": 31.8,
-     "value": 2.6,
-     "status": "Questionable",
-     "ppg": 16.7
-    },
     {
      "player": "Anthony Black",
      "mpg": 33.2,
@@ -5897,19 +5905,6 @@
     "away": 18
    },
    "home": [
-    {
-     "player": "Duncan Robinson",
-     "player_id": 1629130,
-     "position": "F",
-     "starter": true,
-     "games": 12,
-     "starts": 12,
-     "start_rate": 100,
-     "mpg": 30.5,
-     "ppg": 17.4,
-     "rpg": 1.8,
-     "apg": 2.1
-    },
     {
      "player": "Ausar Thompson",
      "player_id": 1641709,
@@ -5966,7 +5961,7 @@
      "player": "Kevin Huerter",
      "player_id": 1628989,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 18,
      "starts": 0,
      "start_rate": 0,
@@ -6000,6 +5995,19 @@
      "ppg": 7.2,
      "rpg": 3.1,
      "apg": 0.4
+    },
+    {
+     "player": "Ronald Holland II",
+     "player_id": 1641842,
+     "position": "F",
+     "starter": false,
+     "games": 15,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 15.9,
+     "ppg": 5.4,
+     "rpg": 4.0,
+     "apg": 1.6
     }
    ],
    "away": [
@@ -6117,10 +6125,10 @@
   "data_through": "2026-11-28",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 10.82,
+   "expected_margin": 10.59,
    "win_prob": {
-    "home": 77.2,
-    "away": 22.8
+    "home": 76.7,
+    "away": 23.3
    }
   },
   "transition_preview": {
@@ -6188,6 +6196,12 @@
     "pick": "DET",
     "prob": 75.7,
     "reason": "Model v2.3: available-player minutes and comparable rotation form"
+   },
+   {
+    "at": "2026-11-29T13:02-05:00",
+    "pick": "DET",
+    "prob": 74.2,
+    "reason": "Colin Castleton (ORL) now out; Kevin Porter Jr. (ORL) now out; Duncan Robinson (DET) now out"
    }
   ]
  },
@@ -6422,13 +6436,13 @@
     },
     {
      "player": "Jordan Clarkson",
-     "status": "Questionable",
+     "status": "Probable",
      "mpg": 11.82,
      "value": 0.0
     },
     {
      "player": "Miles McBride",
-     "status": "Questionable",
+     "status": "Probable",
      "mpg": 17.05,
      "value": 0.0
     }
@@ -7353,28 +7367,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 66.6,
-   "away": 33.4
+   "home": 66.4,
+   "away": 33.6
   },
   "win_prob_band": {
    "low": 66.4,
-   "high": 66.6,
-   "gtd_count": 2
+   "high": 66.4,
+   "gtd_count": 1
   },
-  "expected_margin": 6.05,
+  "expected_margin": 6.0,
   "expected_score": {
-   "home": 117.8,
+   "home": 117.7,
    "away": 111.7
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 4.15,
+    "points": 4.09,
     "detail": "Player ratings weighted by projected minutes in the available rotation"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 2.15,
+    "points": 2.16,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7471,6 +7485,15 @@
      "ppg": 13.6
     },
     {
+     "player": "Bennedict Mathurin",
+     "mpg": 16.1,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 6.9
+    },
+    {
      "player": "Julian Reese",
      "status": "Out",
      "mpg": 6.27,
@@ -7509,14 +7532,7 @@
      "ppg": 13.6
     }
    ],
-   "away": [
-    {
-     "player": "Bennedict Mathurin",
-     "status": "Questionable",
-     "mpg": 17.12,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -7815,6 +7831,12 @@
     "pick": "POR",
     "prob": 66.6,
     "reason": "Model v2.3: available-player minutes and comparable rotation form"
+   },
+   {
+    "at": "2026-11-29T13:02-05:00",
+    "pick": "POR",
+    "prob": 66.4,
+    "reason": "Bennedict Mathurin (NOP) now out"
    }
   ]
  },
