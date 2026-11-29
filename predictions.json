@@ -3653,7 +3653,7 @@
    {
     "label": "Absences",
     "points": -1.14,
-    "detail": "Memphis Grizzlies 4 out (82 min) costing 1.1 pts · Richie Saunders out all season, already baked into team rating"
+    "detail": "Memphis Grizzlies 5 out (102 min) costing 1.1 pts · Richie Saunders out all season, already baked into team rating"
    },
    {
     "label": "Returning Players",
@@ -3709,6 +3709,15 @@
      "cost": -0.15,
      "no_minutes": false,
      "ppg": 10.5
+    },
+    {
+     "player": "Zach Edey",
+     "mpg": 19.6,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 8.6
     },
     {
      "player": "Scotty Pippen Jr.",
@@ -3781,19 +3790,6 @@
      "apg": 1.2
     },
     {
-     "player": "Zach Edey",
-     "player_id": 1641744,
-     "position": "C",
-     "starter": true,
-     "games": 16,
-     "starts": 16,
-     "start_rate": 100,
-     "mpg": 19.8,
-     "ppg": 8.6,
-     "rpg": 7.0,
-     "apg": 0.9
-    },
-    {
      "player": "Isaiah Stewart",
      "player_id": 1630191,
      "position": "F",
@@ -3810,7 +3806,7 @@
      "player": "Cam Spencer",
      "player_id": 1642285,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 20,
      "starts": 0,
      "start_rate": 0,
@@ -3843,6 +3839,19 @@
      "mpg": 16.6,
      "ppg": 7.7,
      "rpg": 3.4,
+     "apg": 0.9
+    },
+    {
+     "player": "Kris Murray",
+     "player_id": 1631200,
+     "position": "F",
+     "starter": false,
+     "games": 16,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 14.1,
+     "ppg": 2.9,
+     "rpg": 1.9,
      "apg": 0.9
     }
    ],
@@ -4018,6 +4027,12 @@
     "pick": "MEM",
     "prob": 60.1,
     "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5% · Walker Kessler (LAL) back after missing 2025-26, valued from 2024-25"
+   },
+   {
+    "at": "2026-11-29T11:03-05:00",
+    "pick": "MEM",
+    "prob": 60.1,
+    "reason": "Zach Edey (MEM) now out"
    }
   ]
  },
