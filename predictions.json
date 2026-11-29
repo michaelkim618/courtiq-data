@@ -4713,28 +4713,28 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 33.5,
-   "away": 66.5
+   "home": 31.6,
+   "away": 68.4
   },
   "win_prob_band": {
-   "low": 33.5,
-   "high": 33.5,
+   "low": 31.6,
+   "high": 31.6,
    "gtd_count": 0
   },
-  "expected_margin": -6.04,
+  "expected_margin": -6.78,
   "expected_score": {
-   "home": 110.1,
-   "away": 116.1
+   "home": 109.7,
+   "away": 116.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -5.85,
+    "points": -6.44,
     "detail": "Player ratings weighted by projected minutes in the available rotation"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.62,
+    "points": -0.77,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -4839,6 +4839,15 @@
      "cost": -0.22,
      "no_minutes": false,
      "ppg": 11.5
+    },
+    {
+     "player": "Duop Reath",
+     "status": "Out",
+     "mpg": 5.93,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ]
   },
@@ -5150,6 +5159,12 @@
     "pick": "PHX",
     "prob": 66.5,
     "reason": "Svi Mykhailiuk (UTA) now out; Mo Bamba (UTA) cleared to play"
+   },
+   {
+    "at": "2026-11-29T16:17-05:00",
+    "pick": "PHX",
+    "prob": 68.4,
+    "reason": "Duop Reath (PHX) now out"
    }
   ]
  },
@@ -6346,28 +6361,28 @@
    "streak": 5
   },
   "win_prob": {
-   "home": 63.1,
-   "away": 36.9
+   "home": 66.5,
+   "away": 33.5
   },
   "win_prob_band": {
-   "low": 59.9,
+   "low": 66.5,
    "high": 66.5,
-   "gtd_count": 4
+   "gtd_count": 0
   },
-  "expected_margin": 4.71,
+  "expected_margin": 6.02,
   "expected_score": {
-   "home": 113.2,
-   "away": 108.5
+   "home": 113.8,
+   "away": 107.8
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 3.28,
+    "points": 4.54,
     "detail": "Player ratings weighted by projected minutes in the available rotation"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.2,
+    "points": 0.25,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -6403,6 +6418,15 @@
   },
   "absences": {
    "home": [
+    {
+     "player": "Josh Hart",
+     "mpg": 29.0,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 6.9
+    },
     {
      "player": "Andre Drummond",
      "mpg": 14.2,
@@ -6461,34 +6485,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "OG Anunoby",
-     "mpg": 31.0,
-     "value": 1.3,
-     "status": "Questionable",
-     "ppg": 15.1
-    },
-    {
-     "player": "Josh Hart",
-     "mpg": 29.0,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 6.9
-    },
-    {
-     "player": "Miles McBride",
-     "status": "Probable",
-     "mpg": 17.05,
-     "value": 0.0
-    },
-    {
-     "player": "Jordan Clarkson",
-     "status": "Probable",
-     "mpg": 11.82,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -6538,19 +6535,6 @@
      "apg": 4.2
     },
     {
-     "player": "Josh Hart",
-     "player_id": 1628404,
-     "position": "G",
-     "starter": true,
-     "games": 16,
-     "starts": 16,
-     "start_rate": 100,
-     "mpg": 31.1,
-     "ppg": 7.1,
-     "rpg": 6.9,
-     "apg": 4.7
-    },
-    {
      "player": "Mikal Bridges",
      "player_id": 1628969,
      "position": "G",
@@ -6567,7 +6551,7 @@
      "player": "Landry Shamet",
      "player_id": 1629013,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 19,
      "starts": 0,
      "start_rate": 0,
@@ -6601,6 +6585,19 @@
      "ppg": 3.7,
      "rpg": 1.9,
      "apg": 3.7
+    },
+    {
+     "player": "Jose Alvarado",
+     "player_id": 1630631,
+     "position": "G",
+     "starter": false,
+     "games": 12,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 12.0,
+     "ppg": 5.1,
+     "rpg": 1.2,
+     "apg": 2.0
     }
    ],
    "away": [
@@ -6789,6 +6786,12 @@
     "pick": "NYK",
     "prob": 63.1,
     "reason": "Model v2.3: available-player minutes and comparable rotation form"
+   },
+   {
+    "at": "2026-11-29T16:17-05:00",
+    "pick": "NYK",
+    "prob": 66.5,
+    "reason": "Josh Hart (NYK) now out; Jordan Clarkson (NYK) cleared to play; Miles McBride (NYK) cleared to play; OG Anunoby (NYK) cleared to play"
    }
   ]
  },
@@ -6974,18 +6977,18 @@
    ],
    "away": [
     {
-     "player": "DaRon Holmes II",
+     "player": "Bryce Hopkins",
      "status": "Out",
-     "mpg": 1.85,
+     "mpg": 3.32,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "Bryce Hopkins",
+     "player": "DaRon Holmes II",
      "status": "Out",
-     "mpg": 3.32,
+     "mpg": 1.85,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -7414,8 +7417,8 @@
   },
   "win_prob_band": {
    "low": 66.4,
-   "high": 66.4,
-   "gtd_count": 1
+   "high": 72.9,
+   "gtd_count": 2
   },
   "expected_margin": 6.0,
   "expected_score": {
@@ -7536,6 +7539,15 @@
      "ppg": 6.9
     },
     {
+     "player": "Julian Reese",
+     "status": "Out",
+     "mpg": 6.27,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
      "player": "Jaron Pierre Jr.",
      "status": "Out",
      "mpg": 14.21,
@@ -7548,15 +7560,6 @@
      "player": "Malik Dia",
      "status": "Out",
      "mpg": 4.58,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
-    },
-    {
-     "player": "Julian Reese",
-     "status": "Out",
-     "mpg": 6.27,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -7574,7 +7577,15 @@
      "ppg": 13.6
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Zion Williamson",
+     "mpg": 30.1,
+     "value": 6.2,
+     "status": "Questionable",
+     "ppg": 19.6
+    }
+   ]
   },
   "lineups": {
    "season": "2026-27",
@@ -7879,6 +7890,12 @@
     "pick": "POR",
     "prob": 66.4,
     "reason": "Bennedict Mathurin (NOP) now out"
+   },
+   {
+    "at": "2026-11-29T16:17-05:00",
+    "pick": "POR",
+    "prob": 66.4,
+    "reason": "Zion Williamson (NOP) now questionable"
    }
   ]
  },
@@ -7981,23 +7998,23 @@
    "streak": -6
   },
   "win_prob": {
-   "home": 46.1,
-   "away": 53.9
+   "home": 45.6,
+   "away": 54.4
   },
   "win_prob_band": {
-   "low": 42.6,
-   "high": 46.1,
-   "gtd_count": 2
+   "low": 42.1,
+   "high": 45.6,
+   "gtd_count": 1
   },
-  "expected_margin": -1.37,
+  "expected_margin": -1.55,
   "expected_score": {
-   "home": 111.6,
-   "away": 113.0
+   "home": 111.5,
+   "away": 113.1
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -1.74,
+    "points": -1.92,
     "detail": "Player ratings weighted by projected minutes in the available rotation"
    },
    {
@@ -8091,6 +8108,15 @@
      "ppg": 9.7
     },
     {
+     "player": "Yanic Konan Niederhauser",
+     "mpg": 10.7,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.4
+    },
+    {
      "player": "Bradley Beal",
      "mpg": 0.0,
      "nth_out": 1,
@@ -8128,14 +8154,7 @@
      "ppg": 8.2
     }
    ],
-   "away": [
-    {
-     "player": "Yanic Konan Niederhauser",
-     "status": "Questionable",
-     "mpg": 12.42,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -8435,6 +8454,12 @@
     "pick": "LAC",
     "prob": 53.9,
     "reason": "Model v2.3: available-player minutes and comparable rotation form"
+   },
+   {
+    "at": "2026-11-29T16:17-05:00",
+    "pick": "LAC",
+    "prob": 54.4,
+    "reason": "Yanic Konan Niederhauser (LAC) now out"
    }
   ]
  },
