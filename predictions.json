@@ -3621,44 +3621,39 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 60.1,
-   "away": 39.9
+   "home": 45.1,
+   "away": 54.9
   },
   "win_prob_band": {
-   "low": 60.1,
-   "high": 60.1,
-   "gtd_count": 0
+   "low": 45.1,
+   "high": 46.8,
+   "gtd_count": 1
   },
-  "expected_margin": 3.71,
+  "expected_margin": -1.75,
   "expected_score": {
-   "home": 116.7,
-   "away": 113.0
+   "home": 113.9,
+   "away": 115.7
   },
   "margin_breakdown": [
    {
-    "label": "Net Rating Diff",
-    "points": 1.76,
-    "detail": "Memphis Grizzlies +6.4 vs Los Angeles Lakers +4.6, proj. 99.7 possessions"
+    "label": "Available Rotation",
+    "points": -3.31,
+    "detail": "Player ratings weighted by projected minutes in the available rotation"
+   },
+   {
+    "label": "Comparable Rotation Form",
+    "points": 0.33,
+    "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
     "label": "Home Advantage",
-    "points": 2.3,
-    "detail": "League-measured average"
+    "points": 1.23,
+    "detail": "Fitted with the player ratings"
    },
    {
     "label": "Back-to-Back",
     "points": 0.0,
     "detail": "Both teams rested"
-   },
-   {
-    "label": "Absences",
-    "points": -1.14,
-    "detail": "Memphis Grizzlies 5 out (102 min) costing 1.1 pts · Richie Saunders out all season, already baked into team rating"
-   },
-   {
-    "label": "Returning Players",
-    "points": 0.78,
-    "detail": "Walker Kessler (LAL) back after missing 2025-26, valued from 2024-25"
    }
   ],
   "ratings": {
@@ -3735,12 +3730,38 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": true
+    },
+    {
+     "player": "Karim Lopez",
+     "status": "Out",
+     "mpg": 2.69,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Bronny James",
+     "status": "Out",
+     "mpg": 3.13,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    }
+   ]
   },
   "gtd": {
-   "home": [],
+   "home": [
+    {
+     "player": "Isaiah Stewart",
+     "status": "Questionable",
+     "mpg": 18.11,
+     "value": 0.0
+    }
+   ],
    "away": []
   },
   "lineups": {
@@ -3964,33 +3985,41 @@
   },
   "actual_score": null,
   "actual_winner": null,
-  "model_winner": "Memphis Grizzlies",
+  "model_winner": "Los Angeles Lakers",
   "model_correct": null,
-  "model_version": "nba-v1.8",
+  "model_version": "nba-v2.3",
   "data_through": "2026-11-28",
+  "team_model": {
+   "model_version": "nba-v1.8",
+   "expected_margin": 3.71,
+   "win_prob": {
+    "home": 60.1,
+    "away": 39.9
+   }
+  },
   "transition_preview": {
-   "team": "LAL",
-   "opponent": "MEM",
+   "team": "MEM",
+   "opponent": "LAL",
    "games": [
-    19,
-    20
+    20,
+    19
    ],
-   "scored": 16.6,
-   "allowed": 11.4,
+   "scored": 14.8,
+   "allowed": 13.9,
    "league": 14.1,
    "supported": false,
-   "steals": 10.6,
-   "stolen_from_opponent": 7.7,
-   "opponent_turnovers": 15.6,
+   "steals": 7.6,
+   "stolen_from_opponent": 9.4,
+   "opponent_turnovers": 16.6,
    "creator": {
-    "player": "Luka Dončić",
+    "player": "Cam Spencer",
     "guards": [
-     "Austin Reaves",
-     "Quentin Grimes"
+     "Ty Jerome",
+     "Cedric Coward"
     ],
-    "games": 10,
-    "minutes": 36.2,
-    "assists": 7.7
+    "games": 14,
+    "minutes": 21.4,
+    "assists": 4.4
    }
   },
   "tip_et": "2026-11-29T16:00-05:00",
@@ -4033,6 +4062,12 @@
     "pick": "MEM",
     "prob": 60.1,
     "reason": "Zach Edey (MEM) now out"
+   },
+   {
+    "at": "2026-11-29T12:02-05:00",
+    "pick": "LAL",
+    "prob": 54.9,
+    "reason": "Model v2.3: available-player minutes and comparable rotation form"
    }
   ]
  },
@@ -4135,29 +4170,34 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 59.6,
-   "away": 40.4
+   "home": 50.8,
+   "away": 49.2
   },
   "win_prob_band": {
-   "low": 59.6,
-   "high": 59.6,
-   "gtd_count": 1
+   "low": 49.3,
+   "high": 53.2,
+   "gtd_count": 2
   },
-  "expected_margin": 3.51,
+  "expected_margin": 0.29,
   "expected_score": {
-   "home": 110.9,
-   "away": 107.4
+   "home": 109.3,
+   "away": 109.0
   },
   "margin_breakdown": [
    {
-    "label": "Net Rating Diff",
-    "points": 1.5,
-    "detail": "San Antonio Spurs +9.3 vs Boston Celtics +7.8, proj. 97.6 possessions"
+    "label": "Available Rotation",
+    "points": -0.94,
+    "detail": "Player ratings weighted by projected minutes in the available rotation"
+   },
+   {
+    "label": "Comparable Rotation Form",
+    "points": 0.29,
+    "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
     "label": "Home Advantage",
-    "points": 2.3,
-    "detail": "League-measured average"
+    "points": 1.23,
+    "detail": "Fitted with the player ratings"
    },
    {
     "label": "Back-to-Back",
@@ -4165,9 +4205,9 @@
     "detail": "Both teams rested"
    },
    {
-    "label": "Absences",
+    "label": "Missing Rotation Scorers",
     "points": -0.29,
-    "detail": "San Antonio Spurs 1 out (29 min) costing 0.3 pts · Jayden Quaintance out all season, already baked into team rating"
+    "detail": "Confirmed absences outside the rated rotation"
    }
   ],
   "ratings": {
@@ -4210,7 +4250,17 @@
      "no_minutes": true
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Devin Carter",
+     "status": "Out",
+     "mpg": 8.02,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    }
+   ]
   },
   "gtd": {
    "home": [
@@ -4222,7 +4272,14 @@
      "ppg": 8.8
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Mitchell Robinson",
+     "status": "Questionable",
+     "mpg": 15.79,
+     "value": 0.0
+    }
+   ]
   },
   "lineups": {
    "season": "2026-27",
@@ -4447,8 +4504,16 @@
   "actual_winner": null,
   "model_winner": "San Antonio Spurs",
   "model_correct": null,
-  "model_version": "nba-v1.8",
+  "model_version": "nba-v2.3",
   "data_through": "2026-11-28",
+  "team_model": {
+   "model_version": "nba-v1.8",
+   "expected_margin": 3.51,
+   "win_prob": {
+    "home": 59.6,
+    "away": 40.4
+   }
+  },
   "transition_preview": {
    "team": "BOS",
    "opponent": "SAS",
@@ -4508,6 +4573,12 @@
     "pick": "SAS",
     "prob": 59.6,
     "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5%"
+   },
+   {
+    "at": "2026-11-29T12:02-05:00",
+    "pick": "SAS",
+    "prob": 50.8,
+    "reason": "Model v2.3: available-player minutes and comparable rotation form"
    }
   ]
  },
@@ -4610,29 +4681,34 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 36.0,
-   "away": 64.0
+   "home": 34.8,
+   "away": 65.2
   },
   "win_prob_band": {
-   "low": 36.0,
-   "high": 36.0,
-   "gtd_count": 0
+   "low": 32.3,
+   "high": 34.8,
+   "gtd_count": 2
   },
-  "expected_margin": -5.2,
+  "expected_margin": -5.53,
   "expected_score": {
-   "home": 110.5,
-   "away": 115.7
+   "home": 110.3,
+   "away": 115.9
   },
   "margin_breakdown": [
    {
-    "label": "Net Rating Diff",
-    "points": -6.08,
-    "detail": "Utah Jazz -6.7 vs Phoenix Suns -0.6, proj. 99.6 possessions"
+    "label": "Available Rotation",
+    "points": -5.22,
+    "detail": "Player ratings weighted by projected minutes in the available rotation"
+   },
+   {
+    "label": "Comparable Rotation Form",
+    "points": -0.74,
+    "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
     "label": "Home Advantage",
-    "points": 2.3,
-    "detail": "League-measured average"
+    "points": 1.23,
+    "detail": "Fitted with the player ratings"
    },
    {
     "label": "Back-to-Back",
@@ -4640,9 +4716,9 @@
     "detail": "Both teams rested"
    },
    {
-    "label": "Absences",
-    "points": -1.43,
-    "detail": "Utah Jazz 2 out (51 min) costing 1.6 pts, Phoenix Suns 1 out (24 min) costing 0.2 pts"
+    "label": "Missing Rotation Scorers",
+    "points": -0.8,
+    "detail": "Confirmed absences outside the rated rotation"
    }
   ],
   "ratings": {
@@ -4684,6 +4760,33 @@
      "cost": -0.8,
      "no_minutes": false,
      "ppg": 15.8
+    },
+    {
+     "player": "Harrison Ingram",
+     "status": "Out",
+     "mpg": 1.47,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Kobe Bufkin",
+     "status": "Out",
+     "mpg": 1.47,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Jonas Aidoo",
+     "status": "Out",
+     "mpg": 1.47,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ],
    "away": [
@@ -4699,7 +4802,20 @@
    ]
   },
   "gtd": {
-   "home": [],
+   "home": [
+    {
+     "player": "Svi Mykhailiuk",
+     "status": "Questionable",
+     "mpg": 24.87,
+     "value": 0.0
+    },
+    {
+     "player": "Mo Bamba",
+     "status": "Questionable",
+     "mpg": 23.91,
+     "value": 0.0
+    }
+   ],
    "away": []
   },
   "lineups": {
@@ -4925,8 +5041,16 @@
   "actual_winner": null,
   "model_winner": "Phoenix Suns",
   "model_correct": null,
-  "model_version": "nba-v1.8",
+  "model_version": "nba-v2.3",
   "data_through": "2026-11-28",
+  "team_model": {
+   "model_version": "nba-v1.8",
+   "expected_margin": -5.2,
+   "win_prob": {
+    "home": 36.0,
+    "away": 64.0
+   }
+  },
   "transition_preview": {
    "team": "UTA",
    "opponent": "PHX",
@@ -4986,6 +5110,12 @@
     "pick": "PHX",
     "prob": 64.0,
     "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5%"
+   },
+   {
+    "at": "2026-11-29T12:02-05:00",
+    "pick": "PHX",
+    "prob": 65.2,
+    "reason": "Model v2.3: available-player minutes and comparable rotation form"
    }
   ]
  },
@@ -5088,39 +5218,39 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 55.6,
-   "away": 44.4
+   "home": 45.5,
+   "away": 54.5
   },
   "win_prob_band": {
-   "low": 55.6,
-   "high": 55.6,
-   "gtd_count": 0
+   "low": 45.5,
+   "high": 47.0,
+   "gtd_count": 1
   },
-  "expected_margin": 2.04,
+  "expected_margin": -1.61,
   "expected_score": {
-   "home": 118.4,
-   "away": 116.4
+   "home": 116.6,
+   "away": 118.2
   },
   "margin_breakdown": [
    {
-    "label": "Net Rating Diff",
-    "points": 0.35,
-    "detail": "Cleveland Cavaliers +1.1 vs Miami Heat +0.7, proj. 101.3 possessions"
+    "label": "Available Rotation",
+    "points": -2.32,
+    "detail": "Player ratings weighted by projected minutes in the available rotation"
+   },
+   {
+    "label": "Comparable Rotation Form",
+    "points": -0.52,
+    "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
     "label": "Home Advantage",
-    "points": 2.3,
-    "detail": "League-measured average"
+    "points": 1.23,
+    "detail": "Fitted with the player ratings"
    },
    {
     "label": "Back-to-Back",
     "points": 0.0,
     "detail": "Both teams rested"
-   },
-   {
-    "label": "Absences",
-    "points": -0.61,
-    "detail": "Cleveland Cavaliers 2 out (45 min) costing 0.6 pts"
    }
   ],
   "ratings": {
@@ -5164,10 +5294,27 @@
      "ppg": 5.4
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Tre Donaldson",
+     "status": "Out",
+     "mpg": 1.87,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    }
+   ]
   },
   "gtd": {
-   "home": [],
+   "home": [
+    {
+     "player": "Norchad Omier",
+     "status": "Questionable",
+     "mpg": 13.75,
+     "value": 0.0
+    }
+   ],
    "away": []
   },
   "lineups": {
@@ -5391,33 +5538,41 @@
   },
   "actual_score": null,
   "actual_winner": null,
-  "model_winner": "Cleveland Cavaliers",
+  "model_winner": "Miami Heat",
   "model_correct": null,
-  "model_version": "nba-v1.8",
+  "model_version": "nba-v2.3",
   "data_through": "2026-11-28",
+  "team_model": {
+   "model_version": "nba-v1.8",
+   "expected_margin": 2.04,
+   "win_prob": {
+    "home": 55.6,
+    "away": 44.4
+   }
+  },
   "transition_preview": {
-   "team": "MIA",
-   "opponent": "CLE",
+   "team": "CLE",
+   "opponent": "MIA",
    "games": [
-    18,
-    19
+    19,
+    18
    ],
-   "scored": 15.7,
-   "allowed": 15.6,
+   "scored": 13.6,
+   "allowed": 13.3,
    "league": 14.1,
-   "supported": true,
-   "steals": 8.1,
-   "stolen_from_opponent": 7.5,
-   "opponent_turnovers": 14,
+   "supported": false,
+   "steals": 7.4,
+   "stolen_from_opponent": 7.9,
+   "opponent_turnovers": 14.1,
    "creator": {
-    "player": "Davion Mitchell",
+    "player": "James Harden",
     "guards": [
-     "Pelle Larsson",
-     "Klay Thompson"
+     "Donovan Mitchell",
+     "Peyton Watson"
     ],
     "games": 15,
-    "minutes": 35.9,
-    "assists": 8.1
+    "minutes": 33.7,
+    "assists": 5.9
    }
   },
   "tip_et": "2026-11-29T15:30-05:00",
@@ -5454,6 +5609,12 @@
     "pick": "CLE",
     "prob": 55.6,
     "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5%"
+   },
+   {
+    "at": "2026-11-29T12:02-05:00",
+    "pick": "MIA",
+    "prob": 54.5,
+    "reason": "Model v2.3: available-player minutes and comparable rotation form"
    }
   ]
  },
@@ -5556,29 +5717,34 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 77.2,
-   "away": 22.8
+   "home": 75.7,
+   "away": 24.3
   },
   "win_prob_band": {
-   "low": 75.6,
-   "high": 78.9,
+   "low": 72.0,
+   "high": 76.9,
    "gtd_count": 3
   },
-  "expected_margin": 10.82,
+  "expected_margin": 9.83,
   "expected_score": {
-   "home": 115.2,
-   "away": 104.4
+   "home": 114.7,
+   "away": 104.9
   },
   "margin_breakdown": [
    {
-    "label": "Net Rating Diff",
-    "points": 7.44,
-    "detail": "Detroit Pistons +5.6 vs Orlando Magic -2.0, proj. 98.0 possessions"
+    "label": "Available Rotation",
+    "points": 3.81,
+    "detail": "Player ratings weighted by projected minutes in the available rotation"
+   },
+   {
+    "label": "Comparable Rotation Form",
+    "points": 1.28,
+    "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
     "label": "Home Advantage",
-    "points": 2.3,
-    "detail": "League-measured average"
+    "points": 1.23,
+    "detail": "Fitted with the player ratings"
    },
    {
     "label": "Back-to-Back",
@@ -5586,9 +5752,14 @@
     "detail": "Orlando Magic on no rest"
    },
    {
-    "label": "Absences",
-    "points": -1.43,
-    "detail": "Detroit Pistons 4 out (77 min) costing 3.4 pts, Orlando Magic 3 out (48 min) costing 2.0 pts · Orlando Magic: official report not filed yet, ESPN injury list used · Izaiyah Nelson out all season, already baked into team rating"
+    "label": "Missing Rotation Scorers",
+    "points": 1.98,
+    "detail": "Confirmed absences outside the rated rotation"
+   },
+   {
+    "label": "Tier 1 Absence Adjustment",
+    "points": -0.97,
+    "detail": "Additional Tier 1 cost after the rotation effect"
    }
   ],
   "ratings": {
@@ -5942,8 +6113,16 @@
   "actual_winner": null,
   "model_winner": "Detroit Pistons",
   "model_correct": null,
-  "model_version": "nba-v1.8",
+  "model_version": "nba-v2.3",
   "data_through": "2026-11-28",
+  "team_model": {
+   "model_version": "nba-v1.8",
+   "expected_margin": 10.82,
+   "win_prob": {
+    "home": 77.2,
+    "away": 22.8
+   }
+  },
   "transition_preview": {
    "team": "ORL",
    "opponent": "DET",
@@ -6003,6 +6182,12 @@
     "pick": "DET",
     "prob": 77.2,
     "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5%"
+   },
+   {
+    "at": "2026-11-29T12:02-05:00",
+    "pick": "DET",
+    "prob": 75.7,
+    "reason": "Model v2.3: available-player minutes and comparable rotation form"
    }
   ]
  },
@@ -6105,39 +6290,39 @@
    "streak": 5
   },
   "win_prob": {
-   "home": 65.5,
-   "away": 34.5
+   "home": 63.1,
+   "away": 36.9
   },
   "win_prob_band": {
-   "low": 64.8,
-   "high": 65.5,
-   "gtd_count": 2
+   "low": 59.9,
+   "high": 66.5,
+   "gtd_count": 4
   },
-  "expected_margin": 5.77,
+  "expected_margin": 4.71,
   "expected_score": {
-   "home": 113.7,
-   "away": 107.9
+   "home": 113.2,
+   "away": 108.5
   },
   "margin_breakdown": [
    {
-    "label": "Net Rating Diff",
-    "points": 2.67,
-    "detail": "New York Knicks +5.1 vs Atlanta Hawks +2.4, proj. 99.4 possessions"
+    "label": "Available Rotation",
+    "points": 3.28,
+    "detail": "Player ratings weighted by projected minutes in the available rotation"
+   },
+   {
+    "label": "Comparable Rotation Form",
+    "points": 0.2,
+    "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
     "label": "Home Advantage",
-    "points": 2.3,
-    "detail": "League-measured average"
+    "points": 1.23,
+    "detail": "Fitted with the player ratings"
    },
    {
     "label": "Back-to-Back",
     "points": 0.0,
     "detail": "Both teams rested"
-   },
-   {
-    "label": "Absences",
-    "points": 0.8,
-    "detail": "New York Knicks 1 out (14 min), Atlanta Hawks 4 out (70 min) costing 0.8 pts · Henri Veesaar out all season, already baked into team rating"
    }
   ],
   "ratings": {
@@ -6234,6 +6419,18 @@
      "value": 0.0,
      "status": "Questionable",
      "ppg": 6.9
+    },
+    {
+     "player": "Jordan Clarkson",
+     "status": "Questionable",
+     "mpg": 11.82,
+     "value": 0.0
+    },
+    {
+     "player": "Miles McBride",
+     "status": "Questionable",
+     "mpg": 17.05,
+     "value": 0.0
     }
    ],
    "away": []
@@ -6461,8 +6658,16 @@
   "actual_winner": null,
   "model_winner": "New York Knicks",
   "model_correct": null,
-  "model_version": "nba-v1.8",
+  "model_version": "nba-v2.3",
   "data_through": "2026-11-28",
+  "team_model": {
+   "model_version": "nba-v1.8",
+   "expected_margin": 5.77,
+   "win_prob": {
+    "home": 65.5,
+    "away": 34.5
+   }
+  },
   "transition_preview": {
    "team": "ATL",
    "opponent": "NYK",
@@ -6522,6 +6727,12 @@
     "pick": "NYK",
     "prob": 65.5,
     "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5%"
+   },
+   {
+    "at": "2026-11-29T12:02-05:00",
+    "pick": "NYK",
+    "prob": 63.1,
+    "reason": "Model v2.3: available-player minutes and comparable rotation form"
    }
   ]
  },
@@ -6624,29 +6835,34 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 46.2,
-   "away": 53.8
+   "home": 27.7,
+   "away": 72.3
   },
   "win_prob_band": {
-   "low": 44.3,
-   "high": 46.2,
+   "low": 25.9,
+   "high": 29.9,
    "gtd_count": 3
   },
-  "expected_margin": -1.4,
+  "expected_margin": -8.35,
   "expected_score": {
-   "home": 112.7,
-   "away": 114.1
+   "home": 109.2,
+   "away": 117.5
   },
   "margin_breakdown": [
    {
-    "label": "Net Rating Diff",
-    "points": 0.33,
-    "detail": "Toronto Raptors +1.6 vs Denver Nuggets +1.3, proj. 98.6 possessions"
+    "label": "Available Rotation",
+    "points": -6.61,
+    "detail": "Player ratings weighted by projected minutes in the available rotation"
+   },
+   {
+    "label": "Comparable Rotation Form",
+    "points": -0.25,
+    "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
     "label": "Home Advantage",
-    "points": 2.3,
-    "detail": "League-measured average"
+    "points": 1.23,
+    "detail": "Fitted with the player ratings"
    },
    {
     "label": "Back-to-Back",
@@ -6654,9 +6870,9 @@
     "detail": "Both teams rested"
    },
    {
-    "label": "Absences",
-    "points": -4.03,
-    "detail": "Toronto Raptors 2 out (62 min) costing 4.0 pts"
+    "label": "Missing Rotation Scorers",
+    "points": -2.72,
+    "detail": "Confirmed absences outside the rated rotation"
    }
   ],
   "ratings": {
@@ -6700,7 +6916,26 @@
      "ppg": 20.2
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Bryce Hopkins",
+     "status": "Out",
+     "mpg": 3.32,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "DaRon Holmes II",
+     "status": "Out",
+     "mpg": 1.85,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    }
+   ]
   },
   "gtd": {
    "home": [
@@ -6907,19 +7142,6 @@
      "apg": 2.3
     },
     {
-     "player": "Bryce Hopkins",
-     "player_id": 1643624,
-     "position": "F",
-     "starter": false,
-     "games": 8,
-     "starts": 5,
-     "start_rate": 62,
-     "mpg": 13.0,
-     "ppg": 4.8,
-     "rpg": 1.8,
-     "apg": 0.4
-    },
-    {
      "player": "DeMar DeRozan",
      "player_id": 201942,
      "position": "G",
@@ -6944,6 +7166,19 @@
      "ppg": 3.8,
      "rpg": 2.4,
      "apg": 0.7
+    },
+    {
+     "player": "Trevon Brazile",
+     "player_id": 1642350,
+     "position": "F",
+     "starter": false,
+     "games": 17,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 17.0,
+     "ppg": 5.7,
+     "rpg": 4.5,
+     "apg": 0.3
     }
    ]
   },
@@ -6951,8 +7186,16 @@
   "actual_winner": null,
   "model_winner": "Denver Nuggets",
   "model_correct": null,
-  "model_version": "nba-v1.8",
+  "model_version": "nba-v2.3",
   "data_through": "2026-11-28",
+  "team_model": {
+   "model_version": "nba-v1.8",
+   "expected_margin": -1.4,
+   "win_prob": {
+    "home": 46.2,
+    "away": 53.8
+   }
+  },
   "transition_preview": {
    "team": "TOR",
    "opponent": "DEN",
@@ -7002,6 +7245,12 @@
     "pick": "DEN",
     "prob": 53.8,
     "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5%"
+   },
+   {
+    "at": "2026-11-29T12:02-05:00",
+    "pick": "DEN",
+    "prob": 72.3,
+    "reason": "Model v2.3: available-player minutes and comparable rotation form"
    }
   ]
  },
@@ -7104,29 +7353,34 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 76.1,
-   "away": 23.9
+   "home": 66.6,
+   "away": 33.4
   },
   "win_prob_band": {
-   "low": 74.7,
-   "high": 76.1,
-   "gtd_count": 1
+   "low": 66.4,
+   "high": 66.6,
+   "gtd_count": 2
   },
-  "expected_margin": 10.31,
+  "expected_margin": 6.05,
   "expected_score": {
-   "home": 119.9,
-   "away": 109.6
+   "home": 117.8,
+   "away": 111.7
   },
   "margin_breakdown": [
    {
-    "label": "Net Rating Diff",
-    "points": 11.02,
-    "detail": "Portland Trail Blazers +4.9 vs New Orleans Pelicans -6.1, proj. 100.8 possessions"
+    "label": "Available Rotation",
+    "points": 4.15,
+    "detail": "Player ratings weighted by projected minutes in the available rotation"
+   },
+   {
+    "label": "Comparable Rotation Form",
+    "points": 2.15,
+    "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
     "label": "Home Advantage",
-    "points": 2.3,
-    "detail": "League-measured average"
+    "points": 1.23,
+    "detail": "Fitted with the player ratings"
    },
    {
     "label": "Back-to-Back",
@@ -7134,9 +7388,9 @@
     "detail": "Both teams rested"
    },
    {
-    "label": "Absences",
-    "points": -3.02,
-    "detail": "Portland Trail Blazers 4 out (82 min) costing 3.0 pts, New Orleans Pelicans 1 out (30 min) · Hansen Yang out all season, already baked into team rating"
+    "label": "Missing Rotation Scorers",
+    "points": -1.48,
+    "detail": "Confirmed absences outside the rated rotation"
    }
   ],
   "ratings": {
@@ -7215,6 +7469,33 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 13.6
+    },
+    {
+     "player": "Julian Reese",
+     "status": "Out",
+     "mpg": 6.27,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Jaron Pierre Jr.",
+     "status": "Out",
+     "mpg": 14.21,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Malik Dia",
+     "status": "Out",
+     "mpg": 4.58,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ]
   },
@@ -7228,7 +7509,14 @@
      "ppg": 13.6
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Bennedict Mathurin",
+     "status": "Questionable",
+     "mpg": 17.12,
+     "value": 0.0
+    }
+   ]
   },
   "lineups": {
    "season": "2026-27",
@@ -7453,8 +7741,16 @@
   "actual_winner": null,
   "model_winner": "Portland Trail Blazers",
   "model_correct": null,
-  "model_version": "nba-v1.8",
+  "model_version": "nba-v2.3",
   "data_through": "2026-11-28",
+  "team_model": {
+   "model_version": "nba-v1.8",
+   "expected_margin": 10.31,
+   "win_prob": {
+    "home": 76.1,
+    "away": 23.9
+   }
+  },
   "transition_preview": {
    "team": "NOP",
    "opponent": "POR",
@@ -7513,6 +7809,12 @@
     "pick": "POR",
     "prob": 76.1,
     "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5%"
+   },
+   {
+    "at": "2026-11-29T12:02-05:00",
+    "pick": "POR",
+    "prob": 66.6,
+    "reason": "Model v2.3: available-player minutes and comparable rotation form"
    }
   ]
  },
@@ -7615,29 +7917,34 @@
    "streak": -6
   },
   "win_prob": {
-   "home": 54.2,
-   "away": 45.8
+   "home": 46.1,
+   "away": 53.9
   },
   "win_prob_band": {
-   "low": 54.2,
-   "high": 54.2,
-   "gtd_count": 1
+   "low": 42.6,
+   "high": 46.1,
+   "gtd_count": 2
   },
-  "expected_margin": 1.54,
+  "expected_margin": -1.37,
   "expected_score": {
-   "home": 113.1,
-   "away": 111.5
+   "home": 111.6,
+   "away": 113.0
   },
   "margin_breakdown": [
    {
-    "label": "Net Rating Diff",
-    "points": 4.65,
-    "detail": "Golden State Warriors -0.4 vs LA Clippers -5.1, proj. 99.0 possessions"
+    "label": "Available Rotation",
+    "points": -1.74,
+    "detail": "Player ratings weighted by projected minutes in the available rotation"
+   },
+   {
+    "label": "Comparable Rotation Form",
+    "points": 0.41,
+    "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
     "label": "Home Advantage",
-    "points": 2.3,
-    "detail": "League-measured average"
+    "points": 1.23,
+    "detail": "Fitted with the player ratings"
    },
    {
     "label": "Back-to-Back",
@@ -7645,9 +7952,9 @@
     "detail": "Both teams rested"
    },
    {
-    "label": "Absences",
-    "points": -5.41,
-    "detail": "Golden State Warriors 4 out (104 min) costing 5.5 pts, LA Clippers 1 out (22 min) costing 0.0 pts · Bradley Beal out all season, already baked into team rating"
+    "label": "Missing Rotation Scorers",
+    "points": -1.27,
+    "detail": "Confirmed absences outside the rated rotation"
    }
   ],
   "ratings": {
@@ -7726,6 +8033,24 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": true
+    },
+    {
+     "player": "Nick Martinelli",
+     "status": "Out",
+     "mpg": 3.43,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Cam Christie",
+     "status": "Out",
+     "mpg": 3.13,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ]
   },
@@ -7739,7 +8064,14 @@
      "ppg": 8.2
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Yanic Konan Niederhauser",
+     "status": "Questionable",
+     "mpg": 12.42,
+     "value": 0.0
+    }
+   ]
   },
   "lineups": {
    "season": "2026-27",
@@ -7962,33 +8294,41 @@
   },
   "actual_score": null,
   "actual_winner": null,
-  "model_winner": "Golden State Warriors",
+  "model_winner": "LA Clippers",
   "model_correct": null,
-  "model_version": "nba-v1.8",
+  "model_version": "nba-v2.3",
   "data_through": "2026-11-28",
+  "team_model": {
+   "model_version": "nba-v1.8",
+   "expected_margin": 1.54,
+   "win_prob": {
+    "home": 54.2,
+    "away": 45.8
+   }
+  },
   "transition_preview": {
-   "team": "LAC",
-   "opponent": "GSW",
+   "team": "GSW",
+   "opponent": "LAC",
    "games": [
-    18,
-    19
+    19,
+    18
    ],
-   "scored": 14.5,
-   "allowed": 15.4,
+   "scored": 11.5,
+   "allowed": 15.5,
    "league": 14.1,
-   "supported": true,
-   "steals": 8.6,
-   "stolen_from_opponent": 8.8,
-   "opponent_turnovers": 16.7,
+   "supported": false,
+   "steals": 8.5,
+   "stolen_from_opponent": 9.1,
+   "opponent_turnovers": 16.8,
    "creator": {
-    "player": "Darius Garland",
+    "player": "Draymond Green",
     "guards": [
-     "Kris Dunn",
-     "Max Strus"
+     "Brandin Podziemski",
+     "De'Anthony Melton"
     ],
-    "games": 12,
-    "minutes": 33,
-    "assists": 6.7
+    "games": 15,
+    "minutes": 26.1,
+    "assists": 6.2
    }
   },
   "tip_et": "2026-11-29T20:30-05:00",
@@ -8025,6 +8365,12 @@
     "pick": "GSW",
     "prob": 54.2,
     "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5%"
+   },
+   {
+    "at": "2026-11-29T12:02-05:00",
+    "pick": "LAC",
+    "prob": 53.9,
+    "reason": "Model v2.3: available-player minutes and comparable rotation form"
    }
   ]
  },
@@ -8127,29 +8473,34 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 19.8,
-   "away": 80.2
+   "home": 30.6,
+   "away": 69.4
   },
   "win_prob_band": {
-   "low": 17.8,
-   "high": 19.8,
+   "low": 28.8,
+   "high": 36.2,
    "gtd_count": 2
   },
-  "expected_margin": -12.32,
+  "expected_margin": -7.16,
   "expected_score": {
-   "home": 106.7,
-   "away": 119.0
+   "home": 109.3,
+   "away": 116.4
   },
   "margin_breakdown": [
    {
-    "label": "Net Rating Diff",
-    "points": -17.8,
-    "detail": "Sacramento Kings -10.2 vs Minnesota Timberwolves +7.5, proj. 100.5 possessions"
+    "label": "Available Rotation",
+    "points": -8.19,
+    "detail": "Player ratings weighted by projected minutes in the available rotation"
+   },
+   {
+    "label": "Comparable Rotation Form",
+    "points": -2.69,
+    "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
     "label": "Home Advantage",
-    "points": 2.3,
-    "detail": "League-measured average"
+    "points": 1.23,
+    "detail": "Fitted with the player ratings"
    },
    {
     "label": "Back-to-Back",
@@ -8157,9 +8508,9 @@
     "detail": "Both teams rested"
    },
    {
-    "label": "Absences",
-    "points": 3.18,
-    "detail": "Sacramento Kings 1 out (26 min) costing 0.1 pts, Minnesota Timberwolves 4 out (97 min) costing 3.3 pts · Ben Simmons out all season, already baked into team rating"
+    "label": "Missing Rotation Scorers",
+    "points": 2.49,
+    "detail": "Confirmed absences outside the rated rotation"
    }
   ],
   "ratings": {
@@ -8200,6 +8551,15 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": true
+    },
+    {
+     "player": "Jonathan Mogbo",
+     "status": "Out",
+     "mpg": 2.47,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ],
    "away": [
@@ -8238,6 +8598,15 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 4.9
+    },
+    {
+     "player": "Rocco Zikarsky",
+     "status": "Out",
+     "mpg": 1.73,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ]
   },
@@ -8484,8 +8853,16 @@
   "actual_winner": null,
   "model_winner": "Minnesota Timberwolves",
   "model_correct": null,
-  "model_version": "nba-v1.8",
+  "model_version": "nba-v2.3",
   "data_through": "2026-11-28",
+  "team_model": {
+   "model_version": "nba-v1.8",
+   "expected_margin": -12.32,
+   "win_prob": {
+    "home": 19.8,
+    "away": 80.2
+   }
+  },
   "transition_preview": {
    "team": "SAC",
    "opponent": "MIN",
@@ -8544,6 +8921,12 @@
     "pick": "MIN",
     "prob": 80.2,
     "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5%"
+   },
+   {
+    "at": "2026-11-29T12:02-05:00",
+    "pick": "MIN",
+    "prob": 69.4,
+    "reason": "Model v2.3: available-player minutes and comparable rotation form"
    }
   ]
  }
