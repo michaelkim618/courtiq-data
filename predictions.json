@@ -4170,28 +4170,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 50.8,
-   "away": 49.2
+   "home": 49.3,
+   "away": 50.7
   },
   "win_prob_band": {
    "low": 49.3,
-   "high": 53.2,
-   "gtd_count": 2
+   "high": 51.7,
+   "gtd_count": 1
   },
-  "expected_margin": 0.29,
+  "expected_margin": -0.24,
   "expected_score": {
-   "home": 109.3,
-   "away": 109.0
+   "home": 109.1,
+   "away": 109.3
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -0.94,
+    "points": -1.61,
     "detail": "Player ratings weighted by projected minutes in the available rotation"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.29,
+    "points": 0.43,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -4252,6 +4252,15 @@
    ],
    "away": [
     {
+     "player": "Mitchell Robinson",
+     "mpg": 17.4,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 5.6
+    },
+    {
      "player": "Devin Carter",
      "status": "Out",
      "mpg": 8.02,
@@ -4272,14 +4281,7 @@
      "ppg": 8.8
     }
    ],
-   "away": [
-    {
-     "player": "Mitchell Robinson",
-     "status": "Questionable",
-     "mpg": 15.79,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -4434,19 +4436,6 @@
      "apg": 4.7
     },
     {
-     "player": "Mitchell Robinson",
-     "player_id": 1629011,
-     "position": "C",
-     "starter": true,
-     "games": 14,
-     "starts": 14,
-     "start_rate": 100,
-     "mpg": 17.5,
-     "ppg": 5.1,
-     "rpg": 5.4,
-     "apg": 0.9
-    },
-    {
      "player": "Jordan Walsh",
      "player_id": 1641775,
      "position": "G",
@@ -4463,7 +4452,7 @@
      "player": "Payton Pritchard",
      "player_id": 1630202,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 19,
      "starts": 0,
      "start_rate": 0,
@@ -4497,12 +4486,25 @@
      "ppg": 8.2,
      "rpg": 3.1,
      "apg": 1.2
+    },
+    {
+     "player": "Baylor Scheierman",
+     "player_id": 1631248,
+     "position": "G",
+     "starter": false,
+     "games": 19,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 18.7,
+     "ppg": 5.4,
+     "rpg": 3.7,
+     "apg": 1.3
     }
    ]
   },
   "actual_score": null,
   "actual_winner": null,
-  "model_winner": "San Antonio Spurs",
+  "model_winner": "Boston Celtics",
   "model_correct": null,
   "model_version": "nba-v2.3",
   "data_through": "2026-11-28",
@@ -4515,28 +4517,28 @@
    }
   },
   "transition_preview": {
-   "team": "BOS",
-   "opponent": "SAS",
+   "team": "SAS",
+   "opponent": "BOS",
    "games": [
-    19,
-    20
+    20,
+    19
    ],
-   "scored": 10.5,
-   "allowed": 12.1,
+   "scored": 18,
+   "allowed": 14.1,
    "league": 14.1,
    "supported": false,
-   "steals": 8.6,
-   "stolen_from_opponent": 7.1,
-   "opponent_turnovers": 13.2,
+   "steals": 8.2,
+   "stolen_from_opponent": 7.2,
+   "opponent_turnovers": 14.7,
    "creator": {
-    "player": "Jayson Tatum",
+    "player": "Stephon Castle",
     "guards": [
-     "Derrick White",
-     "Payton Pritchard"
+     "Dylan Harper",
+     "Devin Vassell"
     ],
-    "games": 17,
-    "minutes": 34.7,
-    "assists": 6.7
+    "games": 14,
+    "minutes": 29.7,
+    "assists": 5.8
    }
   },
   "tip_et": "2026-11-29T16:00-05:00",
@@ -4579,6 +4581,12 @@
     "pick": "SAS",
     "prob": 50.8,
     "reason": "Model v2.3: available-player minutes and comparable rotation form"
+   },
+   {
+    "at": "2026-11-29T14:47-05:00",
+    "pick": "BOS",
+    "prob": 50.7,
+    "reason": "Mitchell Robinson (BOS) now out; pick flipped to BOS"
    }
   ]
  },
@@ -8503,28 +8511,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 30.6,
-   "away": 69.4
+   "home": 28.8,
+   "away": 71.2
   },
   "win_prob_band": {
    "low": 28.8,
-   "high": 36.2,
-   "gtd_count": 2
+   "high": 34.2,
+   "gtd_count": 1
   },
-  "expected_margin": -7.16,
+  "expected_margin": -7.92,
   "expected_score": {
-   "home": 109.3,
-   "away": 116.4
+   "home": 108.9,
+   "away": 116.8
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -8.19,
+    "points": -9.08,
     "detail": "Player ratings weighted by projected minutes in the available rotation"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -2.69,
+    "points": -2.56,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -8565,6 +8573,15 @@
   },
   "absences": {
    "home": [
+    {
+     "player": "Zach LaVine",
+     "mpg": 31.0,
+     "nth_out": 1,
+     "value": 5.0,
+     "cost": -1.06,
+     "no_minutes": false,
+     "ppg": 18.8
+    },
     {
      "player": "Maxime Raynaud",
      "mpg": 25.9,
@@ -8641,15 +8658,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Zach LaVine",
-     "mpg": 31.0,
-     "value": 5.0,
-     "status": "Questionable",
-     "ppg": 18.8
-    }
-   ],
+   "home": [],
    "away": [
     {
      "player": "Rudy Gobert",
@@ -8707,19 +8716,6 @@
      "apg": 5.5
     },
     {
-     "player": "Zach LaVine",
-     "player_id": 203897,
-     "position": "G",
-     "starter": true,
-     "games": 16,
-     "starts": 16,
-     "start_rate": 100,
-     "mpg": 33.0,
-     "ppg": 20.3,
-     "rpg": 3.8,
-     "apg": 2.6
-    },
-    {
      "player": "Keegan Murray",
      "player_id": 1631099,
      "position": "F",
@@ -8736,7 +8732,7 @@
      "player": "Precious Achiuwa",
      "player_id": 1630173,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 15,
      "starts": 8,
      "start_rate": 53,
@@ -8770,6 +8766,19 @@
      "ppg": 4.7,
      "rpg": 1.1,
      "apg": 0.9
+    },
+    {
+     "player": "Malik Monk",
+     "player_id": 1628370,
+     "position": "G",
+     "starter": false,
+     "games": 17,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 16.1,
+     "ppg": 7.8,
+     "rpg": 1.2,
+     "apg": 3.6
     }
    ],
    "away": [
@@ -8887,10 +8896,10 @@
   "data_through": "2026-11-28",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -12.32,
+   "expected_margin": -13.37,
    "win_prob": {
-    "home": 19.8,
-    "away": 80.2
+    "home": 17.8,
+    "away": 82.2
    }
   },
   "transition_preview": {
@@ -8910,11 +8919,12 @@
    "creator": {
     "player": "Darius Acuff Jr.",
     "guards": [
-     "Emanuel Sharp"
+     "Emanuel Sharp",
+     "Malik Monk"
     ],
-    "games": 18,
-    "minutes": 36.6,
-    "assists": 7.3
+    "games": 17,
+    "minutes": 36.7,
+    "assists": 7.5
    }
   },
   "tip_et": "2026-11-29T21:00-05:00",
@@ -8957,6 +8967,12 @@
     "pick": "MIN",
     "prob": 69.4,
     "reason": "Model v2.3: available-player minutes and comparable rotation form"
+   },
+   {
+    "at": "2026-11-29T14:47-05:00",
+    "pick": "MIN",
+    "prob": 71.2,
+    "reason": "Zach LaVine (SAC) now out"
    }
   ]
  }
