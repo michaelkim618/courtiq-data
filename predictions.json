@@ -6898,9 +6898,9 @@
    "away": 72.3
   },
   "win_prob_band": {
-   "low": 25.9,
-   "high": 29.9,
-   "gtd_count": 3
+   "low": 27.7,
+   "high": 27.7,
+   "gtd_count": 0
   },
   "expected_margin": -8.35,
   "expected_score": {
@@ -6977,18 +6977,18 @@
    ],
    "away": [
     {
-     "player": "Bryce Hopkins",
+     "player": "DaRon Holmes II",
      "status": "Out",
-     "mpg": 3.32,
+     "mpg": 1.85,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "DaRon Holmes II",
+     "player": "Bryce Hopkins",
      "status": "Out",
-     "mpg": 1.85,
+     "mpg": 3.32,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -6997,29 +6997,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Immanuel Quickley",
-     "mpg": 29.6,
-     "value": 3.2,
-     "status": "Questionable",
-     "ppg": 16.4
-    },
-    {
-     "player": "Ja'Kobe Walter",
-     "mpg": 29.2,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 11.2
-    },
-    {
-     "player": "Collin Murray-Boyles",
-     "mpg": 22.8,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 9.8
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -7268,7 +7246,17 @@
    "supported": true,
    "steals": 9.4,
    "stolen_from_opponent": 7.4,
-   "opponent_turnovers": 13.6
+   "opponent_turnovers": 13.6,
+   "creator": {
+    "player": "Immanuel Quickley",
+    "guards": [
+     "Ja'Kobe Walter",
+     "Jamal Shead"
+    ],
+    "games": 16,
+    "minutes": 32.4,
+    "assists": 6.5
+   }
   },
   "tip_et": "2026-11-29T18:00-05:00",
   "injury_report": {
@@ -7310,6 +7298,12 @@
     "pick": "DEN",
     "prob": 72.3,
     "reason": "Model v2.3: available-player minutes and comparable rotation form"
+   },
+   {
+    "at": "2026-11-29T16:32-05:00",
+    "pick": "DEN",
+    "prob": 72.3,
+    "reason": "Collin Murray-Boyles (TOR) cleared to play; Immanuel Quickley (TOR) cleared to play; Ja'Kobe Walter (TOR) cleared to play"
    }
   ]
  },
@@ -7416,7 +7410,7 @@
    "away": 33.6
   },
   "win_prob_band": {
-   "low": 66.4,
+   "low": 63.2,
    "high": 72.9,
    "gtd_count": 2
   },
@@ -7539,6 +7533,15 @@
      "ppg": 6.9
     },
     {
+     "player": "Malik Dia",
+     "status": "Out",
+     "mpg": 4.58,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
      "player": "Julian Reese",
      "status": "Out",
      "mpg": 6.27,
@@ -7555,26 +7558,16 @@
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
-    },
-    {
-     "player": "Malik Dia",
-     "status": "Out",
-     "mpg": 4.58,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
     }
    ]
   },
   "gtd": {
    "home": [
     {
-     "player": "Ja Morant",
-     "mpg": 23.3,
-     "value": 3.2,
+     "player": "Robert Williams III",
      "status": "Questionable",
-     "ppg": 13.6
+     "mpg": 16.68,
+     "value": 0.0
     }
    ],
    "away": [
@@ -7896,6 +7889,12 @@
     "pick": "POR",
     "prob": 66.4,
     "reason": "Zion Williamson (NOP) now questionable"
+   },
+   {
+    "at": "2026-11-29T16:32-05:00",
+    "pick": "POR",
+    "prob": 66.4,
+    "reason": "Robert Williams III (POR) now questionable; Ja Morant (POR) cleared to play"
    }
   ]
  },
