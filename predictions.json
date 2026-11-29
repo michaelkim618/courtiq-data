@@ -5218,28 +5218,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 45.5,
-   "away": 54.5
+   "home": 47.0,
+   "away": 53.0
   },
   "win_prob_band": {
-   "low": 45.5,
+   "low": 47.0,
    "high": 47.0,
-   "gtd_count": 1
+   "gtd_count": 0
   },
-  "expected_margin": -1.61,
+  "expected_margin": -1.05,
   "expected_score": {
-   "home": 116.6,
-   "away": 118.2
+   "home": 116.8,
+   "away": 117.9
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -2.32,
+    "points": -1.73,
     "detail": "Player ratings weighted by projected minutes in the available rotation"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.52,
+    "points": -0.55,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -5292,6 +5292,15 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 5.4
+    },
+    {
+     "player": "Norchad Omier",
+     "status": "Out",
+     "mpg": 13.75,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ],
    "away": [
@@ -5307,14 +5316,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Norchad Omier",
-     "status": "Questionable",
-     "mpg": 13.75,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -5615,6 +5617,12 @@
     "pick": "MIA",
     "prob": 54.5,
     "reason": "Model v2.3: available-player minutes and comparable rotation form"
+   },
+   {
+    "at": "2026-11-29T14:02-05:00",
+    "pick": "MIA",
+    "prob": 53.0,
+    "reason": "Norchad Omier (CLE) now out"
    }
   ]
  },
