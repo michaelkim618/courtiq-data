@@ -9125,18 +9125,18 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 38.9,
-   "away": 61.1
+   "home": 42.2,
+   "away": 57.8
   },
   "win_prob_band": {
-   "low": 38.9,
-   "high": 38.9,
+   "low": 42.2,
+   "high": 42.2,
    "gtd_count": 2
   },
-  "expected_margin": -4.08,
+  "expected_margin": -2.84,
   "expected_score": {
-   "home": 108.1,
-   "away": 112.2
+   "home": 108.7,
+   "away": 111.6
   },
   "margin_breakdown": [
    {
@@ -9156,8 +9156,8 @@
    },
    {
     "label": "Absences",
-    "points": -0.09,
-    "detail": "Dallas Mavericks 2 out (28 min) costing 0.1 pts, Boston Celtics 1 out (17 min) · Boston Celtics: official report not filed yet, ESPN injury list used · Dereck Lively II, Tarik Biberovic out all season, already baked into team rating"
+    "points": 1.14,
+    "detail": "Dallas Mavericks 2 out (28 min) costing 0.1 pts, Boston Celtics 1 out (30 min) costing 1.2 pts · Dereck Lively II, Tarik Biberovic out all season, already baked into team rating"
    },
    {
     "label": "Returning Players",
@@ -9224,14 +9224,13 @@
    ],
    "away": [
     {
-     "player": "Mitchell Robinson",
-     "mpg": 17.4,
+     "player": "Paul George",
+     "mpg": 29.6,
      "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
+     "value": 5.9,
+     "cost": -1.24,
      "no_minutes": false,
-     "ppg": 5.6,
-     "source": "espn"
+     "ppg": 19.1
     }
    ]
   },
@@ -9381,19 +9380,6 @@
      "apg": 6.7
     },
     {
-     "player": "Paul George",
-     "player_id": 202331,
-     "position": "F",
-     "starter": true,
-     "games": 16,
-     "starts": 16,
-     "start_rate": 100,
-     "mpg": 30.2,
-     "ppg": 19.6,
-     "rpg": 5.4,
-     "apg": 3.9
-    },
-    {
      "player": "Derrick White",
      "player_id": 1628401,
      "position": "G",
@@ -9405,6 +9391,19 @@
      "ppg": 12.4,
      "rpg": 3.2,
      "apg": 4.7
+    },
+    {
+     "player": "Mitchell Robinson",
+     "player_id": 1629011,
+     "position": "C",
+     "starter": true,
+     "games": 14,
+     "starts": 14,
+     "start_rate": 100,
+     "mpg": 17.5,
+     "ppg": 5.1,
+     "rpg": 5.4,
+     "apg": 0.9
     },
     {
      "player": "Jordan Walsh",
@@ -9526,6 +9525,12 @@
     "pick": "BOS",
     "prob": 61.1,
     "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5% · Kyrie Irving (DAL) back after missing 2025-26, valued from 2024-25"
+   },
+   {
+    "at": "2026-11-30T14:33-05:00",
+    "pick": "BOS",
+    "prob": 57.8,
+    "reason": "Paul George (BOS) now out; Mitchell Robinson (BOS) no longer out"
    }
   ]
  },
