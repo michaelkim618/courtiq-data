@@ -7617,18 +7617,18 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 56.3,
-   "away": 43.7
+   "home": 58.4,
+   "away": 41.6
   },
   "win_prob_band": {
    "low": 56.3,
-   "high": 56.3,
-   "gtd_count": 0
+   "high": 63.2,
+   "gtd_count": 7
   },
-  "expected_margin": 2.32,
+  "expected_margin": 3.08,
   "expected_score": {
-   "home": 113.6,
-   "away": 111.2
+   "home": 113.9,
+   "away": 110.9
   },
   "margin_breakdown": [
    {
@@ -7648,8 +7648,8 @@
    },
    {
     "label": "Absences",
-    "points": -4.17,
-    "detail": "Detroit Pistons 5 out (105 min) costing 4.2 pts · Detroit Pistons: official report not filed yet, ESPN injury list used"
+    "points": -3.4,
+    "detail": "Detroit Pistons 4 out (77 min) costing 3.4 pts, Denver Nuggets 1 out (19 min)"
    }
   ],
   "ratings": {
@@ -7681,8 +7681,7 @@
      "value": 8.9,
      "cost": -1.87,
      "no_minutes": false,
-     "ppg": 23.5,
-     "source": "espn"
+     "ppg": 23.5
     },
     {
      "player": "Jalen Duren",
@@ -7691,18 +7690,7 @@
      "value": 5.2,
      "cost": -1.09,
      "no_minutes": false,
-     "ppg": 17.4,
-     "source": "espn"
-    },
-    {
-     "player": "Duncan Robinson",
-     "mpg": 28.3,
-     "nth_out": 1,
-     "value": 3.7,
-     "cost": -0.77,
-     "no_minutes": false,
-     "ppg": 16.3,
-     "source": "espn"
+     "ppg": 17.4
     },
     {
      "player": "Ebuka Okorie",
@@ -7711,8 +7699,7 @@
      "value": 2.1,
      "cost": -0.45,
      "no_minutes": false,
-     "ppg": 5.9,
-     "source": "espn"
+     "ppg": 5.9
     },
     {
      "player": "Taurean Prince",
@@ -7721,15 +7708,75 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 2.0,
-     "source": "espn"
+     "ppg": 2.0
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Spencer Jones",
+     "mpg": 18.6,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.0
+    }
+   ]
   },
   "gtd": {
-   "home": [],
-   "away": []
+   "home": [
+    {
+     "player": "Duncan Robinson",
+     "mpg": 28.3,
+     "value": 3.7,
+     "status": "Questionable",
+     "ppg": 16.3
+    },
+    {
+     "player": "Kevin Huerter",
+     "mpg": 24.9,
+     "value": 0.0,
+     "status": "Questionable",
+     "ppg": 9.1
+    },
+    {
+     "player": "Paul Reed",
+     "mpg": 24.5,
+     "value": 0.0,
+     "status": "Questionable",
+     "ppg": 10.9
+    }
+   ],
+   "away": [
+    {
+     "player": "Jamal Murray",
+     "mpg": 34.0,
+     "value": 8.1,
+     "status": "Questionable",
+     "ppg": 23.2
+    },
+    {
+     "player": "Aaron Gordon",
+     "mpg": 26.3,
+     "value": 0.4,
+     "status": "Questionable",
+     "ppg": 12.1
+    },
+    {
+     "player": "DeMar DeRozan",
+     "mpg": 20.5,
+     "value": 0.1,
+     "status": "Questionable",
+     "ppg": 9.2
+    },
+    {
+     "player": "Christian Braun",
+     "mpg": 29.9,
+     "value": 0.0,
+     "status": "Questionable",
+     "ppg": 12.0
+    }
+   ]
   },
   "lineups": {
    "season": "2026-27",
@@ -7738,6 +7785,19 @@
     "away": 17
    },
    "home": [
+    {
+     "player": "Duncan Robinson",
+     "player_id": 1629130,
+     "position": "F",
+     "starter": true,
+     "games": 12,
+     "starts": 12,
+     "start_rate": 100,
+     "mpg": 30.5,
+     "ppg": 17.4,
+     "rpg": 1.8,
+     "apg": 2.1
+    },
     {
      "player": "Ausar Thompson",
      "player_id": 1641709,
@@ -7794,7 +7854,7 @@
      "player": "Kevin Huerter",
      "player_id": 1628989,
      "position": "G",
-     "starter": true,
+     "starter": false,
      "games": 18,
      "starts": 0,
      "start_rate": 0,
@@ -7828,19 +7888,6 @@
      "ppg": 7.2,
      "rpg": 3.1,
      "apg": 0.4
-    },
-    {
-     "player": "Ronald Holland II",
-     "player_id": 1641842,
-     "position": "F",
-     "starter": false,
-     "games": 15,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 15.9,
-     "ppg": 5.4,
-     "rpg": 4.0,
-     "apg": 1.6
     }
    ],
    "away": [
@@ -7936,17 +7983,17 @@
      "apg": 2.2
     },
     {
-     "player": "Spencer Jones",
-     "player_id": 1642461,
+     "player": "Trevon Brazile",
+     "player_id": 1642350,
      "position": "F",
      "starter": false,
-     "games": 10,
+     "games": 17,
      "starts": 0,
      "start_rate": 0,
-     "mpg": 18.4,
-     "ppg": 3.8,
-     "rpg": 2.4,
-     "apg": 0.7
+     "mpg": 17.0,
+     "ppg": 5.7,
+     "rpg": 4.5,
+     "apg": 0.3
     }
    ]
   },
@@ -7969,17 +8016,7 @@
    "supported": false,
    "steals": 8.6,
    "stolen_from_opponent": 7.8,
-   "opponent_turnovers": 14.2,
-   "creator": {
-    "player": "Nikola Jokić",
-    "guards": [
-     "Jamal Murray",
-     "Christian Braun"
-    ],
-    "games": 18,
-    "minutes": 36.9,
-    "assists": 9
-   }
+   "opponent_turnovers": 14.2
   },
   "tip_et": "2026-11-30T19:00-05:00",
   "injury_report": {
@@ -8003,6 +8040,12 @@
     "pick": "DET",
     "prob": 56.3,
     "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5%"
+   },
+   {
+    "at": "2026-11-30T13:18-05:00",
+    "pick": "DET",
+    "prob": 58.4,
+    "reason": "Spencer Jones (DEN) now out; Aaron Gordon (DEN) now questionable; Christian Braun (DEN) now questionable; DeMar DeRozan (DEN) now questionable; Jamal Murray (DEN) now questionable; Duncan Robinson (DET) no longer out; Duncan Robinson (DET) now questionable; Kevin Huerter (DET) now questionable; Paul Reed (DET) now questionable"
    }
   ]
  },
