@@ -9628,18 +9628,18 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 14.5,
-   "away": 85.5
+   "home": 21.5,
+   "away": 78.5
   },
   "win_prob_band": {
-   "low": 14.5,
-   "high": 14.5,
-   "gtd_count": 0
+   "low": 20.7,
+   "high": 21.5,
+   "gtd_count": 2
   },
-  "expected_margin": -15.33,
+  "expected_margin": -11.44,
   "expected_score": {
-   "home": 105.0,
-   "away": 120.3
+   "home": 106.9,
+   "away": 118.3
   },
   "margin_breakdown": [
    {
@@ -9659,8 +9659,8 @@
    },
    {
     "label": "Absences",
-    "points": 0.29,
-    "detail": "Milwaukee Bucks 1 out (26 min), San Antonio Spurs 1 out (29 min) costing 0.3 pts · San Antonio Spurs: official report not filed yet, ESPN injury list used · Jayden Quaintance out all season, already baked into team rating"
+    "points": 4.17,
+    "detail": "Milwaukee Bucks 2 out (44 min) costing 0.2 pts, San Antonio Spurs 3 out (87 min) costing 4.4 pts · Jayden Quaintance out all season, already baked into team rating"
    }
   ],
   "ratings": {
@@ -9686,6 +9686,15 @@
   "absences": {
    "home": [
     {
+     "player": "Kasparas Jakucionis",
+     "mpg": 17.8,
+     "nth_out": 1,
+     "value": 0.8,
+     "cost": -0.18,
+     "no_minutes": false,
+     "ppg": 8.8
+    },
+    {
      "player": "Myles Turner",
      "mpg": 26.0,
      "nth_out": 1,
@@ -9697,14 +9706,31 @@
    ],
    "away": [
     {
+     "player": "Victor Wembanyama",
+     "mpg": 28.6,
+     "nth_out": 1,
+     "value": 14.9,
+     "cost": -3.12,
+     "no_minutes": false,
+     "ppg": 27.6
+    },
+    {
+     "player": "Dylan Harper",
+     "mpg": 29.5,
+     "nth_out": 1,
+     "value": 4.5,
+     "cost": -0.94,
+     "no_minutes": false,
+     "ppg": 17.6
+    },
+    {
      "player": "Tobias Harris",
      "mpg": 28.7,
      "nth_out": 1,
      "value": 1.4,
      "cost": -0.29,
      "no_minutes": false,
-     "ppg": 14.1,
-     "source": "espn"
+     "ppg": 14.1
     },
     {
      "player": "Jayden Quaintance",
@@ -9712,14 +9738,29 @@
      "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
-     "no_minutes": true,
-     "source": "espn"
+     "no_minutes": true
     }
    ]
   },
   "gtd": {
-   "home": [],
-   "away": []
+   "home": [
+    {
+     "player": "Jaime Jaquez Jr.",
+     "mpg": 26.2,
+     "value": 1.8,
+     "status": "Questionable",
+     "ppg": 13.4
+    }
+   ],
+   "away": [
+    {
+     "player": "Keldon Johnson",
+     "mpg": 23.7,
+     "value": 0.0,
+     "status": "Questionable",
+     "ppg": 8.8
+    }
+   ]
   },
   "lineups": {
    "season": "2026-27",
@@ -9820,33 +9861,20 @@
      "apg": 0.6
     },
     {
-     "player": "Kasparas Jakučionis",
-     "player_id": 1642857,
-     "position": "G",
+     "player": "Pete Nance",
+     "player_id": 1631250,
+     "position": "F",
      "starter": false,
-     "games": 18,
+     "games": 4,
      "starts": 0,
      "start_rate": 0,
-     "mpg": 17.5,
-     "ppg": 8.2,
-     "rpg": 2.5,
-     "apg": 3.3
+     "mpg": 17.2,
+     "ppg": 4.8,
+     "rpg": 2.0,
+     "apg": 1.8
     }
    ],
    "away": [
-    {
-     "player": "Dylan Harper",
-     "player_id": 1642844,
-     "position": "G",
-     "starter": true,
-     "games": 16,
-     "starts": 16,
-     "start_rate": 100,
-     "mpg": 31.2,
-     "ppg": 18.1,
-     "rpg": 5.3,
-     "apg": 4.4
-    },
     {
      "player": "Devin Vassell",
      "player_id": 1630170,
@@ -9859,19 +9887,6 @@
      "ppg": 11.6,
      "rpg": 4.0,
      "apg": 2.8
-    },
-    {
-     "player": "Victor Wembanyama",
-     "player_id": 1641705,
-     "position": "F",
-     "starter": true,
-     "games": 19,
-     "starts": 19,
-     "start_rate": 100,
-     "mpg": 30.8,
-     "ppg": 30.4,
-     "rpg": 12.7,
-     "apg": 3.1
     },
     {
      "player": "Stephon Castle",
@@ -9903,7 +9918,7 @@
      "player": "Julian Champagnie",
      "player_id": 1630577,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 20,
      "starts": 0,
      "start_rate": 0,
@@ -9916,7 +9931,7 @@
      "player": "Keldon Johnson",
      "player_id": 1629640,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 20,
      "starts": 0,
      "start_rate": 0,
@@ -9937,6 +9952,32 @@
      "ppg": 4.0,
      "rpg": 4.1,
      "apg": 1.2
+    },
+    {
+     "player": "Harrison Barnes",
+     "player_id": 203084,
+     "position": "F",
+     "starter": false,
+     "games": 18,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 14.7,
+     "ppg": 5.1,
+     "rpg": 1.2,
+     "apg": 0.7
+    },
+    {
+     "player": "Carter Bryant",
+     "player_id": 1642868,
+     "position": "F",
+     "starter": false,
+     "games": 19,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 11.5,
+     "ppg": 3.4,
+     "rpg": 1.5,
+     "apg": 0.6
     }
    ]
   },
@@ -9963,8 +10004,8 @@
    "creator": {
     "player": "Tyler Herro",
     "guards": [
-     "Jaime Jaquez Jr.",
-     "Ryan Rollins"
+     "Ryan Rollins",
+     "Brayden Burries"
     ],
     "games": 17,
     "minutes": 32.7,
@@ -9993,6 +10034,12 @@
     "pick": "SAS",
     "prob": 85.5,
     "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5%"
+   },
+   {
+    "at": "2026-11-30T14:18-05:00",
+    "pick": "SAS",
+    "prob": 78.5,
+    "reason": "Dylan Harper (SAS) now out; Victor Wembanyama (SAS) now out; Keldon Johnson (SAS) now questionable; Kasparas Jakucionis (MIL) now out; Jaime Jaquez Jr. (MIL) now questionable"
    }
   ]
  },
