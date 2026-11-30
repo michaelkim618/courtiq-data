@@ -7646,28 +7646,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 48.3,
-   "away": 51.7
+   "home": 64.5,
+   "away": 35.5
   },
   "win_prob_band": {
-   "low": 41.5,
+   "low": 57.8,
    "high": 64.5,
-   "gtd_count": 7
+   "gtd_count": 3
   },
-  "expected_margin": -0.59,
+  "expected_margin": 5.25,
   "expected_score": {
-   "home": 111.9,
-   "away": 112.5
+   "home": 114.8,
+   "away": 109.6
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -1.2,
+    "points": 4.65,
     "detail": "Player ratings weighted by projected minutes in the available rotation"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.44,
+    "points": 0.43,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7747,6 +7747,42 @@
    ],
    "away": [
     {
+     "player": "Jamal Murray",
+     "mpg": 34.0,
+     "nth_out": 1,
+     "value": 8.7,
+     "cost": -1.83,
+     "no_minutes": false,
+     "ppg": 23.9
+    },
+    {
+     "player": "Aaron Gordon",
+     "mpg": 26.4,
+     "nth_out": 1,
+     "value": 0.1,
+     "cost": -0.03,
+     "no_minutes": false,
+     "ppg": 11.9
+    },
+    {
+     "player": "DeMar DeRozan",
+     "mpg": 20.5,
+     "nth_out": 1,
+     "value": 0.1,
+     "cost": -0.02,
+     "no_minutes": false,
+     "ppg": 9.2
+    },
+    {
+     "player": "Christian Braun",
+     "mpg": 30.0,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 12.4
+    },
+    {
      "player": "Spencer Jones",
      "mpg": 18.4,
      "nth_out": 1,
@@ -7781,36 +7817,7 @@
      "ppg": 9.0
     }
    ],
-   "away": [
-    {
-     "player": "Jamal Murray",
-     "mpg": 34.0,
-     "value": 8.7,
-     "status": "Questionable",
-     "ppg": 23.9
-    },
-    {
-     "player": "Aaron Gordon",
-     "mpg": 26.4,
-     "value": 0.1,
-     "status": "Questionable",
-     "ppg": 11.9
-    },
-    {
-     "player": "DeMar DeRozan",
-     "mpg": 20.5,
-     "value": 0.1,
-     "status": "Questionable",
-     "ppg": 9.2
-    },
-    {
-     "player": "Christian Braun",
-     "mpg": 30.0,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 12.4
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -7939,45 +7946,6 @@
      "apg": 9.0
     },
     {
-     "player": "Jamal Murray",
-     "player_id": 1627750,
-     "position": "G",
-     "starter": true,
-     "games": 18,
-     "starts": 18,
-     "start_rate": 100,
-     "mpg": 36.6,
-     "ppg": 25.9,
-     "rpg": 4.7,
-     "apg": 5.3
-    },
-    {
-     "player": "Christian Braun",
-     "player_id": 1631128,
-     "position": "G",
-     "starter": true,
-     "games": 18,
-     "starts": 18,
-     "start_rate": 100,
-     "mpg": 33.3,
-     "ppg": 14.0,
-     "rpg": 4.7,
-     "apg": 2.7
-    },
-    {
-     "player": "Aaron Gordon",
-     "player_id": 203932,
-     "position": "F",
-     "starter": true,
-     "games": 18,
-     "starts": 18,
-     "start_rate": 100,
-     "mpg": 29.2,
-     "ppg": 11.3,
-     "rpg": 4.9,
-     "apg": 2.2
-    },
-    {
      "player": "Cameron Johnson",
      "player_id": 1629661,
      "position": "F",
@@ -7994,7 +7962,7 @@
      "player": "Bryce Hopkins",
      "player_id": 1643624,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 8,
      "starts": 5,
      "start_rate": 62,
@@ -8004,23 +7972,10 @@
      "apg": 0.4
     },
     {
-     "player": "DeMar DeRozan",
-     "player_id": 201942,
-     "position": "G",
-     "starter": false,
-     "games": 17,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 22.0,
-     "ppg": 9.6,
-     "rpg": 2.1,
-     "apg": 2.2
-    },
-    {
      "player": "Trevon Brazile",
      "player_id": 1642350,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 18,
      "starts": 0,
      "start_rate": 0,
@@ -8028,47 +7983,89 @@
      "ppg": 5.5,
      "rpg": 4.4,
      "apg": 0.3
+    },
+    {
+     "player": "Julian Strawther",
+     "player_id": 1631124,
+     "position": "G",
+     "starter": true,
+     "games": 2,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 16.0,
+     "ppg": 8.5,
+     "rpg": 2.0,
+     "apg": 2.0
+    },
+    {
+     "player": "Marvin Bagley III",
+     "player_id": 1628963,
+     "position": "F",
+     "starter": false,
+     "games": 18,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 11.6,
+     "ppg": 5.9,
+     "rpg": 3.6,
+     "apg": 0.4
+    },
+    {
+     "player": "Tyus Jones",
+     "player_id": 1626145,
+     "position": "G",
+     "starter": false,
+     "games": 16,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 10.6,
+     "ppg": 2.1,
+     "rpg": 0.8,
+     "apg": 1.9
+    },
+    {
+     "player": "Alpha Diallo",
+     "player_id": 1643813,
+     "position": "G",
+     "starter": false,
+     "games": 5,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 7.2,
+     "ppg": 1.2,
+     "rpg": 0.8,
+     "apg": 0.8
     }
    ]
   },
   "actual_score": null,
   "actual_winner": null,
-  "model_winner": "Denver Nuggets",
+  "model_winner": "Detroit Pistons",
   "model_correct": null,
   "model_version": "nba-v2.3",
   "data_through": "2026-11-29",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 3.2,
+   "expected_margin": 5.07,
    "win_prob": {
-    "home": 58.7,
-    "away": 41.3
+    "home": 63.7,
+    "away": 36.3
    }
   },
   "transition_preview": {
-   "team": "DET",
-   "opponent": "DEN",
+   "team": "DEN",
+   "opponent": "DET",
    "games": [
-    19,
-    18
+    18,
+    19
    ],
-   "scored": 18.3,
-   "allowed": 14.8,
+   "scored": 10.9,
+   "allowed": 12.5,
    "league": 14.0,
-   "supported": true,
-   "steals": 9.6,
-   "stolen_from_opponent": 7.3,
-   "opponent_turnovers": 13.5,
-   "creator": {
-    "player": "Ausar Thompson",
-    "guards": [
-     "Daniss Jenkins",
-     "Isaiah Joe"
-    ],
-    "games": 8,
-    "minutes": 31.2,
-    "assists": 5
-   }
+   "supported": false,
+   "steals": 8.6,
+   "stolen_from_opponent": 7.8,
+   "opponent_turnovers": 14.2
   },
   "tip_et": "2026-11-30T19:00-05:00",
   "injury_report": {
@@ -8110,6 +8107,12 @@
     "pick": "DEN",
     "prob": 51.7,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-11-30T18:17-05:00",
+    "pick": "DET",
+    "prob": 64.5,
+    "reason": "Aaron Gordon (DEN) now out; Christian Braun (DEN) now out; DeMar DeRozan (DEN) now out; Jamal Murray (DEN) now out; pick flipped to DET"
    }
   ]
  },
