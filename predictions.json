@@ -8699,7 +8699,7 @@
    {
     "label": "Absences",
     "points": 0.0,
-    "detail": "Houston Rockets 1 out (13 min)"
+    "detail": "Houston Rockets 1 out (7 min)"
    },
    {
     "label": "Returning Players",
@@ -8730,13 +8730,13 @@
   "absences": {
    "home": [
     {
-     "player": "Steven Adams",
-     "mpg": 13.1,
+     "player": "Isaiah Crawford",
+     "mpg": 7.1,
      "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 3.7
+     "ppg": 3.1
     }
    ],
    "away": []
@@ -9017,6 +9017,12 @@
     "pick": "HOU",
     "prob": 68.0,
     "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5% · Fred VanVleet (HOU) back after missing 2025-26, valued from 2024-25; Walker Kessler (LAL) back after missing 2025-26, valued from 2024-25"
+   },
+   {
+    "at": "2026-11-30T14:03-05:00",
+    "pick": "HOU",
+    "prob": 68.0,
+    "reason": "Isaiah Crawford (HOU) now out; Steven Adams (HOU) no longer out"
    }
   ]
  },
@@ -10089,18 +10095,18 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 44.7,
-   "away": 55.3
+   "home": 45.0,
+   "away": 55.0
   },
   "win_prob_band": {
-   "low": 41.9,
-   "high": 48.3,
+   "low": 42.2,
+   "high": 48.6,
    "gtd_count": 2
   },
-  "expected_margin": -1.93,
+  "expected_margin": -1.81,
   "expected_score": {
    "home": 114.0,
-   "away": 115.9
+   "away": 115.8
   },
   "margin_breakdown": [
    {
@@ -10120,8 +10126,8 @@
    },
    {
     "label": "Absences",
-    "points": -0.12,
-    "detail": "Sacramento Kings 1 out (26 min) costing 0.1 pts, New Orleans Pelicans 2 out (46 min) · Sacramento Kings and New Orleans Pelicans: official report not filed yet, ESPN injury list used · Ben Simmons out all season, already baked into team rating"
+    "points": 0.0,
+    "detail": "New Orleans Pelicans 2 out (46 min) · Sacramento Kings and New Orleans Pelicans: official report not filed yet, ESPN injury list used · Ben Simmons out all season, already baked into team rating"
    }
   ],
   "ratings": {
@@ -10146,16 +10152,6 @@
   },
   "absences": {
    "home": [
-    {
-     "player": "Maxime Raynaud",
-     "mpg": 25.9,
-     "nth_out": 1,
-     "value": 0.6,
-     "cost": -0.12,
-     "no_minutes": false,
-     "ppg": 12.1,
-     "source": "espn"
-    },
     {
      "player": "Ben Simmons",
      "mpg": 0.0,
@@ -10480,6 +10476,12 @@
     "pick": "NOP",
     "prob": 55.3,
     "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5%"
+   },
+   {
+    "at": "2026-11-30T14:03-05:00",
+    "pick": "NOP",
+    "prob": 55.0,
+    "reason": "Maxime Raynaud (SAC) no longer out"
    }
   ]
  }
