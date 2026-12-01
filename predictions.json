@@ -6446,18 +6446,18 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 25.2,
-   "away": 74.8
+   "home": 25.3,
+   "away": 74.7
   },
   "win_prob_band": {
-   "low": 25.2,
-   "high": 25.2,
-   "gtd_count": 1
+   "low": 25.3,
+   "high": 25.3,
+   "gtd_count": 0
   },
-  "expected_margin": -9.71,
+  "expected_margin": -9.63,
   "expected_score": {
    "home": 108.1,
-   "away": 117.8
+   "away": 117.7
   },
   "margin_breakdown": [
    {
@@ -6477,8 +6477,8 @@
    },
    {
     "label": "Absences",
-    "points": -2.58,
-    "detail": "Chicago Bulls 2 out (57 min) costing 2.6 pts, New York Knicks 1 out (14 min)"
+    "points": -2.49,
+    "detail": "Chicago Bulls 2 out (57 min) costing 2.6 pts, New York Knicks 3 out (53 min) costing 0.1 pts"
    }
   ],
   "ratings": {
@@ -6524,6 +6524,24 @@
    ],
    "away": [
     {
+     "player": "Jordan Clarkson",
+     "mpg": 10.2,
+     "nth_out": 1,
+     "value": 0.4,
+     "cost": -0.08,
+     "no_minutes": false,
+     "ppg": 4.9
+    },
+    {
+     "player": "Josh Hart",
+     "mpg": 29.0,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 6.9
+    },
+    {
      "player": "Andre Drummond",
      "mpg": 14.2,
      "nth_out": 1,
@@ -6536,15 +6554,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Josh Hart",
-     "mpg": 29.0,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 6.9
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -6699,19 +6709,6 @@
      "apg": 4.2
     },
     {
-     "player": "Josh Hart",
-     "player_id": 1628404,
-     "position": "G",
-     "starter": true,
-     "games": 16,
-     "starts": 16,
-     "start_rate": 100,
-     "mpg": 31.1,
-     "ppg": 7.1,
-     "rpg": 6.9,
-     "apg": 4.7
-    },
-    {
      "player": "Mikal Bridges",
      "player_id": 1628969,
      "position": "G",
@@ -6728,7 +6725,7 @@
      "player": "Landry Shamet",
      "player_id": 1629013,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 20,
      "starts": 0,
      "start_rate": 0,
@@ -6762,6 +6759,19 @@
      "ppg": 3.6,
      "rpg": 1.9,
      "apg": 3.7
+    },
+    {
+     "player": "Jose Alvarado",
+     "player_id": 1630631,
+     "position": "G",
+     "starter": false,
+     "games": 13,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 12.3,
+     "ppg": 4.9,
+     "rpg": 1.2,
+     "apg": 2.1
     }
    ]
   },
@@ -6818,6 +6828,12 @@
     "pick": "NYK",
     "prob": 74.8,
     "reason": "Josh Giddey (CHI) cleared to play"
+   },
+   {
+    "at": "2026-12-01T13:18-05:00",
+    "pick": "NYK",
+    "prob": 74.7,
+    "reason": "Jordan Clarkson (NYK) now out; Josh Hart (NYK) now out"
    }
   ]
  },
