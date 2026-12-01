@@ -4943,9 +4943,9 @@
    "away": 37.0
   },
   "win_prob_band": {
-   "low": 63.0,
+   "low": 61.3,
    "high": 68.5,
-   "gtd_count": 2
+   "gtd_count": 3
   },
   "expected_margin": 4.7,
   "expected_score": {
@@ -5046,7 +5046,15 @@
    ]
   },
   "gtd": {
-   "home": [],
+   "home": [
+    {
+     "player": "James Harden",
+     "mpg": 33.1,
+     "value": 4.3,
+     "status": "Questionable",
+     "ppg": 19.0
+    }
+   ],
    "away": [
     {
      "player": "Tyrese Haliburton",
@@ -5342,6 +5350,12 @@
     "pick": "CLE",
     "prob": 63.0,
     "reason": "Model v2.3: available-player minutes and comparable rotation form"
+   },
+   {
+    "at": "2026-12-01T17:02-05:00",
+    "pick": "CLE",
+    "prob": 63.0,
+    "reason": "James Harden (CLE) now questionable"
    }
   ]
  },
