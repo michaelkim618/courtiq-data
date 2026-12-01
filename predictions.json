@@ -5946,8 +5946,8 @@
   },
   "win_prob_band": {
    "low": 44.6,
-   "high": 51.9,
-   "gtd_count": 2
+   "high": 55.8,
+   "gtd_count": 3
   },
   "expected_margin": 0.7,
   "expected_score": {
@@ -6051,7 +6051,7 @@
      "player": "Giannis Antetokounmpo",
      "mpg": 30.3,
      "value": 12.7,
-     "status": "Questionable",
+     "status": "Probable",
      "ppg": 26.2
     },
     {
@@ -6062,7 +6062,15 @@
      "ppg": 11.5
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Nickeil Alexander-Walker",
+     "mpg": 30.0,
+     "value": 6.8,
+     "status": "Questionable",
+     "ppg": 20.2
+    }
+   ]
   },
   "lineups": {
    "season": "2026-27",
@@ -6307,7 +6315,7 @@
     "player": "Jalen Johnson",
     "guards": [
      "Dyson Daniels",
-     "Nickeil Alexander-Walker"
+     "Aaron Wiggins"
     ],
     "games": 16,
     "minutes": 33.9,
@@ -6330,6 +6338,12 @@
     "pick": "MIA",
     "prob": 51.9,
     "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5%"
+   },
+   {
+    "at": "2026-12-01T13:03-05:00",
+    "pick": "MIA",
+    "prob": 51.9,
+    "reason": "Nickeil Alexander-Walker (ATL) now questionable"
    }
   ]
  },
