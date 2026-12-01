@@ -6508,23 +6508,23 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 30.3,
-   "away": 69.7
+   "home": 30.9,
+   "away": 69.1
   },
   "win_prob_band": {
-   "low": 30.3,
+   "low": 30.9,
    "high": 30.9,
-   "gtd_count": 1
+   "gtd_count": 0
   },
-  "expected_margin": -7.27,
+  "expected_margin": -7.05,
   "expected_score": {
-   "home": 109.3,
-   "away": 116.6
+   "home": 109.4,
+   "away": 116.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -8.33,
+    "points": -8.11,
     "detail": "Player ratings weighted by projected minutes in the available rotation"
    },
    {
@@ -6584,6 +6584,15 @@
      "ppg": 18.1
     },
     {
+     "player": "Leonard Miller",
+     "mpg": 16.2,
+     "nth_out": 1,
+     "value": 1.7,
+     "cost": -0.36,
+     "no_minutes": false,
+     "ppg": 8.9
+    },
+    {
      "player": "Jaylin Sellers",
      "status": "Out",
      "mpg": 11.9,
@@ -6624,14 +6633,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Leonard Miller",
-     "status": "Questionable",
-     "mpg": 6.89,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -6861,10 +6863,10 @@
   "data_through": "2026-11-30",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -9.63,
+   "expected_margin": -9.99,
    "win_prob": {
-    "home": 25.3,
-    "away": 74.7
+    "home": 24.5,
+    "away": 75.5
    }
   },
   "transition_preview": {
@@ -6926,6 +6928,12 @@
     "pick": "NYK",
     "prob": 69.7,
     "reason": "Model v2.3: available-player minutes and comparable rotation form"
+   },
+   {
+    "at": "2026-12-01T18:17-05:00",
+    "pick": "NYK",
+    "prob": 69.1,
+    "reason": "Leonard Miller (CHI) now out"
    }
   ]
  },
