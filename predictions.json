@@ -6936,18 +6936,18 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 75.5,
-   "away": 24.5
+   "home": 74.2,
+   "away": 25.8
   },
   "win_prob_band": {
-   "low": 75.3,
-   "high": 75.5,
-   "gtd_count": 1
+   "low": 74.2,
+   "high": 74.2,
+   "gtd_count": 0
   },
-  "expected_margin": 10.01,
+  "expected_margin": 9.41,
   "expected_score": {
-   "home": 117.1,
-   "away": 107.1
+   "home": 116.8,
+   "away": 107.4
   },
   "margin_breakdown": [
    {
@@ -6967,13 +6967,8 @@
    },
    {
     "label": "Absences",
-    "points": 4.03,
-    "detail": "Toronto Raptors 2 out (62 min) costing 4.0 pts"
-   },
-   {
-    "label": "Returning Players",
-    "points": 0.51,
-    "detail": "Fred VanVleet (HOU) back after missing 2025-26, valued from 2024-25"
+    "points": 3.94,
+    "detail": "Houston Rockets 2 out (37 min) costing 0.1 pts, Toronto Raptors 2 out (62 min) costing 4.0 pts"
    }
   ],
   "ratings": {
@@ -6997,7 +6992,26 @@
    }
   },
   "absences": {
-   "home": [],
+   "home": [
+    {
+     "player": "Fred VanVleet",
+     "mpg": 29.5,
+     "nth_out": 1,
+     "value": 0.4,
+     "cost": -0.09,
+     "no_minutes": false,
+     "ppg": 13.6
+    },
+    {
+     "player": "Isaiah Crawford",
+     "mpg": 7.1,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 3.1
+    }
+   ],
    "away": [
     {
      "player": "Kawhi Leonard",
@@ -7020,15 +7034,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Fred VanVleet",
-     "mpg": 29.5,
-     "value": 0.4,
-     "status": "Questionable",
-     "ppg": 13.6
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -7091,23 +7097,10 @@
      "apg": 3.3
     },
     {
-     "player": "Fred VanVleet",
-     "player_id": 1627832,
-     "position": "G",
-     "starter": true,
-     "games": 18,
-     "starts": 18,
-     "start_rate": 100,
-     "mpg": 30.0,
-     "ppg": 13.5,
-     "rpg": 2.8,
-     "apg": 5.7
-    },
-    {
      "player": "Reed Sheppard",
      "player_id": 1642263,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 18,
      "starts": 6,
      "start_rate": 33,
@@ -7141,6 +7134,19 @@
      "ppg": 6.5,
      "rpg": 2.5,
      "apg": 2.7
+    },
+    {
+     "player": "Steven Adams",
+     "player_id": 203500,
+     "position": "C",
+     "starter": false,
+     "games": 6,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 13.4,
+     "ppg": 4.3,
+     "rpg": 4.8,
+     "apg": 1.2
     }
    ],
    "away": [
@@ -7303,6 +7309,12 @@
     "pick": "HOU",
     "prob": 75.5,
     "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5% · Fred VanVleet (HOU) back after missing 2025-26, valued from 2024-25"
+   },
+   {
+    "at": "2026-12-01T14:03-05:00",
+    "pick": "HOU",
+    "prob": 74.2,
+    "reason": "Fred VanVleet (HOU) now out; Isaiah Crawford (HOU) now out"
    }
   ]
  },
@@ -7437,7 +7449,7 @@
    {
     "label": "Absences",
     "points": -0.18,
-    "detail": "Phoenix Suns 1 out (24 min) costing 0.2 pts, LA Clippers 1 out (22 min) costing 0.0 pts · Bradley Beal out all season, already baked into team rating"
+    "detail": "Phoenix Suns 1 out (24 min) costing 0.2 pts, LA Clippers 2 out (32 min) costing 0.0 pts · Bradley Beal out all season, already baked into team rating"
    }
   ],
   "ratings": {
@@ -7481,6 +7493,15 @@
      "cost": -0.04,
      "no_minutes": false,
      "ppg": 9.7
+    },
+    {
+     "player": "Yanic Konan Niederhauser",
+     "mpg": 10.7,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.4
     },
     {
      "player": "Bradley Beal",
@@ -7762,6 +7783,12 @@
     "pick": "PHX",
     "prob": 66.8,
     "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5%"
+   },
+   {
+    "at": "2026-12-01T14:03-05:00",
+    "pick": "PHX",
+    "prob": 66.8,
+    "reason": "Yanic Konan Niederhauser (LAC) now out"
    }
   ]
  },
