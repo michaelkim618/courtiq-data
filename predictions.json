@@ -5995,28 +5995,28 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 23.8,
-   "away": 76.2
+   "home": 22.0,
+   "away": 78.0
   },
   "win_prob_band": {
    "low": 22.0,
-   "high": 25.0,
-   "gtd_count": 2
+   "high": 23.2,
+   "gtd_count": 1
   },
-  "expected_margin": -10.07,
+  "expected_margin": -10.92,
   "expected_score": {
-   "home": 108.8,
-   "away": 118.9
+   "home": 108.4,
+   "away": 119.3
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -8.75,
+    "points": -9.41,
     "detail": "Player ratings weighted by projected minutes in the available rotation"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.02,
+    "points": -0.21,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -6069,6 +6069,15 @@
      "cost": -1.2,
      "no_minutes": false,
      "ppg": 19.6
+    },
+    {
+     "player": "LeBron James",
+     "mpg": 31.1,
+     "nth_out": 1,
+     "value": 2.6,
+     "cost": -0.55,
+     "no_minutes": false,
+     "ppg": 16.4
     },
     {
      "player": "Dean Wade",
@@ -6138,15 +6147,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "LeBron James",
-     "mpg": 31.1,
-     "value": 2.6,
-     "status": "Doubtful",
-     "ppg": 16.4
-    }
-   ],
+   "home": [],
    "away": [
     {
      "player": "Christian Braun",
@@ -6191,19 +6192,6 @@
      "apg": 4.6
     },
     {
-     "player": "LeBron James",
-     "player_id": 2544,
-     "position": "F",
-     "starter": true,
-     "games": 17,
-     "starts": 17,
-     "start_rate": 100,
-     "mpg": 32.6,
-     "ppg": 17.5,
-     "rpg": 6.9,
-     "apg": 6.8
-    },
-    {
      "player": "Kentavious Caldwell-Pope",
      "player_id": 203484,
      "position": "G",
@@ -6233,7 +6221,7 @@
      "player": "Jabari Walker",
      "player_id": 1631133,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 18,
      "starts": 0,
      "start_rate": 0,
@@ -6267,6 +6255,19 @@
      "ppg": 4.0,
      "rpg": 3.3,
      "apg": 0.7
+    },
+    {
+     "player": "Labaron Philon Jr.",
+     "player_id": 1642889,
+     "position": "G",
+     "starter": false,
+     "games": 15,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 7.6,
+     "ppg": 3.0,
+     "rpg": 0.8,
+     "apg": 0.8
     }
    ],
    "away": [
@@ -6384,10 +6385,10 @@
   "data_through": "2026-12-01",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -1.94,
+   "expected_margin": -2.49,
    "win_prob": {
-    "home": 44.7,
-    "away": 55.3
+    "home": 43.2,
+    "away": 56.8
    }
   },
   "transition_preview": {
@@ -6461,6 +6462,12 @@
     "pick": "DEN",
     "prob": 76.2,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-02T17:32-05:00",
+    "pick": "DEN",
+    "prob": 78.0,
+    "reason": "LeBron James (PHI) now out"
    }
   ]
  },
@@ -7713,7 +7720,7 @@
      "player": "Josh Hart",
      "mpg": 29.0,
      "value": 0.0,
-     "status": "Questionable",
+     "status": "Probable",
      "ppg": 6.9
     }
    ]
