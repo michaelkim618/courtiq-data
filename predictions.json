@@ -9715,28 +9715,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 37.2,
-   "away": 62.8
+   "home": 39.3,
+   "away": 60.7
   },
   "win_prob_band": {
-   "low": 37.2,
-   "high": 42.9,
+   "low": 38.6,
+   "high": 44.9,
    "gtd_count": 2
   },
-  "expected_margin": -4.6,
+  "expected_margin": -3.85,
   "expected_score": {
-   "home": 109.2,
-   "away": 113.8
+   "home": 109.6,
+   "away": 113.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -5.91,
+    "points": -5.02,
     "detail": "Player ratings weighted by projected minutes in the available rotation"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -2.38,
+    "points": -2.52,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -9778,14 +9778,31 @@
   "absences": {
    "home": [
     {
+     "player": "Brandon Ingram",
+     "mpg": 32.6,
+     "nth_out": 1,
+     "value": 5.8,
+     "cost": -1.22,
+     "no_minutes": false,
+     "ppg": 20.3
+    },
+    {
      "player": "Jordan Miller",
      "mpg": 21.5,
      "nth_out": 1,
      "value": 0.2,
      "cost": -0.04,
      "no_minutes": false,
-     "ppg": 9.7,
-     "source": "espn"
+     "ppg": 9.7
+    },
+    {
+     "player": "Yanic Konan Niederhauser",
+     "mpg": 10.7,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.4
     },
     {
      "player": "Bradley Beal",
@@ -9793,8 +9810,7 @@
      "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
-     "no_minutes": true,
-     "source": "espn"
+     "no_minutes": true
     }
    ],
    "away": [
@@ -9839,11 +9855,11 @@
   "gtd": {
    "home": [
     {
-     "player": "Yanic Konan Niederhauser",
+     "player": "Rui Hachimura",
+     "mpg": 28.6,
+     "value": 2.2,
      "status": "Questionable",
-     "source": "espn",
-     "mpg": 12.42,
-     "value": 0.0
+     "ppg": 14.9
     }
    ],
    "away": [
@@ -9929,19 +9945,6 @@
      "apg": 1.6
     },
     {
-     "player": "Brandon Ingram",
-     "player_id": 1627742,
-     "position": "F",
-     "starter": false,
-     "games": 5,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 29.8,
-     "ppg": 15.0,
-     "rpg": 6.0,
-     "apg": 4.8
-    },
-    {
      "player": "Max Strus",
      "player_id": 1629622,
      "position": "G",
@@ -9966,6 +9969,19 @@
      "ppg": 14.1,
      "rpg": 5.1,
      "apg": 1.8
+    },
+    {
+     "player": "Keaton Wagler",
+     "player_id": 1643413,
+     "position": "G",
+     "starter": false,
+     "games": 20,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 20.9,
+     "ppg": 10.4,
+     "rpg": 3.3,
+     "apg": 2.6
     }
    ],
    "away": [
@@ -10083,10 +10099,10 @@
   "data_through": "2026-12-01",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -7.18,
+   "expected_margin": -8.4,
    "win_prob": {
-    "home": 31.0,
-    "away": 69.0
+    "home": 28.1,
+    "away": 71.9
    }
   },
   "transition_preview": {
@@ -10154,6 +10170,12 @@
     "pick": "MIN",
     "prob": 62.8,
     "reason": "Rudy Gobert (MIN) now questionable"
+   },
+   {
+    "at": "2026-12-02T17:02-05:00",
+    "pick": "MIN",
+    "prob": 60.7,
+    "reason": "Brandon Ingram (LAC) now out; Yanic Konan Niederhauser (LAC) now out; Rui Hachimura (LAC) now questionable"
    }
   ]
  }
