@@ -1,4846 +1,5 @@
 [
  {
-  "date": "2026-11-30",
-  "status": "Final",
-  "away": "Washington Wizards",
-  "home": "Charlotte Hornets",
-  "away_code": "WAS",
-  "home_code": "CHA",
-  "season": "2026-2027",
-  "game_type": "regular",
-  "neutral": false,
-  "home_standing": {
-   "wins": 4,
-   "losses": 14,
-   "win_pct": 0.222,
-   "conference": "East",
-   "rank": 14
-  },
-  "away_standing": {
-   "wins": 7,
-   "losses": 13,
-   "win_pct": 0.35,
-   "conference": "East",
-   "rank": 11
-  },
-  "home_recent_form": {
-   "games": [
-    {
-     "date": "2026-11-17",
-     "result": "L",
-     "score": "114-118",
-     "home": false
-    },
-    {
-     "date": "2026-11-20",
-     "result": "L",
-     "score": "97-111",
-     "home": false
-    },
-    {
-     "date": "2026-11-23",
-     "result": "L",
-     "score": "111-117",
-     "home": true
-    },
-    {
-     "date": "2026-11-25",
-     "result": "L",
-     "score": "105-107",
-     "home": true
-    },
-    {
-     "date": "2026-11-28",
-     "result": "L",
-     "score": "116-118",
-     "home": true
-    }
-   ],
-   "wins": 1,
-   "losses": 9,
-   "streak": -7
-  },
-  "away_recent_form": {
-   "games": [
-    {
-     "date": "2026-11-18",
-     "result": "W",
-     "score": "103-99",
-     "home": false
-    },
-    {
-     "date": "2026-11-20",
-     "result": "W",
-     "score": "98-94",
-     "home": false
-    },
-    {
-     "date": "2026-11-22",
-     "result": "W",
-     "score": "116-96",
-     "home": true
-    },
-    {
-     "date": "2026-11-24",
-     "result": "L",
-     "score": "116-131",
-     "home": true
-    },
-    {
-     "date": "2026-11-28",
-     "result": "L",
-     "score": "91-116",
-     "home": true
-    }
-   ],
-   "wins": 3,
-   "losses": 7,
-   "streak": -2
-  },
-  "win_prob": {
-   "home": 56.8,
-   "away": 43.2
-  },
-  "win_prob_band": {
-   "low": 56.8,
-   "high": 56.8,
-   "gtd_count": 0
-  },
-  "expected_margin": 2.43,
-  "expected_score": {
-   "home": 112.0,
-   "away": 109.6
-  },
-  "margin_breakdown": [
-   {
-    "label": "Available Rotation",
-    "points": 1.49,
-    "detail": "Player ratings weighted by projected minutes in the available rotation"
-   },
-   {
-    "label": "Comparable Rotation Form",
-    "points": -0.28,
-    "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
-   },
-   {
-    "label": "Home Advantage",
-    "points": 1.22,
-    "detail": "Fitted with the player ratings"
-   },
-   {
-    "label": "Back-to-Back",
-    "points": 0.0,
-    "detail": "Both teams rested"
-   }
-  ],
-  "ratings": {
-   "home": {
-    "net": -6.3,
-    "off": 109.0,
-    "def": 115.2,
-    "pace": 96.4,
-    "games": 18,
-    "carry": 0.314,
-    "roster": 0.299
-   },
-   "away": {
-    "net": -6.6,
-    "off": 110.5,
-    "def": 117.1,
-    "pace": 99.8,
-    "games": 20,
-    "carry": 0.267,
-    "roster": 0.253
-   }
-  },
-  "absences": {
-   "home": [
-    {
-     "player": "Kon Knueppel",
-     "mpg": 31.1,
-     "nth_out": 2,
-     "value": 4.1,
-     "cost": -0.85,
-     "no_minutes": false,
-     "ppg": 17.9
-    },
-    {
-     "player": "Dennis Schroder",
-     "mpg": 27.1,
-     "nth_out": 2,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": false,
-     "ppg": 8.8
-    }
-   ],
-   "away": [
-    {
-     "player": "Tristan Vukcevic",
-     "mpg": 13.7,
-     "nth_out": 2,
-     "value": 3.0,
-     "cost": -0.63,
-     "no_minutes": false,
-     "ppg": 9.1
-    },
-    {
-     "player": "Justin Champagnie",
-     "mpg": 18.1,
-     "nth_out": 2,
-     "value": 0.2,
-     "cost": -0.05,
-     "no_minutes": false,
-     "ppg": 8.3
-    },
-    {
-     "player": "Jamir Watkins",
-     "mpg": 20.1,
-     "nth_out": 2,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": false,
-     "ppg": 7.2
-    },
-    {
-     "player": "Felix Okpara",
-     "status": "Out",
-     "mpg": 1.57,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
-    }
-   ]
-  },
-  "gtd": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "actual_score": {
-   "home": 115,
-   "away": 103
-  },
-  "actual_winner": "Charlotte Hornets",
-  "model_winner": "Charlotte Hornets",
-  "model_correct": true,
-  "model_version": "nba-v2.3",
-  "data_through": "2026-11-29",
-  "team_model": {
-   "model_version": "nba-v1.8",
-   "expected_margin": 2.41,
-   "win_prob": {
-    "home": 56.6,
-    "away": 43.4
-   }
-  },
-  "transition_preview": {
-   "team": "WAS",
-   "opponent": "CHA",
-   "games": [
-    20,
-    18
-   ],
-   "scored": 12,
-   "allowed": 14.6,
-   "league": 14.0,
-   "supported": false,
-   "steals": 7.2,
-   "stolen_from_opponent": 8.9,
-   "opponent_turnovers": 18.1,
-   "creator": {
-    "player": "Trae Young",
-    "guards": [
-     "Bilal Coulibaly",
-     "Tre Johnson"
-    ],
-    "games": 17,
-    "minutes": 34.8,
-    "assists": 9.1
-   }
-  },
-  "tip_et": "2026-11-30T19:00-05:00",
-  "injury_report": {
-   "final_check": "6:45 PM ET"
-  },
-  "pick_updates": [
-   {
-    "at": "2026-11-30T00:31-05:00",
-    "pick": "CHA",
-    "prob": 56.6,
-    "reason": "Opening pick"
-   },
-   {
-    "at": "2026-11-30T09:30-05:00",
-    "pick": "CHA",
-    "prob": 56.9,
-    "reason": "Model v2.3: available-player minutes and comparable rotation form"
-   },
-   {
-    "at": "2026-11-30T12:33-05:00",
-    "pick": "CHA",
-    "prob": 56.6,
-    "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5%"
-   },
-   {
-    "at": "2026-11-30T15:02-05:00",
-    "pick": "CHA",
-    "prob": 56.9,
-    "reason": "Model v2.3: available-player minutes and comparable rotation form"
-   },
-   {
-    "at": "2026-11-30T18:02-05:00",
-    "pick": "CHA",
-    "prob": 56.8,
-    "reason": "win probability moved with the latest report"
-   }
-  ],
-  "box_score": {
-   "home": [
-    {
-     "name": "Brandon Miller",
-     "starter": true,
-     "min": 32,
-     "pts": 24,
-     "reb": 3,
-     "ast": 6,
-     "stl": 1,
-     "blk": 1,
-     "tov": 0,
-     "pm": -5
-    },
-    {
-     "name": "Coby White",
-     "starter": true,
-     "min": 31,
-     "pts": 32,
-     "reb": 2,
-     "ast": 2,
-     "stl": 0,
-     "blk": 0,
-     "tov": 3,
-     "pm": 0
-    },
-    {
-     "name": "Moussa Diabate",
-     "starter": true,
-     "min": 30,
-     "pts": 7,
-     "reb": 7,
-     "ast": 6,
-     "stl": 2,
-     "blk": 0,
-     "tov": 1,
-     "pm": 9
-    },
-    {
-     "name": "Naz Reid",
-     "starter": true,
-     "min": 29,
-     "pts": 16,
-     "reb": 10,
-     "ast": 4,
-     "stl": 1,
-     "blk": 0,
-     "tov": 2,
-     "pm": 8
-    },
-    {
-     "name": "Grayson Allen",
-     "starter": true,
-     "min": 26,
-     "pts": 11,
-     "reb": 3,
-     "ast": 3,
-     "stl": 0,
-     "blk": 0,
-     "tov": 2,
-     "pm": 10
-    },
-    {
-     "name": "Grant Williams",
-     "starter": false,
-     "min": 23,
-     "pts": 9,
-     "reb": 4,
-     "ast": 0,
-     "stl": 1,
-     "blk": 0,
-     "tov": 0,
-     "pm": 13
-    },
-    {
-     "name": "Christian Anderson",
-     "starter": false,
-     "min": 23,
-     "pts": 7,
-     "reb": 3,
-     "ast": 6,
-     "stl": 0,
-     "blk": 0,
-     "tov": 1,
-     "pm": 18
-    },
-    {
-     "name": "Ryan Kalkbrenner",
-     "starter": false,
-     "min": 18,
-     "pts": 6,
-     "reb": 5,
-     "ast": 3,
-     "stl": 1,
-     "blk": 1,
-     "tov": 0,
-     "pm": 3
-    },
-    {
-     "name": "Sion James",
-     "starter": false,
-     "min": 17,
-     "pts": 1,
-     "reb": 2,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "tov": 0,
-     "pm": 4
-    },
-    {
-     "name": "Tidjane Salaun",
-     "starter": false,
-     "min": 11,
-     "pts": 2,
-     "reb": 6,
-     "ast": 0,
-     "stl": 0,
-     "blk": 2,
-     "tov": 1,
-     "pm": 0
-    }
-   ],
-   "away": [
-    {
-     "name": "Anthony Davis",
-     "starter": true,
-     "min": 38,
-     "pts": 20,
-     "reb": 10,
-     "ast": 7,
-     "stl": 0,
-     "blk": 3,
-     "tov": 0,
-     "pm": -10
-    },
-    {
-     "name": "AJ Dybantsa",
-     "starter": true,
-     "min": 33,
-     "pts": 17,
-     "reb": 6,
-     "ast": 4,
-     "stl": 0,
-     "blk": 0,
-     "tov": 2,
-     "pm": -14
-    },
-    {
-     "name": "Kyshawn George",
-     "starter": true,
-     "min": 33,
-     "pts": 13,
-     "reb": 4,
-     "ast": 5,
-     "stl": 2,
-     "blk": 0,
-     "tov": 3,
-     "pm": -4
-    },
-    {
-     "name": "Trae Young",
-     "starter": true,
-     "min": 31,
-     "pts": 26,
-     "reb": 2,
-     "ast": 7,
-     "stl": 3,
-     "blk": 0,
-     "tov": 2,
-     "pm": 2
-    },
-    {
-     "name": "Bilal Coulibaly",
-     "starter": false,
-     "min": 26,
-     "pts": 0,
-     "reb": 3,
-     "ast": 1,
-     "stl": 0,
-     "blk": 0,
-     "tov": 1,
-     "pm": -22
-    },
-    {
-     "name": "Alex Sarr",
-     "starter": true,
-     "min": 21,
-     "pts": 9,
-     "reb": 5,
-     "ast": 0,
-     "stl": 0,
-     "blk": 1,
-     "tov": 0,
-     "pm": 4
-    },
-    {
-     "name": "Khris Middleton",
-     "starter": false,
-     "min": 16,
-     "pts": 6,
-     "reb": 1,
-     "ast": 0,
-     "stl": 2,
-     "blk": 0,
-     "tov": 0,
-     "pm": 1
-    },
-    {
-     "name": "Will Riley",
-     "starter": false,
-     "min": 16,
-     "pts": 2,
-     "reb": 2,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "tov": 1,
-     "pm": -18
-    },
-    {
-     "name": "Tre Johnson",
-     "starter": false,
-     "min": 15,
-     "pts": 6,
-     "reb": 1,
-     "ast": 0,
-     "stl": 1,
-     "blk": 0,
-     "tov": 0,
-     "pm": 3
-    },
-    {
-     "name": "Deandre Ayton",
-     "starter": false,
-     "min": 10,
-     "pts": 4,
-     "reb": 2,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "tov": 1,
-     "pm": -2
-    }
-   ],
-   "transition": {
-    "away": {
-     "fb": 12,
-     "stl": 8,
-     "to": 10,
-     "players": {
-      "anthony davis": [
-       38,
-       7
-      ],
-      "aj dybantsa": [
-       33,
-       4
-      ],
-      "kyshawn george": [
-       33,
-       5
-      ],
-      "alex sarr": [
-       21,
-       0
-      ],
-      "trae young": [
-       31,
-       7
-      ],
-      "khris middleton": [
-       16,
-       0
-      ],
-      "deandre ayton": [
-       10,
-       0
-      ],
-      "bilal coulibaly": [
-       26,
-       1
-      ],
-      "will riley": [
-       16,
-       0
-      ],
-      "tre johnson": [
-       15,
-       0
-      ]
-     }
-    },
-    "home": {
-     "fb": 12,
-     "stl": 6,
-     "to": 10,
-     "players": {
-      "moussa diabate": [
-       30,
-       6
-      ],
-      "brandon miller": [
-       32,
-       6
-      ],
-      "naz reid": [
-       29,
-       4
-      ],
-      "grayson allen": [
-       26,
-       3
-      ],
-      "coby white": [
-       31,
-       2
-      ],
-      "grant williams": [
-       23,
-       0
-      ],
-      "tidjane salaun": [
-       11,
-       0
-      ],
-      "ryan kalkbrenner": [
-       18,
-       3
-      ],
-      "sion james": [
-       17,
-       0
-      ],
-      "christian anderson": [
-       23,
-       6
-      ]
-     }
-    }
-   }
-  },
-  "leaders": {
-   "home": {
-    "name": "Coby White",
-    "pts": 32,
-    "reb": 2,
-    "ast": 2
-   },
-   "away": {
-    "name": "Trae Young",
-    "pts": 26,
-    "reb": 2,
-    "ast": 7
-   }
-  }
- },
- {
-  "date": "2026-11-30",
-  "status": "Final",
-  "away": "Denver Nuggets",
-  "home": "Detroit Pistons",
-  "away_code": "DEN",
-  "home_code": "DET",
-  "season": "2026-2027",
-  "game_type": "regular",
-  "neutral": false,
-  "home_standing": {
-   "wins": 12,
-   "losses": 7,
-   "win_pct": 0.632,
-   "conference": "East",
-   "rank": 3
-  },
-  "away_standing": {
-   "wins": 11,
-   "losses": 7,
-   "win_pct": 0.611,
-   "conference": "West",
-   "rank": 8
-  },
-  "home_recent_form": {
-   "games": [
-    {
-     "date": "2026-11-20",
-     "result": "L",
-     "score": "102-105",
-     "home": true
-    },
-    {
-     "date": "2026-11-22",
-     "result": "L",
-     "score": "97-107",
-     "home": false
-    },
-    {
-     "date": "2026-11-24",
-     "result": "W",
-     "score": "104-86",
-     "home": false
-    },
-    {
-     "date": "2026-11-27",
-     "result": "W",
-     "score": "113-98",
-     "home": true
-    },
-    {
-     "date": "2026-11-29",
-     "result": "L",
-     "score": "101-108",
-     "home": true
-    }
-   ],
-   "wins": 6,
-   "losses": 4,
-   "streak": -1
-  },
-  "away_recent_form": {
-   "games": [
-    {
-     "date": "2026-11-20",
-     "result": "W",
-     "score": "133-124",
-     "home": true
-    },
-    {
-     "date": "2026-11-22",
-     "result": "W",
-     "score": "151-145",
-     "home": false
-    },
-    {
-     "date": "2026-11-24",
-     "result": "L",
-     "score": "101-120",
-     "home": true
-    },
-    {
-     "date": "2026-11-27",
-     "result": "W",
-     "score": "120-107",
-     "home": false
-    },
-    {
-     "date": "2026-11-29",
-     "result": "L",
-     "score": "105-118",
-     "home": false
-    }
-   ],
-   "wins": 6,
-   "losses": 4,
-   "streak": -1
-  },
-  "win_prob": {
-   "home": 61.4,
-   "away": 38.6
-  },
-  "win_prob_band": {
-   "low": 61.4,
-   "high": 61.4,
-   "gtd_count": 0
-  },
-  "expected_margin": 4.09,
-  "expected_score": {
-   "home": 114.2,
-   "away": 110.1
-  },
-  "margin_breakdown": [
-   {
-    "label": "Available Rotation",
-    "points": 3.57,
-    "detail": "Player ratings weighted by projected minutes in the available rotation"
-   },
-   {
-    "label": "Comparable Rotation Form",
-    "points": 0.28,
-    "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
-   },
-   {
-    "label": "Home Advantage",
-    "points": 1.22,
-    "detail": "Fitted with the player ratings"
-   },
-   {
-    "label": "Back-to-Back",
-    "points": 0.0,
-    "detail": "Detroit Pistons on no rest, Denver Nuggets on no rest"
-   },
-   {
-    "label": "Tier 1 Absence Adjustment",
-    "points": -0.98,
-    "detail": "Additional Tier 1 cost after the rotation effect"
-   }
-  ],
-  "ratings": {
-   "home": {
-    "net": 5.1,
-    "off": 114.5,
-    "def": 109.4,
-    "pace": 97.6,
-    "games": 19,
-    "carry": 0.29,
-    "roster": 0.275
-   },
-   "away": {
-    "net": 0.7,
-    "off": 116.8,
-    "def": 116.0,
-    "pace": 99.0,
-    "games": 18,
-    "carry": 0.314,
-    "roster": 0.299
-   }
-  },
-  "absences": {
-   "home": [
-    {
-     "player": "Cade Cunningham",
-     "mpg": 32.9,
-     "nth_out": 1,
-     "value": 8.9,
-     "cost": -1.87,
-     "no_minutes": false,
-     "ppg": 23.5
-    },
-    {
-     "player": "Jalen Duren",
-     "mpg": 27.5,
-     "nth_out": 1,
-     "value": 5.2,
-     "cost": -1.09,
-     "no_minutes": false,
-     "ppg": 17.4
-    },
-    {
-     "player": "Ebuka Okorie",
-     "mpg": 8.4,
-     "nth_out": 1,
-     "value": 2.1,
-     "cost": -0.45,
-     "no_minutes": false,
-     "ppg": 5.9
-    },
-    {
-     "player": "Paul Reed",
-     "mpg": 24.5,
-     "nth_out": 1,
-     "value": 0.1,
-     "cost": -0.02,
-     "no_minutes": false,
-     "ppg": 11.0
-    },
-    {
-     "player": "Kevin Huerter",
-     "mpg": 24.9,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": false,
-     "ppg": 9.0
-    },
-    {
-     "player": "Taurean Prince",
-     "mpg": 8.2,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": false,
-     "ppg": 2.0
-    }
-   ],
-   "away": [
-    {
-     "player": "Jamal Murray",
-     "mpg": 34.0,
-     "nth_out": 1,
-     "value": 8.7,
-     "cost": -1.83,
-     "no_minutes": false,
-     "ppg": 23.9
-    },
-    {
-     "player": "Aaron Gordon",
-     "mpg": 26.4,
-     "nth_out": 1,
-     "value": 0.1,
-     "cost": -0.03,
-     "no_minutes": false,
-     "ppg": 11.9
-    },
-    {
-     "player": "DeMar DeRozan",
-     "mpg": 20.5,
-     "nth_out": 1,
-     "value": 0.1,
-     "cost": -0.02,
-     "no_minutes": false,
-     "ppg": 9.2
-    },
-    {
-     "player": "Christian Braun",
-     "mpg": 30.0,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": false,
-     "ppg": 12.4
-    },
-    {
-     "player": "Spencer Jones",
-     "mpg": 18.4,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": false,
-     "ppg": 3.8
-    }
-   ]
-  },
-  "gtd": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "actual_score": {
-   "home": 112,
-   "away": 99
-  },
-  "actual_winner": "Detroit Pistons",
-  "model_winner": "Detroit Pistons",
-  "model_correct": true,
-  "model_version": "nba-v2.3",
-  "data_through": "2026-11-29",
-  "team_model": {
-   "model_version": "nba-v1.8",
-   "expected_margin": 5.05,
-   "win_prob": {
-    "home": 63.6,
-    "away": 36.4
-   }
-  },
-  "transition_preview": {
-   "team": "DEN",
-   "opponent": "DET",
-   "games": [
-    18,
-    19
-   ],
-   "scored": 10.9,
-   "allowed": 12.5,
-   "league": 14.0,
-   "supported": false,
-   "steals": 8.6,
-   "stolen_from_opponent": 7.8,
-   "opponent_turnovers": 14.2
-  },
-  "tip_et": "2026-11-30T19:00-05:00",
-  "injury_report": {
-   "final_check": "6:45 PM ET"
-  },
-  "pick_updates": [
-   {
-    "at": "2026-11-30T00:31-05:00",
-    "pick": "DET",
-    "prob": 56.3,
-    "reason": "Opening pick"
-   },
-   {
-    "at": "2026-11-30T09:30-05:00",
-    "pick": "DEN",
-    "prob": 50.5,
-    "reason": "Model v2.3: available-player minutes and comparable rotation form"
-   },
-   {
-    "at": "2026-11-30T12:33-05:00",
-    "pick": "DET",
-    "prob": 56.3,
-    "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5%"
-   },
-   {
-    "at": "2026-11-30T13:18-05:00",
-    "pick": "DET",
-    "prob": 58.4,
-    "reason": "Spencer Jones (DEN) now out; Aaron Gordon (DEN) now questionable; Christian Braun (DEN) now questionable; DeMar DeRozan (DEN) now questionable; Jamal Murray (DEN) now questionable; Duncan Robinson (DET) no longer out; Duncan Robinson (DET) now questionable; Kevin Huerter (DET) now questionable; Paul Reed (DET) now questionable"
-   },
-   {
-    "at": "2026-11-30T15:02-05:00",
-    "pick": "DEN",
-    "prob": 51.0,
-    "reason": "Model v2.3: available-player minutes and comparable rotation form"
-   },
-   {
-    "at": "2026-11-30T18:02-05:00",
-    "pick": "DEN",
-    "prob": 51.7,
-    "reason": "win probability moved with the latest report"
-   },
-   {
-    "at": "2026-11-30T18:17-05:00",
-    "pick": "DET",
-    "prob": 64.5,
-    "reason": "Aaron Gordon (DEN) now out; Christian Braun (DEN) now out; DeMar DeRozan (DEN) now out; Jamal Murray (DEN) now out; pick flipped to DET"
-   },
-   {
-    "at": "2026-11-30T18:47-05:00",
-    "pick": "DET",
-    "prob": 61.4,
-    "reason": "Kevin Huerter (DET) now out; Paul Reed (DET) now out; Duncan Robinson (DET) cleared to play"
-   }
-  ],
-  "box_score": {
-   "home": [
-    {
-     "name": "Daniss Jenkins",
-     "starter": true,
-     "min": 33,
-     "pts": 4,
-     "reb": 4,
-     "ast": 2,
-     "stl": 1,
-     "blk": 0,
-     "tov": 2,
-     "pm": 2
-    },
-    {
-     "name": "Isaiah Joe",
-     "starter": true,
-     "min": 31,
-     "pts": 18,
-     "reb": 8,
-     "ast": 10,
-     "stl": 3,
-     "blk": 2,
-     "tov": 1,
-     "pm": 9
-    },
-    {
-     "name": "John Collins",
-     "starter": true,
-     "min": 30,
-     "pts": 33,
-     "reb": 4,
-     "ast": 1,
-     "stl": 0,
-     "blk": 0,
-     "tov": 2,
-     "pm": 13
-    },
-    {
-     "name": "Ausar Thompson",
-     "starter": true,
-     "min": 29,
-     "pts": 10,
-     "reb": 3,
-     "ast": 6,
-     "stl": 2,
-     "blk": 1,
-     "tov": 2,
-     "pm": 14
-    },
-    {
-     "name": "Ronald Holland II",
-     "starter": false,
-     "min": 22,
-     "pts": 3,
-     "reb": 2,
-     "ast": 6,
-     "stl": 1,
-     "blk": 0,
-     "tov": 1,
-     "pm": -10
-    },
-    {
-     "name": "Duncan Robinson",
-     "starter": true,
-     "min": 21,
-     "pts": 6,
-     "reb": 2,
-     "ast": 2,
-     "stl": 2,
-     "blk": 1,
-     "tov": 3,
-     "pm": 19
-    },
-    {
-     "name": "Javonte Green",
-     "starter": false,
-     "min": 20,
-     "pts": 14,
-     "reb": 3,
-     "ast": 1,
-     "stl": 1,
-     "blk": 0,
-     "tov": 1,
-     "pm": 3
-    },
-    {
-     "name": "Chaz Lanier",
-     "starter": false,
-     "min": 20,
-     "pts": 11,
-     "reb": 0,
-     "ast": 1,
-     "stl": 1,
-     "blk": 0,
-     "tov": 0,
-     "pm": 8
-    },
-    {
-     "name": "Tolu Smith",
-     "starter": false,
-     "min": 18,
-     "pts": 10,
-     "reb": 8,
-     "ast": 1,
-     "stl": 1,
-     "blk": 2,
-     "tov": 1,
-     "pm": 0
-    },
-    {
-     "name": "Elijah Harkless",
-     "starter": false,
-     "min": 16,
-     "pts": 3,
-     "reb": 3,
-     "ast": 6,
-     "stl": 2,
-     "blk": 0,
-     "tov": 2,
-     "pm": 7
-    }
-   ],
-   "away": [
-    {
-     "name": "Nikola Jokic",
-     "starter": true,
-     "min": 36,
-     "pts": 28,
-     "reb": 18,
-     "ast": 5,
-     "stl": 2,
-     "blk": 0,
-     "tov": 5,
-     "pm": -7
-    },
-    {
-     "name": "Cameron Johnson",
-     "starter": true,
-     "min": 36,
-     "pts": 18,
-     "reb": 3,
-     "ast": 1,
-     "stl": 4,
-     "blk": 0,
-     "tov": 2,
-     "pm": -10
-    },
-    {
-     "name": "Ryan Nembhard",
-     "starter": true,
-     "min": 35,
-     "pts": 9,
-     "reb": 3,
-     "ast": 8,
-     "stl": 1,
-     "blk": 0,
-     "tov": 6,
-     "pm": 8
-    },
-    {
-     "name": "Julian Strawther",
-     "starter": true,
-     "min": 28,
-     "pts": 16,
-     "reb": 1,
-     "ast": 4,
-     "stl": 0,
-     "blk": 0,
-     "tov": 1,
-     "pm": -8
-    },
-    {
-     "name": "Trevon Brazile",
-     "starter": true,
-     "min": 28,
-     "pts": 7,
-     "reb": 11,
-     "ast": 0,
-     "stl": 1,
-     "blk": 2,
-     "tov": 0,
-     "pm": -12
-    },
-    {
-     "name": "Marvin Bagley III",
-     "starter": false,
-     "min": 27,
-     "pts": 5,
-     "reb": 7,
-     "ast": 1,
-     "stl": 0,
-     "blk": 0,
-     "tov": 1,
-     "pm": -11
-    },
-    {
-     "name": "Bryce Hopkins",
-     "starter": false,
-     "min": 17,
-     "pts": 2,
-     "reb": 3,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "tov": 1,
-     "pm": -1
-    },
-    {
-     "name": "Tyus Jones",
-     "starter": false,
-     "min": 11,
-     "pts": 2,
-     "reb": 0,
-     "ast": 3,
-     "stl": 1,
-     "blk": 0,
-     "tov": 1,
-     "pm": -23
-    },
-    {
-     "name": "Cam Whitmore",
-     "starter": false,
-     "min": 9,
-     "pts": 10,
-     "reb": 2,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "tov": 1,
-     "pm": -7
-    },
-    {
-     "name": "Alpha Diallo",
-     "starter": false,
-     "min": 9,
-     "pts": 2,
-     "reb": 0,
-     "ast": 0,
-     "stl": 1,
-     "blk": 0,
-     "tov": 0,
-     "pm": 2
-    },
-    {
-     "name": "Zeke Nnaji",
-     "starter": false,
-     "min": 3,
-     "pts": 0,
-     "reb": 0,
-     "ast": 0,
-     "stl": 1,
-     "blk": 0,
-     "tov": 0,
-     "pm": 2
-    },
-    {
-     "name": "DaRon Holmes II",
-     "starter": false,
-     "min": 3,
-     "pts": 0,
-     "reb": 0,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "tov": 0,
-     "pm": 2
-    }
-   ],
-   "transition": {
-    "away": {
-     "fb": 19,
-     "stl": 11,
-     "to": 19,
-     "players": {
-      "cameron johnson": [
-       36,
-       1
-      ],
-      "trevon brazile": [
-       28,
-       0
-      ],
-      "nikola jokic": [
-       36,
-       5
-      ],
-      "julian strawther": [
-       28,
-       4
-      ],
-      "ryan nembhard": [
-       35,
-       8
-      ],
-      "alpha diallo": [
-       9,
-       0
-      ],
-      "marvin bagley": [
-       27,
-       1
-      ],
-      "zeke nnaji": [
-       3,
-       0
-      ],
-      "daron holmes": [
-       3,
-       0
-      ],
-      "bryce hopkins": [
-       17,
-       0
-      ],
-      "cam whitmore": [
-       9,
-       0
-      ],
-      "tyus jones": [
-       11,
-       3
-      ]
-     }
-    },
-    "home": {
-     "fb": 21,
-     "stl": 14,
-     "to": 15,
-     "players": {
-      "duncan robinson": [
-       21,
-       2
-      ],
-      "john collins": [
-       30,
-       1
-      ],
-      "isaiah joe": [
-       31,
-       10
-      ],
-      "ausar thompson": [
-       29,
-       6
-      ],
-      "daniss jenkins": [
-       33,
-       2
-      ],
-      "tolu smith": [
-       18,
-       1
-      ],
-      "ronald holland": [
-       22,
-       6
-      ],
-      "javonte green": [
-       20,
-       1
-      ],
-      "elijah harkless": [
-       16,
-       6
-      ],
-      "chaz lanier": [
-       20,
-       1
-      ]
-     }
-    }
-   }
-  },
-  "leaders": {
-   "home": {
-    "name": "John Collins",
-    "pts": 33,
-    "reb": 4,
-    "ast": 1
-   },
-   "away": {
-    "name": "Nikola Jokic",
-    "pts": 28,
-    "reb": 18,
-    "ast": 5
-   }
-  }
- },
- {
-  "date": "2026-11-30",
-  "status": "Final",
-  "away": "Oklahoma City Thunder",
-  "home": "Brooklyn Nets",
-  "away_code": "OKC",
-  "home_code": "BKN",
-  "season": "2026-2027",
-  "game_type": "regular",
-  "neutral": false,
-  "home_standing": {
-   "wins": 5,
-   "losses": 14,
-   "win_pct": 0.263,
-   "conference": "East",
-   "rank": 13
-  },
-  "away_standing": {
-   "wins": 10,
-   "losses": 10,
-   "win_pct": 0.5,
-   "conference": "West",
-   "rank": 10
-  },
-  "home_recent_form": {
-   "games": [
-    {
-     "date": "2026-11-20",
-     "result": "L",
-     "score": "111-113",
-     "home": true
-    },
-    {
-     "date": "2026-11-23",
-     "result": "L",
-     "score": "116-142",
-     "home": false
-    },
-    {
-     "date": "2026-11-25",
-     "result": "W",
-     "score": "104-97",
-     "home": false
-    },
-    {
-     "date": "2026-11-27",
-     "result": "L",
-     "score": "100-124",
-     "home": false
-    },
-    {
-     "date": "2026-11-28",
-     "result": "W",
-     "score": "118-116",
-     "home": false
-    }
-   ],
-   "wins": 3,
-   "losses": 7,
-   "streak": 1
-  },
-  "away_recent_form": {
-   "games": [
-    {
-     "date": "2026-11-20",
-     "result": "W",
-     "score": "126-120",
-     "home": true
-    },
-    {
-     "date": "2026-11-22",
-     "result": "L",
-     "score": "113-123",
-     "home": false
-    },
-    {
-     "date": "2026-11-23",
-     "result": "L",
-     "score": "120-125",
-     "home": false
-    },
-    {
-     "date": "2026-11-25",
-     "result": "L",
-     "score": "106-113",
-     "home": true
-    },
-    {
-     "date": "2026-11-28",
-     "result": "L",
-     "score": "111-119",
-     "home": false
-    }
-   ],
-   "wins": 2,
-   "losses": 8,
-   "streak": -4
-  },
-  "win_prob": {
-   "home": 36.5,
-   "away": 63.5
-  },
-  "win_prob_band": {
-   "low": 36.5,
-   "high": 36.5,
-   "gtd_count": 0
-  },
-  "expected_margin": -4.87,
-  "expected_score": {
-   "home": 110.1,
-   "away": 114.9
-  },
-  "margin_breakdown": [
-   {
-    "label": "Available Rotation",
-    "points": -6.63,
-    "detail": "Player ratings weighted by projected minutes in the available rotation"
-   },
-   {
-    "label": "Comparable Rotation Form",
-    "points": -1.31,
-    "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
-   },
-   {
-    "label": "Home Advantage",
-    "points": 1.22,
-    "detail": "Fitted with the player ratings"
-   },
-   {
-    "label": "Back-to-Back",
-    "points": 0.0,
-    "detail": "Both teams rested"
-   },
-   {
-    "label": "Missing Rotation Scorers",
-    "points": 1.85,
-    "detail": "Confirmed absences outside the rated rotation"
-   }
-  ],
-  "ratings": {
-   "home": {
-    "net": -7.0,
-    "off": 111.2,
-    "def": 118.2,
-    "pace": 98.6,
-    "games": 19,
-    "carry": 0.29,
-    "roster": 0.275
-   },
-   "away": {
-    "net": 3.4,
-    "off": 114.0,
-    "def": 110.6,
-    "pace": 99.7,
-    "games": 20,
-    "carry": 0.267,
-    "roster": 0.253
-   }
-  },
-  "absences": {
-   "home": [
-    {
-     "player": "Nolan Traore",
-     "mpg": 21.3,
-     "nth_out": 2,
-     "value": 3.9,
-     "cost": -0.82,
-     "no_minutes": false,
-     "ppg": 13.4
-    },
-    {
-     "player": "Moritz Wagner",
-     "mpg": 18.1,
-     "nth_out": 2,
-     "value": 1.8,
-     "cost": -0.39,
-     "no_minutes": false,
-     "ppg": 9.9
-    }
-   ],
-   "away": [
-    {
-     "player": "Jalen Williams",
-     "mpg": 25.6,
-     "nth_out": 1,
-     "value": 5.2,
-     "cost": -1.1,
-     "no_minutes": false,
-     "ppg": 16.6
-    },
-    {
-     "player": "Chet Holmgren",
-     "mpg": 28.3,
-     "nth_out": 1,
-     "value": 3.6,
-     "cost": -0.75,
-     "no_minutes": false,
-     "ppg": 16.2
-    },
-    {
-     "player": "Aday Mara",
-     "mpg": 22.3,
-     "nth_out": 1,
-     "value": 0.3,
-     "cost": -0.07,
-     "no_minutes": false,
-     "ppg": 10.2
-    },
-    {
-     "player": "Cason Wallace",
-     "mpg": 26.1,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": false,
-     "ppg": 8.5
-    },
-    {
-     "player": "Jaylin Williams",
-     "mpg": 18.1,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": false,
-     "ppg": 2.9
-    },
-    {
-     "player": "Nikola Topic",
-     "mpg": 10.7,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": false,
-     "ppg": 3.3
-    },
-    {
-     "player": "Thomas Sorber",
-     "mpg": 0.0,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": true
-    }
-   ]
-  },
-  "gtd": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "actual_score": {
-   "home": 101,
-   "away": 109
-  },
-  "actual_winner": "Oklahoma City Thunder",
-  "model_winner": "Oklahoma City Thunder",
-  "model_correct": true,
-  "model_version": "nba-v2.3",
-  "data_through": "2026-11-29",
-  "team_model": {
-   "model_version": "nba-v1.8",
-   "expected_margin": -7.29,
-   "win_prob": {
-    "home": 30.8,
-    "away": 69.2
-   }
-  },
-  "transition_preview": {
-   "team": "BKN",
-   "opponent": "OKC",
-   "games": [
-    19,
-    20
-   ],
-   "scored": 11.9,
-   "allowed": 13.3,
-   "league": 14.0,
-   "supported": false,
-   "steals": 8.3,
-   "stolen_from_opponent": 6.5,
-   "opponent_turnovers": 12.5,
-   "creator": {
-    "player": "Julius Randle",
-    "guards": [
-     "Mikel Brown Jr.",
-     "Egor Dëmin"
-    ],
-    "games": 11,
-    "minutes": 35.3,
-    "assists": 4.3
-   }
-  },
-  "tip_et": "2026-11-30T19:30-05:00",
-  "injury_report": {
-   "final_check": "7:15 PM ET"
-  },
-  "pick_updates": [
-   {
-    "at": "2026-11-30T00:31-05:00",
-    "pick": "OKC",
-    "prob": 69.2,
-    "reason": "Opening pick"
-   },
-   {
-    "at": "2026-11-30T09:30-05:00",
-    "pick": "OKC",
-    "prob": 63.7,
-    "reason": "Model v2.3: available-player minutes and comparable rotation form"
-   },
-   {
-    "at": "2026-11-30T12:33-05:00",
-    "pick": "OKC",
-    "prob": 69.2,
-    "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5%"
-   },
-   {
-    "at": "2026-11-30T15:02-05:00",
-    "pick": "OKC",
-    "prob": 63.7,
-    "reason": "Model v2.3: available-player minutes and comparable rotation form"
-   },
-   {
-    "at": "2026-11-30T18:02-05:00",
-    "pick": "OKC",
-    "prob": 63.5,
-    "reason": "win probability moved with the latest report"
-   }
-  ],
-  "box_score": {
-   "home": [
-    {
-     "name": "Michael Porter Jr.",
-     "starter": true,
-     "min": 38,
-     "pts": 24,
-     "reb": 8,
-     "ast": 5,
-     "stl": 1,
-     "blk": 0,
-     "tov": 3,
-     "pm": -8
-    },
-    {
-     "name": "Julius Randle",
-     "starter": true,
-     "min": 35,
-     "pts": 20,
-     "reb": 6,
-     "ast": 4,
-     "stl": 2,
-     "blk": 0,
-     "tov": 4,
-     "pm": -9
-    },
-    {
-     "name": "Mikel Brown Jr.",
-     "starter": true,
-     "min": 31,
-     "pts": 9,
-     "reb": 2,
-     "ast": 6,
-     "stl": 0,
-     "blk": 0,
-     "tov": 1,
-     "pm": 1
-    },
-    {
-     "name": "Day'Ron Sharpe",
-     "starter": true,
-     "min": 28,
-     "pts": 15,
-     "reb": 6,
-     "ast": 0,
-     "stl": 0,
-     "blk": 2,
-     "tov": 1,
-     "pm": 2
-    },
-    {
-     "name": "Danny Wolf",
-     "starter": true,
-     "min": 25,
-     "pts": 3,
-     "reb": 6,
-     "ast": 2,
-     "stl": 0,
-     "blk": 1,
-     "tov": 2,
-     "pm": 3
-    },
-    {
-     "name": "Noah Clowney",
-     "starter": false,
-     "min": 21,
-     "pts": 15,
-     "reb": 2,
-     "ast": 2,
-     "stl": 0,
-     "blk": 1,
-     "tov": 2,
-     "pm": -13
-    },
-    {
-     "name": "Keon Ellis",
-     "starter": false,
-     "min": 21,
-     "pts": 4,
-     "reb": 1,
-     "ast": 1,
-     "stl": 1,
-     "blk": 0,
-     "tov": 1,
-     "pm": 2
-    },
-    {
-     "name": "Grant Nelson",
-     "starter": false,
-     "min": 21,
-     "pts": 2,
-     "reb": 4,
-     "ast": 2,
-     "stl": 1,
-     "blk": 1,
-     "tov": 2,
-     "pm": -13
-    },
-    {
-     "name": "Egor Demin",
-     "starter": false,
-     "min": 20,
-     "pts": 9,
-     "reb": 2,
-     "ast": 3,
-     "stl": 2,
-     "blk": 0,
-     "tov": 2,
-     "pm": -5
-    }
-   ],
-   "away": [
-    {
-     "name": "Shai Gilgeous-Alexander",
-     "starter": true,
-     "min": 36,
-     "pts": 31,
-     "reb": 6,
-     "ast": 6,
-     "stl": 1,
-     "blk": 0,
-     "tov": 3,
-     "pm": 16
-    },
-    {
-     "name": "Ajay Mitchell",
-     "starter": true,
-     "min": 35,
-     "pts": 16,
-     "reb": 6,
-     "ast": 7,
-     "stl": 1,
-     "blk": 1,
-     "tov": 4,
-     "pm": 10
-    },
-    {
-     "name": "Isaiah Hartenstein",
-     "starter": true,
-     "min": 33,
-     "pts": 6,
-     "reb": 13,
-     "ast": 1,
-     "stl": 2,
-     "blk": 1,
-     "tov": 3,
-     "pm": 17
-    },
-    {
-     "name": "Bennett Stirtz",
-     "starter": true,
-     "min": 27,
-     "pts": 9,
-     "reb": 2,
-     "ast": 3,
-     "stl": 2,
-     "blk": 0,
-     "tov": 0,
-     "pm": 14
-    },
-    {
-     "name": "Jared McCain",
-     "starter": false,
-     "min": 25,
-     "pts": 20,
-     "reb": 3,
-     "ast": 1,
-     "stl": 0,
-     "blk": 0,
-     "tov": 0,
-     "pm": -6
-    },
-    {
-     "name": "Alex Caruso",
-     "starter": false,
-     "min": 25,
-     "pts": 16,
-     "reb": 3,
-     "ast": 0,
-     "stl": 3,
-     "blk": 1,
-     "tov": 0,
-     "pm": 13
-    },
-    {
-     "name": "Kenrich Williams",
-     "starter": false,
-     "min": 21,
-     "pts": 9,
-     "reb": 6,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "tov": 1,
-     "pm": -10
-    },
-    {
-     "name": "Nique Clifford",
-     "starter": false,
-     "min": 17,
-     "pts": 2,
-     "reb": 6,
-     "ast": 0,
-     "stl": 1,
-     "blk": 1,
-     "tov": 0,
-     "pm": 0
-    },
-    {
-     "name": "Micah Peavy",
-     "starter": true,
-     "min": 15,
-     "pts": 0,
-     "reb": 1,
-     "ast": 1,
-     "stl": 1,
-     "blk": 0,
-     "tov": 0,
-     "pm": -2
-    },
-    {
-     "name": "Brooks Barnhizer",
-     "starter": false,
-     "min": 6,
-     "pts": 0,
-     "reb": 2,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "tov": 1,
-     "pm": -12
-    }
-   ],
-   "transition": {
-    "away": {
-     "fb": 5,
-     "stl": 11,
-     "to": 13,
-     "players": {
-      "isaiah hartenstein": [
-       33,
-       1
-      ],
-      "shai gilgeous alexander": [
-       36,
-       6
-      ],
-      "micah peavy": [
-       15,
-       1
-      ],
-      "ajay mitchell": [
-       35,
-       7
-      ],
-      "bennett stirtz": [
-       27,
-       3
-      ],
-      "brooks barnhizer": [
-       6,
-       0
-      ],
-      "alex caruso": [
-       25,
-       0
-      ],
-      "kenrich williams": [
-       21,
-       0
-      ],
-      "jared mccain": [
-       25,
-       1
-      ],
-      "nique clifford": [
-       17,
-       0
-      ]
-     }
-    },
-    "home": {
-     "fb": 6,
-     "stl": 7,
-     "to": 18,
-     "players": {
-      "julius randle": [
-       35,
-       4
-      ],
-      "michael porter": [
-       38,
-       5
-      ],
-      "danny wolf": [
-       25,
-       2
-      ],
-      "dayron sharpe": [
-       28,
-       0
-      ],
-      "mikel brown": [
-       31,
-       6
-      ],
-      "grant nelson": [
-       21,
-       2
-      ],
-      "noah clowney": [
-       21,
-       2
-      ],
-      "keon ellis": [
-       21,
-       1
-      ],
-      "egor demin": [
-       20,
-       3
-      ]
-     }
-    }
-   }
-  },
-  "leaders": {
-   "home": {
-    "name": "Michael Porter Jr.",
-    "pts": 24,
-    "reb": 8,
-    "ast": 5
-   },
-   "away": {
-    "name": "Shai Gilgeous-Alexander",
-    "pts": 31,
-    "reb": 6,
-    "ast": 6
-   }
-  }
- },
- {
-  "date": "2026-11-30",
-  "status": "Final",
-  "away": "Los Angeles Lakers",
-  "home": "Houston Rockets",
-  "away_code": "LAL",
-  "home_code": "HOU",
-  "season": "2026-2027",
-  "game_type": "regular",
-  "neutral": false,
-  "home_standing": {
-   "wins": 15,
-   "losses": 5,
-   "win_pct": 0.75,
-   "conference": "West",
-   "rank": 3
-  },
-  "away_standing": {
-   "wins": 16,
-   "losses": 4,
-   "win_pct": 0.8,
-   "conference": "West",
-   "rank": 2
-  },
-  "home_recent_form": {
-   "games": [
-    {
-     "date": "2026-11-18",
-     "result": "W",
-     "score": "119-104",
-     "home": false
-    },
-    {
-     "date": "2026-11-20",
-     "result": "L",
-     "score": "124-133",
-     "home": false
-    },
-    {
-     "date": "2026-11-23",
-     "result": "W",
-     "score": "116-104",
-     "home": true
-    },
-    {
-     "date": "2026-11-25",
-     "result": "W",
-     "score": "116-104",
-     "home": true
-    },
-    {
-     "date": "2026-11-28",
-     "result": "W",
-     "score": "131-93",
-     "home": true
-    }
-   ],
-   "wins": 8,
-   "losses": 2,
-   "streak": 3
-  },
-  "away_recent_form": {
-   "games": [
-    {
-     "date": "2026-11-18",
-     "result": "L",
-     "score": "97-109",
-     "home": true
-    },
-    {
-     "date": "2026-11-20",
-     "result": "W",
-     "score": "106-104",
-     "home": true
-    },
-    {
-     "date": "2026-11-23",
-     "result": "W",
-     "score": "109-94",
-     "home": true
-    },
-    {
-     "date": "2026-11-27",
-     "result": "L",
-     "score": "96-99",
-     "home": false
-    },
-    {
-     "date": "2026-11-29",
-     "result": "W",
-     "score": "103-95",
-     "home": false
-    }
-   ],
-   "wins": 8,
-   "losses": 2,
-   "streak": 1
-  },
-  "win_prob": {
-   "home": 74.0,
-   "away": 26.0
-  },
-  "win_prob_band": {
-   "low": 74.0,
-   "high": 74.0,
-   "gtd_count": 0
-  },
-  "expected_margin": 9.1,
-  "expected_score": {
-   "home": 117.9,
-   "away": 108.8
-  },
-  "margin_breakdown": [
-   {
-    "label": "Available Rotation",
-    "points": 4.64,
-    "detail": "Player ratings weighted by projected minutes in the available rotation"
-   },
-   {
-    "label": "Comparable Rotation Form",
-    "points": 0.74,
-    "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
-   },
-   {
-    "label": "Home Advantage",
-    "points": 1.22,
-    "detail": "Fitted with the player ratings"
-   },
-   {
-    "label": "Back-to-Back",
-    "points": 2.5,
-    "detail": "Los Angeles Lakers on no rest"
-   }
-  ],
-  "ratings": {
-   "home": {
-    "net": 7.9,
-    "off": 120.0,
-    "def": 112.1,
-    "pace": 97.3,
-    "games": 20,
-    "carry": 0.267,
-    "roster": 0.253
-   },
-   "away": {
-    "net": 4.8,
-    "off": 117.2,
-    "def": 112.4,
-    "pace": 99.1,
-    "games": 20,
-    "carry": 0.267,
-    "roster": 0.253
-   }
-  },
-  "absences": {
-   "home": [
-    {
-     "player": "Isaiah Crawford",
-     "mpg": 7.1,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": false,
-     "ppg": 3.1
-    }
-   ],
-   "away": [
-    {
-     "player": "Bronny James",
-     "status": "Out",
-     "mpg": 3.13,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
-    }
-   ]
-  },
-  "gtd": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "actual_score": {
-   "home": 110,
-   "away": 105
-  },
-  "actual_winner": "Houston Rockets",
-  "model_winner": "Houston Rockets",
-  "model_correct": true,
-  "model_version": "nba-v2.3",
-  "data_through": "2026-11-29",
-  "team_model": {
-   "model_version": "nba-v1.8",
-   "expected_margin": 9.08,
-   "win_prob": {
-    "home": 73.4,
-    "away": 26.6
-   }
-  },
-  "transition_preview": {
-   "team": "LAL",
-   "opponent": "HOU",
-   "games": [
-    20,
-    20
-   ],
-   "scored": 16.1,
-   "allowed": 15.2,
-   "league": 14.0,
-   "supported": true,
-   "steals": 10.4,
-   "stolen_from_opponent": 8.3,
-   "opponent_turnovers": 14.2,
-   "creator": {
-    "player": "Luka Dončić",
-    "guards": [
-     "Austin Reaves",
-     "Quentin Grimes"
-    ],
-    "games": 11,
-    "minutes": 36.2,
-    "assists": 7.5
-   }
-  },
-  "tip_et": "2026-11-30T19:30-05:00",
-  "injury_report": {
-   "final_check": "7:15 PM ET"
-  },
-  "pick_updates": [
-   {
-    "at": "2026-11-30T00:31-05:00",
-    "pick": "HOU",
-    "prob": 68.0,
-    "reason": "Opening pick"
-   },
-   {
-    "at": "2026-11-30T09:30-05:00",
-    "pick": "HOU",
-    "prob": 74.5,
-    "reason": "Model v2.3: available-player minutes and comparable rotation form"
-   },
-   {
-    "at": "2026-11-30T12:33-05:00",
-    "pick": "HOU",
-    "prob": 68.0,
-    "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5% · Fred VanVleet (HOU) back after missing 2025-26, valued from 2024-25; Walker Kessler (LAL) back after missing 2025-26, valued from 2024-25"
-   },
-   {
-    "at": "2026-11-30T14:03-05:00",
-    "pick": "HOU",
-    "prob": 68.0,
-    "reason": "Isaiah Crawford (HOU) now out; Steven Adams (HOU) no longer out"
-   },
-   {
-    "at": "2026-11-30T15:02-05:00",
-    "pick": "HOU",
-    "prob": 75.3,
-    "reason": "Model v2.3: available-player minutes and comparable rotation form"
-   },
-   {
-    "at": "2026-11-30T18:02-05:00",
-    "pick": "HOU",
-    "prob": 74.0,
-    "reason": "win probability moved with the latest report"
-   }
-  ],
-  "box_score": {
-   "home": [
-    {
-     "name": "Amen Thompson",
-     "starter": true,
-     "min": 39,
-     "pts": 22,
-     "reb": 6,
-     "ast": 2,
-     "stl": 0,
-     "blk": 0,
-     "tov": 1,
-     "pm": 5
-    },
-    {
-     "name": "Alperen Sengun",
-     "starter": true,
-     "min": 36,
-     "pts": 27,
-     "reb": 3,
-     "ast": 8,
-     "stl": 1,
-     "blk": 2,
-     "tov": 2,
-     "pm": 9
-    },
-    {
-     "name": "Jabari Smith Jr.",
-     "starter": true,
-     "min": 36,
-     "pts": 18,
-     "reb": 11,
-     "ast": 2,
-     "stl": 1,
-     "blk": 0,
-     "tov": 0,
-     "pm": 7
-    },
-    {
-     "name": "Kevin Durant",
-     "starter": true,
-     "min": 32,
-     "pts": 15,
-     "reb": 4,
-     "ast": 0,
-     "stl": 2,
-     "blk": 0,
-     "tov": 6,
-     "pm": 5
-    },
-    {
-     "name": "Fred VanVleet",
-     "starter": true,
-     "min": 32,
-     "pts": 9,
-     "reb": 1,
-     "ast": 10,
-     "stl": 1,
-     "blk": 1,
-     "tov": 1,
-     "pm": 0
-    },
-    {
-     "name": "Marcus Smart",
-     "starter": false,
-     "min": 25,
-     "pts": 2,
-     "reb": 1,
-     "ast": 5,
-     "stl": 1,
-     "blk": 1,
-     "tov": 3,
-     "pm": 2
-    },
-    {
-     "name": "Reed Sheppard",
-     "starter": false,
-     "min": 16,
-     "pts": 13,
-     "reb": 1,
-     "ast": 0,
-     "stl": 1,
-     "blk": 1,
-     "tov": 0,
-     "pm": 5
-    },
-    {
-     "name": "Tari Eason",
-     "starter": false,
-     "min": 14,
-     "pts": 2,
-     "reb": 4,
-     "ast": 2,
-     "stl": 0,
-     "blk": 1,
-     "tov": 1,
-     "pm": -4
-    },
-    {
-     "name": "Clint Capela",
-     "starter": false,
-     "min": 12,
-     "pts": 2,
-     "reb": 4,
-     "ast": 1,
-     "stl": 0,
-     "blk": 0,
-     "tov": 0,
-     "pm": -4
-    }
-   ],
-   "away": [
-    {
-     "name": "Austin Reaves",
-     "starter": true,
-     "min": 40,
-     "pts": 18,
-     "reb": 0,
-     "ast": 4,
-     "stl": 0,
-     "blk": 0,
-     "tov": 1,
-     "pm": -7
-    },
-    {
-     "name": "Luka Doncic",
-     "starter": true,
-     "min": 37,
-     "pts": 26,
-     "reb": 1,
-     "ast": 9,
-     "stl": 1,
-     "blk": 0,
-     "tov": 5,
-     "pm": 1
-    },
-    {
-     "name": "Walker Kessler",
-     "starter": true,
-     "min": 32,
-     "pts": 10,
-     "reb": 12,
-     "ast": 1,
-     "stl": 0,
-     "blk": 2,
-     "tov": 0,
-     "pm": -12
-    },
-    {
-     "name": "Sandro Mamukelashvili",
-     "starter": false,
-     "min": 28,
-     "pts": 17,
-     "reb": 6,
-     "ast": 2,
-     "stl": 0,
-     "blk": 0,
-     "tov": 2,
-     "pm": 6
-    },
-    {
-     "name": "Jake LaRavia",
-     "starter": true,
-     "min": 25,
-     "pts": 5,
-     "reb": 7,
-     "ast": 2,
-     "stl": 1,
-     "blk": 0,
-     "tov": 1,
-     "pm": -8
-    },
-    {
-     "name": "Matisse Thybulle",
-     "starter": true,
-     "min": 22,
-     "pts": 14,
-     "reb": 4,
-     "ast": 0,
-     "stl": 2,
-     "blk": 0,
-     "tov": 1,
-     "pm": -6
-    },
-    {
-     "name": "Quentin Grimes",
-     "starter": false,
-     "min": 22,
-     "pts": 6,
-     "reb": 1,
-     "ast": 4,
-     "stl": 0,
-     "blk": 1,
-     "tov": 0,
-     "pm": 0
-    },
-    {
-     "name": "Ziaire Williams",
-     "starter": false,
-     "min": 17,
-     "pts": 7,
-     "reb": 5,
-     "ast": 0,
-     "stl": 2,
-     "blk": 0,
-     "tov": 1,
-     "pm": 5
-    },
-    {
-     "name": "Collin Sexton",
-     "starter": false,
-     "min": 10,
-     "pts": 2,
-     "reb": 2,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "tov": 3,
-     "pm": -2
-    },
-    {
-     "name": "Jarred Vanderbilt",
-     "starter": false,
-     "min": 8,
-     "pts": 0,
-     "reb": 3,
-     "ast": 0,
-     "stl": 2,
-     "blk": 0,
-     "tov": 0,
-     "pm": -2
-    }
-   ],
-   "transition": {
-    "away": {
-     "fb": 2,
-     "stl": 8,
-     "to": 14,
-     "players": {
-      "jake laravia": [
-       25,
-       2
-      ],
-      "walker kessler": [
-       32,
-       1
-      ],
-      "matisse thybulle": [
-       22,
-       0
-      ],
-      "luka doncic": [
-       37,
-       9
-      ],
-      "austin reaves": [
-       40,
-       4
-      ],
-      "jarred vanderbilt": [
-       8,
-       0
-      ],
-      "sandro mamukelashvili": [
-       28,
-       2
-      ],
-      "ziaire williams": [
-       17,
-       0
-      ],
-      "collin sexton": [
-       10,
-       0
-      ],
-      "quentin grimes": [
-       22,
-       4
-      ]
-     }
-    },
-    "home": {
-     "fb": 14,
-     "stl": 7,
-     "to": 14,
-     "players": {
-      "kevin durant": [
-       32,
-       0
-      ],
-      "jabari smith": [
-       36,
-       2
-      ],
-      "alperen sengun": [
-       36,
-       8
-      ],
-      "fred vanvleet": [
-       32,
-       10
-      ],
-      "amen thompson": [
-       39,
-       2
-      ],
-      "tari eason": [
-       14,
-       2
-      ],
-      "clint capela": [
-       12,
-       1
-      ],
-      "marcus smart": [
-       25,
-       5
-      ],
-      "reed sheppard": [
-       16,
-       0
-      ]
-     }
-    }
-   }
-  },
-  "leaders": {
-   "home": {
-    "name": "Alperen Sengun",
-    "pts": 27,
-    "reb": 3,
-    "ast": 8
-   },
-   "away": {
-    "name": "Luka Doncic",
-    "pts": 26,
-    "reb": 1,
-    "ast": 9
-   }
-  }
- },
- {
-  "date": "2026-11-30",
-  "status": "Final",
-  "away": "Boston Celtics",
-  "home": "Dallas Mavericks",
-  "away_code": "BOS",
-  "home_code": "DAL",
-  "season": "2026-2027",
-  "game_type": "regular",
-  "neutral": false,
-  "home_standing": {
-   "wins": 12,
-   "losses": 7,
-   "win_pct": 0.632,
-   "conference": "West",
-   "rank": 7
-  },
-  "away_standing": {
-   "wins": 12,
-   "losses": 8,
-   "win_pct": 0.6,
-   "conference": "East",
-   "rank": 5
-  },
-  "home_recent_form": {
-   "games": [
-    {
-     "date": "2026-11-18",
-     "result": "W",
-     "score": "116-94",
-     "home": true
-    },
-    {
-     "date": "2026-11-21",
-     "result": "W",
-     "score": "110-100",
-     "home": true
-    },
-    {
-     "date": "2026-11-22",
-     "result": "W",
-     "score": "116-114",
-     "home": false
-    },
-    {
-     "date": "2026-11-24",
-     "result": "W",
-     "score": "120-101",
-     "home": false
-    },
-    {
-     "date": "2026-11-27",
-     "result": "W",
-     "score": "113-109",
-     "home": false
-    }
-   ],
-   "wins": 7,
-   "losses": 3,
-   "streak": 5
-  },
-  "away_recent_form": {
-   "games": [
-    {
-     "date": "2026-11-21",
-     "result": "L",
-     "score": "96-97",
-     "home": false
-    },
-    {
-     "date": "2026-11-22",
-     "result": "L",
-     "score": "87-88",
-     "home": false
-    },
-    {
-     "date": "2026-11-24",
-     "result": "W",
-     "score": "131-116",
-     "home": false
-    },
-    {
-     "date": "2026-11-27",
-     "result": "L",
-     "score": "86-87",
-     "home": true
-    },
-    {
-     "date": "2026-11-29",
-     "result": "L",
-     "score": "105-126",
-     "home": false
-    }
-   ],
-   "wins": 4,
-   "losses": 6,
-   "streak": -2
-  },
-  "win_prob": {
-   "home": 44.9,
-   "away": 55.1
-  },
-  "win_prob_band": {
-   "low": 44.9,
-   "high": 44.9,
-   "gtd_count": 0
-  },
-  "expected_margin": -1.82,
-  "expected_score": {
-   "home": 109.4,
-   "away": 111.2
-  },
-  "margin_breakdown": [
-   {
-    "label": "Available Rotation",
-    "points": -5.12,
-    "detail": "Player ratings weighted by projected minutes in the available rotation"
-   },
-   {
-    "label": "Comparable Rotation Form",
-    "points": -0.42,
-    "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
-   },
-   {
-    "label": "Home Advantage",
-    "points": 1.22,
-    "detail": "Fitted with the player ratings"
-   },
-   {
-    "label": "Back-to-Back",
-    "points": 2.5,
-    "detail": "Boston Celtics on no rest"
-   }
-  ],
-  "ratings": {
-   "home": {
-    "net": -0.2,
-    "off": 112.6,
-    "def": 112.8,
-    "pace": 100.5,
-    "games": 19,
-    "carry": 0.29,
-    "roster": 0.275
-   },
-   "away": {
-    "net": 6.7,
-    "off": 114.9,
-    "def": 108.1,
-    "pace": 96.3,
-    "games": 20,
-    "carry": 0.267,
-    "roster": 0.253
-   }
-  },
-  "absences": {
-   "home": [
-    {
-     "player": "Tobi Lawal",
-     "mpg": 7.8,
-     "nth_out": 1,
-     "value": 0.4,
-     "cost": -0.09,
-     "no_minutes": false,
-     "ppg": 3.9
-    },
-    {
-     "player": "Caleb Martin",
-     "mpg": 21.4,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": false,
-     "ppg": 6.0
-    },
-    {
-     "player": "Sergio de Larrea",
-     "mpg": 20.4,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": false,
-     "ppg": 8.4
-    },
-    {
-     "player": "Dereck Lively II",
-     "mpg": 0.0,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": true
-    },
-    {
-     "player": "Tarik Biberovic",
-     "mpg": 0.0,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": true
-    }
-   ],
-   "away": [
-    {
-     "player": "Paul George",
-     "mpg": 29.6,
-     "nth_out": 1,
-     "value": 5.3,
-     "cost": -1.11,
-     "no_minutes": false,
-     "ppg": 18.4
-    },
-    {
-     "player": "Devin Carter",
-     "status": "Out",
-     "mpg": 8.02,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
-    }
-   ]
-  },
-  "gtd": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "actual_score": {
-   "home": 101,
-   "away": 125
-  },
-  "actual_winner": "Boston Celtics",
-  "model_winner": "Boston Celtics",
-  "model_correct": true,
-  "model_version": "nba-v2.3",
-  "data_through": "2026-11-29",
-  "team_model": {
-   "model_version": "nba-v1.8",
-   "expected_margin": 0.53,
-   "win_prob": {
-    "home": 51.5,
-    "away": 48.5
-   }
-  },
-  "transition_preview": {
-   "team": "DAL",
-   "opponent": "BOS",
-   "games": [
-    19,
-    20
-   ],
-   "scored": 18.4,
-   "allowed": 14.2,
-   "league": 14.0,
-   "supported": true,
-   "steals": 9.6,
-   "stolen_from_opponent": 7.3,
-   "opponent_turnovers": 14.9,
-   "creator": {
-    "player": "Cooper Flagg",
-    "guards": [
-     "Kyrie Irving",
-     "Walter Clayton Jr."
-    ],
-    "games": 14,
-    "minutes": 33.3,
-    "assists": 7.3
-   }
-  },
-  "tip_et": "2026-11-30T20:00-05:00",
-  "injury_report": {
-   "final_check": "7:45 PM ET"
-  },
-  "pick_updates": [
-   {
-    "at": "2026-11-30T00:31-05:00",
-    "pick": "BOS",
-    "prob": 61.1,
-    "reason": "Opening pick"
-   },
-   {
-    "at": "2026-11-30T09:30-05:00",
-    "pick": "BOS",
-    "prob": 62.2,
-    "reason": "Model v2.3: available-player minutes and comparable rotation form"
-   },
-   {
-    "at": "2026-11-30T12:33-05:00",
-    "pick": "BOS",
-    "prob": 61.1,
-    "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5% · Kyrie Irving (DAL) back after missing 2025-26, valued from 2024-25"
-   },
-   {
-    "at": "2026-11-30T14:33-05:00",
-    "pick": "BOS",
-    "prob": 57.8,
-    "reason": "Paul George (BOS) now out; Mitchell Robinson (BOS) no longer out"
-   },
-   {
-    "at": "2026-11-30T15:02-05:00",
-    "pick": "BOS",
-    "prob": 57.3,
-    "reason": "Model v2.3: available-player minutes and comparable rotation form"
-   },
-   {
-    "at": "2026-11-30T18:02-05:00",
-    "pick": "BOS",
-    "prob": 56.4,
-    "reason": "win probability moved with the latest report"
-   },
-   {
-    "at": "2026-11-30T19:17-05:00",
-    "pick": "BOS",
-    "prob": 55.1,
-    "reason": "Caleb Martin (DAL) now out; Daniel Gafford (DAL) cleared to play"
-   },
-   {
-    "at": "2026-11-30T19:32-05:00",
-    "pick": "BOS",
-    "prob": 55.1,
-    "reason": "Mitchell Robinson (BOS) cleared to play"
-   }
-  ],
-  "box_score": {
-   "home": [
-    {
-     "name": "Cooper Flagg",
-     "starter": true,
-     "min": 31,
-     "pts": 17,
-     "reb": 7,
-     "ast": 5,
-     "stl": 4,
-     "blk": 2,
-     "tov": 4,
-     "pm": -31
-    },
-    {
-     "name": "Kyrie Irving",
-     "starter": true,
-     "min": 29,
-     "pts": 15,
-     "reb": 2,
-     "ast": 4,
-     "stl": 0,
-     "blk": 1,
-     "tov": 2,
-     "pm": -22
-    },
-    {
-     "name": "Zaccharie Risacher",
-     "starter": true,
-     "min": 25,
-     "pts": 3,
-     "reb": 2,
-     "ast": 1,
-     "stl": 2,
-     "blk": 0,
-     "tov": 2,
-     "pm": -13
-    },
-    {
-     "name": "Morez Johnson Jr.",
-     "starter": false,
-     "min": 23,
-     "pts": 8,
-     "reb": 4,
-     "ast": 2,
-     "stl": 1,
-     "blk": 1,
-     "tov": 4,
-     "pm": -1
-    },
-    {
-     "name": "Max Christie",
-     "starter": true,
-     "min": 22,
-     "pts": 17,
-     "reb": 4,
-     "ast": 1,
-     "stl": 0,
-     "blk": 2,
-     "tov": 2,
-     "pm": -3
-    },
-    {
-     "name": "Santi Aldama",
-     "starter": false,
-     "min": 22,
-     "pts": 17,
-     "reb": 4,
-     "ast": 0,
-     "stl": 2,
-     "blk": 1,
-     "tov": 1,
-     "pm": 3
-    },
-    {
-     "name": "P.J. Washington",
-     "starter": false,
-     "min": 21,
-     "pts": 11,
-     "reb": 7,
-     "ast": 2,
-     "stl": 0,
-     "blk": 0,
-     "tov": 2,
-     "pm": -19
-    },
-    {
-     "name": "Naji Marshall",
-     "starter": false,
-     "min": 20,
-     "pts": 9,
-     "reb": 1,
-     "ast": 0,
-     "stl": 3,
-     "blk": 0,
-     "tov": 2,
-     "pm": -17
-    },
-    {
-     "name": "Daniel Gafford",
-     "starter": true,
-     "min": 18,
-     "pts": 2,
-     "reb": 1,
-     "ast": 3,
-     "stl": 0,
-     "blk": 0,
-     "tov": 1,
-     "pm": -19
-    },
-    {
-     "name": "Walter Clayton Jr.",
-     "starter": false,
-     "min": 18,
-     "pts": 2,
-     "reb": 2,
-     "ast": 3,
-     "stl": 1,
-     "blk": 0,
-     "tov": 2,
-     "pm": 0
-    },
-    {
-     "name": "Moussa Cisse",
-     "starter": false,
-     "min": 5,
-     "pts": 0,
-     "reb": 0,
-     "ast": 0,
-     "stl": 0,
-     "blk": 1,
-     "tov": 0,
-     "pm": 1
-    },
-    {
-     "name": "Jett Howard",
-     "starter": false,
-     "min": 5,
-     "pts": 0,
-     "reb": 0,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "tov": 1,
-     "pm": 1
-    },
-    {
-     "name": "Marcus Sasser",
-     "starter": false,
-     "min": 1,
-     "pts": 0,
-     "reb": 0,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "tov": 0,
-     "pm": 0
-    }
-   ],
-   "away": [
-    {
-     "name": "Jayson Tatum",
-     "starter": true,
-     "min": 33,
-     "pts": 22,
-     "reb": 7,
-     "ast": 10,
-     "stl": 3,
-     "blk": 0,
-     "tov": 4,
-     "pm": 27
-    },
-    {
-     "name": "Hugo Gonzalez",
-     "starter": false,
-     "min": 30,
-     "pts": 6,
-     "reb": 7,
-     "ast": 4,
-     "stl": 1,
-     "blk": 0,
-     "tov": 0,
-     "pm": 3
-    },
-    {
-     "name": "Derrick White",
-     "starter": true,
-     "min": 28,
-     "pts": 12,
-     "reb": 2,
-     "ast": 8,
-     "stl": 1,
-     "blk": 0,
-     "tov": 2,
-     "pm": 23
-    },
-    {
-     "name": "Payton Pritchard",
-     "starter": false,
-     "min": 27,
-     "pts": 17,
-     "reb": 1,
-     "ast": 2,
-     "stl": 0,
-     "blk": 0,
-     "tov": 2,
-     "pm": -4
-    },
-    {
-     "name": "Baylor Scheierman",
-     "starter": true,
-     "min": 21,
-     "pts": 19,
-     "reb": 6,
-     "ast": 3,
-     "stl": 2,
-     "blk": 0,
-     "tov": 2,
-     "pm": 21
-    },
-    {
-     "name": "Neemias Queta",
-     "starter": true,
-     "min": 21,
-     "pts": 12,
-     "reb": 5,
-     "ast": 2,
-     "stl": 0,
-     "blk": 0,
-     "tov": 4,
-     "pm": 24
-    },
-    {
-     "name": "Mitchell Robinson",
-     "starter": false,
-     "min": 20,
-     "pts": 5,
-     "reb": 8,
-     "ast": 0,
-     "stl": 0,
-     "blk": 2,
-     "tov": 0,
-     "pm": -1
-    },
-    {
-     "name": "Jordan Walsh",
-     "starter": true,
-     "min": 17,
-     "pts": 17,
-     "reb": 3,
-     "ast": 0,
-     "stl": 1,
-     "blk": 0,
-     "tov": 0,
-     "pm": 24
-    },
-    {
-     "name": "Sam Hauser",
-     "starter": false,
-     "min": 14,
-     "pts": 6,
-     "reb": 3,
-     "ast": 2,
-     "stl": 0,
-     "blk": 0,
-     "tov": 1,
-     "pm": 6
-    },
-    {
-     "name": "Mike Conley",
-     "starter": false,
-     "min": 11,
-     "pts": 5,
-     "reb": 0,
-     "ast": 5,
-     "stl": 1,
-     "blk": 0,
-     "tov": 0,
-     "pm": 2
-    },
-    {
-     "name": "Ron Harper Jr.",
-     "starter": false,
-     "min": 11,
-     "pts": 2,
-     "reb": 0,
-     "ast": 0,
-     "stl": 1,
-     "blk": 0,
-     "tov": 1,
-     "pm": -6
-    },
-    {
-     "name": "Luka Garza",
-     "starter": false,
-     "min": 7,
-     "pts": 2,
-     "reb": 1,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "tov": 0,
-     "pm": 1
-    }
-   ],
-   "transition": {
-    "away": {
-     "fb": 11,
-     "stl": 10,
-     "to": 18,
-     "players": {
-      "jayson tatum": [
-       33,
-       10
-      ],
-      "neemias queta": [
-       21,
-       2
-      ],
-      "derrick white": [
-       28,
-       8
-      ],
-      "baylor scheierman": [
-       21,
-       3
-      ],
-      "jordan walsh": [
-       17,
-       0
-      ],
-      "sam hauser": [
-       14,
-       2
-      ],
-      "luka garza": [
-       7,
-       0
-      ],
-      "mitchell robinson": [
-       20,
-       0
-      ],
-      "mike conley": [
-       11,
-       5
-      ],
-      "payton pritchard": [
-       27,
-       2
-      ],
-      "ron harper": [
-       11,
-       0
-      ],
-      "hugo gonzalez": [
-       30,
-       4
-      ]
-     }
-    },
-    "home": {
-     "fb": 17,
-     "stl": 13,
-     "to": 24,
-     "players": {
-      "daniel gafford": [
-       18,
-       3
-      ],
-      "cooper flagg": [
-       31,
-       5
-      ],
-      "zaccharie risacher": [
-       25,
-       1
-      ],
-      "kyrie irving": [
-       29,
-       4
-      ],
-      "max christie": [
-       22,
-       1
-      ],
-      "pj washington": [
-       21,
-       2
-      ],
-      "naji marshall": [
-       20,
-       0
-      ],
-      "santi aldama": [
-       22,
-       0
-      ],
-      "morez johnson": [
-       23,
-       2
-      ],
-      "moussa cisse": [
-       5,
-       0
-      ],
-      "marcus sasser": [
-       1,
-       0
-      ],
-      "walter clayton": [
-       18,
-       3
-      ],
-      "jett howard": [
-       5,
-       0
-      ]
-     }
-    }
-   }
-  },
-  "leaders": {
-   "home": {
-    "name": "Cooper Flagg",
-    "pts": 17,
-    "reb": 7,
-    "ast": 5
-   },
-   "away": {
-    "name": "Jayson Tatum",
-    "pts": 22,
-    "reb": 7,
-    "ast": 10
-   }
-  }
- },
- {
-  "date": "2026-11-30",
-  "status": "Final",
-  "away": "San Antonio Spurs",
-  "home": "Milwaukee Bucks",
-  "away_code": "SAS",
-  "home_code": "MIL",
-  "season": "2026-2027",
-  "game_type": "regular",
-  "neutral": false,
-  "home_standing": {
-   "wins": 3,
-   "losses": 18,
-   "win_pct": 0.143,
-   "conference": "East",
-   "rank": 15
-  },
-  "away_standing": {
-   "wins": 17,
-   "losses": 4,
-   "win_pct": 0.81,
-   "conference": "West",
-   "rank": 1
-  },
-  "home_recent_form": {
-   "games": [
-    {
-     "date": "2026-11-21",
-     "result": "L",
-     "score": "129-132",
-     "home": false
-    },
-    {
-     "date": "2026-11-23",
-     "result": "W",
-     "score": "116-111",
-     "home": false
-    },
-    {
-     "date": "2026-11-25",
-     "result": "L",
-     "score": "97-104",
-     "home": true
-    },
-    {
-     "date": "2026-11-27",
-     "result": "L",
-     "score": "98-113",
-     "home": false
-    },
-    {
-     "date": "2026-11-28",
-     "result": "W",
-     "score": "119-111",
-     "home": true
-    }
-   ],
-   "wins": 2,
-   "losses": 8,
-   "streak": 1
-  },
-  "away_recent_form": {
-   "games": [
-    {
-     "date": "2026-11-21",
-     "result": "W",
-     "score": "114-91",
-     "home": true
-    },
-    {
-     "date": "2026-11-23",
-     "result": "W",
-     "score": "123-107",
-     "home": false
-    },
-    {
-     "date": "2026-11-25",
-     "result": "L",
-     "score": "111-116",
-     "home": false
-    },
-    {
-     "date": "2026-11-27",
-     "result": "W",
-     "score": "99-96",
-     "home": true
-    },
-    {
-     "date": "2026-11-29",
-     "result": "W",
-     "score": "126-105",
-     "home": true
-    }
-   ],
-   "wins": 8,
-   "losses": 2,
-   "streak": 2
-  },
-  "win_prob": {
-   "home": 44.1,
-   "away": 55.9
-  },
-  "win_prob_band": {
-   "low": 44.1,
-   "high": 44.1,
-   "gtd_count": 0
-  },
-  "expected_margin": -2.08,
-  "expected_score": {
-   "home": 111.6,
-   "away": 113.7
-  },
-  "margin_breakdown": [
-   {
-    "label": "Available Rotation",
-    "points": -4.08,
-    "detail": "Player ratings weighted by projected minutes in the available rotation"
-   },
-   {
-    "label": "Comparable Rotation Form",
-    "points": -2.01,
-    "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
-   },
-   {
-    "label": "Home Advantage",
-    "points": 1.22,
-    "detail": "Fitted with the player ratings"
-   },
-   {
-    "label": "Back-to-Back",
-    "points": 2.5,
-    "detail": "San Antonio Spurs on no rest"
-   },
-   {
-    "label": "Missing Rotation Scorers",
-    "points": 0.29,
-    "detail": "Confirmed absences outside the rated rotation"
-   }
-  ],
-  "ratings": {
-   "home": {
-    "net": -8.7,
-    "off": 109.5,
-    "def": 118.2,
-    "pace": 100.2,
-    "games": 21,
-    "carry": 0.245,
-    "roster": 0.233
-   },
-   "away": {
-    "net": 9.8,
-    "off": 117.2,
-    "def": 107.4,
-    "pace": 99.2,
-    "games": 21,
-    "carry": 0.245,
-    "roster": 0.233
-   }
-  },
-  "absences": {
-   "home": [
-    {
-     "player": "Jaime Jaquez Jr.",
-     "mpg": 26.2,
-     "nth_out": 1,
-     "value": 1.8,
-     "cost": -0.37,
-     "no_minutes": false,
-     "ppg": 13.4
-    },
-    {
-     "player": "Kasparas Jakucionis",
-     "mpg": 17.8,
-     "nth_out": 1,
-     "value": 0.8,
-     "cost": -0.18,
-     "no_minutes": false,
-     "ppg": 8.8
-    },
-    {
-     "player": "Myles Turner",
-     "mpg": 26.0,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": false,
-     "ppg": 8.2
-    },
-    {
-     "player": "Bogoljub Markovic",
-     "status": "Out",
-     "mpg": 4.03,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
-    }
-   ],
-   "away": [
-    {
-     "player": "Victor Wembanyama",
-     "mpg": 28.9,
-     "nth_out": 1,
-     "value": 14.6,
-     "cost": -3.07,
-     "no_minutes": false,
-     "ppg": 27.5
-    },
-    {
-     "player": "Dylan Harper",
-     "mpg": 29.3,
-     "nth_out": 1,
-     "value": 4.4,
-     "cost": -0.93,
-     "no_minutes": false,
-     "ppg": 17.4
-    },
-    {
-     "player": "Tobias Harris",
-     "mpg": 28.7,
-     "nth_out": 1,
-     "value": 1.4,
-     "cost": -0.29,
-     "no_minutes": false,
-     "ppg": 14.1
-    },
-    {
-     "player": "Jayden Quaintance",
-     "mpg": 0.0,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": true
-    }
-   ]
-  },
-  "gtd": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "actual_score": {
-   "home": 132,
-   "away": 125
-  },
-  "actual_winner": "Milwaukee Bucks",
-  "model_winner": "San Antonio Spurs",
-  "model_correct": false,
-  "model_version": "nba-v2.3",
-  "data_through": "2026-11-29",
-  "team_model": {
-   "model_version": "nba-v1.8",
-   "expected_margin": -9.86,
-   "win_prob": {
-    "home": 24.8,
-    "away": 75.2
-   }
-  },
-  "transition_preview": {
-   "team": "MIL",
-   "opponent": "SAS",
-   "games": [
-    21,
-    21
-   ],
-   "scored": 13.4,
-   "allowed": 12.1,
-   "league": 14.0,
-   "supported": false,
-   "steals": 7.0,
-   "stolen_from_opponent": 7,
-   "opponent_turnovers": 13.2,
-   "creator": {
-    "player": "Tyler Herro",
-    "guards": [
-     "Ryan Rollins",
-     "Brayden Burries"
-    ],
-    "games": 17,
-    "minutes": 32.7,
-    "assists": 4.6
-   }
-  },
-  "tip_et": "2026-11-30T20:00-05:00",
-  "injury_report": {
-   "final_check": "7:45 PM ET"
-  },
-  "pick_updates": [
-   {
-    "at": "2026-11-30T00:31-05:00",
-    "pick": "SAS",
-    "prob": 85.5,
-    "reason": "Opening pick"
-   },
-   {
-    "at": "2026-11-30T09:30-05:00",
-    "pick": "SAS",
-    "prob": 77.0,
-    "reason": "Model v2.3: available-player minutes and comparable rotation form"
-   },
-   {
-    "at": "2026-11-30T12:33-05:00",
-    "pick": "SAS",
-    "prob": 85.5,
-    "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5%"
-   },
-   {
-    "at": "2026-11-30T14:18-05:00",
-    "pick": "SAS",
-    "prob": 78.5,
-    "reason": "Dylan Harper (SAS) now out; Victor Wembanyama (SAS) now out; Keldon Johnson (SAS) now questionable; Kasparas Jakucionis (MIL) now out; Jaime Jaquez Jr. (MIL) now questionable"
-   },
-   {
-    "at": "2026-11-30T15:02-05:00",
-    "pick": "SAS",
-    "prob": 54.6,
-    "reason": "Model v2.3: available-player minutes and comparable rotation form"
-   },
-   {
-    "at": "2026-11-30T18:02-05:00",
-    "pick": "SAS",
-    "prob": 54.8,
-    "reason": "win probability moved with the latest report"
-   },
-   {
-    "at": "2026-11-30T19:02-05:00",
-    "pick": "SAS",
-    "prob": 54.8,
-    "reason": "Keldon Johnson (SAS) cleared to play"
-   },
-   {
-    "at": "2026-11-30T19:17-05:00",
-    "pick": "SAS",
-    "prob": 55.9,
-    "reason": "Jaime Jaquez Jr. (MIL) now out"
-   }
-  ],
-  "box_score": {
-   "home": [
-    {
-     "name": "Ryan Rollins",
-     "starter": true,
-     "min": 34,
-     "pts": 21,
-     "reb": 8,
-     "ast": 8,
-     "stl": 1,
-     "blk": 0,
-     "tov": 1,
-     "pm": 3
-    },
-    {
-     "name": "Tyler Herro",
-     "starter": true,
-     "min": 32,
-     "pts": 19,
-     "reb": 3,
-     "ast": 6,
-     "stl": 2,
-     "blk": 0,
-     "tov": 5,
-     "pm": 1
-    },
-    {
-     "name": "Ousmane Dieng",
-     "starter": false,
-     "min": 31,
-     "pts": 17,
-     "reb": 7,
-     "ast": 7,
-     "stl": 1,
-     "blk": 0,
-     "tov": 1,
-     "pm": 1
-    },
-    {
-     "name": "Kel'el Ware",
-     "starter": true,
-     "min": 29,
-     "pts": 20,
-     "reb": 10,
-     "ast": 5,
-     "stl": 2,
-     "blk": 2,
-     "tov": 0,
-     "pm": 0
-    },
-    {
-     "name": "Kyle Kuzma",
-     "starter": true,
-     "min": 26,
-     "pts": 18,
-     "reb": 9,
-     "ast": 2,
-     "stl": 0,
-     "blk": 1,
-     "tov": 3,
-     "pm": -1
-    },
-    {
-     "name": "AJ Green",
-     "starter": false,
-     "min": 23,
-     "pts": 17,
-     "reb": 3,
-     "ast": 2,
-     "stl": 0,
-     "blk": 0,
-     "tov": 0,
-     "pm": 5
-    },
-    {
-     "name": "Pete Nance",
-     "starter": false,
-     "min": 19,
-     "pts": 7,
-     "reb": 5,
-     "ast": 3,
-     "stl": 0,
-     "blk": 0,
-     "tov": 1,
-     "pm": 7
-    },
-    {
-     "name": "Caris LeVert",
-     "starter": false,
-     "min": 16,
-     "pts": 6,
-     "reb": 1,
-     "ast": 1,
-     "stl": 0,
-     "blk": 0,
-     "tov": 0,
-     "pm": 6
-    },
-    {
-     "name": "Nate Ament",
-     "starter": true,
-     "min": 16,
-     "pts": 0,
-     "reb": 2,
-     "ast": 1,
-     "stl": 1,
-     "blk": 0,
-     "tov": 0,
-     "pm": 9
-    },
-    {
-     "name": "Brayden Burries",
-     "starter": false,
-     "min": 15,
-     "pts": 7,
-     "reb": 5,
-     "ast": 3,
-     "stl": 0,
-     "blk": 0,
-     "tov": 1,
-     "pm": 4
-    }
-   ],
-   "away": [
-    {
-     "name": "Stephon Castle",
-     "starter": true,
-     "min": 36,
-     "pts": 27,
-     "reb": 11,
-     "ast": 8,
-     "stl": 1,
-     "blk": 2,
-     "tov": 4,
-     "pm": 12
-    },
-    {
-     "name": "Devin Vassell",
-     "starter": true,
-     "min": 36,
-     "pts": 17,
-     "reb": 4,
-     "ast": 9,
-     "stl": 6,
-     "blk": 2,
-     "tov": 1,
-     "pm": 12
-    },
-    {
-     "name": "Julian Champagnie",
-     "starter": true,
-     "min": 35,
-     "pts": 27,
-     "reb": 5,
-     "ast": 4,
-     "stl": 0,
-     "blk": 0,
-     "tov": 2,
-     "pm": 9
-    },
-    {
-     "name": "De'Aaron Fox",
-     "starter": true,
-     "min": 34,
-     "pts": 17,
-     "reb": 4,
-     "ast": 5,
-     "stl": 0,
-     "blk": 1,
-     "tov": 2,
-     "pm": -8
-    },
-    {
-     "name": "Carter Bryant",
-     "starter": false,
-     "min": 23,
-     "pts": 12,
-     "reb": 5,
-     "ast": 1,
-     "stl": 1,
-     "blk": 2,
-     "tov": 2,
-     "pm": -4
-    },
-    {
-     "name": "Luke Kornet",
-     "starter": true,
-     "min": 23,
-     "pts": 5,
-     "reb": 3,
-     "ast": 2,
-     "stl": 0,
-     "blk": 1,
-     "tov": 0,
-     "pm": -9
-    },
-    {
-     "name": "Keldon Johnson",
-     "starter": false,
-     "min": 21,
-     "pts": 16,
-     "reb": 4,
-     "ast": 2,
-     "stl": 0,
-     "blk": 0,
-     "tov": 0,
-     "pm": -10
-    },
-    {
-     "name": "Harrison Barnes",
-     "starter": false,
-     "min": 12,
-     "pts": 4,
-     "reb": 3,
-     "ast": 1,
-     "stl": 0,
-     "blk": 0,
-     "tov": 0,
-     "pm": -16
-    },
-    {
-     "name": "Tarris Reed Jr.",
-     "starter": false,
-     "min": 9,
-     "pts": 0,
-     "reb": 3,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "tov": 0,
-     "pm": -6
-    },
-    {
-     "name": "Jordan McLaughlin",
-     "starter": false,
-     "min": 8,
-     "pts": 0,
-     "reb": 1,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "tov": 0,
-     "pm": -9
-    },
-    {
-     "name": "Ja'Kobi Gillespie",
-     "starter": false,
-     "min": 3,
-     "pts": 0,
-     "reb": 0,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "tov": 0,
-     "pm": -6
-    }
-   ],
-   "transition": {
-    "away": {
-     "fb": 18,
-     "stl": 8,
-     "to": 11,
-     "players": {
-      "julian champagnie": [
-       35,
-       4
-      ],
-      "luke kornet": [
-       23,
-       2
-      ],
-      "deaaron fox": [
-       34,
-       5
-      ],
-      "devin vassell": [
-       36,
-       9
-      ],
-      "stephon castle": [
-       36,
-       8
-      ],
-      "harrison barnes": [
-       12,
-       1
-      ],
-      "keldon johnson": [
-       21,
-       2
-      ],
-      "carter bryant": [
-       23,
-       1
-      ],
-      "tarris reed": [
-       9,
-       0
-      ],
-      "jordan mclaughlin": [
-       8,
-       0
-      ],
-      "jakobi gillespie": [
-       3,
-       0
-      ]
-     }
-    },
-    "home": {
-     "fb": 15,
-     "stl": 7,
-     "to": 13,
-     "players": {
-      "kyle kuzma": [
-       26,
-       2
-      ],
-      "nate ament": [
-       16,
-       1
-      ],
-      "kelel ware": [
-       29,
-       5
-      ],
-      "tyler herro": [
-       32,
-       6
-      ],
-      "ryan rollins": [
-       34,
-       8
-      ],
-      "pete nance": [
-       19,
-       3
-      ],
-      "ousmane dieng": [
-       31,
-       7
-      ],
-      "caris levert": [
-       16,
-       1
-      ],
-      "aj green": [
-       23,
-       2
-      ],
-      "brayden burries": [
-       15,
-       3
-      ]
-     }
-    }
-   }
-  },
-  "leaders": {
-   "home": {
-    "name": "Ryan Rollins",
-    "pts": 21,
-    "reb": 8,
-    "ast": 8
-   },
-   "away": {
-    "name": "Stephon Castle",
-    "pts": 27,
-    "reb": 11,
-    "ast": 8
-   }
-  }
- },
- {
-  "date": "2026-11-30",
-  "status": "Final",
-  "away": "New Orleans Pelicans",
-  "home": "Sacramento Kings",
-  "away_code": "NOP",
-  "home_code": "SAC",
-  "season": "2026-2027",
-  "game_type": "regular",
-  "neutral": false,
-  "home_standing": {
-   "wins": 2,
-   "losses": 17,
-   "win_pct": 0.105,
-   "conference": "West",
-   "rank": 15
-  },
-  "away_standing": {
-   "wins": 6,
-   "losses": 15,
-   "win_pct": 0.286,
-   "conference": "West",
-   "rank": 12
-  },
-  "home_recent_form": {
-   "games": [
-    {
-     "date": "2026-11-20",
-     "result": "L",
-     "score": "104-106",
-     "home": false
-    },
-    {
-     "date": "2026-11-21",
-     "result": "W",
-     "score": "97-96",
-     "home": true
-    },
-    {
-     "date": "2026-11-23",
-     "result": "L",
-     "score": "107-123",
-     "home": true
-    },
-    {
-     "date": "2026-11-25",
-     "result": "L",
-     "score": "110-129",
-     "home": false
-    },
-    {
-     "date": "2026-11-29",
-     "result": "L",
-     "score": "98-116",
-     "home": true
-    }
-   ],
-   "wins": 1,
-   "losses": 9,
-   "streak": -3
-  },
-  "away_recent_form": {
-   "games": [
-    {
-     "date": "2026-11-20",
-     "result": "L",
-     "score": "120-126",
-     "home": false
-    },
-    {
-     "date": "2026-11-21",
-     "result": "L",
-     "score": "91-114",
-     "home": false
-    },
-    {
-     "date": "2026-11-23",
-     "result": "L",
-     "score": "119-123",
-     "home": true
-    },
-    {
-     "date": "2026-11-27",
-     "result": "W",
-     "score": "105-104",
-     "home": false
-    },
-    {
-     "date": "2026-11-29",
-     "result": "L",
-     "score": "109-112",
-     "home": false
-    }
-   ],
-   "wins": 2,
-   "losses": 8,
-   "streak": -1
-  },
-  "win_prob": {
-   "home": 52.5,
-   "away": 47.5
-  },
-  "win_prob_band": {
-   "low": 52.5,
-   "high": 52.5,
-   "gtd_count": 0
-  },
-  "expected_margin": 0.87,
-  "expected_score": {
-   "home": 115.1,
-   "away": 114.2
-  },
-  "margin_breakdown": [
-   {
-    "label": "Available Rotation",
-    "points": 0.41,
-    "detail": "Player ratings weighted by projected minutes in the available rotation"
-   },
-   {
-    "label": "Comparable Rotation Form",
-    "points": -0.76,
-    "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
-   },
-   {
-    "label": "Home Advantage",
-    "points": 1.22,
-    "detail": "Fitted with the player ratings"
-   },
-   {
-    "label": "Back-to-Back",
-    "points": 0.0,
-    "detail": "Sacramento Kings on no rest, New Orleans Pelicans on no rest"
-   }
-  ],
-  "ratings": {
-   "home": {
-    "net": -10.6,
-    "off": 108.4,
-    "def": 118.9,
-    "pace": 100.1,
-    "games": 19,
-    "carry": 0.29,
-    "roster": 0.275
-   },
-   "away": {
-    "net": -6.0,
-    "off": 111.4,
-    "def": 117.4,
-    "pace": 101.0,
-    "games": 21,
-    "carry": 0.245,
-    "roster": 0.233
-   }
-  },
-  "absences": {
-   "home": [
-    {
-     "player": "Zach LaVine",
-     "mpg": 31.0,
-     "nth_out": 1,
-     "value": 5.0,
-     "cost": -1.06,
-     "no_minutes": false,
-     "ppg": 18.8
-    },
-    {
-     "player": "Maxime Raynaud",
-     "mpg": 25.9,
-     "nth_out": 1,
-     "value": 0.6,
-     "cost": -0.12,
-     "no_minutes": false,
-     "ppg": 12.1
-    },
-    {
-     "player": "Ben Simmons",
-     "mpg": 0.0,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": true
-    },
-    {
-     "player": "Jonathan Mogbo",
-     "status": "Out",
-     "mpg": 2.47,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
-    }
-   ],
-   "away": [
-    {
-     "player": "Trey Murphy III",
-     "mpg": 29.1,
-     "nth_out": 1,
-     "value": 1.4,
-     "cost": -0.29,
-     "no_minutes": false,
-     "ppg": 14.3
-    },
-    {
-     "player": "Dejounte Murray",
-     "mpg": 30.4,
-     "nth_out": 2,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": false,
-     "ppg": 13.6
-    },
-    {
-     "player": "Herbert Jones",
-     "mpg": 23.8,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": false,
-     "ppg": 6.3
-    },
-    {
-     "player": "Yves Missi",
-     "mpg": 22.0,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": false,
-     "ppg": 6.2
-    },
-    {
-     "player": "Julian Reese",
-     "status": "Out",
-     "mpg": 5.27,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
-    },
-    {
-     "player": "Malik Dia",
-     "status": "Out",
-     "mpg": 4.58,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
-    }
-   ]
-  },
-  "gtd": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "actual_score": {
-   "home": 105,
-   "away": 113
-  },
-  "actual_winner": "New Orleans Pelicans",
-  "model_winner": "Sacramento Kings",
-  "model_correct": false,
-  "model_version": "nba-v2.3",
-  "data_through": "2026-11-29",
-  "team_model": {
-   "model_version": "nba-v1.8",
-   "expected_margin": -3.17,
-   "win_prob": {
-    "home": 41.3,
-    "away": 58.7
-   }
-  },
-  "transition_preview": {
-   "team": "NOP",
-   "opponent": "SAC",
-   "games": [
-    21,
-    19
-   ],
-   "scored": 17.8,
-   "allowed": 16.5,
-   "league": 14.0,
-   "supported": true,
-   "steals": 10.1,
-   "stolen_from_opponent": 8.7,
-   "opponent_turnovers": 17.2
-  },
-  "tip_et": "2026-11-30T22:00-05:00",
-  "injury_report": {
-   "final_check": "9:45 PM ET"
-  },
-  "pick_updates": [
-   {
-    "at": "2026-11-30T00:31-05:00",
-    "pick": "NOP",
-    "prob": 54.6,
-    "reason": "Opening pick"
-   },
-   {
-    "at": "2026-11-30T09:30-05:00",
-    "pick": "NOP",
-    "prob": 55.6,
-    "reason": "Model v2.3: available-player minutes and comparable rotation form"
-   },
-   {
-    "at": "2026-11-30T12:33-05:00",
-    "pick": "NOP",
-    "prob": 55.3,
-    "reason": "Model update: opening team ratings now weigh the current roster 95%, last season 5%"
-   },
-   {
-    "at": "2026-11-30T14:03-05:00",
-    "pick": "NOP",
-    "prob": 55.0,
-    "reason": "Maxime Raynaud (SAC) no longer out"
-   },
-   {
-    "at": "2026-11-30T15:02-05:00",
-    "pick": "NOP",
-    "prob": 55.6,
-    "reason": "Model v2.3: available-player minutes and comparable rotation form"
-   },
-   {
-    "at": "2026-11-30T16:02-05:00",
-    "pick": "SAC",
-    "prob": 53.6,
-    "reason": "Herbert Jones (NOP) now out; Julian Reese (NOP) now out; Malik Dia (NOP) now out; Trey Murphy III (NOP) now out; Yves Missi (NOP) now out; Bennedict Mathurin (NOP) no longer out; Bennedict Mathurin (NOP) now questionable; Jaron Pierre Jr. (NOP) now questionable; Zion Williamson (NOP) cleared to play; Jonathan Mogbo (SAC) now out; Maxime Raynaud (SAC) now out; Zach LaVine (SAC) now out; pick flipped to SAC"
-   },
-   {
-    "at": "2026-11-30T18:02-05:00",
-    "pick": "SAC",
-    "prob": 52.5,
-    "reason": "win probability moved with the latest report"
-   },
-   {
-    "at": "2026-11-30T21:02-05:00",
-    "pick": "SAC",
-    "prob": 52.5,
-    "reason": "Bennedict Mathurin (NOP) cleared to play; Jaron Pierre Jr. (NOP) cleared to play"
-   }
-  ],
-  "box_score": {
-   "home": [
-    {
-     "name": "Darius Acuff Jr.",
-     "starter": true,
-     "min": 40,
-     "pts": 32,
-     "reb": 2,
-     "ast": 7,
-     "stl": 2,
-     "blk": 0,
-     "tov": 2,
-     "pm": -9
-    },
-    {
-     "name": "De'Andre Hunter",
-     "starter": true,
-     "min": 36,
-     "pts": 7,
-     "reb": 1,
-     "ast": 3,
-     "stl": 3,
-     "blk": 0,
-     "tov": 5,
-     "pm": -5
-    },
-    {
-     "name": "Precious Achiuwa",
-     "starter": true,
-     "min": 35,
-     "pts": 14,
-     "reb": 8,
-     "ast": 4,
-     "stl": 1,
-     "blk": 0,
-     "tov": 0,
-     "pm": -10
-    },
-    {
-     "name": "Keegan Murray",
-     "starter": true,
-     "min": 34,
-     "pts": 14,
-     "reb": 7,
-     "ast": 1,
-     "stl": 0,
-     "blk": 1,
-     "tov": 2,
-     "pm": 1
-    },
-    {
-     "name": "Dylan Cardwell",
-     "starter": false,
-     "min": 30,
-     "pts": 10,
-     "reb": 10,
-     "ast": 0,
-     "stl": 1,
-     "blk": 1,
-     "tov": 0,
-     "pm": 4
-    },
-    {
-     "name": "Domantas Sabonis",
-     "starter": true,
-     "min": 16,
-     "pts": 6,
-     "reb": 7,
-     "ast": 2,
-     "stl": 0,
-     "blk": 0,
-     "tov": 1,
-     "pm": -14
-    },
-    {
-     "name": "Gabe Vincent",
-     "starter": false,
-     "min": 14,
-     "pts": 12,
-     "reb": 1,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "tov": 1,
-     "pm": 1
-    },
-    {
-     "name": "Daeqwon Plowden",
-     "starter": false,
-     "min": 14,
-     "pts": 2,
-     "reb": 1,
-     "ast": 1,
-     "stl": 1,
-     "blk": 0,
-     "tov": 0,
-     "pm": -3
-    },
-    {
-     "name": "Emanuel Sharp",
-     "starter": false,
-     "min": 12,
-     "pts": 6,
-     "reb": 0,
-     "ast": 0,
-     "stl": 2,
-     "blk": 1,
-     "tov": 1,
-     "pm": 0
-    },
-    {
-     "name": "Leaky Black",
-     "starter": false,
-     "min": 9,
-     "pts": 2,
-     "reb": 2,
-     "ast": 1,
-     "stl": 1,
-     "blk": 1,
-     "tov": 0,
-     "pm": -5
-    }
-   ],
-   "away": [
-    {
-     "name": "Zion Williamson",
-     "starter": true,
-     "min": 38,
-     "pts": 34,
-     "reb": 12,
-     "ast": 5,
-     "stl": 1,
-     "blk": 0,
-     "tov": 2,
-     "pm": 15
-    },
-    {
-     "name": "Jeremiah Fears",
-     "starter": true,
-     "min": 37,
-     "pts": 21,
-     "reb": 3,
-     "ast": 6,
-     "stl": 0,
-     "blk": 0,
-     "tov": 3,
-     "pm": 11
-    },
-    {
-     "name": "Bryce McGowens",
-     "starter": true,
-     "min": 34,
-     "pts": 18,
-     "reb": 2,
-     "ast": 2,
-     "stl": 0,
-     "blk": 1,
-     "tov": 2,
-     "pm": 13
-    },
-    {
-     "name": "Saddiq Bey",
-     "starter": false,
-     "min": 29,
-     "pts": 12,
-     "reb": 3,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "tov": 1,
-     "pm": 4
-    },
-    {
-     "name": "DeAndre Jordan",
-     "starter": true,
-     "min": 26,
-     "pts": 3,
-     "reb": 11,
-     "ast": 1,
-     "stl": 1,
-     "blk": 0,
-     "tov": 0,
-     "pm": 18
-    },
-    {
-     "name": "Trendon Watford",
-     "starter": true,
-     "min": 22,
-     "pts": 7,
-     "reb": 6,
-     "ast": 2,
-     "stl": 1,
-     "blk": 1,
-     "tov": 0,
-     "pm": -1
-    },
-    {
-     "name": "Jordan Poole",
-     "starter": false,
-     "min": 19,
-     "pts": 10,
-     "reb": 2,
-     "ast": 3,
-     "stl": 1,
-     "blk": 0,
-     "tov": 4,
-     "pm": -1
-    },
-    {
-     "name": "Derik Queen",
-     "starter": false,
-     "min": 19,
-     "pts": 7,
-     "reb": 4,
-     "ast": 3,
-     "stl": 1,
-     "blk": 1,
-     "tov": 3,
-     "pm": -5
-    },
-    {
-     "name": "Karlo Matkovic",
-     "starter": false,
-     "min": 10,
-     "pts": 1,
-     "reb": 3,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "tov": 0,
-     "pm": -7
-    },
-    {
-     "name": "Bennedict Mathurin",
-     "starter": false,
-     "min": 6,
-     "pts": 0,
-     "reb": 0,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "tov": 0,
-     "pm": -7
-    }
-   ],
-   "transition": {
-    "away": {
-     "fb": 11,
-     "stl": 5,
-     "to": 16,
-     "players": {
-      "zion williamson": [
-       38,
-       5
-      ],
-      "trendon watford": [
-       22,
-       2
-      ],
-      "deandre jordan": [
-       26,
-       1
-      ],
-      "bryce mcgowens": [
-       34,
-       2
-      ],
-      "jeremiah fears": [
-       37,
-       6
-      ],
-      "saddiq bey": [
-       29,
-       0
-      ],
-      "karlo matkovic": [
-       10,
-       0
-      ],
-      "derik queen": [
-       19,
-       3
-      ],
-      "jordan poole": [
-       19,
-       3
-      ],
-      "bennedict mathurin": [
-       6,
-       0
-      ]
-     }
-    },
-    "home": {
-     "fb": 19,
-     "stl": 11,
-     "to": 12,
-     "players": {
-      "domantas sabonis": [
-       16,
-       2
-      ],
-      "deandre hunter": [
-       36,
-       3
-      ],
-      "precious achiuwa": [
-       35,
-       4
-      ],
-      "keegan murray": [
-       34,
-       1
-      ],
-      "darius acuff": [
-       40,
-       7
-      ],
-      "leaky black": [
-       9,
-       1
-      ],
-      "dylan cardwell": [
-       30,
-       0
-      ],
-      "gabe vincent": [
-       14,
-       0
-      ],
-      "daeqwon plowden": [
-       14,
-       1
-      ],
-      "emanuel sharp": [
-       12,
-       0
-      ]
-     }
-    }
-   }
-  },
-  "leaders": {
-   "home": {
-    "name": "Darius Acuff Jr.",
-    "pts": 32,
-    "reb": 2,
-    "ast": 7
-   },
-   "away": {
-    "name": "Zion Williamson",
-    "pts": 34,
-    "reb": 12,
-    "ast": 5
-   }
-  }
- },
- {
   "date": "2026-12-01",
   "status": "Final",
   "away": "Indiana Pacers",
@@ -9866,6 +5025,4359 @@
     "pick": "GSW",
     "prob": 53.3,
     "reason": "Brandin Podziemski (GSW) cleared to play; De'Anthony Melton (GSW) cleared to play; Gui Santos (GSW) cleared to play"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "status": "Scheduled",
+  "away": "Memphis Grizzlies",
+  "home": "Detroit Pistons",
+  "away_code": "MEM",
+  "home_code": "DET",
+  "season": "2026-2027",
+  "game_type": "regular",
+  "neutral": false,
+  "home_standing": {
+   "wins": 13,
+   "losses": 7,
+   "win_pct": 0.65,
+   "conference": "East",
+   "rank": 3
+  },
+  "away_standing": {
+   "wins": 15,
+   "losses": 6,
+   "win_pct": 0.714,
+   "conference": "West",
+   "rank": 5
+  },
+  "home_recent_form": {
+   "games": [
+    {
+     "date": "2026-11-22",
+     "result": "L",
+     "score": "97-107",
+     "home": false
+    },
+    {
+     "date": "2026-11-24",
+     "result": "W",
+     "score": "104-86",
+     "home": false
+    },
+    {
+     "date": "2026-11-27",
+     "result": "W",
+     "score": "113-98",
+     "home": true
+    },
+    {
+     "date": "2026-11-29",
+     "result": "L",
+     "score": "101-108",
+     "home": true
+    },
+    {
+     "date": "2026-11-30",
+     "result": "W",
+     "score": "112-99",
+     "home": true
+    }
+   ],
+   "wins": 6,
+   "losses": 4,
+   "streak": 1
+  },
+  "away_recent_form": {
+   "games": [
+    {
+     "date": "2026-11-21",
+     "result": "L",
+     "score": "95-104",
+     "home": false
+    },
+    {
+     "date": "2026-11-23",
+     "result": "W",
+     "score": "117-111",
+     "home": false
+    },
+    {
+     "date": "2026-11-25",
+     "result": "W",
+     "score": "115-97",
+     "home": true
+    },
+    {
+     "date": "2026-11-27",
+     "result": "W",
+     "score": "114-109",
+     "home": false
+    },
+    {
+     "date": "2026-11-29",
+     "result": "L",
+     "score": "95-103",
+     "home": true
+    }
+   ],
+   "wins": 8,
+   "losses": 2,
+   "streak": -1
+  },
+  "win_prob": {
+   "home": 53.7,
+   "away": 46.3
+  },
+  "win_prob_band": {
+   "low": 48.5,
+   "high": 53.7,
+   "gtd_count": 3
+  },
+  "expected_margin": 1.34,
+  "expected_score": {
+   "home": 112.5,
+   "away": 111.2
+  },
+  "margin_breakdown": [
+   {
+    "label": "Net Rating Diff",
+    "points": -0.56,
+    "detail": "Detroit Pistons +5.4 vs Memphis Grizzlies +6.0, proj. 98.8 possessions"
+   },
+   {
+    "label": "Home Advantage",
+    "points": 2.3,
+    "detail": "League-measured average"
+   },
+   {
+    "label": "Back-to-Back",
+    "points": 0.0,
+    "detail": "Both teams rested"
+   },
+   {
+    "label": "Absences",
+    "points": -0.4,
+    "detail": "Detroit Pistons 3 out (44 min) costing 1.5 pts, Memphis Grizzlies 5 out (102 min) costing 1.1 pts · Memphis Grizzlies: official report not filed yet, ESPN injury list used · Richie Saunders out all season, already baked into team rating"
+   }
+  ],
+  "ratings": {
+   "home": {
+    "net": 5.4,
+    "off": 114.3,
+    "def": 108.9,
+    "pace": 97.7,
+    "games": 20,
+    "carry": 0.267,
+    "roster": 0.253
+   },
+   "away": {
+    "net": 6.0,
+    "off": 117.9,
+    "def": 111.9,
+    "pace": 99.8,
+    "games": 21,
+    "carry": 0.245,
+    "roster": 0.233
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Jalen Duren",
+     "mpg": 27.5,
+     "nth_out": 2,
+     "value": 5.2,
+     "cost": -1.09,
+     "no_minutes": false,
+     "ppg": 17.4
+    },
+    {
+     "player": "Ebuka Okorie",
+     "mpg": 8.4,
+     "nth_out": 2,
+     "value": 2.1,
+     "cost": -0.45,
+     "no_minutes": false,
+     "ppg": 5.9
+    },
+    {
+     "player": "Taurean Prince",
+     "mpg": 8.2,
+     "nth_out": 2,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 2.0
+    }
+   ],
+   "away": [
+    {
+     "player": "Cameron Boozer",
+     "mpg": 28.8,
+     "nth_out": 1,
+     "value": 3.2,
+     "cost": -0.68,
+     "no_minutes": false,
+     "ppg": 16.1,
+     "source": "espn"
+    },
+    {
+     "player": "GG Jackson",
+     "mpg": 16.0,
+     "nth_out": 1,
+     "value": 1.5,
+     "cost": -0.31,
+     "no_minutes": false,
+     "ppg": 8.6,
+     "source": "espn"
+    },
+    {
+     "player": "Jerami Grant",
+     "mpg": 21.9,
+     "nth_out": 1,
+     "value": 0.7,
+     "cost": -0.15,
+     "no_minutes": false,
+     "ppg": 10.5,
+     "source": "espn"
+    },
+    {
+     "player": "Zach Edey",
+     "mpg": 19.6,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 8.6,
+     "source": "espn"
+    },
+    {
+     "player": "Scotty Pippen Jr.",
+     "mpg": 15.5,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 6.2,
+     "source": "espn"
+    },
+    {
+     "player": "Richie Saunders",
+     "mpg": 0.0,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": true,
+     "source": "espn"
+    }
+   ]
+  },
+  "gtd": {
+   "home": [
+    {
+     "player": "Cade Cunningham",
+     "mpg": 32.9,
+     "value": 8.9,
+     "status": "Questionable",
+     "ppg": 23.5
+    },
+    {
+     "player": "Paul Reed",
+     "mpg": 24.5,
+     "value": 0.1,
+     "status": "Questionable",
+     "ppg": 11.0
+    },
+    {
+     "player": "Kevin Huerter",
+     "mpg": 24.9,
+     "value": 0.0,
+     "status": "Questionable",
+     "ppg": 9.0
+    }
+   ],
+   "away": []
+  },
+  "lineups": {
+   "season": "2026-27",
+   "games": {
+    "home": 20,
+    "away": 21
+   },
+   "home": [
+    {
+     "player": "Cade Cunningham",
+     "player_id": 1630595,
+     "position": "G",
+     "starter": true,
+     "games": 15,
+     "starts": 15,
+     "start_rate": 100,
+     "mpg": 34.9,
+     "ppg": 24.2,
+     "rpg": 5.1,
+     "apg": 8.3
+    },
+    {
+     "player": "Duncan Robinson",
+     "player_id": 1629130,
+     "position": "F",
+     "starter": true,
+     "games": 13,
+     "starts": 13,
+     "start_rate": 100,
+     "mpg": 29.7,
+     "ppg": 16.5,
+     "rpg": 1.8,
+     "apg": 2.1
+    },
+    {
+     "player": "Ausar Thompson",
+     "player_id": 1641709,
+     "position": "G",
+     "starter": true,
+     "games": 19,
+     "starts": 19,
+     "start_rate": 100,
+     "mpg": 29.6,
+     "ppg": 10.8,
+     "rpg": 8.1,
+     "apg": 5.5
+    },
+    {
+     "player": "John Collins",
+     "player_id": 1628381,
+     "position": "F",
+     "starter": true,
+     "games": 20,
+     "starts": 20,
+     "start_rate": 100,
+     "mpg": 25.8,
+     "ppg": 11.9,
+     "rpg": 5.5,
+     "apg": 0.7
+    },
+    {
+     "player": "Paul Reed",
+     "player_id": 1630194,
+     "position": "F",
+     "starter": true,
+     "games": 19,
+     "starts": 10,
+     "start_rate": 53,
+     "mpg": 25.9,
+     "ppg": 11.9,
+     "rpg": 7.2,
+     "apg": 2.2
+    },
+    {
+     "player": "Daniss Jenkins",
+     "player_id": 1642450,
+     "position": "G",
+     "starter": false,
+     "games": 20,
+     "starts": 5,
+     "start_rate": 25,
+     "mpg": 30.9,
+     "ppg": 13.3,
+     "rpg": 3.8,
+     "apg": 4.5
+    },
+    {
+     "player": "Kevin Huerter",
+     "player_id": 1628989,
+     "position": "G",
+     "starter": false,
+     "games": 19,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 27.1,
+     "ppg": 10.1,
+     "rpg": 2.9,
+     "apg": 2.9
+    },
+    {
+     "player": "Isaiah Joe",
+     "player_id": 1630198,
+     "position": "G",
+     "starter": false,
+     "games": 10,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 22.3,
+     "ppg": 14.5,
+     "rpg": 2.5,
+     "apg": 2.5
+    }
+   ],
+   "away": [
+    {
+     "player": "Ty Jerome",
+     "player_id": 1629660,
+     "position": "G",
+     "starter": true,
+     "games": 16,
+     "starts": 16,
+     "start_rate": 100,
+     "mpg": 29.4,
+     "ppg": 23.2,
+     "rpg": 3.4,
+     "apg": 5.1
+    },
+    {
+     "player": "Cedric Coward",
+     "player_id": 1642907,
+     "position": "G",
+     "starter": true,
+     "games": 20,
+     "starts": 20,
+     "start_rate": 100,
+     "mpg": 28.8,
+     "ppg": 15.7,
+     "rpg": 8.2,
+     "apg": 3.2
+    },
+    {
+     "player": "Jaylen Wells",
+     "player_id": 1642377,
+     "position": "F",
+     "starter": true,
+     "games": 21,
+     "starts": 21,
+     "start_rate": 100,
+     "mpg": 26.3,
+     "ppg": 11.5,
+     "rpg": 3.2,
+     "apg": 1.2
+    },
+    {
+     "player": "Isaiah Stewart",
+     "player_id": 1630191,
+     "position": "F",
+     "starter": true,
+     "games": 15,
+     "starts": 5,
+     "start_rate": 33,
+     "mpg": 18.3,
+     "ppg": 10.8,
+     "rpg": 3.5,
+     "apg": 0.8
+    },
+    {
+     "player": "Cam Spencer",
+     "player_id": 1642285,
+     "position": "G",
+     "starter": true,
+     "games": 21,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 23.3,
+     "ppg": 12.0,
+     "rpg": 3.0,
+     "apg": 5.6
+    },
+    {
+     "player": "Javon Small",
+     "player_id": 1642914,
+     "position": "G",
+     "starter": false,
+     "games": 13,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 20.6,
+     "ppg": 9.1,
+     "rpg": 2.7,
+     "apg": 4.6
+    },
+    {
+     "player": "Taylor Hendricks",
+     "player_id": 1641707,
+     "position": "F",
+     "starter": false,
+     "games": 16,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 17.0,
+     "ppg": 8.1,
+     "rpg": 3.4,
+     "apg": 0.9
+    },
+    {
+     "player": "Kris Murray",
+     "player_id": 1631200,
+     "position": "F",
+     "starter": false,
+     "games": 17,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 15.2,
+     "ppg": 3.6,
+     "rpg": 1.8,
+     "apg": 1.0
+    }
+   ]
+  },
+  "actual_score": null,
+  "actual_winner": null,
+  "model_winner": "Detroit Pistons",
+  "model_correct": null,
+  "model_version": "nba-v1.8",
+  "data_through": "2026-11-30",
+  "transition_preview": {
+   "team": "MEM",
+   "opponent": "DET",
+   "games": [
+    22,
+    20
+   ],
+   "scored": 14.5,
+   "allowed": 12.8,
+   "league": 14.0,
+   "supported": false,
+   "steals": 7.7,
+   "stolen_from_opponent": 8,
+   "opponent_turnovers": 14.2,
+   "creator": {
+    "player": "Cam Spencer",
+    "guards": [
+     "Ty Jerome",
+     "Cedric Coward"
+    ],
+    "games": 16,
+    "minutes": 22,
+    "assists": 4.7
+   }
+  },
+  "tip_et": "2026-12-02T19:00-05:00",
+  "injury_report": {
+   "final_check": null
+  },
+  "pick_updates": [
+   {
+    "at": "2026-12-02T00:33-05:00",
+    "pick": "DET",
+    "prob": 53.7,
+    "reason": "Opening pick"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "status": "Scheduled",
+  "away": "Denver Nuggets",
+  "home": "Philadelphia 76ers",
+  "away_code": "DEN",
+  "home_code": "PHI",
+  "season": "2026-2027",
+  "game_type": "regular",
+  "neutral": false,
+  "home_standing": {
+   "wins": 16,
+   "losses": 5,
+   "win_pct": 0.762,
+   "conference": "East",
+   "rank": 1
+  },
+  "away_standing": {
+   "wins": 11,
+   "losses": 8,
+   "win_pct": 0.579,
+   "conference": "West",
+   "rank": 8
+  },
+  "home_recent_form": {
+   "games": [
+    {
+     "date": "2026-11-21",
+     "result": "W",
+     "score": "132-129",
+     "home": true
+    },
+    {
+     "date": "2026-11-23",
+     "result": "L",
+     "score": "111-128",
+     "home": true
+    },
+    {
+     "date": "2026-11-25",
+     "result": "W",
+     "score": "111-104",
+     "home": true
+    },
+    {
+     "date": "2026-11-27",
+     "result": "W",
+     "score": "111-87",
+     "home": false
+    },
+    {
+     "date": "2026-11-28",
+     "result": "L",
+     "score": "93-131",
+     "home": false
+    }
+   ],
+   "wins": 7,
+   "losses": 3,
+   "streak": -1
+  },
+  "away_recent_form": {
+   "games": [
+    {
+     "date": "2026-11-22",
+     "result": "W",
+     "score": "151-145",
+     "home": false
+    },
+    {
+     "date": "2026-11-24",
+     "result": "L",
+     "score": "101-120",
+     "home": true
+    },
+    {
+     "date": "2026-11-27",
+     "result": "W",
+     "score": "120-107",
+     "home": false
+    },
+    {
+     "date": "2026-11-29",
+     "result": "L",
+     "score": "105-118",
+     "home": false
+    },
+    {
+     "date": "2026-11-30",
+     "result": "L",
+     "score": "99-112",
+     "home": false
+    }
+   ],
+   "wins": 6,
+   "losses": 4,
+   "streak": -2
+  },
+  "win_prob": {
+   "home": 54.3,
+   "away": 45.7
+  },
+  "win_prob_band": {
+   "low": 54.3,
+   "high": 54.3,
+   "gtd_count": 1
+  },
+  "expected_margin": 1.57,
+  "expected_score": {
+   "home": 114.8,
+   "away": 113.3
+  },
+  "margin_breakdown": [
+   {
+    "label": "Net Rating Diff",
+    "points": 0.85,
+    "detail": "Philadelphia 76ers +1.1 vs Denver Nuggets +0.2, proj. 99.1 possessions"
+   },
+   {
+    "label": "Home Advantage",
+    "points": 2.3,
+    "detail": "League-measured average"
+   },
+   {
+    "label": "Back-to-Back",
+    "points": 0.0,
+    "detail": "Both teams rested"
+   },
+   {
+    "label": "Absences",
+    "points": -1.58,
+    "detail": "Philadelphia 76ers 3 out (66 min) costing 1.6 pts, Denver Nuggets 1 out (18 min) · Philadelphia 76ers: official report not filed yet, ESPN injury list used"
+   }
+  ],
+  "ratings": {
+   "home": {
+    "net": 1.1,
+    "off": 114.7,
+    "def": 113.6,
+    "pace": 99.3,
+    "games": 21,
+    "carry": 0.245,
+    "roster": 0.233
+   },
+   "away": {
+    "net": 0.2,
+    "off": 116.0,
+    "def": 115.8,
+    "pace": 99.0,
+    "games": 19,
+    "carry": 0.29,
+    "roster": 0.275
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Jaylen Brown",
+     "mpg": 32.6,
+     "nth_out": 1,
+     "value": 7.5,
+     "cost": -1.58,
+     "no_minutes": false,
+     "ppg": 22.0,
+     "source": "espn"
+    },
+    {
+     "player": "Dean Wade",
+     "mpg": 24.3,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.4,
+     "source": "espn"
+    },
+    {
+     "player": "Ariel Hukporti",
+     "mpg": 9.1,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 2.2,
+     "source": "espn"
+    }
+   ],
+   "away": [
+    {
+     "player": "Spencer Jones",
+     "mpg": 18.4,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 3.8
+    }
+   ]
+  },
+  "gtd": {
+   "home": [],
+   "away": [
+    {
+     "player": "Christian Braun",
+     "mpg": 30.0,
+     "value": 0.0,
+     "status": "Questionable",
+     "ppg": 12.4
+    }
+   ]
+  },
+  "lineups": {
+   "season": "2026-27",
+   "games": {
+    "home": 21,
+    "away": 19
+   },
+   "home": [
+    {
+     "player": "Tyrese Maxey",
+     "player_id": 1630178,
+     "position": "G",
+     "starter": true,
+     "games": 20,
+     "starts": 20,
+     "start_rate": 100,
+     "mpg": 35.2,
+     "ppg": 24.9,
+     "rpg": 3.1,
+     "apg": 5.8
+    },
+    {
+     "player": "VJ Edgecombe",
+     "player_id": 1642845,
+     "position": "G",
+     "starter": true,
+     "games": 20,
+     "starts": 20,
+     "start_rate": 100,
+     "mpg": 34.1,
+     "ppg": 13.7,
+     "rpg": 6.2,
+     "apg": 4.5
+    },
+    {
+     "player": "LeBron James",
+     "player_id": 2544,
+     "position": "F",
+     "starter": true,
+     "games": 16,
+     "starts": 16,
+     "start_rate": 100,
+     "mpg": 32.3,
+     "ppg": 17.4,
+     "rpg": 6.9,
+     "apg": 6.8
+    },
+    {
+     "player": "Joel Embiid",
+     "player_id": 203954,
+     "position": "C",
+     "starter": true,
+     "games": 15,
+     "starts": 15,
+     "start_rate": 100,
+     "mpg": 31.8,
+     "ppg": 20.0,
+     "rpg": 9.1,
+     "apg": 4.1
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "player_id": 203484,
+     "position": "G",
+     "starter": true,
+     "games": 21,
+     "starts": 5,
+     "start_rate": 24,
+     "mpg": 23.6,
+     "ppg": 6.2,
+     "rpg": 2.6,
+     "apg": 1.8
+    },
+    {
+     "player": "Anfernee Simons",
+     "player_id": 1629014,
+     "position": "G",
+     "starter": false,
+     "games": 21,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 22.1,
+     "ppg": 10.8,
+     "rpg": 1.7,
+     "apg": 1.2
+    },
+    {
+     "player": "Jabari Walker",
+     "player_id": 1631133,
+     "position": "F",
+     "starter": false,
+     "games": 17,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 15.5,
+     "ppg": 6.6,
+     "rpg": 4.6,
+     "apg": 1.0
+    },
+    {
+     "player": "Dominick Barlow",
+     "player_id": 1631230,
+     "position": "F",
+     "starter": false,
+     "games": 4,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 15.2,
+     "ppg": 9.8,
+     "rpg": 5.5,
+     "apg": 0.5
+    }
+   ],
+   "away": [
+    {
+     "player": "Nikola Jokić",
+     "player_id": 203999,
+     "position": "C",
+     "starter": true,
+     "games": 19,
+     "starts": 19,
+     "start_rate": 100,
+     "mpg": 36.9,
+     "ppg": 24.4,
+     "rpg": 11.1,
+     "apg": 8.8
+    },
+    {
+     "player": "Jamal Murray",
+     "player_id": 1627750,
+     "position": "G",
+     "starter": true,
+     "games": 18,
+     "starts": 18,
+     "start_rate": 100,
+     "mpg": 36.6,
+     "ppg": 25.9,
+     "rpg": 4.7,
+     "apg": 5.3
+    },
+    {
+     "player": "Christian Braun",
+     "player_id": 1631128,
+     "position": "G",
+     "starter": true,
+     "games": 18,
+     "starts": 18,
+     "start_rate": 100,
+     "mpg": 33.3,
+     "ppg": 14.0,
+     "rpg": 4.7,
+     "apg": 2.7
+    },
+    {
+     "player": "Cameron Johnson",
+     "player_id": 1629661,
+     "position": "F",
+     "starter": true,
+     "games": 16,
+     "starts": 16,
+     "start_rate": 100,
+     "mpg": 29.6,
+     "ppg": 13.0,
+     "rpg": 3.4,
+     "apg": 2.4
+    },
+    {
+     "player": "Aaron Gordon",
+     "player_id": 203932,
+     "position": "F",
+     "starter": true,
+     "games": 18,
+     "starts": 18,
+     "start_rate": 100,
+     "mpg": 29.2,
+     "ppg": 11.3,
+     "rpg": 4.9,
+     "apg": 2.2
+    },
+    {
+     "player": "Bryce Hopkins",
+     "player_id": 1643624,
+     "position": "F",
+     "starter": false,
+     "games": 9,
+     "starts": 6,
+     "start_rate": 67,
+     "mpg": 13.5,
+     "ppg": 4.4,
+     "rpg": 1.9,
+     "apg": 0.3
+    },
+    {
+     "player": "DeMar DeRozan",
+     "player_id": 201942,
+     "position": "G",
+     "starter": false,
+     "games": 17,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 22.0,
+     "ppg": 9.6,
+     "rpg": 2.1,
+     "apg": 2.2
+    },
+    {
+     "player": "Julian Strawther",
+     "player_id": 1631124,
+     "position": "G",
+     "starter": false,
+     "games": 3,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 20.0,
+     "ppg": 11.0,
+     "rpg": 1.7,
+     "apg": 2.7
+    }
+   ]
+  },
+  "actual_score": null,
+  "actual_winner": null,
+  "model_winner": "Philadelphia 76ers",
+  "model_correct": null,
+  "model_version": "nba-v1.8",
+  "data_through": "2026-11-30",
+  "transition_preview": {
+   "team": "DEN",
+   "opponent": "PHI",
+   "games": [
+    19,
+    22
+   ],
+   "scored": 11.4,
+   "allowed": 16.4,
+   "league": 14.0,
+   "supported": false,
+   "steals": 8.7,
+   "stolen_from_opponent": 6.4,
+   "opponent_turnovers": 12.2,
+   "creator": {
+    "player": "Nikola Jokić",
+    "guards": [
+     "Jamal Murray",
+     "DeMar DeRozan"
+    ],
+    "games": 17,
+    "minutes": 37.4,
+    "assists": 8.9
+   }
+  },
+  "tip_et": "2026-12-02T19:00-05:00",
+  "injury_report": {
+   "final_check": null
+  },
+  "pick_updates": [
+   {
+    "at": "2026-12-02T00:33-05:00",
+    "pick": "PHI",
+    "prob": 54.3,
+    "reason": "Opening pick"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "status": "Scheduled",
+  "away": "Charlotte Hornets",
+  "home": "Boston Celtics",
+  "away_code": "CHA",
+  "home_code": "BOS",
+  "season": "2026-2027",
+  "game_type": "regular",
+  "neutral": false,
+  "home_standing": {
+   "wins": 13,
+   "losses": 8,
+   "win_pct": 0.619,
+   "conference": "East",
+   "rank": 5
+  },
+  "away_standing": {
+   "wins": 5,
+   "losses": 14,
+   "win_pct": 0.263,
+   "conference": "East",
+   "rank": 13
+  },
+  "home_recent_form": {
+   "games": [
+    {
+     "date": "2026-11-22",
+     "result": "L",
+     "score": "87-88",
+     "home": false
+    },
+    {
+     "date": "2026-11-24",
+     "result": "W",
+     "score": "131-116",
+     "home": false
+    },
+    {
+     "date": "2026-11-27",
+     "result": "L",
+     "score": "86-87",
+     "home": true
+    },
+    {
+     "date": "2026-11-29",
+     "result": "L",
+     "score": "105-126",
+     "home": false
+    },
+    {
+     "date": "2026-11-30",
+     "result": "W",
+     "score": "125-101",
+     "home": false
+    }
+   ],
+   "wins": 4,
+   "losses": 6,
+   "streak": 1
+  },
+  "away_recent_form": {
+   "games": [
+    {
+     "date": "2026-11-20",
+     "result": "L",
+     "score": "97-111",
+     "home": false
+    },
+    {
+     "date": "2026-11-23",
+     "result": "L",
+     "score": "111-117",
+     "home": true
+    },
+    {
+     "date": "2026-11-25",
+     "result": "L",
+     "score": "105-107",
+     "home": true
+    },
+    {
+     "date": "2026-11-28",
+     "result": "L",
+     "score": "116-118",
+     "home": true
+    },
+    {
+     "date": "2026-11-30",
+     "result": "W",
+     "score": "115-103",
+     "home": true
+    }
+   ],
+   "wins": 2,
+   "losses": 8,
+   "streak": 1
+  },
+  "win_prob": {
+   "home": 86.3,
+   "away": 13.7
+  },
+  "win_prob_band": {
+   "low": 86.3,
+   "high": 86.3,
+   "gtd_count": 0
+  },
+  "expected_margin": 15.85,
+  "expected_score": {
+   "home": 115.7,
+   "away": 99.8
+  },
+  "margin_breakdown": [
+   {
+    "label": "Net Rating Diff",
+    "points": 12.7,
+    "detail": "Boston Celtics +7.4 vs Charlotte Hornets -5.8, proj. 96.3 possessions"
+   },
+   {
+    "label": "Home Advantage",
+    "points": 2.3,
+    "detail": "League-measured average"
+   },
+   {
+    "label": "Back-to-Back",
+    "points": 0.0,
+    "detail": "Both teams rested"
+   },
+   {
+    "label": "Absences",
+    "points": 0.85,
+    "detail": "Charlotte Hornets 2 out (58 min) costing 0.8 pts"
+   }
+  ],
+  "ratings": {
+   "home": {
+    "net": 7.4,
+    "off": 115.2,
+    "def": 107.8,
+    "pace": 96.4,
+    "games": 21,
+    "carry": 0.245,
+    "roster": 0.233
+   },
+   "away": {
+    "net": -5.8,
+    "off": 109.5,
+    "def": 115.2,
+    "pace": 96.1,
+    "games": 19,
+    "carry": 0.29,
+    "roster": 0.275
+   }
+  },
+  "absences": {
+   "home": [],
+   "away": [
+    {
+     "player": "Kon Knueppel",
+     "mpg": 31.1,
+     "nth_out": 3,
+     "value": 4.1,
+     "cost": -0.85,
+     "no_minutes": false,
+     "ppg": 17.9
+    },
+    {
+     "player": "Dennis Schroder",
+     "mpg": 27.1,
+     "nth_out": 3,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 8.8
+    }
+   ]
+  },
+  "gtd": {
+   "home": [],
+   "away": []
+  },
+  "lineups": {
+   "season": "2026-27",
+   "games": {
+    "home": 21,
+    "away": 19
+   },
+   "home": [
+    {
+     "player": "Jayson Tatum",
+     "player_id": 1628369,
+     "position": "F",
+     "starter": true,
+     "games": 19,
+     "starts": 19,
+     "start_rate": 100,
+     "mpg": 34.4,
+     "ppg": 26.4,
+     "rpg": 6.9,
+     "apg": 6.9
+    },
+    {
+     "player": "Paul George",
+     "player_id": 202331,
+     "position": "F",
+     "starter": true,
+     "games": 17,
+     "starts": 17,
+     "start_rate": 100,
+     "mpg": 30.0,
+     "ppg": 19.2,
+     "rpg": 5.2,
+     "apg": 3.9
+    },
+    {
+     "player": "Derrick White",
+     "player_id": 1628401,
+     "position": "G",
+     "starter": true,
+     "games": 20,
+     "starts": 20,
+     "start_rate": 100,
+     "mpg": 29.8,
+     "ppg": 12.4,
+     "rpg": 3.2,
+     "apg": 4.9
+    },
+    {
+     "player": "Mitchell Robinson",
+     "player_id": 1629011,
+     "position": "C",
+     "starter": true,
+     "games": 15,
+     "starts": 15,
+     "start_rate": 100,
+     "mpg": 17.7,
+     "ppg": 5.1,
+     "rpg": 5.5,
+     "apg": 0.8
+    },
+    {
+     "player": "Jordan Walsh",
+     "player_id": 1641775,
+     "position": "G",
+     "starter": true,
+     "games": 19,
+     "starts": 19,
+     "start_rate": 100,
+     "mpg": 14.5,
+     "ppg": 4.8,
+     "rpg": 2.8,
+     "apg": 0.5
+    },
+    {
+     "player": "Payton Pritchard",
+     "player_id": 1630202,
+     "position": "G",
+     "starter": false,
+     "games": 21,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 28.0,
+     "ppg": 12.9,
+     "rpg": 3.0,
+     "apg": 4.1
+    },
+    {
+     "player": "Neemias Queta",
+     "player_id": 1629674,
+     "position": "C",
+     "starter": false,
+     "games": 20,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 23.6,
+     "ppg": 10.6,
+     "rpg": 7.6,
+     "apg": 1.9
+    },
+    {
+     "player": "Sam Hauser",
+     "player_id": 1630573,
+     "position": "F",
+     "starter": false,
+     "games": 21,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 21.2,
+     "ppg": 8.0,
+     "rpg": 3.2,
+     "apg": 1.2
+    }
+   ],
+   "away": [
+    {
+     "player": "Naz Reid",
+     "player_id": 1629675,
+     "position": "C",
+     "starter": true,
+     "games": 19,
+     "starts": 19,
+     "start_rate": 100,
+     "mpg": 31.9,
+     "ppg": 18.1,
+     "rpg": 8.2,
+     "apg": 2.5
+    },
+    {
+     "player": "Brandon Miller",
+     "player_id": 1641706,
+     "position": "F",
+     "starter": true,
+     "games": 17,
+     "starts": 17,
+     "start_rate": 100,
+     "mpg": 31.3,
+     "ppg": 20.1,
+     "rpg": 4.2,
+     "apg": 2.8
+    },
+    {
+     "player": "Moussa Diabaté",
+     "player_id": 1631217,
+     "position": "F",
+     "starter": true,
+     "games": 16,
+     "starts": 16,
+     "start_rate": 100,
+     "mpg": 30.5,
+     "ppg": 9.8,
+     "rpg": 10.6,
+     "apg": 2.4
+    },
+    {
+     "player": "Sion James",
+     "player_id": 1642883,
+     "position": "G",
+     "starter": true,
+     "games": 19,
+     "starts": 19,
+     "start_rate": 100,
+     "mpg": 26.5,
+     "ppg": 5.3,
+     "rpg": 3.7,
+     "apg": 2.9
+    },
+    {
+     "player": "Grayson Allen",
+     "player_id": 1628960,
+     "position": "G",
+     "starter": true,
+     "games": 15,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 27.0,
+     "ppg": 14.7,
+     "rpg": 2.9,
+     "apg": 3.2
+    },
+    {
+     "player": "Coby White",
+     "player_id": 1629632,
+     "position": "G",
+     "starter": false,
+     "games": 12,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 23.1,
+     "ppg": 16.8,
+     "rpg": 2.6,
+     "apg": 3.8
+    },
+    {
+     "player": "Grant Williams",
+     "player_id": 1629684,
+     "position": "F",
+     "starter": false,
+     "games": 6,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 21.0,
+     "ppg": 8.3,
+     "rpg": 2.8,
+     "apg": 0.5
+    },
+    {
+     "player": "Royce O'Neale",
+     "player_id": 1626220,
+     "position": "F",
+     "starter": false,
+     "games": 18,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 19.5,
+     "ppg": 4.9,
+     "rpg": 3.1,
+     "apg": 0.7
+    }
+   ]
+  },
+  "actual_score": null,
+  "actual_winner": null,
+  "model_winner": "Boston Celtics",
+  "model_correct": null,
+  "model_version": "nba-v1.8",
+  "data_through": "2026-11-30",
+  "transition_preview": {
+   "team": "CHA",
+   "opponent": "BOS",
+   "games": [
+    19,
+    21
+   ],
+   "scored": 10.5,
+   "allowed": 14.3,
+   "league": 14.0,
+   "supported": false,
+   "steals": 7,
+   "stolen_from_opponent": 7.6,
+   "opponent_turnovers": 15.0,
+   "creator": {
+    "player": "Coby White",
+    "guards": [
+     "Grayson Allen",
+     "Sion James"
+    ],
+    "games": 8,
+    "minutes": 21.5,
+    "assists": 3.1
+   }
+  },
+  "tip_et": "2026-12-02T19:30-05:00",
+  "injury_report": {
+   "final_check": null
+  },
+  "pick_updates": [
+   {
+    "at": "2026-12-02T00:33-05:00",
+    "pick": "BOS",
+    "prob": 86.3,
+    "reason": "Opening pick"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "status": "Scheduled",
+  "away": "Orlando Magic",
+  "home": "Dallas Mavericks",
+  "away_code": "ORL",
+  "home_code": "DAL",
+  "season": "2026-2027",
+  "game_type": "regular",
+  "neutral": false,
+  "home_standing": {
+   "wins": 12,
+   "losses": 8,
+   "win_pct": 0.6,
+   "conference": "West",
+   "rank": 7
+  },
+  "away_standing": {
+   "wins": 9,
+   "losses": 10,
+   "win_pct": 0.474,
+   "conference": "East",
+   "rank": 7
+  },
+  "home_recent_form": {
+   "games": [
+    {
+     "date": "2026-11-21",
+     "result": "W",
+     "score": "110-100",
+     "home": true
+    },
+    {
+     "date": "2026-11-22",
+     "result": "W",
+     "score": "116-114",
+     "home": false
+    },
+    {
+     "date": "2026-11-24",
+     "result": "W",
+     "score": "120-101",
+     "home": false
+    },
+    {
+     "date": "2026-11-27",
+     "result": "W",
+     "score": "113-109",
+     "home": false
+    },
+    {
+     "date": "2026-11-30",
+     "result": "L",
+     "score": "101-125",
+     "home": true
+    }
+   ],
+   "wins": 6,
+   "losses": 4,
+   "streak": -1
+  },
+  "away_recent_form": {
+   "games": [
+    {
+     "date": "2026-11-20",
+     "result": "W",
+     "score": "113-111",
+     "home": false
+    },
+    {
+     "date": "2026-11-22",
+     "result": "L",
+     "score": "96-116",
+     "home": false
+    },
+    {
+     "date": "2026-11-24",
+     "result": "L",
+     "score": "86-104",
+     "home": true
+    },
+    {
+     "date": "2026-11-28",
+     "result": "W",
+     "score": "116-91",
+     "home": false
+    },
+    {
+     "date": "2026-11-29",
+     "result": "W",
+     "score": "108-101",
+     "home": false
+    }
+   ],
+   "wins": 7,
+   "losses": 3,
+   "streak": 2
+  },
+  "win_prob": {
+   "home": 67.2,
+   "away": 32.8
+  },
+  "win_prob_band": {
+   "low": 67.2,
+   "high": 67.2,
+   "gtd_count": 1
+  },
+  "expected_margin": 6.48,
+  "expected_score": {
+   "home": 114.8,
+   "away": 108.3
+  },
+  "margin_breakdown": [
+   {
+    "label": "Net Rating Diff",
+    "points": 0.68,
+    "detail": "Dallas Mavericks -1.1 vs Orlando Magic -1.7, proj. 99.1 possessions"
+   },
+   {
+    "label": "Home Advantage",
+    "points": 2.3,
+    "detail": "League-measured average"
+   },
+   {
+    "label": "Back-to-Back",
+    "points": 0.0,
+    "detail": "Both teams rested"
+   },
+   {
+    "label": "Absences",
+    "points": 1.89,
+    "detail": "Dallas Mavericks 3 out (43 min) costing 0.1 pts, Orlando Magic 3 out (48 min) costing 2.0 pts · Dereck Lively II, Tarik Biberovic, Izaiyah Nelson out all season, already baked into team rating"
+   },
+   {
+    "label": "Returning Players",
+    "points": 1.61,
+    "detail": "Kyrie Irving (DAL) back after missing 2025-26, valued from 2024-25"
+   }
+  ],
+  "ratings": {
+   "home": {
+    "net": -1.1,
+    "off": 112.2,
+    "def": 113.3,
+    "pace": 100.4,
+    "games": 20,
+    "carry": 0.267,
+    "roster": 0.253
+   },
+   "away": {
+    "net": -1.7,
+    "off": 111.6,
+    "def": 113.3,
+    "pace": 97.8,
+    "games": 19,
+    "carry": 0.29,
+    "roster": 0.275
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Tobi Lawal",
+     "mpg": 7.8,
+     "nth_out": 1,
+     "value": 0.4,
+     "cost": -0.09,
+     "no_minutes": false,
+     "ppg": 3.9
+    },
+    {
+     "player": "Sergio de Larrea",
+     "mpg": 20.4,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 8.4
+    },
+    {
+     "player": "Marcus Sasser",
+     "mpg": 14.6,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 5.1
+    },
+    {
+     "player": "Dereck Lively II",
+     "mpg": 0.0,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": true
+    },
+    {
+     "player": "Tarik Biberovic",
+     "mpg": 0.0,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": true
+    }
+   ],
+   "away": [
+    {
+     "player": "Paolo Banchero",
+     "mpg": 25.6,
+     "nth_out": 1,
+     "value": 9.4,
+     "cost": -1.98,
+     "no_minutes": false,
+     "ppg": 20.8
+    },
+    {
+     "player": "Noah Penda",
+     "mpg": 12.6,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 3.9
+    },
+    {
+     "player": "Jonathan Isaac",
+     "mpg": 10.3,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 2.9
+    },
+    {
+     "player": "Izaiyah Nelson",
+     "mpg": 0.0,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": true
+    }
+   ]
+  },
+  "gtd": {
+   "home": [
+    {
+     "player": "Caleb Martin",
+     "mpg": 21.4,
+     "value": 0.0,
+     "status": "Doubtful",
+     "ppg": 6.0
+    }
+   ],
+   "away": []
+  },
+  "lineups": {
+   "season": "2026-27",
+   "games": {
+    "home": 20,
+    "away": 19
+   },
+   "home": [
+    {
+     "player": "Cooper Flagg",
+     "player_id": 1642843,
+     "position": "F",
+     "starter": true,
+     "games": 19,
+     "starts": 19,
+     "start_rate": 100,
+     "mpg": 33.6,
+     "ppg": 24.4,
+     "rpg": 6.4,
+     "apg": 6.7
+    },
+    {
+     "player": "Kyrie Irving",
+     "player_id": 202681,
+     "position": "G",
+     "starter": true,
+     "games": 16,
+     "starts": 16,
+     "start_rate": 100,
+     "mpg": 30.8,
+     "ppg": 20.9,
+     "rpg": 3.6,
+     "apg": 4.7
+    },
+    {
+     "player": "P.J. Washington",
+     "player_id": 1629023,
+     "position": "F",
+     "starter": true,
+     "games": 18,
+     "starts": 18,
+     "start_rate": 100,
+     "mpg": 29.7,
+     "ppg": 13.4,
+     "rpg": 6.7,
+     "apg": 1.3
+    },
+    {
+     "player": "Daniel Gafford",
+     "player_id": 1629655,
+     "position": "F",
+     "starter": true,
+     "games": 20,
+     "starts": 20,
+     "start_rate": 100,
+     "mpg": 22.2,
+     "ppg": 8.6,
+     "rpg": 5.3,
+     "apg": 2.1
+    },
+    {
+     "player": "Max Christie",
+     "player_id": 1631108,
+     "position": "G",
+     "starter": true,
+     "games": 17,
+     "starts": 17,
+     "start_rate": 100,
+     "mpg": 17.5,
+     "ppg": 6.7,
+     "rpg": 2.8,
+     "apg": 1.1
+    },
+    {
+     "player": "Naji Marshall",
+     "player_id": 1630230,
+     "position": "F",
+     "starter": false,
+     "games": 17,
+     "starts": 6,
+     "start_rate": 35,
+     "mpg": 24.3,
+     "ppg": 10.9,
+     "rpg": 2.5,
+     "apg": 3.6
+    },
+    {
+     "player": "Zaccharie Risacher",
+     "player_id": 1642258,
+     "position": "F",
+     "starter": false,
+     "games": 20,
+     "starts": 5,
+     "start_rate": 25,
+     "mpg": 24.2,
+     "ppg": 8.8,
+     "rpg": 5.0,
+     "apg": 1.2
+    },
+    {
+     "player": "Caleb Martin",
+     "player_id": 1628997,
+     "position": "F",
+     "starter": false,
+     "games": 15,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 22.0,
+     "ppg": 6.5,
+     "rpg": 3.5,
+     "apg": 2.7
+    }
+   ],
+   "away": [
+    {
+     "player": "Franz Wagner",
+     "player_id": 1630532,
+     "position": "F",
+     "starter": true,
+     "games": 19,
+     "starts": 19,
+     "start_rate": 100,
+     "mpg": 36.3,
+     "ppg": 24.5,
+     "rpg": 6.8,
+     "apg": 7.9
+    },
+    {
+     "player": "Desmond Bane",
+     "player_id": 1630217,
+     "position": "G",
+     "starter": true,
+     "games": 18,
+     "starts": 18,
+     "start_rate": 100,
+     "mpg": 34.4,
+     "ppg": 18.5,
+     "rpg": 3.8,
+     "apg": 3.1
+    },
+    {
+     "player": "Wendell Carter Jr.",
+     "player_id": 1628976,
+     "position": "C",
+     "starter": true,
+     "games": 19,
+     "starts": 19,
+     "start_rate": 100,
+     "mpg": 32.4,
+     "ppg": 12.7,
+     "rpg": 8.8,
+     "apg": 1.6
+    },
+    {
+     "player": "Jalen Suggs",
+     "player_id": 1630591,
+     "position": "G",
+     "starter": true,
+     "games": 11,
+     "starts": 11,
+     "start_rate": 100,
+     "mpg": 29.4,
+     "ppg": 9.1,
+     "rpg": 5.5,
+     "apg": 4.9
+    },
+    {
+     "player": "Jase Richardson",
+     "player_id": 1642859,
+     "position": "G",
+     "starter": true,
+     "games": 14,
+     "starts": 5,
+     "start_rate": 36,
+     "mpg": 17.9,
+     "ppg": 4.8,
+     "rpg": 1.6,
+     "apg": 2.0
+    },
+    {
+     "player": "Anthony Black",
+     "player_id": 1641710,
+     "position": "G",
+     "starter": false,
+     "games": 15,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 31.9,
+     "ppg": 14.7,
+     "rpg": 4.8,
+     "apg": 5.1
+    },
+    {
+     "player": "Tristan da Silva",
+     "player_id": 1641783,
+     "position": "F",
+     "starter": false,
+     "games": 17,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 29.6,
+     "ppg": 14.4,
+     "rpg": 3.6,
+     "apg": 1.6
+    },
+    {
+     "player": "Goga Bitadze",
+     "player_id": 1629048,
+     "position": "C",
+     "starter": false,
+     "games": 17,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 15.0,
+     "ppg": 4.5,
+     "rpg": 4.8,
+     "apg": 0.8
+    }
+   ]
+  },
+  "actual_score": null,
+  "actual_winner": null,
+  "model_winner": "Dallas Mavericks",
+  "model_correct": null,
+  "model_version": "nba-v1.8",
+  "data_through": "2026-11-30",
+  "transition_preview": {
+   "team": "ORL",
+   "opponent": "DAL",
+   "games": [
+    19,
+    20
+   ],
+   "scored": 11.5,
+   "allowed": 13.2,
+   "league": 14.0,
+   "supported": false,
+   "steals": 7.5,
+   "stolen_from_opponent": 8.1,
+   "opponent_turnovers": 15.7,
+   "creator": {
+    "player": "Franz Wagner",
+    "guards": [
+     "Desmond Bane",
+     "Anthony Black"
+    ],
+    "games": 14,
+    "minutes": 37,
+    "assists": 8.4
+   }
+  },
+  "tip_et": "2026-12-02T20:00-05:00",
+  "injury_report": {
+   "final_check": null
+  },
+  "pick_updates": [
+   {
+    "at": "2026-12-02T00:33-05:00",
+    "pick": "DAL",
+    "prob": 67.2,
+    "reason": "Opening pick"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "status": "Scheduled",
+  "away": "New York Knicks",
+  "home": "Milwaukee Bucks",
+  "away_code": "NYK",
+  "home_code": "MIL",
+  "season": "2026-2027",
+  "game_type": "regular",
+  "neutral": false,
+  "home_standing": {
+   "wins": 4,
+   "losses": 18,
+   "win_pct": 0.182,
+   "conference": "East",
+   "rank": 15
+  },
+  "away_standing": {
+   "wins": 12,
+   "losses": 8,
+   "win_pct": 0.6,
+   "conference": "East",
+   "rank": 6
+  },
+  "home_recent_form": {
+   "games": [
+    {
+     "date": "2026-11-23",
+     "result": "W",
+     "score": "116-111",
+     "home": false
+    },
+    {
+     "date": "2026-11-25",
+     "result": "L",
+     "score": "97-104",
+     "home": true
+    },
+    {
+     "date": "2026-11-27",
+     "result": "L",
+     "score": "98-113",
+     "home": false
+    },
+    {
+     "date": "2026-11-28",
+     "result": "W",
+     "score": "119-111",
+     "home": true
+    },
+    {
+     "date": "2026-11-30",
+     "result": "W",
+     "score": "132-125",
+     "home": true
+    }
+   ],
+   "wins": 3,
+   "losses": 7,
+   "streak": 2
+  },
+  "away_recent_form": {
+   "games": [
+    {
+     "date": "2026-11-21",
+     "result": "W",
+     "score": "97-96",
+     "home": true
+    },
+    {
+     "date": "2026-11-22",
+     "result": "W",
+     "score": "113-106",
+     "home": true
+    },
+    {
+     "date": "2026-11-25",
+     "result": "W",
+     "score": "121-102",
+     "home": true
+    },
+    {
+     "date": "2026-11-27",
+     "result": "L",
+     "score": "105-108",
+     "home": true
+    },
+    {
+     "date": "2026-11-29",
+     "result": "L",
+     "score": "108-132",
+     "home": true
+    }
+   ],
+   "wins": 6,
+   "losses": 4,
+   "streak": -2
+  },
+  "win_prob": {
+   "home": 25.3,
+   "away": 74.7
+  },
+  "win_prob_band": {
+   "low": 24.5,
+   "high": 25.3,
+   "gtd_count": 1
+  },
+  "expected_margin": -9.63,
+  "expected_score": {
+   "home": 106.4,
+   "away": 116.1
+  },
+  "margin_breakdown": [
+   {
+    "label": "Net Rating Diff",
+    "points": -12.02,
+    "detail": "Milwaukee Bucks -8.2 vs New York Knicks +4.0, proj. 98.3 possessions"
+   },
+   {
+    "label": "Home Advantage",
+    "points": 2.3,
+    "detail": "League-measured average"
+   },
+   {
+    "label": "Back-to-Back",
+    "points": 0.0,
+    "detail": "Both teams rested"
+   },
+   {
+    "label": "Absences",
+    "points": 0.08,
+    "detail": "Milwaukee Bucks 1 out (26 min), New York Knicks 3 out (53 min) costing 0.1 pts · New York Knicks: official report not filed yet, ESPN injury list used"
+   }
+  ],
+  "ratings": {
+   "home": {
+    "net": -8.2,
+    "off": 110.2,
+    "def": 118.4,
+    "pace": 100.2,
+    "games": 22,
+    "carry": 0.225,
+    "roster": 0.214
+   },
+   "away": {
+    "net": 4.0,
+    "off": 114.2,
+    "def": 110.2,
+    "pace": 96.3,
+    "games": 20,
+    "carry": 0.267,
+    "roster": 0.253
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Myles Turner",
+     "mpg": 26.0,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 8.2
+    }
+   ],
+   "away": [
+    {
+     "player": "Jordan Clarkson",
+     "mpg": 10.2,
+     "nth_out": 1,
+     "value": 0.4,
+     "cost": -0.08,
+     "no_minutes": false,
+     "ppg": 4.9,
+     "source": "espn"
+    },
+    {
+     "player": "Josh Hart",
+     "mpg": 29.0,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 6.9,
+     "source": "espn"
+    },
+    {
+     "player": "Andre Drummond",
+     "mpg": 14.2,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.6,
+     "source": "espn"
+    }
+   ]
+  },
+  "gtd": {
+   "home": [
+    {
+     "player": "Jaime Jaquez Jr.",
+     "mpg": 26.2,
+     "value": 1.8,
+     "status": "Questionable",
+     "ppg": 13.4
+    }
+   ],
+   "away": []
+  },
+  "lineups": {
+   "season": "2026-27",
+   "games": {
+    "home": 22,
+    "away": 20
+   },
+   "home": [
+    {
+     "player": "Tyler Herro",
+     "player_id": 1629639,
+     "position": "G",
+     "starter": true,
+     "games": 20,
+     "starts": 20,
+     "start_rate": 100,
+     "mpg": 31.6,
+     "ppg": 22.0,
+     "rpg": 4.2,
+     "apg": 4.6
+    },
+    {
+     "player": "Kyle Kuzma",
+     "player_id": 1628398,
+     "position": "F",
+     "starter": true,
+     "games": 20,
+     "starts": 20,
+     "start_rate": 100,
+     "mpg": 28.0,
+     "ppg": 12.8,
+     "rpg": 5.2,
+     "apg": 2.4
+    },
+    {
+     "player": "Jaime Jaquez Jr.",
+     "player_id": 1631170,
+     "position": "G",
+     "starter": true,
+     "games": 20,
+     "starts": 20,
+     "start_rate": 100,
+     "mpg": 27.8,
+     "ppg": 14.4,
+     "rpg": 5.1,
+     "apg": 2.9
+    },
+    {
+     "player": "Ryan Rollins",
+     "player_id": 1631157,
+     "position": "G",
+     "starter": true,
+     "games": 20,
+     "starts": 20,
+     "start_rate": 100,
+     "mpg": 25.1,
+     "ppg": 11.4,
+     "rpg": 4.7,
+     "apg": 4.2
+    },
+    {
+     "player": "Brayden Burries",
+     "player_id": 1643415,
+     "position": "G",
+     "starter": true,
+     "games": 22,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 23.5,
+     "ppg": 11.8,
+     "rpg": 5.6,
+     "apg": 2.6
+    },
+    {
+     "player": "Kel'el Ware",
+     "player_id": 1642276,
+     "position": "C",
+     "starter": false,
+     "games": 22,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 20.2,
+     "ppg": 10.3,
+     "rpg": 7.2,
+     "apg": 1.2
+    },
+    {
+     "player": "Nate Ament",
+     "player_id": 1643417,
+     "position": "F",
+     "starter": false,
+     "games": 20,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 18.6,
+     "ppg": 6.6,
+     "rpg": 3.2,
+     "apg": 0.6
+    },
+    {
+     "player": "Pete Nance",
+     "player_id": 1631250,
+     "position": "F",
+     "starter": false,
+     "games": 5,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 17.6,
+     "ppg": 5.2,
+     "rpg": 2.6,
+     "apg": 2.0
+    }
+   ],
+   "away": [
+    {
+     "player": "Jalen Brunson",
+     "player_id": 1628973,
+     "position": "G",
+     "starter": true,
+     "games": 20,
+     "starts": 20,
+     "start_rate": 100,
+     "mpg": 34.5,
+     "ppg": 25.9,
+     "rpg": 3.0,
+     "apg": 5.8
+    },
+    {
+     "player": "OG Anunoby",
+     "player_id": 1628384,
+     "position": "F",
+     "starter": true,
+     "games": 16,
+     "starts": 16,
+     "start_rate": 100,
+     "mpg": 33.8,
+     "ppg": 15.9,
+     "rpg": 5.4,
+     "apg": 1.9
+    },
+    {
+     "player": "Karl-Anthony Towns",
+     "player_id": 1626157,
+     "position": "C",
+     "starter": true,
+     "games": 19,
+     "starts": 19,
+     "start_rate": 100,
+     "mpg": 32.6,
+     "ppg": 21.4,
+     "rpg": 13.3,
+     "apg": 4.2
+    },
+    {
+     "player": "Mikal Bridges",
+     "player_id": 1628969,
+     "position": "G",
+     "starter": true,
+     "games": 20,
+     "starts": 20,
+     "start_rate": 100,
+     "mpg": 27.4,
+     "ppg": 8.7,
+     "rpg": 3.7,
+     "apg": 2.3
+    },
+    {
+     "player": "Landry Shamet",
+     "player_id": 1629013,
+     "position": "G",
+     "starter": true,
+     "games": 20,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 27.7,
+     "ppg": 11.3,
+     "rpg": 1.9,
+     "apg": 1.8
+    },
+    {
+     "player": "Miles McBride",
+     "player_id": 1630540,
+     "position": "G",
+     "starter": false,
+     "games": 17,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 17.2,
+     "ppg": 7.1,
+     "rpg": 1.3,
+     "apg": 1.0
+    },
+    {
+     "player": "Tyler Kolek",
+     "player_id": 1642278,
+     "position": "G",
+     "starter": false,
+     "games": 18,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 12.4,
+     "ppg": 3.6,
+     "rpg": 1.9,
+     "apg": 3.7
+    },
+    {
+     "player": "Jose Alvarado",
+     "player_id": 1630631,
+     "position": "G",
+     "starter": false,
+     "games": 13,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 12.3,
+     "ppg": 4.9,
+     "rpg": 1.2,
+     "apg": 2.1
+    }
+   ]
+  },
+  "actual_score": null,
+  "actual_winner": null,
+  "model_winner": "New York Knicks",
+  "model_correct": null,
+  "model_version": "nba-v1.8",
+  "data_through": "2026-11-30",
+  "transition_preview": {
+   "team": "MIL",
+   "opponent": "NYK",
+   "games": [
+    22,
+    21
+   ],
+   "scored": 13.5,
+   "allowed": 12.4,
+   "league": 14.0,
+   "supported": false,
+   "steals": 7.0,
+   "stolen_from_opponent": 6.9,
+   "opponent_turnovers": 14.6,
+   "creator": {
+    "player": "Tyler Herro",
+    "guards": [
+     "Ryan Rollins",
+     "Brayden Burries"
+    ],
+    "games": 18,
+    "minutes": 32.7,
+    "assists": 4.7
+   }
+  },
+  "tip_et": "2026-12-02T20:00-05:00",
+  "injury_report": {
+   "final_check": null
+  },
+  "pick_updates": [
+   {
+    "at": "2026-12-02T00:33-05:00",
+    "pick": "NYK",
+    "prob": 74.7,
+    "reason": "Opening pick"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "status": "Scheduled",
+  "away": "Los Angeles Lakers",
+  "home": "New Orleans Pelicans",
+  "away_code": "LAL",
+  "home_code": "NOP",
+  "season": "2026-2027",
+  "game_type": "regular",
+  "neutral": false,
+  "home_standing": {
+   "wins": 7,
+   "losses": 15,
+   "win_pct": 0.318,
+   "conference": "West",
+   "rank": 12
+  },
+  "away_standing": {
+   "wins": 16,
+   "losses": 5,
+   "win_pct": 0.762,
+   "conference": "West",
+   "rank": 3
+  },
+  "home_recent_form": {
+   "games": [
+    {
+     "date": "2026-11-21",
+     "result": "L",
+     "score": "91-114",
+     "home": false
+    },
+    {
+     "date": "2026-11-23",
+     "result": "L",
+     "score": "119-123",
+     "home": true
+    },
+    {
+     "date": "2026-11-27",
+     "result": "W",
+     "score": "105-104",
+     "home": false
+    },
+    {
+     "date": "2026-11-29",
+     "result": "L",
+     "score": "109-112",
+     "home": false
+    },
+    {
+     "date": "2026-11-30",
+     "result": "W",
+     "score": "113-105",
+     "home": false
+    }
+   ],
+   "wins": 3,
+   "losses": 7,
+   "streak": 1
+  },
+  "away_recent_form": {
+   "games": [
+    {
+     "date": "2026-11-20",
+     "result": "W",
+     "score": "106-104",
+     "home": true
+    },
+    {
+     "date": "2026-11-23",
+     "result": "W",
+     "score": "109-94",
+     "home": true
+    },
+    {
+     "date": "2026-11-27",
+     "result": "L",
+     "score": "96-99",
+     "home": false
+    },
+    {
+     "date": "2026-11-29",
+     "result": "W",
+     "score": "103-95",
+     "home": false
+    },
+    {
+     "date": "2026-11-30",
+     "result": "L",
+     "score": "105-110",
+     "home": false
+    }
+   ],
+   "wins": 7,
+   "losses": 3,
+   "streak": -1
+  },
+  "win_prob": {
+   "home": 31.3,
+   "away": 68.7
+  },
+  "win_prob_band": {
+   "low": 30.6,
+   "high": 31.3,
+   "gtd_count": 4
+  },
+  "expected_margin": -7.06,
+  "expected_score": {
+   "home": 110.9,
+   "away": 117.9
+  },
+  "margin_breakdown": [
+   {
+    "label": "Net Rating Diff",
+    "points": -10.13,
+    "detail": "New Orleans Pelicans -5.6 vs Los Angeles Lakers +4.6, proj. 99.9 possessions"
+   },
+   {
+    "label": "Home Advantage",
+    "points": 2.3,
+    "detail": "League-measured average"
+   },
+   {
+    "label": "Back-to-Back",
+    "points": 0.0,
+    "detail": "Both teams rested"
+   },
+   {
+    "label": "Absences",
+    "points": -0.0,
+    "detail": "New Orleans Pelicans 1 out (30 min)"
+   },
+   {
+    "label": "Returning Players",
+    "points": 0.78,
+    "detail": "Walker Kessler (LAL) back after missing 2025-26, valued from 2024-25"
+   }
+  ],
+  "ratings": {
+   "home": {
+    "net": -5.6,
+    "off": 111.5,
+    "def": 117.1,
+    "pace": 100.9,
+    "games": 22,
+    "carry": 0.225,
+    "roster": 0.214
+   },
+   "away": {
+    "net": 4.6,
+    "off": 117.0,
+    "def": 112.5,
+    "pace": 98.9,
+    "games": 21,
+    "carry": 0.245,
+    "roster": 0.233
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Dejounte Murray",
+     "mpg": 30.4,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 13.6
+    }
+   ],
+   "away": []
+  },
+  "gtd": {
+   "home": [
+    {
+     "player": "Trey Murphy III",
+     "mpg": 29.1,
+     "value": 1.4,
+     "status": "Probable",
+     "ppg": 14.3
+    },
+    {
+     "player": "Herbert Jones",
+     "mpg": 23.8,
+     "value": 0.0,
+     "status": "Questionable",
+     "ppg": 6.3
+    },
+    {
+     "player": "Yves Missi",
+     "mpg": 22.0,
+     "value": 0.0,
+     "status": "Questionable",
+     "ppg": 6.2
+    }
+   ],
+   "away": [
+    {
+     "player": "Matisse Thybulle",
+     "mpg": 24.0,
+     "value": 0.0,
+     "status": "Questionable",
+     "ppg": 6.8
+    }
+   ]
+  },
+  "lineups": {
+   "season": "2026-27",
+   "games": {
+    "home": 22,
+    "away": 21
+   },
+   "home": [
+    {
+     "player": "Zion Williamson",
+     "player_id": 1629627,
+     "position": "F",
+     "starter": true,
+     "games": 19,
+     "starts": 19,
+     "start_rate": 100,
+     "mpg": 33.0,
+     "ppg": 22.7,
+     "rpg": 5.8,
+     "apg": 2.9
+    },
+    {
+     "player": "Trey Murphy III",
+     "player_id": 1630530,
+     "position": "F",
+     "starter": true,
+     "games": 13,
+     "starts": 13,
+     "start_rate": 100,
+     "mpg": 32.9,
+     "ppg": 17.0,
+     "rpg": 4.8,
+     "apg": 2.9
+    },
+    {
+     "player": "Jeremiah Fears",
+     "player_id": 1642847,
+     "position": "G",
+     "starter": true,
+     "games": 22,
+     "starts": 22,
+     "start_rate": 100,
+     "mpg": 31.2,
+     "ppg": 15.9,
+     "rpg": 4.7,
+     "apg": 5.5
+    },
+    {
+     "player": "Yves Missi",
+     "player_id": 1642274,
+     "position": "C",
+     "starter": true,
+     "games": 10,
+     "starts": 10,
+     "start_rate": 100,
+     "mpg": 22.4,
+     "ppg": 5.3,
+     "rpg": 8.7,
+     "apg": 1.4
+    },
+    {
+     "player": "DeAndre Jordan",
+     "player_id": 201599,
+     "position": "C",
+     "starter": true,
+     "games": 6,
+     "starts": 6,
+     "start_rate": 100,
+     "mpg": 16.2,
+     "ppg": 4.8,
+     "rpg": 6.2,
+     "apg": 0.8
+    },
+    {
+     "player": "Saddiq Bey",
+     "player_id": 1630180,
+     "position": "F",
+     "starter": false,
+     "games": 22,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 30.3,
+     "ppg": 15.2,
+     "rpg": 4.6,
+     "apg": 2.6
+    },
+    {
+     "player": "Herbert Jones",
+     "player_id": 1630529,
+     "position": "F",
+     "starter": false,
+     "games": 21,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 25.5,
+     "ppg": 6.4,
+     "rpg": 3.0,
+     "apg": 1.8
+    },
+    {
+     "player": "Jordan Poole",
+     "player_id": 1629673,
+     "position": "G",
+     "starter": false,
+     "games": 16,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 22.6,
+     "ppg": 13.3,
+     "rpg": 1.8,
+     "apg": 2.9
+    }
+   ],
+   "away": [
+    {
+     "player": "Luka Dončić",
+     "player_id": 1629029,
+     "position": "F",
+     "starter": true,
+     "games": 19,
+     "starts": 19,
+     "start_rate": 100,
+     "mpg": 36.3,
+     "ppg": 35.8,
+     "rpg": 6.3,
+     "apg": 7.7
+    },
+    {
+     "player": "Austin Reaves",
+     "player_id": 1630559,
+     "position": "G",
+     "starter": true,
+     "games": 15,
+     "starts": 15,
+     "start_rate": 100,
+     "mpg": 35.8,
+     "ppg": 24.1,
+     "rpg": 3.7,
+     "apg": 4.5
+    },
+    {
+     "player": "Walker Kessler",
+     "player_id": 1631117,
+     "position": "C",
+     "starter": true,
+     "games": 20,
+     "starts": 20,
+     "start_rate": 100,
+     "mpg": 31.5,
+     "ppg": 13.4,
+     "rpg": 11.2,
+     "apg": 1.8
+    },
+    {
+     "player": "Matisse Thybulle",
+     "player_id": 1629680,
+     "position": "G",
+     "starter": true,
+     "games": 21,
+     "starts": 21,
+     "start_rate": 100,
+     "mpg": 24.5,
+     "ppg": 7.5,
+     "rpg": 2.5,
+     "apg": 1.0
+    },
+    {
+     "player": "Ziaire Williams",
+     "player_id": 1630533,
+     "position": "F",
+     "starter": true,
+     "games": 18,
+     "starts": 18,
+     "start_rate": 100,
+     "mpg": 22.3,
+     "ppg": 8.3,
+     "rpg": 2.6,
+     "apg": 1.6
+    },
+    {
+     "player": "Quentin Grimes",
+     "player_id": 1629656,
+     "position": "G",
+     "starter": false,
+     "games": 19,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 28.3,
+     "ppg": 11.6,
+     "rpg": 3.0,
+     "apg": 2.9
+    },
+    {
+     "player": "Jake LaRavia",
+     "player_id": 1631222,
+     "position": "F",
+     "starter": false,
+     "games": 20,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 26.3,
+     "ppg": 6.4,
+     "rpg": 4.5,
+     "apg": 1.9
+    },
+    {
+     "player": "Sandro Mamukelashvili",
+     "player_id": 1630572,
+     "position": "F",
+     "starter": false,
+     "games": 21,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 22.0,
+     "ppg": 8.9,
+     "rpg": 4.3,
+     "apg": 1.6
+    }
+   ]
+  },
+  "actual_score": null,
+  "actual_winner": null,
+  "model_winner": "Los Angeles Lakers",
+  "model_correct": null,
+  "model_version": "nba-v1.8",
+  "data_through": "2026-11-30",
+  "transition_preview": {
+   "team": "NOP",
+   "opponent": "LAL",
+   "games": [
+    22,
+    21
+   ],
+   "scored": 17.5,
+   "allowed": 13.7,
+   "league": 14.0,
+   "supported": false,
+   "steals": 9.9,
+   "stolen_from_opponent": 9.3,
+   "opponent_turnovers": 16.4,
+   "creator": {
+    "player": "Jeremiah Fears",
+    "guards": [
+     "Jordan Poole"
+    ],
+    "games": 16,
+    "minutes": 30.6,
+    "assists": 5.2
+   }
+  },
+  "tip_et": "2026-12-02T20:00-05:00",
+  "injury_report": {
+   "final_check": null
+  },
+  "pick_updates": [
+   {
+    "at": "2026-12-02T00:33-05:00",
+    "pick": "LAL",
+    "prob": 68.7,
+    "reason": "Opening pick"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "status": "Scheduled",
+  "away": "Brooklyn Nets",
+  "home": "Oklahoma City Thunder",
+  "away_code": "BKN",
+  "home_code": "OKC",
+  "season": "2026-2027",
+  "game_type": "regular",
+  "neutral": false,
+  "home_standing": {
+   "wins": 11,
+   "losses": 10,
+   "win_pct": 0.524,
+   "conference": "West",
+   "rank": 10
+  },
+  "away_standing": {
+   "wins": 5,
+   "losses": 15,
+   "win_pct": 0.25,
+   "conference": "East",
+   "rank": 14
+  },
+  "home_recent_form": {
+   "games": [
+    {
+     "date": "2026-11-22",
+     "result": "L",
+     "score": "113-123",
+     "home": false
+    },
+    {
+     "date": "2026-11-23",
+     "result": "L",
+     "score": "120-125",
+     "home": false
+    },
+    {
+     "date": "2026-11-25",
+     "result": "L",
+     "score": "106-113",
+     "home": true
+    },
+    {
+     "date": "2026-11-28",
+     "result": "L",
+     "score": "111-119",
+     "home": false
+    },
+    {
+     "date": "2026-11-30",
+     "result": "W",
+     "score": "109-101",
+     "home": false
+    }
+   ],
+   "wins": 3,
+   "losses": 7,
+   "streak": 1
+  },
+  "away_recent_form": {
+   "games": [
+    {
+     "date": "2026-11-23",
+     "result": "L",
+     "score": "116-142",
+     "home": false
+    },
+    {
+     "date": "2026-11-25",
+     "result": "W",
+     "score": "104-97",
+     "home": false
+    },
+    {
+     "date": "2026-11-27",
+     "result": "L",
+     "score": "100-124",
+     "home": false
+    },
+    {
+     "date": "2026-11-28",
+     "result": "W",
+     "score": "118-116",
+     "home": false
+    },
+    {
+     "date": "2026-11-30",
+     "result": "L",
+     "score": "101-109",
+     "home": true
+    }
+   ],
+   "wins": 3,
+   "losses": 7,
+   "streak": -1
+  },
+  "win_prob": {
+   "home": 79.9,
+   "away": 20.1
+  },
+  "win_prob_band": {
+   "low": 79.9,
+   "high": 79.9,
+   "gtd_count": 0
+  },
+  "expected_margin": 12.16,
+  "expected_score": {
+   "home": 118.3,
+   "away": 106.2
+  },
+  "margin_breakdown": [
+   {
+    "label": "Net Rating Diff",
+    "points": 10.5,
+    "detail": "Oklahoma City Thunder +3.5 vs Brooklyn Nets -7.1, proj. 98.9 possessions"
+   },
+   {
+    "label": "Home Advantage",
+    "points": 2.3,
+    "detail": "League-measured average"
+   },
+   {
+    "label": "Back-to-Back",
+    "points": 0.0,
+    "detail": "Both teams rested"
+   },
+   {
+    "label": "Absences",
+    "points": -0.64,
+    "detail": "Oklahoma City Thunder 4 out (98 min) costing 1.9 pts, Brooklyn Nets 2 out (39 min) costing 1.2 pts · Thomas Sorber out all season, already baked into team rating"
+   }
+  ],
+  "ratings": {
+   "home": {
+    "net": 3.5,
+    "off": 114.1,
+    "def": 110.6,
+    "pace": 99.4,
+    "games": 21,
+    "carry": 0.245,
+    "roster": 0.233
+   },
+   "away": {
+    "net": -7.1,
+    "off": 111.2,
+    "def": 118.3,
+    "pace": 98.3,
+    "games": 20,
+    "carry": 0.267,
+    "roster": 0.253
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Jalen Williams",
+     "mpg": 25.6,
+     "nth_out": 2,
+     "value": 5.2,
+     "cost": -1.1,
+     "no_minutes": false,
+     "ppg": 16.6
+    },
+    {
+     "player": "Chet Holmgren",
+     "mpg": 28.3,
+     "nth_out": 2,
+     "value": 3.6,
+     "cost": -0.75,
+     "no_minutes": false,
+     "ppg": 16.2
+    },
+    {
+     "player": "Cason Wallace",
+     "mpg": 26.1,
+     "nth_out": 2,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 8.5
+    },
+    {
+     "player": "Jaylin Williams",
+     "mpg": 18.1,
+     "nth_out": 2,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 2.9
+    },
+    {
+     "player": "Thomas Sorber",
+     "mpg": 0.0,
+     "nth_out": 2,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": true
+    }
+   ],
+   "away": [
+    {
+     "player": "Nolan Traore",
+     "mpg": 21.3,
+     "nth_out": 3,
+     "value": 3.9,
+     "cost": -0.82,
+     "no_minutes": false,
+     "ppg": 13.4
+    },
+    {
+     "player": "Moritz Wagner",
+     "mpg": 18.1,
+     "nth_out": 3,
+     "value": 1.8,
+     "cost": -0.39,
+     "no_minutes": false,
+     "ppg": 9.9
+    }
+   ]
+  },
+  "gtd": {
+   "home": [],
+   "away": []
+  },
+  "lineups": {
+   "season": "2026-27",
+   "games": {
+    "home": 21,
+    "away": 20
+   },
+   "home": [
+    {
+     "player": "Shai Gilgeous-Alexander",
+     "player_id": 1628983,
+     "position": "G",
+     "starter": true,
+     "games": 20,
+     "starts": 20,
+     "start_rate": 100,
+     "mpg": 34.1,
+     "ppg": 31.9,
+     "rpg": 4.0,
+     "apg": 4.9
+    },
+    {
+     "player": "Isaiah Hartenstein",
+     "player_id": 1628392,
+     "position": "C",
+     "starter": true,
+     "games": 21,
+     "starts": 21,
+     "start_rate": 100,
+     "mpg": 26.3,
+     "ppg": 8.0,
+     "rpg": 11.0,
+     "apg": 3.8
+    },
+    {
+     "player": "Ajay Mitchell",
+     "player_id": 1642349,
+     "position": "G",
+     "starter": true,
+     "games": 19,
+     "starts": 5,
+     "start_rate": 26,
+     "mpg": 28.8,
+     "ppg": 17.5,
+     "rpg": 3.7,
+     "apg": 3.8
+    },
+    {
+     "player": "Jared McCain",
+     "player_id": 1642272,
+     "position": "G",
+     "starter": true,
+     "games": 21,
+     "starts": 5,
+     "start_rate": 24,
+     "mpg": 27.9,
+     "ppg": 14.0,
+     "rpg": 3.3,
+     "apg": 1.6
+    },
+    {
+     "player": "Kenrich Williams",
+     "player_id": 1629026,
+     "position": "G",
+     "starter": true,
+     "games": 21,
+     "starts": 5,
+     "start_rate": 24,
+     "mpg": 21.6,
+     "ppg": 8.5,
+     "rpg": 4.1,
+     "apg": 1.5
+    },
+    {
+     "player": "Aday Mara",
+     "player_id": 1643530,
+     "position": "C",
+     "starter": false,
+     "games": 16,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 22.4,
+     "ppg": 10.0,
+     "rpg": 7.1,
+     "apg": 1.9
+    },
+    {
+     "player": "Alex Caruso",
+     "player_id": 1627936,
+     "position": "G",
+     "starter": false,
+     "games": 15,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 20.4,
+     "ppg": 8.6,
+     "rpg": 3.5,
+     "apg": 2.7
+    },
+    {
+     "player": "Bennett Stirtz",
+     "player_id": 1642892,
+     "position": "G",
+     "starter": false,
+     "games": 21,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 19.6,
+     "ppg": 8.1,
+     "rpg": 1.6,
+     "apg": 1.6
+    }
+   ],
+   "away": [
+    {
+     "player": "Julius Randle",
+     "player_id": 203944,
+     "position": "F",
+     "starter": true,
+     "games": 20,
+     "starts": 20,
+     "start_rate": 100,
+     "mpg": 33.5,
+     "ppg": 22.1,
+     "rpg": 6.0,
+     "apg": 4.5
+    },
+    {
+     "player": "Michael Porter Jr.",
+     "player_id": 1629008,
+     "position": "F",
+     "starter": true,
+     "games": 19,
+     "starts": 19,
+     "start_rate": 100,
+     "mpg": 33.2,
+     "ppg": 19.5,
+     "rpg": 6.8,
+     "apg": 1.9
+    },
+    {
+     "player": "Day'Ron Sharpe",
+     "player_id": 1630549,
+     "position": "C",
+     "starter": true,
+     "games": 20,
+     "starts": 20,
+     "start_rate": 100,
+     "mpg": 24.5,
+     "ppg": 9.7,
+     "rpg": 7.6,
+     "apg": 3.9
+    },
+    {
+     "player": "Egor Dëmin",
+     "player_id": 1642856,
+     "position": "G",
+     "starter": true,
+     "games": 14,
+     "starts": 14,
+     "start_rate": 100,
+     "mpg": 23.1,
+     "ppg": 11.3,
+     "rpg": 2.3,
+     "apg": 2.8
+    },
+    {
+     "player": "Keon Ellis",
+     "player_id": 1631165,
+     "position": "G",
+     "starter": true,
+     "games": 19,
+     "starts": 14,
+     "start_rate": 74,
+     "mpg": 19.5,
+     "ppg": 4.4,
+     "rpg": 1.7,
+     "apg": 1.7
+    },
+    {
+     "player": "Mikel Brown Jr.",
+     "player_id": 1643414,
+     "position": "G",
+     "starter": false,
+     "games": 16,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 24.1,
+     "ppg": 12.1,
+     "rpg": 1.9,
+     "apg": 3.8
+    },
+    {
+     "player": "Danny Wolf",
+     "player_id": 1642874,
+     "position": "F",
+     "starter": false,
+     "games": 15,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 23.0,
+     "ppg": 8.5,
+     "rpg": 4.7,
+     "apg": 2.0
+    },
+    {
+     "player": "Noah Clowney",
+     "player_id": 1641730,
+     "position": "F",
+     "starter": false,
+     "games": 20,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 21.8,
+     "ppg": 7.8,
+     "rpg": 3.9,
+     "apg": 1.2
+    }
+   ]
+  },
+  "actual_score": null,
+  "actual_winner": null,
+  "model_winner": "Oklahoma City Thunder",
+  "model_correct": null,
+  "model_version": "nba-v1.8",
+  "data_through": "2026-11-30",
+  "transition_preview": {
+   "team": "BKN",
+   "opponent": "OKC",
+   "games": [
+    20,
+    21
+   ],
+   "scored": 11.6,
+   "allowed": 13,
+   "league": 14.0,
+   "supported": false,
+   "steals": 8.2,
+   "stolen_from_opponent": 6.5,
+   "opponent_turnovers": 12.5,
+   "creator": {
+    "player": "Julius Randle",
+    "guards": [
+     "Mikel Brown Jr.",
+     "Egor Dëmin"
+    ],
+    "games": 12,
+    "minutes": 35.2,
+    "assists": 4.2
+   }
+  },
+  "tip_et": "2026-12-02T20:00-05:00",
+  "injury_report": {
+   "final_check": null
+  },
+  "pick_updates": [
+   {
+    "at": "2026-12-02T00:33-05:00",
+    "pick": "OKC",
+    "prob": 79.9,
+    "reason": "Opening pick"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "status": "Scheduled",
+  "away": "Sacramento Kings",
+  "home": "Phoenix Suns",
+  "away_code": "SAC",
+  "home_code": "PHX",
+  "season": "2026-2027",
+  "game_type": "regular",
+  "neutral": false,
+  "home_standing": {
+   "wins": 9,
+   "losses": 10,
+   "win_pct": 0.474,
+   "conference": "West",
+   "rank": 11
+  },
+  "away_standing": {
+   "wins": 2,
+   "losses": 18,
+   "win_pct": 0.1,
+   "conference": "West",
+   "rank": 15
+  },
+  "home_recent_form": {
+   "games": [
+    {
+     "date": "2026-11-20",
+     "result": "W",
+     "score": "111-101",
+     "home": false
+    },
+    {
+     "date": "2026-11-23",
+     "result": "W",
+     "score": "123-119",
+     "home": false
+    },
+    {
+     "date": "2026-11-25",
+     "result": "L",
+     "score": "104-116",
+     "home": false
+    },
+    {
+     "date": "2026-11-27",
+     "result": "L",
+     "score": "109-113",
+     "home": true
+    },
+    {
+     "date": "2026-11-29",
+     "result": "L",
+     "score": "105-112",
+     "home": false
+    }
+   ],
+   "wins": 6,
+   "losses": 4,
+   "streak": -3
+  },
+  "away_recent_form": {
+   "games": [
+    {
+     "date": "2026-11-21",
+     "result": "W",
+     "score": "97-96",
+     "home": true
+    },
+    {
+     "date": "2026-11-23",
+     "result": "L",
+     "score": "107-123",
+     "home": true
+    },
+    {
+     "date": "2026-11-25",
+     "result": "L",
+     "score": "110-129",
+     "home": false
+    },
+    {
+     "date": "2026-11-29",
+     "result": "L",
+     "score": "98-116",
+     "home": true
+    },
+    {
+     "date": "2026-11-30",
+     "result": "L",
+     "score": "105-113",
+     "home": true
+    }
+   ],
+   "wins": 1,
+   "losses": 9,
+   "streak": -4
+  },
+  "win_prob": {
+   "home": 81.1,
+   "away": 18.9
+  },
+  "win_prob_band": {
+   "low": 81.1,
+   "high": 81.1,
+   "gtd_count": 0
+  },
+  "expected_margin": 12.79,
+  "expected_score": {
+   "home": 119.5,
+   "away": 106.7
+  },
+  "margin_breakdown": [
+   {
+    "label": "Net Rating Diff",
+    "points": 9.65,
+    "detail": "Phoenix Suns -0.9 vs Sacramento Kings -10.6, proj. 99.2 possessions"
+   },
+   {
+    "label": "Home Advantage",
+    "points": 2.3,
+    "detail": "League-measured average"
+   },
+   {
+    "label": "Back-to-Back",
+    "points": 0.0,
+    "detail": "Both teams rested"
+   },
+   {
+    "label": "Absences",
+    "points": 0.84,
+    "detail": "Phoenix Suns 1 out (24 min) costing 0.2 pts, Sacramento Kings 1 out (31 min) costing 1.1 pts · Phoenix Suns: official report not filed yet, ESPN injury list used · Ben Simmons out all season, already baked into team rating"
+   }
+  ],
+  "ratings": {
+   "home": {
+    "net": -0.9,
+    "off": 114.1,
+    "def": 115.0,
+    "pace": 98.4,
+    "games": 19,
+    "carry": 0.29,
+    "roster": 0.275
+   },
+   "away": {
+    "net": -10.6,
+    "off": 108.3,
+    "def": 118.9,
+    "pace": 100.0,
+    "games": 20,
+    "carry": 0.267,
+    "roster": 0.253
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Mark Williams",
+     "mpg": 23.6,
+     "nth_out": 1,
+     "value": 1.0,
+     "cost": -0.22,
+     "no_minutes": false,
+     "ppg": 11.5,
+     "source": "espn"
+    }
+   ],
+   "away": [
+    {
+     "player": "Zach LaVine",
+     "mpg": 31.0,
+     "nth_out": 1,
+     "value": 5.0,
+     "cost": -1.06,
+     "no_minutes": false,
+     "ppg": 18.8
+    },
+    {
+     "player": "Ben Simmons",
+     "mpg": 0.0,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": true
+    }
+   ]
+  },
+  "gtd": {
+   "home": [],
+   "away": []
+  },
+  "lineups": {
+   "season": "2026-27",
+   "games": {
+    "home": 19,
+    "away": 20
+   },
+   "home": [
+    {
+     "player": "Devin Booker",
+     "player_id": 1626164,
+     "position": "G",
+     "starter": true,
+     "games": 19,
+     "starts": 19,
+     "start_rate": 100,
+     "mpg": 34.8,
+     "ppg": 24.7,
+     "rpg": 2.8,
+     "apg": 5.2
+    },
+    {
+     "player": "Miles Bridges",
+     "player_id": 1628970,
+     "position": "F",
+     "starter": true,
+     "games": 19,
+     "starts": 19,
+     "start_rate": 100,
+     "mpg": 29.2,
+     "ppg": 13.9,
+     "rpg": 7.2,
+     "apg": 3.1
+    },
+    {
+     "player": "Dillon Brooks",
+     "player_id": 1628415,
+     "position": "G",
+     "starter": true,
+     "games": 19,
+     "starts": 19,
+     "start_rate": 100,
+     "mpg": 29.1,
+     "ppg": 14.7,
+     "rpg": 3.7,
+     "apg": 2.6
+    },
+    {
+     "player": "Jalen Green",
+     "player_id": 1630224,
+     "position": "G",
+     "starter": true,
+     "games": 19,
+     "starts": 19,
+     "start_rate": 100,
+     "mpg": 27.2,
+     "ppg": 13.1,
+     "rpg": 3.5,
+     "apg": 2.9
+    },
+    {
+     "player": "Khaman Maluach",
+     "player_id": 1642863,
+     "position": "C",
+     "starter": true,
+     "games": 19,
+     "starts": 19,
+     "start_rate": 100,
+     "mpg": 18.6,
+     "ppg": 7.8,
+     "rpg": 5.6,
+     "apg": 0.8
+    },
+    {
+     "player": "Collin Gillespie",
+     "player_id": 1631221,
+     "position": "G",
+     "starter": false,
+     "games": 19,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 25.1,
+     "ppg": 10.2,
+     "rpg": 3.2,
+     "apg": 3.7
+    },
+    {
+     "player": "Oso Ighodaro",
+     "player_id": 1642345,
+     "position": "F",
+     "starter": false,
+     "games": 17,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 24.0,
+     "ppg": 6.5,
+     "rpg": 5.2,
+     "apg": 3.4
+    },
+    {
+     "player": "Jordan Goodwin",
+     "player_id": 1630692,
+     "position": "G",
+     "starter": false,
+     "games": 15,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 20.7,
+     "ppg": 8.9,
+     "rpg": 4.5,
+     "apg": 2.7
+    }
+   ],
+   "away": [
+    {
+     "player": "Darius Acuff Jr.",
+     "player_id": 1643411,
+     "position": "G",
+     "starter": true,
+     "games": 20,
+     "starts": 20,
+     "start_rate": 100,
+     "mpg": 36.9,
+     "ppg": 25.1,
+     "rpg": 3.5,
+     "apg": 7.2
+    },
+    {
+     "player": "De'Andre Hunter",
+     "player_id": 1629631,
+     "position": "F",
+     "starter": true,
+     "games": 18,
+     "starts": 18,
+     "start_rate": 100,
+     "mpg": 34.0,
+     "ppg": 14.2,
+     "rpg": 4.5,
+     "apg": 2.1
+    },
+    {
+     "player": "Domantas Sabonis",
+     "player_id": 1627734,
+     "position": "F",
+     "starter": true,
+     "games": 19,
+     "starts": 19,
+     "start_rate": 100,
+     "mpg": 32.4,
+     "ppg": 14.7,
+     "rpg": 13.3,
+     "apg": 5.2
+    },
+    {
+     "player": "Keegan Murray",
+     "player_id": 1631099,
+     "position": "F",
+     "starter": true,
+     "games": 13,
+     "starts": 13,
+     "start_rate": 100,
+     "mpg": 31.3,
+     "ppg": 11.2,
+     "rpg": 4.5,
+     "apg": 1.5
+    },
+    {
+     "player": "Precious Achiuwa",
+     "player_id": 1630173,
+     "position": "F",
+     "starter": true,
+     "games": 17,
+     "starts": 8,
+     "start_rate": 47,
+     "mpg": 23.6,
+     "ppg": 10.1,
+     "rpg": 5.6,
+     "apg": 1.2
+    },
+    {
+     "player": "Emanuel Sharp",
+     "player_id": 1643567,
+     "position": "G",
+     "starter": false,
+     "games": 20,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 17.3,
+     "ppg": 5.0,
+     "rpg": 1.1,
+     "apg": 0.9
+    },
+    {
+     "player": "Leaky Black",
+     "player_id": 1641778,
+     "position": "F",
+     "starter": false,
+     "games": 16,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 17.2,
+     "ppg": 3.8,
+     "rpg": 2.9,
+     "apg": 1.4
+    },
+    {
+     "player": "Malik Monk",
+     "player_id": 1628370,
+     "position": "G",
+     "starter": false,
+     "games": 18,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 16.7,
+     "ppg": 8.2,
+     "rpg": 1.3,
+     "apg": 3.4
+    }
+   ]
+  },
+  "actual_score": null,
+  "actual_winner": null,
+  "model_winner": "Phoenix Suns",
+  "model_correct": null,
+  "model_version": "nba-v1.8",
+  "data_through": "2026-11-30",
+  "transition_preview": {
+   "team": "SAC",
+   "opponent": "PHX",
+   "games": [
+    20,
+    20
+   ],
+   "scored": 13.8,
+   "allowed": 13.5,
+   "league": 14.0,
+   "supported": false,
+   "steals": 7.5,
+   "stolen_from_opponent": 8.2,
+   "opponent_turnovers": 14.2,
+   "creator": {
+    "player": "Darius Acuff Jr.",
+    "guards": [
+     "Emanuel Sharp",
+     "Malik Monk"
+    ],
+    "games": 18,
+    "minutes": 36.8,
+    "assists": 7.4
+   }
+  },
+  "tip_et": "2026-12-02T21:00-05:00",
+  "injury_report": {
+   "final_check": null
+  },
+  "pick_updates": [
+   {
+    "at": "2026-12-02T00:33-05:00",
+    "pick": "PHX",
+    "prob": 81.1,
+    "reason": "Opening pick"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "status": "Scheduled",
+  "away": "Minnesota Timberwolves",
+  "home": "LA Clippers",
+  "away_code": "MIN",
+  "home_code": "LAC",
+  "season": "2026-2027",
+  "game_type": "regular",
+  "neutral": false,
+  "home_standing": {
+   "wins": 4,
+   "losses": 15,
+   "win_pct": 0.211,
+   "conference": "West",
+   "rank": 13
+  },
+  "away_standing": {
+   "wins": 15,
+   "losses": 6,
+   "win_pct": 0.714,
+   "conference": "West",
+   "rank": 4
+  },
+  "home_recent_form": {
+   "games": [
+    {
+     "date": "2026-11-21",
+     "result": "L",
+     "score": "100-110",
+     "home": false
+    },
+    {
+     "date": "2026-11-23",
+     "result": "L",
+     "score": "104-116",
+     "home": false
+    },
+    {
+     "date": "2026-11-25",
+     "result": "L",
+     "score": "97-115",
+     "home": false
+    },
+    {
+     "date": "2026-11-27",
+     "result": "L",
+     "score": "104-105",
+     "home": true
+    },
+    {
+     "date": "2026-11-29",
+     "result": "L",
+     "score": "103-105",
+     "home": false
+    }
+   ],
+   "wins": 2,
+   "losses": 8,
+   "streak": -7
+  },
+  "away_recent_form": {
+   "games": [
+    {
+     "date": "2026-11-21",
+     "result": "W",
+     "score": "104-95",
+     "home": true
+    },
+    {
+     "date": "2026-11-23",
+     "result": "W",
+     "score": "142-116",
+     "home": true
+    },
+    {
+     "date": "2026-11-25",
+     "result": "W",
+     "score": "113-106",
+     "home": false
+    },
+    {
+     "date": "2026-11-27",
+     "result": "L",
+     "score": "109-114",
+     "home": true
+    },
+    {
+     "date": "2026-11-29",
+     "result": "W",
+     "score": "116-98",
+     "home": false
+    }
+   ],
+   "wins": 7,
+   "losses": 3,
+   "streak": 1
+  },
+  "win_prob": {
+   "home": 30.2,
+   "away": 69.8
+  },
+  "win_prob_band": {
+   "low": 30.2,
+   "high": 30.2,
+   "gtd_count": 0
+  },
+  "expected_margin": -7.53,
+  "expected_score": {
+   "home": 108.1,
+   "away": 115.6
+  },
+  "margin_breakdown": [
+   {
+    "label": "Net Rating Diff",
+    "points": -13.1,
+    "detail": "LA Clippers -5.1 vs Minnesota Timberwolves +8.0, proj. 99.8 possessions"
+   },
+   {
+    "label": "Home Advantage",
+    "points": 2.3,
+    "detail": "League-measured average"
+   },
+   {
+    "label": "Back-to-Back",
+    "points": 0.0,
+    "detail": "Both teams rested"
+   },
+   {
+    "label": "Absences",
+    "points": 3.27,
+    "detail": "LA Clippers 2 out (32 min) costing 0.0 pts, Minnesota Timberwolves 4 out (97 min) costing 3.3 pts · LA Clippers and Minnesota Timberwolves: official report not filed yet, ESPN injury list used · Bradley Beal out all season, already baked into team rating"
+   }
+  ],
+  "ratings": {
+   "home": {
+    "net": -5.1,
+    "off": 111.1,
+    "def": 116.2,
+    "pace": 98.8,
+    "games": 19,
+    "carry": 0.29,
+    "roster": 0.275
+   },
+   "away": {
+    "net": 8.0,
+    "off": 114.4,
+    "def": 106.4,
+    "pace": 100.9,
+    "games": 21,
+    "carry": 0.245,
+    "roster": 0.233
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Jordan Miller",
+     "mpg": 21.5,
+     "nth_out": 1,
+     "value": 0.2,
+     "cost": -0.04,
+     "no_minutes": false,
+     "ppg": 9.7,
+     "source": "espn"
+    },
+    {
+     "player": "Yanic Konan Niederhauser",
+     "mpg": 10.7,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.4,
+     "source": "espn"
+    },
+    {
+     "player": "Bradley Beal",
+     "mpg": 0.0,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": true,
+     "source": "espn"
+    }
+   ],
+   "away": [
+    {
+     "player": "Anthony Edwards",
+     "mpg": 26.3,
+     "nth_out": 1,
+     "value": 11.9,
+     "cost": -2.49,
+     "no_minutes": false,
+     "ppg": 23.6,
+     "source": "espn"
+    },
+    {
+     "player": "LaMelo Ball",
+     "mpg": 26.8,
+     "nth_out": 1,
+     "value": 3.9,
+     "cost": -0.82,
+     "no_minutes": false,
+     "ppg": 15.8,
+     "source": "espn"
+    },
+    {
+     "player": "Donte DiVincenzo",
+     "mpg": 29.5,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 11.8,
+     "source": "espn"
+    },
+    {
+     "player": "Jaylen Clark",
+     "mpg": 14.4,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.9,
+     "source": "espn"
+    }
+   ]
+  },
+  "gtd": {
+   "home": [],
+   "away": []
+  },
+  "lineups": {
+   "season": "2026-27",
+   "games": {
+    "home": 19,
+    "away": 21
+   },
+   "home": [
+    {
+     "player": "Darius Garland",
+     "player_id": 1629636,
+     "position": "G",
+     "starter": true,
+     "games": 19,
+     "starts": 19,
+     "start_rate": 100,
+     "mpg": 32.9,
+     "ppg": 20.1,
+     "rpg": 2.1,
+     "apg": 6.6
+    },
+    {
+     "player": "Rui Hachimura",
+     "player_id": 1629060,
+     "position": "F",
+     "starter": true,
+     "games": 17,
+     "starts": 17,
+     "start_rate": 100,
+     "mpg": 30.3,
+     "ppg": 14.6,
+     "rpg": 6.4,
+     "apg": 2.0
+    },
+    {
+     "player": "Derrick Jones Jr.",
+     "player_id": 1627884,
+     "position": "F",
+     "starter": true,
+     "games": 18,
+     "starts": 18,
+     "start_rate": 100,
+     "mpg": 27.8,
+     "ppg": 10.2,
+     "rpg": 4.4,
+     "apg": 1.3
+    },
+    {
+     "player": "Kris Dunn",
+     "player_id": 1627739,
+     "position": "G",
+     "starter": true,
+     "games": 19,
+     "starts": 19,
+     "start_rate": 100,
+     "mpg": 25.1,
+     "ppg": 7.2,
+     "rpg": 4.1,
+     "apg": 4.1
+    },
+    {
+     "player": "Isaiah Jackson",
+     "player_id": 1630543,
+     "position": "F",
+     "starter": true,
+     "games": 18,
+     "starts": 18,
+     "start_rate": 100,
+     "mpg": 16.7,
+     "ppg": 7.5,
+     "rpg": 4.6,
+     "apg": 1.7
+    },
+    {
+     "player": "Brandon Ingram",
+     "player_id": 1627742,
+     "position": "F",
+     "starter": false,
+     "games": 4,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 28.8,
+     "ppg": 14.2,
+     "rpg": 6.0,
+     "apg": 3.8
+    },
+    {
+     "player": "Brook Lopez",
+     "player_id": 201572,
+     "position": "C",
+     "starter": false,
+     "games": 19,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 24.4,
+     "ppg": 14.5,
+     "rpg": 5.2,
+     "apg": 1.8
+    },
+    {
+     "player": "Max Strus",
+     "player_id": 1629622,
+     "position": "G",
+     "starter": false,
+     "games": 13,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 24.0,
+     "ppg": 8.5,
+     "rpg": 3.8,
+     "apg": 3.1
+    }
+   ],
+   "away": [
+    {
+     "player": "Jaden McDaniels",
+     "player_id": 1630183,
+     "position": "F",
+     "starter": true,
+     "games": 21,
+     "starts": 21,
+     "start_rate": 100,
+     "mpg": 33.6,
+     "ppg": 18.2,
+     "rpg": 6.3,
+     "apg": 3.6
+    },
+    {
+     "player": "Jonathan Kuminga",
+     "player_id": 1630228,
+     "position": "F",
+     "starter": true,
+     "games": 20,
+     "starts": 20,
+     "start_rate": 100,
+     "mpg": 31.4,
+     "ppg": 13.3,
+     "rpg": 5.3,
+     "apg": 2.6
+    },
+    {
+     "player": "Rudy Gobert",
+     "player_id": 203497,
+     "position": "C",
+     "starter": true,
+     "games": 20,
+     "starts": 20,
+     "start_rate": 100,
+     "mpg": 29.5,
+     "ppg": 8.3,
+     "rpg": 10.2,
+     "apg": 1.9
+    },
+    {
+     "player": "Ayo Dosunmu",
+     "player_id": 1630245,
+     "position": "G",
+     "starter": true,
+     "games": 21,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 32.4,
+     "ppg": 19.2,
+     "rpg": 4.4,
+     "apg": 3.9
+    },
+    {
+     "player": "Terrence Shannon Jr",
+     "player_id": 1630545,
+     "position": "G",
+     "starter": true,
+     "games": 18,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 23.6,
+     "ppg": 12.8,
+     "rpg": 3.4,
+     "apg": 3.1
+    },
+    {
+     "player": "Trey Lyles",
+     "player_id": 1626168,
+     "position": "F",
+     "starter": false,
+     "games": 21,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 19.4,
+     "ppg": 6.5,
+     "rpg": 4.2,
+     "apg": 1.2
+    },
+    {
+     "player": "Joan Beringer",
+     "player_id": 1642866,
+     "position": "F",
+     "starter": false,
+     "games": 21,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 17.0,
+     "ppg": 4.5,
+     "rpg": 6.0,
+     "apg": 0.5
+    },
+    {
+     "player": "Bones Hyland",
+     "player_id": 1630538,
+     "position": "G",
+     "starter": false,
+     "games": 21,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 15.5,
+     "ppg": 10.2,
+     "rpg": 1.6,
+     "apg": 3.0
+    }
+   ]
+  },
+  "actual_score": null,
+  "actual_winner": null,
+  "model_winner": "Minnesota Timberwolves",
+  "model_correct": null,
+  "model_version": "nba-v1.8",
+  "data_through": "2026-11-30",
+  "transition_preview": {
+   "team": "LAC",
+   "opponent": "MIN",
+   "games": [
+    20,
+    21
+   ],
+   "scored": 14.7,
+   "allowed": 13.4,
+   "league": 14.0,
+   "supported": false,
+   "steals": 8.8,
+   "stolen_from_opponent": 8.3,
+   "opponent_turnovers": 16.2,
+   "creator": {
+    "player": "Darius Garland",
+    "guards": [
+     "Kris Dunn",
+     "Max Strus"
+    ],
+    "games": 14,
+    "minutes": 33.1,
+    "assists": 6.8
+   }
+  },
+  "tip_et": "2026-12-02T22:30-05:00",
+  "injury_report": {
+   "final_check": null
+  },
+  "pick_updates": [
+   {
+    "at": "2026-12-02T00:33-05:00",
+    "pick": "MIN",
+    "prob": 69.8,
+    "reason": "Opening pick"
    }
   ]
  }
