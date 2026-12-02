@@ -5409,15 +5409,15 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 61.1,
-   "away": 38.9
+   "home": 61.3,
+   "away": 38.7
   },
   "win_prob_band": {
-   "low": 58.5,
+   "low": 61.3,
    "high": 61.3,
-   "gtd_count": 3
+   "gtd_count": 0
   },
-  "expected_margin": 3.98,
+  "expected_margin": 4.04,
   "expected_score": {
    "home": 113.6,
    "away": 109.6
@@ -5425,7 +5425,7 @@
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 1.5,
+    "points": 1.56,
     "detail": "Player ratings weighted by projected minutes in the available rotation"
    },
    {
@@ -5506,6 +5506,15 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 2.0
+    },
+    {
+     "player": "Isaac Jones",
+     "status": "Out",
+     "mpg": 1.22,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ],
    "away": [
@@ -5565,28 +5574,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Paul Reed",
-     "mpg": 24.5,
-     "value": 0.1,
-     "status": "Questionable",
-     "ppg": 11.0
-    },
-    {
-     "player": "Kevin Huerter",
-     "mpg": 24.9,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 9.0
-    },
-    {
-     "player": "Isaac Jones",
-     "status": "Questionable",
-     "mpg": 1.22,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -5893,6 +5881,12 @@
     "pick": "DET",
     "prob": 61.1,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-02T18:17-05:00",
+    "pick": "DET",
+    "prob": 61.3,
+    "reason": "Isaac Jones (DET) now out; Kevin Huerter (DET) cleared to play; Paul Reed (DET) cleared to play"
    }
   ]
  },
