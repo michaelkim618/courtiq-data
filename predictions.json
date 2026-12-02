@@ -6109,15 +6109,6 @@
      "ppg": 3.8
     },
     {
-     "player": "DaRon Holmes II",
-     "status": "Out",
-     "mpg": 2.93,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
-    },
-    {
      "player": "Cam Whitmore",
      "status": "Out",
      "mpg": 9.2,
@@ -6130,6 +6121,15 @@
      "player": "Bryce Hopkins",
      "status": "Out",
      "mpg": 10.17,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "DaRon Holmes II",
+     "status": "Out",
+     "mpg": 2.93,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -8209,7 +8209,7 @@
      "ppg": 6.4
     },
     {
-     "player": "Malik Dia",
+     "player": "Julian Reese",
      "status": "Out",
      "mpg": 4.58,
      "nth_out": 1,
@@ -8218,7 +8218,7 @@
      "no_minutes": false
     },
     {
-     "player": "Julian Reese",
+     "player": "Malik Dia",
      "status": "Out",
      "mpg": 4.58,
      "nth_out": 1,
@@ -9206,8 +9206,8 @@
   },
   "win_prob_band": {
    "low": 68.1,
-   "high": 68.1,
-   "gtd_count": 0
+   "high": 72.0,
+   "gtd_count": 1
   },
   "expected_margin": 6.64,
   "expected_score": {
@@ -9265,8 +9265,7 @@
      "value": 1.0,
      "cost": -0.22,
      "no_minutes": false,
-     "ppg": 11.5,
-     "source": "espn"
+     "ppg": 11.5
     }
    ],
    "away": [
@@ -9299,7 +9298,15 @@
    ]
   },
   "gtd": {
-   "home": [],
+   "home": [
+    {
+     "player": "Jalen Green",
+     "mpg": 26.4,
+     "value": 1.6,
+     "status": "Questionable",
+     "ppg": 13.3
+    }
+   ],
    "away": []
   },
   "lineups": {
@@ -9600,6 +9607,12 @@
     "pick": "PHX",
     "prob": 68.1,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-02T16:02-05:00",
+    "pick": "PHX",
+    "prob": 68.1,
+    "reason": "Jalen Green (PHX) now questionable"
    }
   ]
  },
@@ -9707,8 +9720,8 @@
   },
   "win_prob_band": {
    "low": 37.2,
-   "high": 39.0,
-   "gtd_count": 1
+   "high": 42.9,
+   "gtd_count": 2
   },
   "expected_margin": -4.6,
   "expected_score": {
@@ -9792,8 +9805,7 @@
      "value": 11.9,
      "cost": -2.49,
      "no_minutes": false,
-     "ppg": 23.6,
-     "source": "espn"
+     "ppg": 23.6
     },
     {
      "player": "LaMelo Ball",
@@ -9802,8 +9814,7 @@
      "value": 3.9,
      "cost": -0.82,
      "no_minutes": false,
-     "ppg": 15.8,
-     "source": "espn"
+     "ppg": 15.8
     },
     {
      "player": "Donte DiVincenzo",
@@ -9812,8 +9823,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 11.8,
-     "source": "espn"
+     "ppg": 11.8
     },
     {
      "player": "Jaylen Clark",
@@ -9822,8 +9832,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 4.9,
-     "source": "espn"
+     "ppg": 4.9
     }
    ]
   },
@@ -9837,7 +9846,15 @@
      "value": 0.0
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Rudy Gobert",
+     "mpg": 27.9,
+     "value": 0.0,
+     "status": "Questionable",
+     "ppg": 7.9
+    }
+   ]
   },
   "lineups": {
    "season": "2026-27",
@@ -10131,6 +10148,12 @@
     "pick": "MIN",
     "prob": 62.8,
     "reason": "Yanic Konan Niederhauser (LAC) no longer out; Yanic Konan Niederhauser (LAC) now questionable"
+   },
+   {
+    "at": "2026-12-02T16:02-05:00",
+    "pick": "MIN",
+    "prob": 62.8,
+    "reason": "Rudy Gobert (MIN) now questionable"
    }
   ]
  }
