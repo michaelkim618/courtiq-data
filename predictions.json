@@ -7475,7 +7475,7 @@
   },
   "tip_et": "2026-12-02T20:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:45 PM ET"
   },
   "pick_updates": [
    {
@@ -7987,7 +7987,7 @@
   },
   "tip_et": "2026-12-02T20:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:45 PM ET"
   },
   "pick_updates": [
    {
@@ -8532,7 +8532,7 @@
   },
   "tip_et": "2026-12-02T20:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:45 PM ET"
   },
   "pick_updates": [
    {
@@ -9088,7 +9088,7 @@
   },
   "tip_et": "2026-12-02T20:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:45 PM ET"
   },
   "pick_updates": [
    {
@@ -9216,28 +9216,28 @@
    "streak": -4
   },
   "win_prob": {
-   "home": 68.1,
-   "away": 31.9
+   "home": 72.0,
+   "away": 28.0
   },
   "win_prob_band": {
-   "low": 68.1,
+   "low": 72.0,
    "high": 72.0,
-   "gtd_count": 1
+   "gtd_count": 0
   },
-  "expected_margin": 6.64,
+  "expected_margin": 8.22,
   "expected_score": {
-   "home": 116.2,
-   "away": 109.6
+   "home": 117.0,
+   "away": 108.8
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 6.91,
+    "points": 8.43,
     "detail": "Player ratings weighted by projected minutes in the available rotation"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 1.03,
+    "points": 1.09,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -9273,6 +9273,15 @@
   },
   "absences": {
    "home": [
+    {
+     "player": "Jalen Green",
+     "mpg": 26.4,
+     "nth_out": 1,
+     "value": 1.6,
+     "cost": -0.34,
+     "no_minutes": false,
+     "ppg": 13.3
+    },
     {
      "player": "Mark Williams",
      "mpg": 23.6,
@@ -9313,15 +9322,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Jalen Green",
-     "mpg": 26.4,
-     "value": 1.6,
-     "status": "Questionable",
-     "ppg": 13.3
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -9371,19 +9372,6 @@
      "apg": 2.5
     },
     {
-     "player": "Jalen Green",
-     "player_id": 1630224,
-     "position": "G",
-     "starter": true,
-     "games": 20,
-     "starts": 20,
-     "start_rate": 100,
-     "mpg": 27.3,
-     "ppg": 13.1,
-     "rpg": 3.6,
-     "apg": 3.0
-    },
-    {
      "player": "Khaman Maluach",
      "player_id": 1642863,
      "position": "C",
@@ -9400,7 +9388,7 @@
      "player": "Collin Gillespie",
      "player_id": 1631221,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 20,
      "starts": 0,
      "start_rate": 0,
@@ -9434,6 +9422,19 @@
      "ppg": 8.3,
      "rpg": 4.3,
      "apg": 2.6
+    },
+    {
+     "player": "Luke Kennard",
+     "player_id": 1628379,
+     "position": "G",
+     "starter": false,
+     "games": 19,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 17.1,
+     "ppg": 7.8,
+     "rpg": 1.7,
+     "apg": 1.6
     }
    ],
    "away": [
@@ -9551,10 +9552,10 @@
   "data_through": "2026-12-01",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 9.92,
+   "expected_margin": 9.58,
    "win_prob": {
-    "home": 75.3,
-    "away": 24.7
+    "home": 74.6,
+    "away": 25.4
    }
   },
   "transition_preview": {
@@ -9628,6 +9629,12 @@
     "pick": "PHX",
     "prob": 68.1,
     "reason": "Jalen Green (PHX) now questionable"
+   },
+   {
+    "at": "2026-12-02T19:47-05:00",
+    "pick": "PHX",
+    "prob": 72.0,
+    "reason": "Jalen Green (PHX) now out"
    }
   ]
  },
