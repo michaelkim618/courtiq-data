@@ -9737,28 +9737,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 39.3,
-   "away": 60.7
+   "home": 44.2,
+   "away": 55.8
   },
   "win_prob_band": {
-   "low": 38.6,
-   "high": 44.9,
-   "gtd_count": 2
+   "low": 44.2,
+   "high": 44.2,
+   "gtd_count": 0
   },
-  "expected_margin": -3.85,
+  "expected_margin": -2.05,
   "expected_score": {
-   "home": 109.6,
-   "away": 113.5
+   "home": 110.5,
+   "away": 112.6
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -5.02,
+    "points": -3.78,
     "detail": "Player ratings weighted by projected minutes in the available rotation"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -2.52,
+    "points": -1.96,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -9807,6 +9807,15 @@
      "cost": -1.22,
      "no_minutes": false,
      "ppg": 20.3
+    },
+    {
+     "player": "Rui Hachimura",
+     "mpg": 28.6,
+     "nth_out": 1,
+     "value": 2.2,
+     "cost": -0.46,
+     "no_minutes": false,
+     "ppg": 14.9
     },
     {
      "player": "Jordan Miller",
@@ -9864,6 +9873,15 @@
      "ppg": 11.8
     },
     {
+     "player": "Rudy Gobert",
+     "mpg": 27.9,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 7.9
+    },
+    {
      "player": "Jaylen Clark",
      "mpg": 14.4,
      "nth_out": 1,
@@ -9875,24 +9893,8 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Rui Hachimura",
-     "mpg": 28.6,
-     "value": 2.2,
-     "status": "Questionable",
-     "ppg": 14.9
-    }
-   ],
-   "away": [
-    {
-     "player": "Rudy Gobert",
-     "mpg": 27.9,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 7.9
-    }
-   ]
+   "home": [],
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -9913,19 +9915,6 @@
      "ppg": 20.4,
      "rpg": 2.1,
      "apg": 6.7
-    },
-    {
-     "player": "Rui Hachimura",
-     "player_id": 1629060,
-     "position": "F",
-     "starter": true,
-     "games": 18,
-     "starts": 18,
-     "start_rate": 100,
-     "mpg": 30.4,
-     "ppg": 14.7,
-     "rpg": 6.2,
-     "apg": 1.9
     },
     {
      "player": "Derrick Jones Jr.",
@@ -9970,7 +9959,7 @@
      "player": "Max Strus",
      "player_id": 1629622,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 14,
      "starts": 0,
      "start_rate": 0,
@@ -10004,6 +9993,19 @@
      "ppg": 10.4,
      "rpg": 3.3,
      "apg": 2.6
+    },
+    {
+     "player": "Kobe Sanders",
+     "player_id": 1642920,
+     "position": "G",
+     "starter": false,
+     "games": 19,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 18.7,
+     "ppg": 6.6,
+     "rpg": 2.2,
+     "apg": 1.9
     }
    ],
    "away": [
@@ -10032,19 +10034,6 @@
      "ppg": 13.7,
      "rpg": 5.4,
      "apg": 2.7
-    },
-    {
-     "player": "Rudy Gobert",
-     "player_id": 203497,
-     "position": "C",
-     "starter": true,
-     "games": 21,
-     "starts": 21,
-     "start_rate": 100,
-     "mpg": 29.5,
-     "ppg": 8.5,
-     "rpg": 10.2,
-     "apg": 1.9
     },
     {
      "player": "Ayo Dosunmu",
@@ -10076,7 +10065,7 @@
      "player": "Trey Lyles",
      "player_id": 1626168,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 22,
      "starts": 0,
      "start_rate": 0,
@@ -10110,6 +10099,19 @@
      "ppg": 10.5,
      "rpg": 1.7,
      "apg": 3.3
+    },
+    {
+     "player": "Zyon Pullin",
+     "player_id": 1642389,
+     "position": "G",
+     "starter": false,
+     "games": 7,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 7.1,
+     "ppg": 2.9,
+     "rpg": 1.3,
+     "apg": 0.9
     }
    ]
   },
@@ -10121,10 +10123,10 @@
   "data_through": "2026-12-01",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -8.4,
+   "expected_margin": -8.86,
    "win_prob": {
-    "home": 28.1,
-    "away": 71.9
+    "home": 27.1,
+    "away": 72.9
    }
   },
   "transition_preview": {
@@ -10198,6 +10200,12 @@
     "pick": "MIN",
     "prob": 60.7,
     "reason": "Brandon Ingram (LAC) now out; Yanic Konan Niederhauser (LAC) now out; Rui Hachimura (LAC) now questionable"
+   },
+   {
+    "at": "2026-12-02T21:17-05:00",
+    "pick": "MIN",
+    "prob": 55.8,
+    "reason": "Rudy Gobert (MIN) now out; Rui Hachimura (LAC) now out"
    }
   ]
  }
