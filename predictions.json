@@ -2139,33 +2139,33 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 58.8,
-   "away": 41.2
+   "home": 44.0,
+   "away": 56.0
   },
   "win_prob_band": {
-   "low": 58.8,
-   "high": 58.8,
+   "low": 44.0,
+   "high": 44.0,
    "gtd_count": 0
   },
-  "expected_margin": 3.13,
+  "expected_margin": -2.14,
   "expected_score": {
-   "home": 115.0,
-   "away": 111.8
+   "home": 112.3,
+   "away": 114.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 1.74,
-    "detail": "Player ratings weighted by projected minutes in the available rotation"
+    "points": -4.38,
+    "detail": "Projected minutes and player ratings (+1.74), adjusted by the two latest comparable results where available (-6.13)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.18,
+    "points": 1.04,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
     "label": "Home Advantage",
-    "points": 1.21,
+    "points": 1.2,
     "detail": "Fitted with the player ratings"
    },
    {
@@ -2487,9 +2487,9 @@
   },
   "actual_score": null,
   "actual_winner": null,
-  "model_winner": "Atlanta Hawks",
+  "model_winner": "Philadelphia 76ers",
   "model_correct": null,
-  "model_version": "nba-v2.3",
+  "model_version": "nba-v2.4",
   "data_through": "2026-12-03",
   "team_model": {
    "model_version": "nba-v1.8",
@@ -2500,28 +2500,28 @@
    }
   },
   "transition_preview": {
-   "team": "PHI",
-   "opponent": "ATL",
+   "team": "ATL",
+   "opponent": "PHI",
    "games": [
-    23,
-    20
+    20,
+    23
    ],
-   "scored": 17.0,
-   "allowed": 12.2,
+   "scored": 17.8,
+   "allowed": 16.1,
    "league": 14.0,
-   "supported": false,
-   "steals": 8,
-   "stolen_from_opponent": 9.3,
-   "opponent_turnovers": 15.2,
+   "supported": true,
+   "steals": 10.3,
+   "stolen_from_opponent": 6.3,
+   "opponent_turnovers": 12.1,
    "creator": {
-    "player": "LeBron James",
+    "player": "Jalen Johnson",
     "guards": [
-     "Tyrese Maxey",
-     "VJ Edgecombe"
+     "Dyson Daniels",
+     "Nickeil Alexander-Walker"
     ],
-    "games": 15,
-    "minutes": 32.7,
-    "assists": 7
+    "games": 17,
+    "minutes": 34.1,
+    "assists": 6.7
    }
   },
   "tip_et": "2026-12-04T19:00-05:00",
@@ -2534,6 +2534,12 @@
     "pick": "ATL",
     "prob": 58.8,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-04T13:16-05:00",
+    "pick": "PHI",
+    "prob": 56.0,
+    "reason": "Model v2.4: available rotation adjusted by the two latest comparable results"
    }
   ]
  },
@@ -2636,33 +2642,33 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 27.6,
-   "away": 72.4
+   "home": 24.9,
+   "away": 75.1
   },
   "win_prob_band": {
-   "low": 27.6,
-   "high": 30.4,
+   "low": 19.3,
+   "high": 24.9,
    "gtd_count": 3
   },
-  "expected_margin": -8.41,
+  "expected_margin": -9.56,
   "expected_score": {
-   "home": 108.1,
-   "away": 116.5
+   "home": 107.6,
+   "away": 117.1
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -8.19,
-    "detail": "Player ratings weighted by projected minutes in the available rotation"
+    "points": -9.64,
+    "detail": "Projected minutes and player ratings (-8.19), adjusted by the two latest comparable results where available (-1.45)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.72,
+    "points": -1.41,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
     "label": "Home Advantage",
-    "points": 1.21,
+    "points": 1.2,
     "detail": "Fitted with the player ratings"
    },
    {
@@ -2991,7 +2997,7 @@
   "actual_winner": null,
   "model_winner": "San Antonio Spurs",
   "model_correct": null,
-  "model_version": "nba-v2.3",
+  "model_version": "nba-v2.4",
   "data_through": "2026-12-03",
   "team_model": {
    "model_version": "nba-v1.8",
@@ -3036,6 +3042,12 @@
     "pick": "SAS",
     "prob": 72.4,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-04T13:16-05:00",
+    "pick": "SAS",
+    "prob": 75.1,
+    "reason": "Model v2.4: available rotation adjusted by the two latest comparable results"
    }
   ]
  }
