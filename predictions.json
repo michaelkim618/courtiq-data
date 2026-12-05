@@ -2642,28 +2642,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 24.9,
-   "away": 75.1
+   "home": 19.2,
+   "away": 80.8
   },
   "win_prob_band": {
-   "low": 19.3,
-   "high": 24.9,
-   "gtd_count": 3
+   "low": 19.2,
+   "high": 19.2,
+   "gtd_count": 0
   },
-  "expected_margin": -9.56,
+  "expected_margin": -12.29,
   "expected_score": {
-   "home": 107.6,
-   "away": 117.1
+   "home": 106.2,
+   "away": 118.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -9.64,
-    "detail": "Projected minutes and player ratings (-8.19), adjusted by the two latest comparable results where available (-1.45)"
+    "points": -12.87,
+    "detail": "Projected minutes and player ratings (-7.23), adjusted by the two latest comparable results where available (-5.64)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.41,
+    "points": -0.91,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -2705,6 +2705,15 @@
   "absences": {
    "home": [
     {
+     "player": "Caleb Martin",
+     "mpg": 21.4,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 6.0
+    },
+    {
      "player": "Sergio de Larrea",
      "mpg": 20.4,
      "nth_out": 1,
@@ -2712,6 +2721,15 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 8.4
+    },
+    {
+     "player": "Marcus Sasser",
+     "mpg": 14.6,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 5.1
     },
     {
      "player": "Dereck Lively II",
@@ -2751,27 +2769,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Caleb Martin",
-     "mpg": 21.4,
-     "value": 0.0,
-     "status": "Doubtful",
-     "ppg": 6.0
-    },
-    {
-     "player": "Tobi Lawal",
-     "status": "Questionable",
-     "mpg": 10.48,
-     "value": 0.0
-    },
-    {
-     "player": "Marcus Sasser",
-     "status": "Doubtful",
-     "mpg": 7.91,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -2873,17 +2871,17 @@
      "apg": 1.1
     },
     {
-     "player": "Caleb Martin",
-     "player_id": 1628997,
+     "player": "Morez Johnson Jr.",
+     "player_id": 1643516,
      "position": "F",
      "starter": false,
-     "games": 15,
+     "games": 20,
      "starts": 0,
      "start_rate": 0,
-     "mpg": 22.0,
-     "ppg": 6.5,
-     "rpg": 3.5,
-     "apg": 2.7
+     "mpg": 18.0,
+     "ppg": 6.6,
+     "rpg": 4.8,
+     "apg": 1.5
     }
    ],
    "away": [
@@ -3048,6 +3046,12 @@
     "pick": "SAS",
     "prob": 75.1,
     "reason": "Model v2.4: available rotation adjusted by the two latest comparable results"
+   },
+   {
+    "at": "2026-12-04T20:47-05:00",
+    "pick": "SAS",
+    "prob": 80.8,
+    "reason": "Caleb Martin (DAL) now out; Marcus Sasser (DAL) now out; Tobi Lawal (DAL) cleared to play"
    }
   ]
  }
