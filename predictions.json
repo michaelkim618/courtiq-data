@@ -1844,28 +1844,28 @@
    "streak": -3
   },
   "win_prob": {
-   "home": 48.4,
-   "away": 51.6
+   "home": 46.7,
+   "away": 53.3
   },
   "win_prob_band": {
-   "low": 43.7,
-   "high": 48.4,
-   "gtd_count": 2
+   "low": 46.7,
+   "high": 46.7,
+   "gtd_count": 0
   },
-  "expected_margin": -0.56,
+  "expected_margin": -1.17,
   "expected_score": {
-   "home": 113.1,
-   "away": 113.6
+   "home": 112.8,
+   "away": 114.0
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -0.7,
-    "detail": "Projected minutes and player ratings (-1.30), adjusted by the two latest comparable results where available (+0.61)"
+    "points": -1.02,
+    "detail": "Projected minutes and player ratings (-3.11), adjusted by the two latest comparable results where available (+2.09)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.41,
+    "points": 0.12,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -1923,6 +1923,15 @@
      "cost": -1.48,
      "no_minutes": false,
      "ppg": 19.4
+    },
+    {
+     "player": "Jrue Holiday",
+     "mpg": 26.6,
+     "nth_out": 1,
+     "value": 1.0,
+     "cost": -0.22,
+     "no_minutes": false,
+     "ppg": 12.9
     },
     {
      "player": "Vit Krejci",
@@ -1999,21 +2008,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Jrue Holiday",
-     "mpg": 26.6,
-     "value": 1.0,
-     "status": "Questionable",
-     "ppg": 12.9
-    },
-    {
-     "player": "Robert Williams III",
-     "status": "Questionable",
-     "mpg": 16.92,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -2076,23 +2071,10 @@
      "apg": 5.6
     },
     {
-     "player": "Jrue Holiday",
-     "player_id": 201950,
-     "position": "G",
-     "starter": true,
-     "games": 22,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 28.1,
-     "ppg": 13.8,
-     "rpg": 3.8,
-     "apg": 4.5
-    },
-    {
      "player": "Sidy Cissoko",
      "player_id": 1631321,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 22,
      "starts": 0,
      "start_rate": 0,
@@ -2126,6 +2108,19 @@
      "ppg": 6.5,
      "rpg": 6.2,
      "apg": 1.0
+    },
+    {
+     "player": "Chris Youngblood",
+     "player_id": 1642959,
+     "position": "G",
+     "starter": false,
+     "games": 7,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 12.7,
+     "ppg": 5.1,
+     "rpg": 1.4,
+     "apg": 0.9
     }
    ],
    "away": [
@@ -2243,10 +2238,10 @@
   "data_through": "2026-12-04",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -0.2,
+   "expected_margin": -0.42,
    "win_prob": {
-    "home": 49.4,
-    "away": 50.6
+    "home": 48.8,
+    "away": 51.2
    }
   },
   "transition_preview": {
@@ -2290,6 +2285,12 @@
     "pick": "MEM",
     "prob": 51.6,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-05T16:02-05:00",
+    "pick": "MEM",
+    "prob": 53.3,
+    "reason": "Jrue Holiday (POR) now out; Robert Williams III (POR) cleared to play"
    }
   ]
  }
