@@ -1363,24 +1363,24 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 47.8,
-   "away": 52.2
+   "home": 47.9,
+   "away": 52.1
   },
   "win_prob_band": {
-   "low": 47.8,
+   "low": 47.9,
    "high": 47.9,
-   "gtd_count": 1
+   "gtd_count": 0
   },
-  "expected_margin": -0.78,
+  "expected_margin": -0.75,
   "expected_score": {
    "home": 107.5,
-   "away": 108.3
+   "away": 108.2
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -0.0,
-    "detail": "Projected minutes and player ratings (-1.18), adjusted by the two latest comparable results where available (+1.18)"
+    "points": 0.03,
+    "detail": "Projected minutes and player ratings (-1.14), adjusted by the two latest comparable results where available (+1.17)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -1451,19 +1451,21 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 2.0
+    },
+    {
+     "player": "Isaac Jones",
+     "mpg": 5.8,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 2.4
     }
    ],
    "away": []
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Isaac Jones",
-     "status": "Questionable",
-     "mpg": 1.04,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -1734,6 +1736,12 @@
     "pick": "BOS",
     "prob": 52.2,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-05T12:48-05:00",
+    "pick": "BOS",
+    "prob": 52.1,
+    "reason": "Isaac Jones (DET) now out"
    }
   ]
  },
