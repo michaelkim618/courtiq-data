@@ -1371,7 +1371,7 @@
    "high": 47.9,
    "gtd_count": 0
   },
-  "expected_margin": -0.75,
+  "expected_margin": -0.76,
   "expected_score": {
    "home": 107.5,
    "away": 108.2
@@ -1379,8 +1379,8 @@
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 0.03,
-    "detail": "Projected minutes and player ratings (-1.14), adjusted by the two latest comparable results where available (+1.17)"
+    "points": 0.01,
+    "detail": "Projected minutes and player ratings (-1.15), adjusted by the two latest comparable results where available (+1.17)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -1389,7 +1389,7 @@
    },
    {
     "label": "Home Advantage",
-    "points": 1.2,
+    "points": 1.21,
     "detail": "Fitted with the player ratings"
    },
    {
@@ -1844,15 +1844,15 @@
    "streak": -3
   },
   "win_prob": {
-   "home": 48.5,
-   "away": 51.5
+   "home": 48.4,
+   "away": 51.6
   },
   "win_prob_band": {
    "low": 43.7,
-   "high": 48.5,
+   "high": 48.4,
    "gtd_count": 2
   },
-  "expected_margin": -0.54,
+  "expected_margin": -0.56,
   "expected_score": {
    "home": 113.1,
    "away": 113.6
@@ -1860,8 +1860,8 @@
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -0.67,
-    "detail": "Projected minutes and player ratings (-1.28), adjusted by the two latest comparable results where available (+0.61)"
+    "points": -0.7,
+    "detail": "Projected minutes and player ratings (-1.30), adjusted by the two latest comparable results where available (+0.61)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -1870,7 +1870,7 @@
    },
    {
     "label": "Home Advantage",
-    "points": 1.2,
+    "points": 1.21,
     "detail": "Fitted with the player ratings"
    },
    {
@@ -2284,6 +2284,12 @@
     "pick": "MEM",
     "prob": 51.5,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-05T13:18-05:00",
+    "pick": "MEM",
+    "prob": 51.6,
+    "reason": "win probability moved with the latest report"
    }
   ]
  }
