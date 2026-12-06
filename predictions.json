@@ -4062,24 +4062,24 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 35.2,
-   "away": 64.8
+   "home": 35.8,
+   "away": 64.2
   },
   "win_prob_band": {
-   "low": 35.2,
-   "high": 37.6,
-   "gtd_count": 3
+   "low": 35.8,
+   "high": 37.9,
+   "gtd_count": 2
   },
-  "expected_margin": -5.37,
+  "expected_margin": -5.14,
   "expected_score": {
-   "home": 110.2,
-   "away": 115.6
+   "home": 110.3,
+   "away": 115.4
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -4.14,
-    "detail": "Projected minutes and player ratings (-1.82), adjusted by the two latest comparable results where available (-2.32)"
+    "points": -3.91,
+    "detail": "Projected minutes and player ratings (-1.53), adjusted by the two latest comparable results where available (-2.38)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -4167,6 +4167,15 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": true
+    },
+    {
+     "player": "Nikola Topic",
+     "status": "Out",
+     "mpg": 11.41,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ],
    "away": [
@@ -4187,12 +4196,6 @@
      "player": "Josh Dix",
      "status": "Probable",
      "mpg": 17.72,
-     "value": 0.0
-    },
-    {
-     "player": "Nique Clifford",
-     "status": "Probable",
-     "mpg": 15.16,
      "value": 0.0
     },
     {
@@ -4472,6 +4475,12 @@
     "pick": "LAL",
     "prob": 64.8,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-06T10:33-05:00",
+    "pick": "LAL",
+    "prob": 64.2,
+    "reason": "Nikola Topic (OKC) now out; Nique Clifford (OKC) cleared to play"
    }
   ]
  },
