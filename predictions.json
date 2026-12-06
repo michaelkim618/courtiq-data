@@ -2533,8 +2533,8 @@
   },
   "win_prob_band": {
    "low": 40.1,
-   "high": 44.1,
-   "gtd_count": 1
+   "high": 44.6,
+   "gtd_count": 2
   },
   "expected_margin": -2.08,
   "expected_score": {
@@ -2655,18 +2655,18 @@
      "no_minutes": true
     },
     {
-     "player": "Colin Castleton",
+     "player": "Alex Morales",
      "status": "Out",
-     "mpg": 0.73,
+     "mpg": 6.75,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "Alex Morales",
+     "player": "Colin Castleton",
      "status": "Out",
-     "mpg": 6.75,
+     "mpg": 0.73,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -2676,6 +2676,13 @@
   },
   "gtd": {
    "home": [
+    {
+     "player": "Meleek Thomas",
+     "mpg": 22.4,
+     "value": 2.3,
+     "status": "Questionable",
+     "ppg": 12.3
+    },
     {
      "player": "Jarrett Allen",
      "mpg": 27.1,
@@ -2954,6 +2961,12 @@
     "pick": "ORL",
     "prob": 55.9,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-06T13:02-05:00",
+    "pick": "ORL",
+    "prob": 55.9,
+    "reason": "Meleek Thomas (CLE) now questionable"
    }
   ]
  },
@@ -3056,28 +3069,28 @@
    "streak": -4
   },
   "win_prob": {
-   "home": 80.6,
-   "away": 19.4
+   "home": 79.4,
+   "away": 20.6
   },
   "win_prob_band": {
-   "low": 77.0,
-   "high": 80.6,
-   "gtd_count": 2
+   "low": 75.7,
+   "high": 79.4,
+   "gtd_count": 1
   },
-  "expected_margin": 12.22,
+  "expected_margin": 11.59,
   "expected_score": {
-   "home": 117.0,
-   "away": 104.8
+   "home": 116.7,
+   "away": 105.1
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 10.04,
-    "detail": "Projected minutes and player ratings (+7.09), adjusted by the two latest comparable results where available (+2.95)"
+    "points": 9.48,
+    "detail": "Projected minutes and player ratings (+6.63), adjusted by the two latest comparable results where available (+2.84)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.97,
+    "points": 0.9,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -3150,6 +3163,15 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 7.2
+    },
+    {
+     "player": "Deandre Ayton",
+     "mpg": 13.3,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 3.6
     }
    ]
   },
@@ -3163,14 +3185,7 @@
      "ppg": 15.0
     }
    ],
-   "away": [
-    {
-     "player": "Deandre Ayton",
-     "status": "Questionable",
-     "mpg": 9.85,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -3440,6 +3455,12 @@
     "pick": "NYK",
     "prob": 80.6,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-06T13:02-05:00",
+    "pick": "NYK",
+    "prob": 79.4,
+    "reason": "Deandre Ayton (WAS) now out"
    }
   ]
  },
@@ -3546,9 +3567,9 @@
    "away": 31.0
   },
   "win_prob_band": {
-   "low": 69.0,
+   "low": 62.7,
    "high": 69.0,
-   "gtd_count": 0
+   "gtd_count": 1
   },
   "expected_margin": 6.99,
   "expected_score": {
@@ -3689,7 +3710,15 @@
    ]
   },
   "gtd": {
-   "home": [],
+   "home": [
+    {
+     "player": "Jaden McDaniels",
+     "mpg": 31.5,
+     "value": 3.6,
+     "status": "Questionable",
+     "ppg": 17.7
+    }
+   ],
    "away": []
   },
   "lineups": {
@@ -3960,6 +3989,12 @@
     "pick": "MIN",
     "prob": 69.0,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-06T13:02-05:00",
+    "pick": "MIN",
+    "prob": 69.0,
+    "reason": "Jaden McDaniels (MIN) now questionable"
    }
   ]
  },
