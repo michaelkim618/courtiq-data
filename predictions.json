@@ -3082,28 +3082,28 @@
    "streak": -4
   },
   "win_prob": {
-   "home": 79.4,
-   "away": 20.6
+   "home": 75.6,
+   "away": 24.4
   },
   "win_prob_band": {
    "low": 75.6,
-   "high": 79.4,
-   "gtd_count": 1
+   "high": 75.6,
+   "gtd_count": 0
   },
-  "expected_margin": 11.58,
+  "expected_margin": 9.81,
   "expected_score": {
-   "home": 116.7,
-   "away": 105.1
+   "home": 115.8,
+   "away": 106.0
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 9.48,
-    "detail": "Projected minutes and player ratings (+6.63), adjusted by the two latest comparable results where available (+2.84)"
+    "points": 7.59,
+    "detail": "Projected minutes and player ratings (+4.97), adjusted by the two latest comparable results where available (+2.62)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.9,
+    "points": 1.02,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -3139,6 +3139,15 @@
   },
   "absences": {
    "home": [
+    {
+     "player": "OG Anunoby",
+     "mpg": 31.5,
+     "nth_out": 1,
+     "value": 0.9,
+     "cost": -0.2,
+     "no_minutes": false,
+     "ppg": 15.0
+    },
     {
      "player": "Jordan Clarkson",
      "mpg": 10.2,
@@ -3189,15 +3198,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "OG Anunoby",
-     "mpg": 31.5,
-     "value": 0.9,
-     "status": "Questionable",
-     "ppg": 15.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -3219,19 +3220,6 @@
      "ppg": 25.3,
      "rpg": 3.1,
      "apg": 6.0
-    },
-    {
-     "player": "OG Anunoby",
-     "player_id": 1628384,
-     "position": "F",
-     "starter": true,
-     "games": 18,
-     "starts": 18,
-     "start_rate": 100,
-     "mpg": 34.1,
-     "ppg": 16.2,
-     "rpg": 5.5,
-     "apg": 2.2
     },
     {
      "player": "Karl-Anthony Towns",
@@ -3276,7 +3264,7 @@
      "player": "Landry Shamet",
      "player_id": 1629013,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 22,
      "starts": 0,
      "start_rate": 0,
@@ -3310,6 +3298,19 @@
      "ppg": 3.7,
      "rpg": 7.4,
      "apg": 0.9
+    },
+    {
+     "player": "Tyler Kolek",
+     "player_id": 1642278,
+     "position": "G",
+     "starter": false,
+     "games": 19,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 12.3,
+     "ppg": 3.5,
+     "rpg": 1.8,
+     "apg": 3.6
     }
    ],
    "away": [
@@ -3427,10 +3428,10 @@
   "data_through": "2026-12-05",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 12.53,
+   "expected_margin": 12.34,
    "win_prob": {
-    "home": 80.6,
-    "away": 19.4
+    "home": 80.3,
+    "away": 19.7
    }
   },
   "transition_preview": {
@@ -3474,6 +3475,12 @@
     "pick": "NYK",
     "prob": 79.4,
     "reason": "Deandre Ayton (WAS) now out"
+   },
+   {
+    "at": "2026-12-06T16:32-05:00",
+    "pick": "NYK",
+    "prob": 75.6,
+    "reason": "OG Anunoby (NYK) now out"
    }
   ]
  },
