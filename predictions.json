@@ -1554,15 +1554,15 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 85.0,
-   "away": 15.0
+   "home": 85.1,
+   "away": 14.9
   },
   "win_prob_band": {
    "low": 84.9,
-   "high": 85.7,
+   "high": 85.8,
    "gtd_count": 2
   },
-  "expected_margin": 14.66,
+  "expected_margin": 14.7,
   "expected_score": {
    "home": 119.9,
    "away": 105.2
@@ -1570,12 +1570,12 @@
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 12.24,
-    "detail": "Projected minutes and player ratings (+6.72), adjusted by the two latest comparable results where available (+5.52)"
+    "points": 12.32,
+    "detail": "Projected minutes and player ratings (+6.48), adjusted by the two latest comparable results where available (+5.84)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 1.22,
+    "points": 1.18,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -1629,6 +1629,15 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 13.6
+    },
+    {
+     "player": "Pat Spencer",
+     "status": "Out",
+     "mpg": 2.33,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ]
   },
@@ -1924,6 +1933,12 @@
     "pick": "HOU",
     "prob": 85.0,
     "reason": "Dejounte Murray (PHX) now out"
+   },
+   {
+    "at": "2026-12-06T14:47-05:00",
+    "pick": "HOU",
+    "prob": 85.1,
+    "reason": "Pat Spencer (PHX) now out"
    }
   ]
  },
