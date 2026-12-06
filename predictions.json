@@ -1560,7 +1560,7 @@
   "win_prob_band": {
    "low": 84.9,
    "high": 85.7,
-   "gtd_count": 3
+   "gtd_count": 2
   },
   "expected_margin": 14.66,
   "expected_score": {
@@ -1620,6 +1620,15 @@
      "cost": -0.22,
      "no_minutes": false,
      "ppg": 11.5
+    },
+    {
+     "player": "Dejounte Murray",
+     "mpg": 30.4,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 13.6
     }
    ]
   },
@@ -1639,15 +1648,7 @@
      "value": 0.0
     }
    ],
-   "away": [
-    {
-     "player": "Dejounte Murray",
-     "mpg": 30.4,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 13.6
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -1876,7 +1877,7 @@
   "data_through": "2026-12-05",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 11.37,
+   "expected_margin": 11.38,
    "win_prob": {
     "home": 78.4,
     "away": 21.6
@@ -1917,6 +1918,12 @@
     "pick": "HOU",
     "prob": 85.0,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-06T14:17-05:00",
+    "pick": "HOU",
+    "prob": 85.0,
+    "reason": "Dejounte Murray (PHX) now out"
    }
   ]
  },
