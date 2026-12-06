@@ -3583,28 +3583,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 68.9,
-   "away": 31.1
+   "home": 62.5,
+   "away": 37.5
   },
   "win_prob_band": {
    "low": 62.5,
-   "high": 68.9,
-   "gtd_count": 1
+   "high": 62.5,
+   "gtd_count": 0
   },
-  "expected_margin": 6.96,
+  "expected_margin": 4.51,
   "expected_score": {
-   "home": 115.4,
-   "away": 108.4
+   "home": 114.2,
+   "away": 109.6
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 6.23,
-    "detail": "Projected minutes and player ratings (+4.84), adjusted by the two latest comparable results where available (+1.38)"
+    "points": 3.75,
+    "detail": "Projected minutes and player ratings (+4.34), adjusted by the two latest comparable results where available (-0.60)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 2.02,
+    "points": 2.05,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -3662,6 +3662,15 @@
      "cost": -0.82,
      "no_minutes": false,
      "ppg": 15.8
+    },
+    {
+     "player": "Jaden McDaniels",
+     "mpg": 31.5,
+     "nth_out": 1,
+     "value": 3.6,
+     "cost": -0.76,
+     "no_minutes": false,
+     "ppg": 17.7
     },
     {
      "player": "Donte DiVincenzo",
@@ -3730,15 +3739,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Jaden McDaniels",
-     "mpg": 31.5,
-     "value": 3.6,
-     "status": "Questionable",
-     "ppg": 17.7
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -3748,19 +3749,6 @@
     "away": 21
    },
    "home": [
-    {
-     "player": "Jaden McDaniels",
-     "player_id": 1630183,
-     "position": "F",
-     "starter": true,
-     "games": 23,
-     "starts": 23,
-     "start_rate": 100,
-     "mpg": 33.6,
-     "ppg": 17.9,
-     "rpg": 6.6,
-     "apg": 3.7
-    },
     {
      "player": "Jonathan Kuminga",
      "player_id": 1630228,
@@ -3817,7 +3805,7 @@
      "player": "Trey Lyles",
      "player_id": 1626168,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 23,
      "starts": 0,
      "start_rate": 0,
@@ -3851,6 +3839,19 @@
      "ppg": 11.4,
      "rpg": 1.7,
      "apg": 3.3
+    },
+    {
+     "player": "Zyon Pullin",
+     "player_id": 1642389,
+     "position": "G",
+     "starter": false,
+     "games": 8,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 8.2,
+     "ppg": 3.5,
+     "rpg": 1.4,
+     "apg": 1.1
     }
    ],
    "away": [
@@ -3968,10 +3969,10 @@
   "data_through": "2026-12-05",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 11.63,
+   "expected_margin": 10.87,
    "win_prob": {
-    "home": 78.9,
-    "away": 21.1
+    "home": 77.3,
+    "away": 22.7
    }
   },
   "transition_preview": {
@@ -4021,6 +4022,12 @@
     "pick": "MIN",
     "prob": 68.9,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-06T17:32-05:00",
+    "pick": "MIN",
+    "prob": 62.5,
+    "reason": "Jaden McDaniels (MIN) now out"
    }
   ]
  },
