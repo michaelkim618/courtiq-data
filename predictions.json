@@ -3457,28 +3457,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 33.9,
-   "away": 66.1
+   "home": 32.9,
+   "away": 67.1
   },
   "win_prob_band": {
-   "low": 27.9,
-   "high": 34.8,
+   "low": 27.0,
+   "high": 33.8,
    "gtd_count": 2
   },
-  "expected_margin": -5.88,
+  "expected_margin": -6.26,
   "expected_score": {
-   "home": 109.6,
-   "away": 115.5
+   "home": 109.4,
+   "away": 115.7
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -6.57,
-    "detail": "Projected minutes and player ratings (-5.55), adjusted by the two latest comparable results where available (-1.02)"
+    "points": -7.07,
+    "detail": "Projected minutes and player ratings (-6.10), adjusted by the two latest comparable results where available (-0.97)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.79,
+    "points": -0.67,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -3573,6 +3573,15 @@
      "cost": -0.29,
      "no_minutes": false,
      "ppg": 14.1
+    },
+    {
+     "player": "Luke Kornet",
+     "mpg": 15.4,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 3.7
     },
     {
      "player": "Jayden Quaintance",
@@ -3808,17 +3817,17 @@
      "apg": 2.2
     },
     {
-     "player": "Luke Kornet",
-     "player_id": 1628436,
-     "position": "C",
+     "player": "Harrison Barnes",
+     "player_id": 203084,
+     "position": "F",
      "starter": false,
-     "games": 24,
+     "games": 21,
      "starts": 0,
      "start_rate": 0,
-     "mpg": 15.0,
-     "ppg": 3.9,
-     "rpg": 3.8,
-     "apg": 1.2
+     "mpg": 14.0,
+     "ppg": 5.0,
+     "rpg": 1.2,
+     "apg": 0.8
     }
    ]
   },
@@ -3876,6 +3885,12 @@
     "pick": "SAS",
     "prob": 66.1,
     "reason": "Ty Jerome (MEM) now out"
+   },
+   {
+    "at": "2026-12-08T13:18-05:00",
+    "pick": "SAS",
+    "prob": 67.1,
+    "reason": "Luke Kornet (SAS) now out"
    }
   ]
  }
