@@ -3457,28 +3457,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 39.4,
-   "away": 60.6
+   "home": 33.9,
+   "away": 66.1
   },
   "win_prob_band": {
-   "low": 28.9,
-   "high": 39.8,
-   "gtd_count": 3
+   "low": 27.9,
+   "high": 34.8,
+   "gtd_count": 2
   },
-  "expected_margin": -3.8,
+  "expected_margin": -5.88,
   "expected_score": {
-   "home": 110.7,
-   "away": 114.5
+   "home": 109.6,
+   "away": 115.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -4.42,
-    "detail": "Projected minutes and player ratings (-3.49), adjusted by the two latest comparable results where available (-0.93)"
+    "points": -6.57,
+    "detail": "Projected minutes and player ratings (-5.55), adjusted by the two latest comparable results where available (-1.02)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.86,
+    "points": -0.79,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -3519,6 +3519,15 @@
   },
   "absences": {
    "home": [
+    {
+     "player": "Ty Jerome",
+     "mpg": 27.1,
+     "nth_out": 1,
+     "value": 9.0,
+     "cost": -1.88,
+     "no_minutes": false,
+     "ppg": 21.0
+    },
     {
      "player": "Cameron Boozer",
      "mpg": 28.8,
@@ -3578,13 +3587,6 @@
   "gtd": {
    "home": [
     {
-     "player": "Ty Jerome",
-     "mpg": 27.1,
-     "value": 9.0,
-     "status": "Questionable",
-     "ppg": 21.0
-    },
-    {
      "player": "Cedric Coward",
      "mpg": 27.5,
      "value": 2.4,
@@ -3608,19 +3610,6 @@
     "away": 24
    },
    "home": [
-    {
-     "player": "Ty Jerome",
-     "player_id": 1629660,
-     "position": "G",
-     "starter": true,
-     "games": 19,
-     "starts": 19,
-     "start_rate": 100,
-     "mpg": 29.1,
-     "ppg": 21.9,
-     "rpg": 3.4,
-     "apg": 4.8
-    },
     {
      "player": "Cedric Coward",
      "player_id": 1642907,
@@ -3677,7 +3666,7 @@
      "player": "Cam Spencer",
      "player_id": 1642285,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 24,
      "starts": 0,
      "start_rate": 0,
@@ -3711,6 +3700,19 @@
      "ppg": 8.2,
      "rpg": 2.9,
      "apg": 4.1
+    },
+    {
+     "player": "Taylor Hendricks",
+     "player_id": 1641707,
+     "position": "F",
+     "starter": false,
+     "games": 19,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 17.6,
+     "ppg": 8.6,
+     "rpg": 3.6,
+     "apg": 0.8
     }
    ],
    "away": [
@@ -3828,10 +3830,10 @@
   "data_through": "2026-12-07",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -2.0,
+   "expected_margin": -3.88,
    "win_prob": {
-    "home": 44.5,
-    "away": 55.5
+    "home": 39.4,
+    "away": 60.6
    }
   },
   "transition_preview": {
@@ -3868,6 +3870,12 @@
     "pick": "SAS",
     "prob": 60.6,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-08T13:03-05:00",
+    "pick": "SAS",
+    "prob": 66.1,
+    "reason": "Ty Jerome (MEM) now out"
    }
   ]
  }
