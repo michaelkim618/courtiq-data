@@ -3477,28 +3477,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 33.0,
-   "away": 67.0
+   "home": 33.9,
+   "away": 66.1
   },
   "win_prob_band": {
-   "low": 27.1,
+   "low": 33.9,
    "high": 33.9,
-   "gtd_count": 2
+   "gtd_count": 0
   },
-  "expected_margin": -6.22,
+  "expected_margin": -5.86,
   "expected_score": {
-   "home": 109.5,
-   "away": 115.7
+   "home": 109.6,
+   "away": 115.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -7.05,
-    "detail": "Projected minutes and player ratings (-6.09), adjusted by the two latest comparable results where available (-0.96)"
+    "points": -6.65,
+    "detail": "Projected minutes and player ratings (-5.69), adjusted by the two latest comparable results where available (-0.95)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.67,
+    "points": -0.71,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -3567,6 +3567,15 @@
      "ppg": 8.6
     },
     {
+     "player": "Jerami Grant",
+     "mpg": 21.9,
+     "nth_out": 1,
+     "value": 0.7,
+     "cost": -0.15,
+     "no_minutes": false,
+     "ppg": 10.5
+    },
+    {
      "player": "Richie Saunders",
      "mpg": 0.0,
      "nth_out": 1,
@@ -3614,22 +3623,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Cedric Coward",
-     "mpg": 27.5,
-     "value": 2.4,
-     "status": "Questionable",
-     "ppg": 14.7
-    },
-    {
-     "player": "Jerami Grant",
-     "mpg": 21.9,
-     "value": 0.7,
-     "status": "Questionable",
-     "ppg": 10.5
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -3705,19 +3699,6 @@
      "apg": 5.7
     },
     {
-     "player": "Jerami Grant",
-     "player_id": 203924,
-     "position": "F",
-     "starter": false,
-     "games": 15,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 22.2,
-     "ppg": 10.6,
-     "rpg": 1.7,
-     "apg": 1.8
-    },
-    {
      "player": "Javon Small",
      "player_id": 1642914,
      "position": "G",
@@ -3742,6 +3723,19 @@
      "ppg": 8.6,
      "rpg": 3.6,
      "apg": 0.8
+    },
+    {
+     "player": "Kris Murray",
+     "player_id": 1631200,
+     "position": "F",
+     "starter": false,
+     "games": 20,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 17.3,
+     "ppg": 4.0,
+     "rpg": 2.6,
+     "apg": 1.2
     }
    ],
    "away": [
@@ -3859,10 +3853,10 @@
   "data_through": "2026-12-07",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -3.88,
+   "expected_margin": -4.03,
    "win_prob": {
-    "home": 39.4,
-    "away": 60.6
+    "home": 39.1,
+    "away": 60.9
    }
   },
   "transition_preview": {
@@ -3882,6 +3876,7 @@
    "creator": {
     "player": "Cam Spencer",
     "guards": [
+     "Cedric Coward",
      "Javon Small"
     ],
     "games": 16,
@@ -3917,6 +3912,12 @@
     "pick": "SAS",
     "prob": 67.0,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-08T20:47-05:00",
+    "pick": "SAS",
+    "prob": 66.1,
+    "reason": "Jerami Grant (MEM) now out; Cedric Coward (MEM) cleared to play"
    }
   ]
  }
