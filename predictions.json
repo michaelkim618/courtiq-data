@@ -1607,28 +1607,28 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 71.9,
-   "away": 28.1
+   "home": 72.1,
+   "away": 27.9
   },
   "win_prob_band": {
-   "low": 71.2,
-   "high": 72.4,
-   "gtd_count": 3
+   "low": 72.1,
+   "high": 72.1,
+   "gtd_count": 0
   },
-  "expected_margin": 8.21,
+  "expected_margin": 8.29,
   "expected_score": {
-   "home": 118.3,
+   "home": 118.4,
    "away": 110.1
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 7.74,
-    "detail": "Projected minutes and player ratings (+3.02), adjusted by the two latest comparable results where available (+4.72)"
+    "points": 7.88,
+    "detail": "Projected minutes and player ratings (+3.04), adjusted by the two latest comparable results where available (+4.85)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.72,
+    "points": -0.78,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -1703,6 +1703,24 @@
    ],
    "away": [
     {
+     "player": "Karlo Matkovic",
+     "mpg": 16.0,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 6.1
+    },
+    {
+     "player": "Bennedict Mathurin",
+     "mpg": 15.7,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 6.4
+    },
+    {
      "player": "Julian Reese",
      "status": "Out",
      "mpg": 5.02,
@@ -1742,26 +1760,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Karlo Matkovic",
-     "status": "Questionable",
-     "mpg": 11.63,
-     "value": 0.0
-    },
-    {
-     "player": "Bennedict Mathurin",
-     "status": "Questionable",
-     "mpg": 5.62,
-     "value": 0.0
-    },
-    {
-     "player": "DeAndre Jordan",
-     "status": "Questionable",
-     "mpg": 17.98,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -2036,6 +2035,12 @@
     "pick": "BKN",
     "prob": 71.9,
     "reason": "DeAndre Jordan (NOP) now questionable"
+   },
+   {
+    "at": "2026-12-10T18:32-05:00",
+    "pick": "BKN",
+    "prob": 72.1,
+    "reason": "Bennedict Mathurin (NOP) now out; Karlo Matkovic (NOP) now out; DeAndre Jordan (NOP) cleared to play"
    }
   ]
  },
@@ -2241,7 +2246,7 @@
      "player": "Giannis Antetokounmpo",
      "mpg": 30.5,
      "value": 13.1,
-     "status": "Questionable",
+     "status": "Probable",
      "ppg": 26.7
     }
    ],
