@@ -1094,9 +1094,9 @@
    "away": 66.5
   },
   "win_prob_band": {
-   "low": 33.5,
+   "low": 32.1,
    "high": 33.5,
-   "gtd_count": 0
+   "gtd_count": 1
   },
   "expected_margin": -6.01,
   "expected_score": {
@@ -1206,7 +1206,15 @@
    ]
   },
   "gtd": {
-   "home": [],
+   "home": [
+    {
+     "player": "AJ Dybantsa",
+     "mpg": 32.1,
+     "value": 2.1,
+     "status": "Questionable",
+     "ppg": 16.4
+    }
+   ],
    "away": []
   },
   "lineups": {
@@ -1477,6 +1485,12 @@
     "pick": "IND",
     "prob": 66.5,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-10T12:33-05:00",
+    "pick": "IND",
+    "prob": 66.5,
+    "reason": "AJ Dybantsa (WAS) now questionable"
    }
   ]
  },
@@ -1655,18 +1669,18 @@
      "ppg": 9.9
     },
     {
-     "player": "Ben Saraf",
+     "player": "Chaney Johnson",
      "status": "Out",
-     "mpg": 8.53,
+     "mpg": 6.33,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "Chaney Johnson",
+     "player": "Ben Saraf",
      "status": "Out",
-     "mpg": 6.33,
+     "mpg": 8.53,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
