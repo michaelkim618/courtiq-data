@@ -1097,28 +1097,28 @@
    "streak": 3
   },
   "win_prob": {
-   "home": 33.5,
-   "away": 66.5
+   "home": 32.9,
+   "away": 67.1
   },
   "win_prob_band": {
-   "low": 32.1,
-   "high": 33.5,
-   "gtd_count": 1
+   "low": 32.9,
+   "high": 32.9,
+   "gtd_count": 0
   },
-  "expected_margin": -6.01,
+  "expected_margin": -6.27,
   "expected_score": {
-   "home": 110.9,
-   "away": 116.9
+   "home": 110.8,
+   "away": 117.1
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -6.31,
-    "detail": "Projected minutes and player ratings (-3.30), adjusted by the two latest comparable results where available (-3.01)"
+    "points": -6.56,
+    "detail": "Projected minutes and player ratings (-3.49), adjusted by the two latest comparable results where available (-3.07)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.89,
+    "points": -0.9,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -1209,19 +1209,20 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 5.4
+    },
+    {
+     "player": "Kobe Brown",
+     "status": "Out",
+     "mpg": 4.12,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "AJ Dybantsa",
-     "mpg": 32.1,
-     "value": 2.1,
-     "status": "Questionable",
-     "ppg": 16.4
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -1498,6 +1499,12 @@
     "pick": "IND",
     "prob": 66.5,
     "reason": "AJ Dybantsa (WAS) now questionable"
+   },
+   {
+    "at": "2026-12-10T18:02-05:00",
+    "pick": "IND",
+    "prob": 67.1,
+    "reason": "Kobe Brown (IND) now out; AJ Dybantsa (WAS) cleared to play"
    }
   ]
  },
@@ -3741,18 +3748,18 @@
      "no_minutes": false
     },
     {
-     "player": "Bryce Hopkins",
+     "player": "Cam Whitmore",
      "status": "Out",
-     "mpg": 10.17,
+     "mpg": 9.2,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "Cam Whitmore",
+     "player": "Bryce Hopkins",
      "status": "Out",
-     "mpg": 9.2,
+     "mpg": 10.17,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
