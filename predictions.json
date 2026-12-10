@@ -1669,18 +1669,18 @@
      "ppg": 9.9
     },
     {
-     "player": "Chaney Johnson",
+     "player": "Ben Saraf",
      "status": "Out",
-     "mpg": 6.33,
+     "mpg": 8.53,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "Ben Saraf",
+     "player": "Chaney Johnson",
      "status": "Out",
-     "mpg": 8.53,
+     "mpg": 6.33,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -2624,28 +2624,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 31.4,
-   "away": 68.6
+   "home": 32.5,
+   "away": 67.5
   },
   "win_prob_band": {
-   "low": 29.4,
-   "high": 31.4,
+   "low": 30.4,
+   "high": 32.5,
    "gtd_count": 1
   },
-  "expected_margin": -6.85,
+  "expected_margin": -6.43,
   "expected_score": {
-   "home": 109.7,
-   "away": 116.6
+   "home": 109.9,
+   "away": 116.4
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -7.22,
-    "detail": "Projected minutes and player ratings (-6.62), adjusted by the two latest comparable results where available (-0.60)"
+    "points": -6.84,
+    "detail": "Projected minutes and player ratings (-6.06), adjusted by the two latest comparable results where available (-0.78)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.82,
+    "points": -0.78,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -2689,6 +2689,15 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 8.2
+    },
+    {
+     "player": "Gary Trent Jr.",
+     "mpg": 11.7,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.4
     }
    ],
    "away": [
@@ -3001,6 +3010,12 @@
     "pick": "TOR",
     "prob": 68.6,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-10T16:02-05:00",
+    "pick": "TOR",
+    "prob": 67.5,
+    "reason": "Gary Trent Jr. (MIL) now out"
    }
   ]
  },
@@ -3108,8 +3123,8 @@
   },
   "win_prob_band": {
    "low": 49.2,
-   "high": 49.2,
-   "gtd_count": 0
+   "high": 49.4,
+   "gtd_count": 1
   },
   "expected_margin": -0.29,
   "expected_score": {
@@ -3223,7 +3238,14 @@
    ]
   },
   "gtd": {
-   "home": [],
+   "home": [
+    {
+     "player": "Luke Kennard",
+     "status": "Questionable",
+     "mpg": 16.88,
+     "value": 0.0
+    }
+   ],
    "away": []
   },
   "lineups": {
@@ -3494,6 +3516,12 @@
     "pick": "OKC",
     "prob": 50.8,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-10T16:02-05:00",
+    "pick": "OKC",
+    "prob": 50.8,
+    "reason": "Luke Kennard (PHX) now questionable"
    }
   ]
  },
