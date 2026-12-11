@@ -3142,15 +3142,15 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 49.4,
-   "away": 50.6
+   "home": 49.5,
+   "away": 50.5
   },
   "win_prob_band": {
-   "low": 49.4,
-   "high": 49.4,
+   "low": 49.5,
+   "high": 49.5,
    "gtd_count": 0
   },
-  "expected_margin": -0.21,
+  "expected_margin": -0.18,
   "expected_score": {
    "home": 112.0,
    "away": 112.2
@@ -3158,12 +3158,12 @@
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -2.94,
-    "detail": "Projected minutes and player ratings (-3.18), adjusted by the two latest comparable results where available (+0.24)"
+    "points": -2.93,
+    "detail": "Projected minutes and player ratings (-3.08), adjusted by the two latest comparable results where available (+0.15)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.31,
+    "points": -0.29,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -3221,6 +3221,15 @@
      "cost": -0.08,
      "no_minutes": false,
      "ppg": 8.1
+    },
+    {
+     "player": "Duop Reath",
+     "status": "Out",
+     "mpg": 2.06,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ],
    "away": [
@@ -3554,6 +3563,12 @@
     "pick": "OKC",
     "prob": 50.6,
     "reason": "Luke Kennard (PHX) now out"
+   },
+   {
+    "at": "2026-12-10T20:02-05:00",
+    "pick": "OKC",
+    "prob": 50.5,
+    "reason": "Duop Reath (PHX) now out"
    }
   ]
  },
@@ -3661,8 +3676,8 @@
   },
   "win_prob_band": {
    "low": 45.1,
-   "high": 47.1,
-   "gtd_count": 1
+   "high": 45.1,
+   "gtd_count": 0
   },
   "expected_margin": -1.75,
   "expected_score": {
@@ -3757,6 +3772,15 @@
      "ppg": 3.8
     },
     {
+     "player": "Bryce Hopkins",
+     "status": "Out",
+     "mpg": 10.17,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
      "player": "DaRon Holmes II",
      "status": "Out",
      "mpg": 2.93,
@@ -3773,27 +3797,11 @@
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
-    },
-    {
-     "player": "Bryce Hopkins",
-     "status": "Out",
-     "mpg": 10.17,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
     }
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Gary Payton II",
-     "status": "Questionable",
-     "mpg": 14.78,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -4064,6 +4072,12 @@
     "pick": "DEN",
     "prob": 54.9,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-10T20:02-05:00",
+    "pick": "DEN",
+    "prob": 54.9,
+    "reason": "Gary Payton II (GSW) cleared to play"
    }
   ]
  },
