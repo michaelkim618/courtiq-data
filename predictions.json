@@ -8969,28 +8969,28 @@
    "streak": 3
   },
   "win_prob": {
-   "home": 45.8,
-   "away": 54.2
+   "home": 39.5,
+   "away": 60.5
   },
   "win_prob_band": {
-   "low": 45.8,
-   "high": 74.1,
+   "low": 39.5,
+   "high": 70.3,
    "gtd_count": 2
   },
-  "expected_margin": -1.5,
+  "expected_margin": -3.78,
   "expected_score": {
-   "home": 108.8,
-   "away": 110.3
+   "home": 107.7,
+   "away": 111.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -1.78,
-    "detail": "Projected minutes and player ratings (-2.00), adjusted by the two latest comparable results where available (+0.22)"
+    "points": -4.72,
+    "detail": "Projected minutes and player ratings (-2.00), latest comparable games (5 home, 5 away; up to five, -2.72 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.01,
+    "points": 0.65,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -9311,7 +9311,7 @@
   "actual_winner": null,
   "model_winner": "San Antonio Spurs",
   "model_correct": null,
-  "model_version": "nba-v2.4",
+  "model_version": "nba-v2.5",
   "data_through": "2026-12-10",
   "team_model": {
    "model_version": "nba-v1.8",
@@ -9320,6 +9320,14 @@
     "home": 46.2,
     "away": 53.8
    }
+  },
+  "returning_players": {
+   "home": [],
+   "away": []
+  },
+  "creation_points": {
+   "home": 0.0,
+   "away": 0.0
   },
   "transition_preview": {
    "team": "BOS",
@@ -9356,6 +9364,12 @@
     "pick": "SAS",
     "prob": 54.2,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-11T14:58-05:00",
+    "pick": "SAS",
+    "prob": 60.5,
+    "reason": "Model v2.5: confirmed returns, up to five comparable games, and ball creation"
    }
   ]
  }
