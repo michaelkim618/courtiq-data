@@ -3772,18 +3772,18 @@
      "ppg": 3.8
     },
     {
-     "player": "Bryce Hopkins",
+     "player": "DaRon Holmes II",
      "status": "Out",
-     "mpg": 10.17,
+     "mpg": 2.93,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "DaRon Holmes II",
+     "player": "Bryce Hopkins",
      "status": "Out",
-     "mpg": 2.93,
+     "mpg": 10.17,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -5198,28 +5198,28 @@
    "streak": 6
   },
   "win_prob": {
-   "home": 25.9,
-   "away": 74.1
+   "home": 28.0,
+   "away": 72.0
   },
   "win_prob_band": {
-   "low": 25.9,
-   "high": 27.6,
-   "gtd_count": 1
+   "low": 28.0,
+   "high": 28.0,
+   "gtd_count": 0
   },
-  "expected_margin": -9.12,
+  "expected_margin": -8.24,
   "expected_score": {
-   "home": 107.9,
-   "away": 117.0
+   "home": 108.4,
+   "away": 116.6
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -7.83,
-    "detail": "Projected minutes and player ratings (-10.18), adjusted by the two latest comparable results where available (+2.35)"
+    "points": -6.91,
+    "detail": "Projected minutes and player ratings (-9.41), adjusted by the two latest comparable results where available (+2.50)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -2.48,
+    "points": -2.52,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -5265,25 +5265,45 @@
      "ppg": 9.7
     },
     {
+     "player": "Yanic Konan Niederhauser",
+     "mpg": 10.7,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.4
+    },
+    {
      "player": "Bradley Beal",
      "mpg": 0.0,
      "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": true
+    },
+    {
+     "player": "Nick Martinelli",
+     "status": "Out",
+     "mpg": 4.37,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Cam Christie",
+     "status": "Out",
+     "mpg": 3.29,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ],
    "away": []
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Yanic Konan Niederhauser",
-     "status": "Questionable",
-     "mpg": 12.42,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -5554,12 +5574,18 @@
     "pick": "HOU",
     "prob": 74.1,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-10T21:17-05:00",
+    "pick": "HOU",
+    "prob": 72.0,
+    "reason": "Cam Christie (LAC) now out; Nick Martinelli (LAC) now out; Yanic Konan Niederhauser (LAC) now out"
    }
   ]
  },
  {
   "date": "2026-12-10",
-  "status": "Scheduled",
+  "status": "Final",
   "away": "Detroit Pistons",
   "home": "Philadelphia 76ers",
   "away_code": "DET",
@@ -5798,229 +5824,14 @@
    "home": [],
    "away": []
   },
-  "lineups": {
-   "season": "2026-27",
-   "games": {
-    "home": 24,
-    "away": 22
-   },
-   "home": [
-    {
-     "player": "Tyrese Maxey",
-     "player_id": 1630178,
-     "position": "G",
-     "starter": true,
-     "games": 23,
-     "starts": 23,
-     "start_rate": 100,
-     "mpg": 35.4,
-     "ppg": 24.7,
-     "rpg": 3.4,
-     "apg": 5.7
-    },
-    {
-     "player": "VJ Edgecombe",
-     "player_id": 1642845,
-     "position": "G",
-     "starter": true,
-     "games": 23,
-     "starts": 23,
-     "start_rate": 100,
-     "mpg": 34.1,
-     "ppg": 14.1,
-     "rpg": 6.0,
-     "apg": 4.6
-    },
-    {
-     "player": "LeBron James",
-     "player_id": 2544,
-     "position": "F",
-     "starter": true,
-     "games": 18,
-     "starts": 18,
-     "start_rate": 100,
-     "mpg": 32.8,
-     "ppg": 18.1,
-     "rpg": 6.8,
-     "apg": 6.7
-    },
-    {
-     "player": "Joel Embiid",
-     "player_id": 203954,
-     "position": "C",
-     "starter": true,
-     "games": 17,
-     "starts": 17,
-     "start_rate": 100,
-     "mpg": 32.2,
-     "ppg": 19.9,
-     "rpg": 9.1,
-     "apg": 4.6
-    },
-    {
-     "player": "Kentavious Caldwell-Pope",
-     "player_id": 203484,
-     "position": "G",
-     "starter": true,
-     "games": 24,
-     "starts": 6,
-     "start_rate": 25,
-     "mpg": 24.0,
-     "ppg": 6.2,
-     "rpg": 2.6,
-     "apg": 1.5
-    },
-    {
-     "player": "Anfernee Simons",
-     "player_id": 1629014,
-     "position": "G",
-     "starter": false,
-     "games": 24,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 21.9,
-     "ppg": 10.0,
-     "rpg": 1.5,
-     "apg": 1.2
-    },
-    {
-     "player": "Dominick Barlow",
-     "player_id": 1631230,
-     "position": "F",
-     "starter": false,
-     "games": 6,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 19.3,
-     "ppg": 10.5,
-     "rpg": 6.0,
-     "apg": 0.5
-    },
-    {
-     "player": "Jabari Walker",
-     "player_id": 1631133,
-     "position": "F",
-     "starter": false,
-     "games": 20,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 15.5,
-     "ppg": 6.4,
-     "rpg": 4.6,
-     "apg": 0.9
-    }
-   ],
-   "away": [
-    {
-     "player": "Ausar Thompson",
-     "player_id": 1641709,
-     "position": "G",
-     "starter": true,
-     "games": 21,
-     "starts": 21,
-     "start_rate": 100,
-     "mpg": 30.0,
-     "ppg": 11.1,
-     "rpg": 8.1,
-     "apg": 5.7
-    },
-    {
-     "player": "Duncan Robinson",
-     "player_id": 1629130,
-     "position": "F",
-     "starter": true,
-     "games": 15,
-     "starts": 15,
-     "start_rate": 100,
-     "mpg": 29.6,
-     "ppg": 15.8,
-     "rpg": 1.7,
-     "apg": 2.1
-    },
-    {
-     "player": "John Collins",
-     "player_id": 1628381,
-     "position": "F",
-     "starter": true,
-     "games": 22,
-     "starts": 22,
-     "start_rate": 100,
-     "mpg": 25.8,
-     "ppg": 11.9,
-     "rpg": 5.3,
-     "apg": 0.7
-    },
-    {
-     "player": "Daniss Jenkins",
-     "player_id": 1642450,
-     "position": "G",
-     "starter": true,
-     "games": 22,
-     "starts": 6,
-     "start_rate": 27,
-     "mpg": 31.3,
-     "ppg": 14.2,
-     "rpg": 3.6,
-     "apg": 4.4
-    },
-    {
-     "player": "Kevin Huerter",
-     "player_id": 1628989,
-     "position": "G",
-     "starter": true,
-     "games": 21,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 27.2,
-     "ppg": 9.9,
-     "rpg": 3.2,
-     "apg": 3.0
-    },
-    {
-     "player": "Isaiah Joe",
-     "player_id": 1630198,
-     "position": "G",
-     "starter": false,
-     "games": 12,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 24.2,
-     "ppg": 15.1,
-     "rpg": 2.2,
-     "apg": 2.2
-    },
-    {
-     "player": "Ronald Holland II",
-     "player_id": 1641842,
-     "position": "F",
-     "starter": false,
-     "games": 19,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 16.2,
-     "ppg": 5.9,
-     "rpg": 3.7,
-     "apg": 1.7
-    },
-    {
-     "player": "Elijah Harkless",
-     "player_id": 1641989,
-     "position": "G",
-     "starter": false,
-     "games": 10,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 11.9,
-     "ppg": 3.8,
-     "rpg": 1.5,
-     "apg": 3.0
-    }
-   ]
+  "lineups": null,
+  "actual_score": {
+   "home": 93,
+   "away": 110
   },
-  "actual_score": null,
-  "actual_winner": null,
+  "actual_winner": "Detroit Pistons",
   "model_winner": "Philadelphia 76ers",
-  "model_correct": null,
+  "model_correct": false,
   "model_version": "nba-v2.4",
   "data_through": "2026-12-08",
   "team_model": {
@@ -6073,7 +5884,395 @@
     "prob": 52.5,
     "reason": "Adem Bona (PHI) cleared to play"
    }
-  ]
+  ],
+  "box_score": {
+   "home": [
+    {
+     "name": "Tyrese Maxey",
+     "starter": true,
+     "min": 33,
+     "pts": 19,
+     "reb": 4,
+     "ast": 4,
+     "stl": 0,
+     "blk": 2,
+     "tov": 3,
+     "pm": -17
+    },
+    {
+     "name": "LeBron James",
+     "starter": true,
+     "min": 32,
+     "pts": 12,
+     "reb": 8,
+     "ast": 4,
+     "stl": 0,
+     "blk": 0,
+     "tov": 5,
+     "pm": -16
+    },
+    {
+     "name": "VJ Edgecombe",
+     "starter": true,
+     "min": 30,
+     "pts": 7,
+     "reb": 3,
+     "ast": 3,
+     "stl": 1,
+     "blk": 1,
+     "tov": 2,
+     "pm": -26
+    },
+    {
+     "name": "Anfernee Simons",
+     "starter": false,
+     "min": 28,
+     "pts": 6,
+     "reb": 3,
+     "ast": 1,
+     "stl": 0,
+     "blk": 0,
+     "tov": 0,
+     "pm": -1
+    },
+    {
+     "name": "Joel Embiid",
+     "starter": true,
+     "min": 27,
+     "pts": 14,
+     "reb": 8,
+     "ast": 2,
+     "stl": 1,
+     "blk": 1,
+     "tov": 1,
+     "pm": -30
+    },
+    {
+     "name": "Kentavious Caldwell-Pope",
+     "starter": false,
+     "min": 25,
+     "pts": 3,
+     "reb": 1,
+     "ast": 1,
+     "stl": 0,
+     "blk": 0,
+     "tov": 3,
+     "pm": -8
+    },
+    {
+     "name": "Dominick Barlow",
+     "starter": true,
+     "min": 23,
+     "pts": 12,
+     "reb": 5,
+     "ast": 2,
+     "stl": 1,
+     "blk": 1,
+     "tov": 2,
+     "pm": -11
+    },
+    {
+     "name": "Adem Bona",
+     "starter": false,
+     "min": 13,
+     "pts": 6,
+     "reb": 3,
+     "ast": 0,
+     "stl": 2,
+     "blk": 0,
+     "tov": 0,
+     "pm": 5
+    },
+    {
+     "name": "Labaron Philon Jr.",
+     "starter": false,
+     "min": 9,
+     "pts": 10,
+     "reb": 1,
+     "ast": 0,
+     "stl": 0,
+     "blk": 1,
+     "tov": 0,
+     "pm": 2
+    },
+    {
+     "name": "Jabari Walker",
+     "starter": false,
+     "min": 9,
+     "pts": 0,
+     "reb": 2,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "tov": 0,
+     "pm": 2
+    },
+    {
+     "name": "Tacko Fall",
+     "starter": false,
+     "min": 7,
+     "pts": 2,
+     "reb": 3,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "tov": 1,
+     "pm": 6
+    },
+    {
+     "name": "Justin Edwards",
+     "starter": false,
+     "min": 5,
+     "pts": 2,
+     "reb": 1,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "tov": 0,
+     "pm": 9
+    }
+   ],
+   "away": [
+    {
+     "name": "Isaiah Joe",
+     "starter": true,
+     "min": 31,
+     "pts": 12,
+     "reb": 6,
+     "ast": 8,
+     "stl": 2,
+     "blk": 0,
+     "tov": 1,
+     "pm": 27
+    },
+    {
+     "name": "Kevin Huerter",
+     "starter": false,
+     "min": 31,
+     "pts": 9,
+     "reb": 7,
+     "ast": 3,
+     "stl": 1,
+     "blk": 0,
+     "tov": 3,
+     "pm": -3
+    },
+    {
+     "name": "Duncan Robinson",
+     "starter": true,
+     "min": 30,
+     "pts": 15,
+     "reb": 1,
+     "ast": 2,
+     "stl": 1,
+     "blk": 0,
+     "tov": 0,
+     "pm": 20
+    },
+    {
+     "name": "Ausar Thompson",
+     "starter": true,
+     "min": 29,
+     "pts": 12,
+     "reb": 11,
+     "ast": 7,
+     "stl": 1,
+     "blk": 1,
+     "tov": 0,
+     "pm": 29
+    },
+    {
+     "name": "Daniss Jenkins",
+     "starter": true,
+     "min": 28,
+     "pts": 20,
+     "reb": 1,
+     "ast": 6,
+     "stl": 1,
+     "blk": 0,
+     "tov": 1,
+     "pm": 26
+    },
+    {
+     "name": "John Collins",
+     "starter": true,
+     "min": 24,
+     "pts": 18,
+     "reb": 4,
+     "ast": 1,
+     "stl": 3,
+     "blk": 0,
+     "tov": 2,
+     "pm": 8
+    },
+    {
+     "name": "Tolu Smith",
+     "starter": false,
+     "min": 24,
+     "pts": 11,
+     "reb": 10,
+     "ast": 0,
+     "stl": 0,
+     "blk": 2,
+     "tov": 1,
+     "pm": 9
+    },
+    {
+     "name": "Ebuka Okorie",
+     "starter": false,
+     "min": 20,
+     "pts": 5,
+     "reb": 1,
+     "ast": 2,
+     "stl": 1,
+     "blk": 0,
+     "tov": 2,
+     "pm": -9
+    },
+    {
+     "name": "Ronald Holland II",
+     "starter": false,
+     "min": 19,
+     "pts": 8,
+     "reb": 1,
+     "ast": 2,
+     "stl": 3,
+     "blk": 0,
+     "tov": 0,
+     "pm": -12
+    },
+    {
+     "name": "Chaz Lanier",
+     "starter": false,
+     "min": 4,
+     "pts": 0,
+     "reb": 1,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "tov": 0,
+     "pm": -10
+    }
+   ],
+   "transition": {
+    "away": {
+     "fb": 23,
+     "stl": 13,
+     "to": 12,
+     "players": {
+      "duncan robinson": [
+       30,
+       2
+      ],
+      "john collins": [
+       24,
+       1
+      ],
+      "isaiah joe": [
+       31,
+       8
+      ],
+      "ausar thompson": [
+       29,
+       7
+      ],
+      "daniss jenkins": [
+       28,
+       6
+      ],
+      "tolu smith": [
+       24,
+       0
+      ],
+      "ronald holland": [
+       19,
+       2
+      ],
+      "kevin huerter": [
+       31,
+       3
+      ],
+      "chaz lanier": [
+       4,
+       0
+      ],
+      "ebuka okorie": [
+       20,
+       2
+      ]
+     }
+    },
+    "home": {
+     "fb": 8,
+     "stl": 5,
+     "to": 17,
+     "players": {
+      "lebron james": [
+       32,
+       4
+      ],
+      "dominick barlow": [
+       23,
+       2
+      ],
+      "joel embiid": [
+       27,
+       2
+      ],
+      "tyrese maxey": [
+       33,
+       4
+      ],
+      "vj edgecombe": [
+       30,
+       3
+      ],
+      "jabari walker": [
+       9,
+       0
+      ],
+      "justin edwards": [
+       5,
+       0
+      ],
+      "tacko fall": [
+       7,
+       0
+      ],
+      "adem bona": [
+       13,
+       0
+      ],
+      "kentavious caldwell pope": [
+       25,
+       1
+      ],
+      "anfernee simons": [
+       28,
+       1
+      ],
+      "labaron philon": [
+       9,
+       0
+      ]
+     }
+    }
+   }
+  },
+  "leaders": {
+   "home": {
+    "name": "Tyrese Maxey",
+    "pts": 19,
+    "reb": 4,
+    "ast": 4
+   },
+   "away": {
+    "name": "Daniss Jenkins",
+    "pts": 20,
+    "reb": 1,
+    "ast": 6
+   }
+  }
  },
  {
   "date": "2026-12-10",
