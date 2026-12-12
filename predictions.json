@@ -1268,8 +1268,8 @@
   },
   "win_prob_band": {
    "low": 51.4,
-   "high": 51.4,
-   "gtd_count": 0
+   "high": 54.2,
+   "gtd_count": 1
   },
   "expected_margin": 0.48,
   "expected_score": {
@@ -1384,7 +1384,14 @@
    ]
   },
   "gtd": {
-   "home": [],
+   "home": [
+    {
+     "player": "Deandre Ayton",
+     "status": "Questionable",
+     "mpg": 9.97,
+     "value": 0.0
+    }
+   ],
    "away": []
   },
   "lineups": {
@@ -1663,6 +1670,12 @@
     "pick": "WAS",
     "prob": 51.4,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-12T12:18-05:00",
+    "pick": "WAS",
+    "prob": 51.4,
+    "reason": "Deandre Ayton (WAS) now questionable"
    }
   ]
  },
