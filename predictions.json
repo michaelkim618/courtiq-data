@@ -732,28 +732,28 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 64.9,
-   "away": 35.1
+   "home": 62.7,
+   "away": 37.3
   },
   "win_prob_band": {
    "low": 62.7,
-   "high": 64.9,
-   "gtd_count": 1
+   "high": 62.7,
+   "gtd_count": 0
   },
-  "expected_margin": 5.84,
+  "expected_margin": 4.95,
   "expected_score": {
-   "home": 116.0,
-   "away": 110.1
+   "home": 115.5,
+   "away": 110.6
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 4.64,
-    "detail": "Projected minutes and player ratings (+5.35), latest comparable games (5 home, 4 away; up to five, -0.71 points)"
+    "points": 3.65,
+    "detail": "Projected minutes and player ratings (+4.40), latest comparable games (5 home, 5 away; up to five, -0.75 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 1.05,
+    "points": 1.15,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -864,6 +864,15 @@
      "ppg": 8.2
     },
     {
+     "player": "Gary Trent Jr.",
+     "mpg": 11.7,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.4
+    },
+    {
      "player": "Kasparas Jakucionis",
      "status": "Out",
      "mpg": 13.41,
@@ -876,14 +885,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Gary Trent Jr.",
-     "status": "Questionable",
-     "mpg": 11.82,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -1161,6 +1163,12 @@
     "pick": "MEM",
     "prob": 64.9,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-12T16:03-05:00",
+    "pick": "MEM",
+    "prob": 62.7,
+    "reason": "Gary Trent Jr. (MIL) now out"
    }
   ]
  },
