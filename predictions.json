@@ -8974,8 +8974,8 @@
   },
   "win_prob_band": {
    "low": 39.5,
-   "high": 70.3,
-   "gtd_count": 2
+   "high": 39.5,
+   "gtd_count": 0
   },
   "expected_margin": -3.78,
   "expected_score": {
@@ -9071,22 +9071,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Victor Wembanyama",
-     "mpg": 29.5,
-     "value": 15.6,
-     "status": "Questionable",
-     "ppg": 28.7
-    },
-    {
-     "player": "Dylan Harper",
-     "mpg": 29.5,
-     "value": 5.7,
-     "status": "Questionable",
-     "ppg": 18.8
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -9323,7 +9308,22 @@
   },
   "returning_players": {
    "home": [],
-   "away": []
+   "away": [
+    {
+     "player": "Dylan Harper",
+     "mpg": 28.1,
+     "ppg": 19.7,
+     "games": 10,
+     "minutes_limit": null
+    },
+    {
+     "player": "Victor Wembanyama",
+     "mpg": 34.1,
+     "ppg": 35.1,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": 0.0,
@@ -9370,6 +9370,12 @@
     "pick": "SAS",
     "prob": 60.5,
     "reason": "Model v2.5: confirmed returns, up to five comparable games, and ball creation"
+   },
+   {
+    "at": "2026-12-11T19:32-05:00",
+    "pick": "SAS",
+    "prob": 60.5,
+    "reason": "Dylan Harper (SAS) cleared to play; Victor Wembanyama (SAS) cleared to play"
    }
   ]
  }
