@@ -2315,8 +2315,8 @@
   },
   "win_prob_band": {
    "low": 43.9,
-   "high": 53.0,
-   "gtd_count": 4
+   "high": 51.8,
+   "gtd_count": 2
   },
   "expected_margin": 0.65,
   "expected_score": {
@@ -2440,21 +2440,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Meleek Thomas",
-     "mpg": 22.4,
-     "value": 2.3,
-     "status": "Questionable",
-     "ppg": 12.3
-    },
-    {
-     "player": "Craig Porter Jr.",
-     "status": "Questionable",
-     "mpg": 7.48,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": [
     {
      "player": "De'Anthony Melton",
@@ -2753,6 +2739,12 @@
     "pick": "CLE",
     "prob": 51.8,
     "reason": "Draymond Green (GSW) now out"
+   },
+   {
+    "at": "2026-12-12T18:32-05:00",
+    "pick": "CLE",
+    "prob": 51.8,
+    "reason": "Craig Porter Jr. (CLE) cleared to play; Meleek Thomas (CLE) cleared to play"
    }
   ]
  },
@@ -3354,28 +3346,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 48.5,
-   "away": 51.5
+   "home": 44.1,
+   "away": 55.9
   },
   "win_prob_band": {
    "low": 44.1,
-   "high": 52.7,
-   "gtd_count": 3
+   "high": 47.3,
+   "gtd_count": 2
   },
-  "expected_margin": -0.58,
+  "expected_margin": -2.25,
   "expected_score": {
-   "home": 110.9,
-   "away": 111.5
+   "home": 109.9,
+   "away": 112.1
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -4.46,
-    "detail": "Projected minutes and player ratings (-1.95), latest comparable games (5 home, 4 away; up to five, -2.51 points)"
+    "points": -6.59,
+    "detail": "Projected minutes and player ratings (-4.23), latest comparable games (5 home, 4 away; up to five, -2.36 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.01,
+    "points": -0.87,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -3390,7 +3382,7 @@
    },
    {
     "label": "Ball Creation",
-    "points": 1.18,
+    "points": 1.5,
     "detail": "Multiple confirmed absences; estimated assists lost after replacement, adjusted for opponent steals and transition"
    },
    {
@@ -3456,6 +3448,15 @@
      "ppg": 15.8
     },
     {
+     "player": "Terrence Shannon Jr",
+     "mpg": 23.3,
+     "nth_out": 1,
+     "value": 2.2,
+     "cost": -0.47,
+     "no_minutes": false,
+     "ppg": 12.6
+    },
+    {
      "player": "Donte DiVincenzo",
      "mpg": 29.5,
      "nth_out": 1,
@@ -3476,13 +3477,6 @@
     }
    ],
    "away": [
-    {
-     "player": "Terrence Shannon Jr",
-     "mpg": 23.3,
-     "value": 2.2,
-     "status": "Questionable",
-     "ppg": 12.6
-    },
     {
      "player": "Joan Beringer",
      "status": "Questionable",
@@ -3657,23 +3651,10 @@
      "apg": 3.5
     },
     {
-     "player": "Terrence Shannon Jr",
-     "player_id": 1630545,
-     "position": "G",
-     "starter": true,
-     "games": 22,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 24.7,
-     "ppg": 13.6,
-     "rpg": 3.0,
-     "apg": 3.0
-    },
-    {
      "player": "Trey Lyles",
      "player_id": 1626168,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 25,
      "starts": 0,
      "start_rate": 0,
@@ -3707,6 +3688,19 @@
      "ppg": 12.0,
      "rpg": 1.9,
      "apg": 3.2
+    },
+    {
+     "player": "Jaylen Clark",
+     "player_id": 1641740,
+     "position": "G",
+     "starter": false,
+     "games": 12,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 13.6,
+     "ppg": 4.5,
+     "rpg": 2.1,
+     "apg": 0.8
     }
    ]
   },
@@ -3718,10 +3712,10 @@
   "data_through": "2026-12-11",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -3.88,
+   "expected_margin": -3.41,
    "win_prob": {
-    "home": 39.5,
-    "away": 60.5
+    "home": 40.7,
+    "away": 59.3
    }
   },
   "returning_players": {
@@ -3730,7 +3724,7 @@
   },
   "creation_points": {
    "home": 0.0,
-   "away": -1.1764443939615667
+   "away": -1.4964024860135052
   },
   "transition_preview": {
    "team": "PHX",
@@ -3773,6 +3767,12 @@
     "pick": "MIN",
     "prob": 51.5,
     "reason": "Terrence Shannon Jr (MIN) now questionable"
+   },
+   {
+    "at": "2026-12-12T18:32-05:00",
+    "pick": "MIN",
+    "prob": 55.9,
+    "reason": "Terrence Shannon Jr (MIN) now out"
    }
   ]
  },
