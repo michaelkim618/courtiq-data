@@ -1276,8 +1276,8 @@
   },
   "win_prob_band": {
    "low": 51.4,
-   "high": 54.2,
-   "gtd_count": 1
+   "high": 51.4,
+   "gtd_count": 0
   },
   "expected_margin": 0.48,
   "expected_score": {
@@ -1392,14 +1392,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Deandre Ayton",
-     "status": "Questionable",
-     "mpg": 9.97,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -1684,6 +1677,12 @@
     "pick": "WAS",
     "prob": 51.4,
     "reason": "Deandre Ayton (WAS) now questionable"
+   },
+   {
+    "at": "2026-12-12T18:02-05:00",
+    "pick": "WAS",
+    "prob": 51.4,
+    "reason": "Deandre Ayton (WAS) cleared to play"
    }
   ]
  },
@@ -1786,24 +1785,24 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 47.3,
-   "away": 52.7
+   "home": 45.6,
+   "away": 54.4
   },
   "win_prob_band": {
    "low": 45.6,
-   "high": 47.3,
-   "gtd_count": 1
+   "high": 45.6,
+   "gtd_count": 0
   },
-  "expected_margin": -0.94,
+  "expected_margin": -1.55,
   "expected_score": {
-   "home": 110.2,
-   "away": 111.1
+   "home": 109.9,
+   "away": 111.4
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -4.34,
-    "detail": "Projected minutes and player ratings (-3.81), latest comparable games (5 home, 5 away; up to five, -0.53 points)"
+    "points": -4.95,
+    "detail": "Projected minutes and player ratings (-4.49), latest comparable games (5 home, 5 away; up to five, -0.46 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -1896,6 +1895,15 @@
      "ppg": 3.9
     },
     {
+     "player": "Alex Morales",
+     "mpg": 12.3,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 1.7
+    },
+    {
      "player": "Jonathan Isaac",
      "mpg": 10.3,
      "nth_out": 1,
@@ -1916,14 +1924,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Alex Morales",
-     "status": "Questionable",
-     "mpg": 3.16,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -2201,6 +2202,12 @@
     "pick": "ORL",
     "prob": 52.7,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-12T18:02-05:00",
+    "pick": "ORL",
+    "prob": 54.4,
+    "reason": "Alex Morales (ORL) now out"
    }
   ]
  },
