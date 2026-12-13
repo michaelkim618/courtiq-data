@@ -7368,28 +7368,28 @@
    "streak": 7
   },
   "win_prob": {
-   "home": 19.0,
-   "away": 81.0
+   "home": 19.8,
+   "away": 80.2
   },
   "win_prob_band": {
-   "low": 19.0,
+   "low": 19.8,
    "high": 19.8,
-   "gtd_count": 1
+   "gtd_count": 0
   },
-  "expected_margin": -12.41,
+  "expected_margin": -12.01,
   "expected_score": {
-   "home": 108.9,
-   "away": 121.3
+   "home": 109.1,
+   "away": 121.1
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -11.43,
-    "detail": "Projected minutes and player ratings (-10.75), latest comparable games (5 home, 5 away; up to five, -0.68 points)"
+    "points": -11.06,
+    "detail": "Projected minutes and player ratings (-10.50), latest comparable games (5 home, 5 away; up to five, -0.56 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.24,
+    "points": -1.21,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7449,6 +7449,15 @@
      "ppg": 18.1
     },
     {
+     "player": "Leonard Miller",
+     "mpg": 15.3,
+     "nth_out": 1,
+     "value": 1.6,
+     "cost": -0.33,
+     "no_minutes": false,
+     "ppg": 8.4
+    },
+    {
      "player": "Jaylin Sellers",
      "status": "Out",
      "mpg": 24.02,
@@ -7461,14 +7470,7 @@
    "away": []
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Leonard Miller",
-     "status": "Questionable",
-     "mpg": 9.42,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -7698,10 +7700,10 @@
   "data_through": "2026-12-12",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -14.74,
+   "expected_margin": -15.07,
    "win_prob": {
-    "home": 15.5,
-    "away": 84.5
+    "home": 14.9,
+    "away": 85.1
    }
   },
   "returning_players": {
@@ -7747,6 +7749,12 @@
     "pick": "HOU",
     "prob": 81.0,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-13T13:02-05:00",
+    "pick": "HOU",
+    "prob": 80.2,
+    "reason": "Leonard Miller (CHI) now out"
    }
   ]
  },
