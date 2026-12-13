@@ -6871,28 +6871,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 51.1,
-   "away": 48.9
+   "home": 44.6,
+   "away": 55.4
   },
   "win_prob_band": {
    "low": 44.6,
-   "high": 51.1,
-   "gtd_count": 1
+   "high": 44.6,
+   "gtd_count": 0
   },
-  "expected_margin": 0.38,
+  "expected_margin": -1.93,
   "expected_score": {
-   "home": 111.3,
-   "away": 110.9
+   "home": 110.1,
+   "away": 112.1
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -1.26,
-    "detail": "Projected minutes and player ratings (-2.29), latest comparable games (5 home, 3 away; up to five, +1.03 points)"
+    "points": -3.47,
+    "detail": "Projected minutes and player ratings (-4.33), latest comparable games (5 home, 3 away; up to five, +0.86 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.75,
+    "points": -0.85,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -6933,6 +6933,15 @@
   },
   "absences": {
    "home": [
+    {
+     "player": "Tyrese Haliburton",
+     "mpg": 24.8,
+     "nth_out": 1,
+     "value": 8.9,
+     "cost": -1.88,
+     "no_minutes": false,
+     "ppg": 20.0
+    },
     {
      "player": "Ben Sheppard",
      "mpg": 21.2,
@@ -7010,15 +7019,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Tyrese Haliburton",
-     "mpg": 24.8,
-     "value": 8.9,
-     "status": "Questionable",
-     "ppg": 20.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -7055,19 +7056,6 @@
      "apg": 3.6
     },
     {
-     "player": "Tyrese Haliburton",
-     "player_id": 1630169,
-     "position": "G",
-     "starter": true,
-     "games": 7,
-     "starts": 7,
-     "start_rate": 100,
-     "mpg": 27.9,
-     "ppg": 20.9,
-     "rpg": 3.6,
-     "apg": 8.0
-    },
-    {
      "player": "Ivica Zubac",
      "player_id": 1627826,
      "position": "C",
@@ -7097,7 +7085,7 @@
      "player": "Kelly Oubre Jr.",
      "player_id": 1626162,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 22,
      "starts": 11,
      "start_rate": 50,
@@ -7131,6 +7119,19 @@
      "ppg": 5.3,
      "rpg": 4.5,
      "apg": 1.6
+    },
+    {
+     "player": "Obi Toppin",
+     "player_id": 1630167,
+     "position": "F",
+     "starter": false,
+     "games": 21,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 20.2,
+     "ppg": 11.1,
+     "rpg": 4.0,
+     "apg": 1.4
     }
    ],
    "away": [
@@ -7242,16 +7243,16 @@
   },
   "actual_score": null,
   "actual_winner": null,
-  "model_winner": "Indiana Pacers",
+  "model_winner": "Detroit Pistons",
   "model_correct": null,
   "model_version": "nba-v2.5",
   "data_through": "2026-12-12",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -1.28,
+   "expected_margin": -3.74,
    "win_prob": {
-    "home": 46.5,
-    "away": 53.5
+    "home": 39.8,
+    "away": 60.2
    }
   },
   "returning_players": {
@@ -7263,28 +7264,27 @@
    "away": 0.0
   },
   "transition_preview": {
-   "team": "DET",
-   "opponent": "IND",
+   "team": "IND",
+   "opponent": "DET",
    "games": [
     23,
     23
    ],
-   "scored": 18.1,
-   "allowed": 10.8,
+   "scored": 13.8,
+   "allowed": 12.2,
    "league": 13.8,
    "supported": false,
-   "steals": 10.0,
-   "stolen_from_opponent": 7.7,
+   "steals": 7.5,
+   "stolen_from_opponent": 7.9,
    "opponent_turnovers": 13.8,
    "creator": {
-    "player": "Ausar Thompson",
+    "player": "Andrew Nembhard",
     "guards": [
-     "Daniss Jenkins",
-     "Kevin Huerter"
+     "Aaron Nesmith"
     ],
-    "games": 21,
-    "minutes": 30.0,
-    "assists": 5.8
+    "games": 17,
+    "minutes": 31.6,
+    "assists": 6.9
    }
   },
   "tip_et": "2026-12-13T17:00-05:00",
@@ -7297,6 +7297,12 @@
     "pick": "IND",
     "prob": 51.1,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-13T15:32-05:00",
+    "pick": "DET",
+    "prob": 55.4,
+    "reason": "Tyrese Haliburton (IND) now out; pick flipped to DET"
    }
   ]
  },
