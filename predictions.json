@@ -5773,28 +5773,28 @@
    "streak": 5
   },
   "win_prob": {
-   "home": 32.6,
-   "away": 67.4
+   "home": 29.5,
+   "away": 70.5
   },
   "win_prob_band": {
-   "low": 32.6,
-   "high": 39.8,
+   "low": 29.5,
+   "high": 39.2,
    "gtd_count": 2
   },
-  "expected_margin": -6.38,
+  "expected_margin": -7.62,
   "expected_score": {
-   "home": 106.3,
-   "away": 112.7
+   "home": 105.7,
+   "away": 113.3
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -5.69,
-    "detail": "Projected minutes and player ratings (-5.93), latest comparable games (0 home, 5 away; up to five, +0.24 points)"
+    "points": -6.99,
+    "detail": "Projected minutes and player ratings (-6.99), latest comparable games (0 home, 0 away; up to five, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.91,
+    "points": -1.85,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -5838,7 +5838,7 @@
     {
      "player": "Nolan Traore",
      "mpg": 21.3,
-     "nth_out": 3,
+     "nth_out": 1,
      "value": 3.9,
      "cost": -0.82,
      "no_minutes": false,
@@ -5847,7 +5847,7 @@
     {
      "player": "Moritz Wagner",
      "mpg": 18.1,
-     "nth_out": 3,
+     "nth_out": 1,
      "value": 1.8,
      "cost": -0.39,
      "no_minutes": false,
@@ -5872,7 +5872,17 @@
      "no_minutes": false
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Payton Pritchard",
+     "mpg": 28.2,
+     "nth_out": 1,
+     "value": 1.3,
+     "cost": -0.28,
+     "no_minutes": false,
+     "ppg": 13.9
+    }
+   ]
   },
   "gtd": {
    "home": [],
@@ -6072,19 +6082,6 @@
      "apg": 0.4
     },
     {
-     "player": "Payton Pritchard",
-     "player_id": 1630202,
-     "position": "G",
-     "starter": false,
-     "games": 25,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 28.3,
-     "ppg": 13.4,
-     "rpg": 2.8,
-     "apg": 4.1
-    },
-    {
      "player": "Neemias Queta",
      "player_id": 1629674,
      "position": "C",
@@ -6109,6 +6106,19 @@
      "ppg": 7.4,
      "rpg": 3.0,
      "apg": 1.1
+    },
+    {
+     "player": "Baylor Scheierman",
+     "player_id": 1631248,
+     "position": "G",
+     "starter": false,
+     "games": 25,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 18.9,
+     "ppg": 6.2,
+     "rpg": 3.9,
+     "apg": 1.4
     }
    ]
   },
@@ -6117,13 +6127,13 @@
   "model_winner": "Boston Celtics",
   "model_correct": null,
   "model_version": "nba-v2.5",
-  "data_through": "2026-12-11",
+  "data_through": "2026-12-12",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -11.85,
+   "expected_margin": -11.57,
    "win_prob": {
-    "home": 20.7,
-    "away": 79.3
+    "home": 21.2,
+    "away": 78.8
    }
   },
   "returning_players": {
@@ -6177,6 +6187,12 @@
     "pick": "BOS",
     "prob": 67.4,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-13T09:30-05:00",
+    "pick": "BOS",
+    "prob": 70.5,
+    "reason": "Payton Pritchard (BOS) now out"
    }
   ]
  },
@@ -6670,7 +6686,7 @@
   "model_winner": "Oklahoma City Thunder",
   "model_correct": null,
   "model_version": "nba-v2.5",
-  "data_through": "2026-12-11",
+  "data_through": "2026-12-12",
   "team_model": {
    "model_version": "nba-v1.8",
    "expected_margin": 4.69,
@@ -6747,7 +6763,7 @@
    "losses": 8,
    "win_pct": 0.652,
    "conference": "East",
-   "rank": 3
+   "rank": 4
   },
   "home_recent_form": {
    "games": [
@@ -6889,7 +6905,7 @@
     {
      "player": "Ben Sheppard",
      "mpg": 21.2,
-     "nth_out": 3,
+     "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
@@ -6898,7 +6914,7 @@
     {
      "player": "Quenton Jackson",
      "mpg": 19.9,
-     "nth_out": 3,
+     "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
@@ -6907,7 +6923,7 @@
     {
      "player": "Johnny Furphy",
      "mpg": 18.2,
-     "nth_out": 3,
+     "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
@@ -6918,7 +6934,7 @@
     {
      "player": "Cade Cunningham",
      "mpg": 32.9,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 8.9,
      "cost": -1.87,
      "no_minutes": false,
@@ -6927,7 +6943,7 @@
     {
      "player": "Jalen Duren",
      "mpg": 27.5,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 5.2,
      "cost": -1.09,
      "no_minutes": false,
@@ -6936,7 +6952,7 @@
     {
      "player": "Paul Reed",
      "mpg": 24.6,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 0.2,
      "cost": -0.03,
      "no_minutes": false,
@@ -6945,7 +6961,7 @@
     {
      "player": "Javonte Green",
      "mpg": 17.8,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
@@ -6954,7 +6970,7 @@
     {
      "player": "Taurean Prince",
      "mpg": 8.2,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
@@ -7198,7 +7214,7 @@
   "model_winner": "Indiana Pacers",
   "model_correct": null,
   "model_version": "nba-v2.5",
-  "data_through": "2026-12-11",
+  "data_through": "2026-12-12",
   "team_model": {
    "model_version": "nba-v1.8",
    "expected_margin": -1.28,
@@ -7426,7 +7442,7 @@
     {
      "player": "Caleb Wilson",
      "mpg": 30.4,
-     "nth_out": 3,
+     "nth_out": 1,
      "value": 4.6,
      "cost": -0.96,
      "no_minutes": false,
@@ -7679,7 +7695,7 @@
   "model_winner": "Houston Rockets",
   "model_correct": null,
   "model_version": "nba-v2.5",
-  "data_through": "2026-12-11",
+  "data_through": "2026-12-12",
   "team_model": {
    "model_version": "nba-v1.8",
    "expected_margin": -14.74,
@@ -7902,7 +7918,7 @@
     {
      "player": "Keldon Johnson",
      "mpg": 23.1,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
@@ -7911,7 +7927,7 @@
     {
      "player": "Jayden Quaintance",
      "mpg": 0.0,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": true
@@ -7936,18 +7952,18 @@
      "no_minutes": true
     },
     {
-     "player": "Cam Christie",
+     "player": "Yanic Konan Niederhauser",
      "status": "Out",
-     "mpg": 2.93,
+     "mpg": 12.42,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "Yanic Konan Niederhauser",
+     "player": "Cam Christie",
      "status": "Out",
-     "mpg": 12.42,
+     "mpg": 2.93,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -8104,7 +8120,7 @@
      "start_rate": 100,
      "mpg": 32.3,
      "ppg": 19.8,
-     "rpg": 2.1,
+     "rpg": 2.0,
      "apg": 6.7
     },
     {
@@ -8205,7 +8221,7 @@
   "model_winner": "San Antonio Spurs",
   "model_correct": null,
   "model_version": "nba-v2.5",
-  "data_through": "2026-12-11",
+  "data_through": "2026-12-12",
   "team_model": {
    "model_version": "nba-v1.8",
    "expected_margin": 16.25,
@@ -8282,7 +8298,7 @@
    "losses": 18,
    "win_pct": 0.28,
    "conference": "West",
-   "rank": 13
+   "rank": 12
   },
   "home_recent_form": {
    "games": [
@@ -8628,12 +8644,12 @@
      "player_id": 1627749,
      "position": "G",
      "starter": true,
-     "games": 10,
-     "starts": 10,
+     "games": 11,
+     "starts": 11,
      "start_rate": 100,
-     "mpg": 30.1,
-     "ppg": 13.3,
-     "rpg": 4.3,
+     "mpg": 29.2,
+     "ppg": 12.8,
+     "rpg": 4.5,
      "apg": 4.2
     },
     {
@@ -8695,7 +8711,7 @@
   "model_winner": "New Orleans Pelicans",
   "model_correct": null,
   "model_version": "nba-v2.5",
-  "data_through": "2026-12-11",
+  "data_through": "2026-12-12",
   "team_model": {
    "model_version": "nba-v1.8",
    "expected_margin": -2.87,
