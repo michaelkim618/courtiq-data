@@ -6304,28 +6304,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 62.0,
-   "away": 38.0
+   "home": 64.8,
+   "away": 35.2
   },
   "win_prob_band": {
-   "low": 62.0,
+   "low": 64.8,
    "high": 64.8,
-   "gtd_count": 1
+   "gtd_count": 0
   },
-  "expected_margin": 4.3,
+  "expected_margin": 5.36,
   "expected_score": {
-   "home": 114.2,
-   "away": 109.9
+   "home": 114.7,
+   "away": 109.4
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 2.17,
-    "detail": "Projected minutes and player ratings (+2.17), latest comparable games (0 home, 0 away; up to five, +0.00 points)"
+    "points": 3.22,
+    "detail": "Projected minutes and player ratings (+3.22), latest comparable games (0 home, 0 away; up to five, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.04,
+    "points": 0.05,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -6449,6 +6449,15 @@
      "ppg": 5.1
     },
     {
+     "player": "Collin Murray-Boyles",
+     "mpg": 22.8,
+     "nth_out": 1,
+     "value": 0.1,
+     "cost": -0.02,
+     "no_minutes": false,
+     "ppg": 10.2
+    },
+    {
      "player": "Jaden Bradley",
      "status": "Out",
      "mpg": 12.95,
@@ -6470,15 +6479,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Collin Murray-Boyles",
-     "mpg": 22.8,
-     "value": 0.1,
-     "status": "Doubtful",
-     "ppg": 10.2
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -6659,19 +6660,6 @@
      "apg": 2.0
     },
     {
-     "player": "Collin Murray-Boyles",
-     "player_id": 1642867,
-     "position": "F",
-     "starter": false,
-     "games": 20,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 23.5,
-     "ppg": 10.0,
-     "rpg": 5.0,
-     "apg": 1.6
-    },
-    {
      "player": "Jamal Shead",
      "player_id": 1642347,
      "position": "G",
@@ -6696,6 +6684,19 @@
      "ppg": 9.7,
      "rpg": 2.6,
      "apg": 0.4
+    },
+    {
+     "player": "Allen Graves",
+     "player_id": 1643512,
+     "position": "F",
+     "starter": false,
+     "games": 23,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 19.4,
+     "ppg": 6.6,
+     "rpg": 3.8,
+     "apg": 0.8
     }
    ]
   },
@@ -6707,7 +6708,7 @@
   "data_through": "2026-12-12",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 4.69,
+   "expected_margin": 4.7,
    "win_prob": {
     "home": 62.7,
     "away": 37.3
@@ -6762,6 +6763,12 @@
     "pick": "OKC",
     "prob": 62.0,
     "reason": "Isaiah Hartenstein (OKC) now out"
+   },
+   {
+    "at": "2026-12-13T14:32-05:00",
+    "pick": "OKC",
+    "prob": 64.8,
+    "reason": "Collin Murray-Boyles (TOR) now out"
    }
   ]
  },
