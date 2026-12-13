@@ -2940,7 +2940,7 @@
   },
   "tip_et": "2026-12-12T20:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:45 PM ET"
   },
   "pick_updates": [
    {
@@ -3579,28 +3579,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 44.1,
-   "away": 55.9
+   "home": 44.6,
+   "away": 55.4
   },
   "win_prob_band": {
-   "low": 44.1,
-   "high": 47.3,
-   "gtd_count": 2
+   "low": 44.6,
+   "high": 47.7,
+   "gtd_count": 1
   },
-  "expected_margin": -2.25,
+  "expected_margin": -2.09,
   "expected_score": {
-   "home": 109.9,
+   "home": 110.0,
    "away": 112.1
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -6.59,
-    "detail": "Projected minutes and player ratings (-4.23), latest comparable games (5 home, 4 away; up to five, -2.36 points)"
+    "points": -6.31,
+    "detail": "Projected minutes and player ratings (-4.13), latest comparable games (5 home, 4 away; up to five, -2.18 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.87,
+    "points": -0.99,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -3659,6 +3659,24 @@
      "cost": -0.22,
      "no_minutes": false,
      "ppg": 11.5
+    },
+    {
+     "player": "Luke Kennard",
+     "mpg": 17.3,
+     "nth_out": 1,
+     "value": 0.4,
+     "cost": -0.08,
+     "no_minutes": false,
+     "ppg": 8.1
+    },
+    {
+     "player": "Duop Reath",
+     "status": "Out",
+     "mpg": 2.06,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ],
    "away": [
@@ -3710,14 +3728,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Luke Kennard",
-     "status": "Doubtful",
-     "mpg": 16.82,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": [
     {
      "player": "Joan Beringer",
@@ -3954,10 +3965,10 @@
   "data_through": "2026-12-11",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -3.41,
+   "expected_margin": -3.49,
    "win_prob": {
-    "home": 40.7,
-    "away": 59.3
+    "home": 40.5,
+    "away": 59.5
    }
   },
   "returning_players": {
@@ -4021,6 +4032,12 @@
     "pick": "MIN",
     "prob": 55.9,
     "reason": "Jaylen Clark (MIN) now out"
+   },
+   {
+    "at": "2026-12-12T19:47-05:00",
+    "pick": "MIN",
+    "prob": 55.4,
+    "reason": "Duop Reath (PHX) now out; Luke Kennard (PHX) now out"
    }
   ]
  },
@@ -4246,18 +4263,18 @@
      "no_minutes": false
     },
     {
-     "player": "Bryce Hopkins",
+     "player": "Cam Whitmore",
      "status": "Out",
-     "mpg": 16.5,
+     "mpg": 9.2,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "Cam Whitmore",
+     "player": "Bryce Hopkins",
      "status": "Out",
-     "mpg": 9.2,
+     "mpg": 16.5,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
