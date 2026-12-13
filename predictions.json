@@ -3579,15 +3579,15 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 47.7,
-   "away": 52.3
+   "home": 47.6,
+   "away": 52.4
   },
   "win_prob_band": {
-   "low": 47.7,
-   "high": 47.7,
+   "low": 47.6,
+   "high": 47.6,
    "gtd_count": 0
   },
-  "expected_margin": -0.88,
+  "expected_margin": -0.9,
   "expected_score": {
    "home": 110.7,
    "away": 111.6
@@ -3595,8 +3595,8 @@
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -5.09,
-    "detail": "Projected minutes and player ratings (-3.33), latest comparable games (5 home, 4 away; up to five, -1.76 points)"
+    "points": -5.11,
+    "detail": "Projected minutes and player ratings (-3.36), latest comparable games (5 home, 4 away; up to five, -1.76 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -4046,6 +4046,12 @@
     "pick": "MIN",
     "prob": 52.3,
     "reason": "Joan Beringer (MIN) now out"
+   },
+   {
+    "at": "2026-12-12T20:32-05:00",
+    "pick": "MIN",
+    "prob": 52.4,
+    "reason": "win probability moved with the latest report"
    }
   ]
  },
@@ -4152,11 +4158,11 @@
    "away": 63.3
   },
   "win_prob_band": {
-   "low": 32.6,
+   "low": 36.7,
    "high": 36.7,
-   "gtd_count": 2
+   "gtd_count": 0
   },
-  "expected_margin": -4.79,
+  "expected_margin": -4.8,
   "expected_score": {
    "home": 111.6,
    "away": 116.4
@@ -4164,8 +4170,8 @@
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -5.81,
-    "detail": "Projected minutes and player ratings (-7.78), latest comparable games (0 home, 5 away; up to five, +1.96 points)"
+    "points": -5.82,
+    "detail": "Projected minutes and player ratings (-7.79), latest comparable games (0 home, 5 away; up to five, +1.96 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -4291,20 +4297,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Jusuf Nurkic",
-     "status": "Questionable",
-     "mpg": 20.44,
-     "value": 0.0
-    },
-    {
-     "player": "Svi Mykhailiuk",
-     "status": "Questionable",
-     "mpg": 29.29,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -4563,13 +4556,14 @@
    "stolen_from_opponent": 7.7,
    "opponent_turnovers": 13.7,
    "creator": {
-    "player": "Keyonte George",
+    "player": "Jusuf Nurkić",
     "guards": [
+     "Keyonte George",
      "Darryn Peterson"
     ],
-    "games": 24,
-    "minutes": 34.3,
-    "assists": 6.6
+    "games": 6,
+    "minutes": 20.3,
+    "assists": 8
    }
   },
   "tip_et": "2026-12-12T21:30-05:00",
@@ -4582,6 +4576,12 @@
     "pick": "DEN",
     "prob": 63.3,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-12T20:32-05:00",
+    "pick": "DEN",
+    "prob": 63.3,
+    "reason": "Jusuf Nurkic (UTA) cleared to play; Svi Mykhailiuk (UTA) cleared to play"
    }
   ]
  },
@@ -4684,28 +4684,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 49.3,
-   "away": 50.7
+   "home": 39.4,
+   "away": 60.6
   },
   "win_prob_band": {
    "low": 39.4,
-   "high": 49.3,
-   "gtd_count": 1
+   "high": 39.4,
+   "gtd_count": 0
   },
-  "expected_margin": -0.24,
+  "expected_margin": -4.1,
   "expected_score": {
-   "home": 112.8,
-   "away": 113.0
+   "home": 110.4,
+   "away": 114.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 0.34,
-    "detail": "Projected minutes and player ratings (-0.73), latest comparable games (0 home, 5 away; up to five, +1.07 points)"
+    "points": -2.24,
+    "detail": "Projected minutes and player ratings (-3.31), latest comparable games (0 home, 5 away; up to five, +1.07 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.32,
+    "points": -0.64,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -4719,9 +4719,19 @@
     "detail": "Both teams rested"
    },
    {
+    "label": "Ball Creation",
+    "points": -0.96,
+    "detail": "Multiple confirmed absences; estimated assists lost after replacement, adjusted for opponent steals and transition"
+   },
+   {
     "label": "Missing Rotation Scorers",
     "points": -1.48,
     "detail": "Confirmed absences outside the rated rotation"
+   },
+   {
+    "label": "Win Probability Calibration",
+    "points": 0.0,
+    "detail": "Wider outcome range for multiple confirmed ball-creator absences"
    }
   ],
   "ratings": {
@@ -4746,6 +4756,15 @@
   },
   "absences": {
    "home": [
+    {
+     "player": "Damian Lillard",
+     "mpg": 28.7,
+     "nth_out": 1,
+     "value": 7.2,
+     "cost": -1.51,
+     "no_minutes": false,
+     "ppg": 19.9
+    },
     {
      "player": "Shaedon Sharpe",
      "mpg": 27.8,
@@ -4822,15 +4841,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Damian Lillard",
-     "mpg": 28.7,
-     "value": 7.2,
-     "status": "Doubtful",
-     "ppg": 19.9
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -4867,19 +4878,6 @@
      "apg": 1.5
     },
     {
-     "player": "Damian Lillard",
-     "player_id": 203081,
-     "position": "G",
-     "starter": true,
-     "games": 18,
-     "starts": 18,
-     "start_rate": 100,
-     "mpg": 30.0,
-     "ppg": 20.9,
-     "rpg": 3.2,
-     "apg": 4.2
-    },
-    {
      "player": "Ja Morant",
      "player_id": 1629630,
      "position": "G",
@@ -4909,7 +4907,7 @@
      "player": "Sidy Cissoko",
      "player_id": 1631321,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 24,
      "starts": 0,
      "start_rate": 0,
@@ -4943,6 +4941,19 @@
      "ppg": 5.9,
      "rpg": 6.6,
      "apg": 0.9
+    },
+    {
+     "player": "Chris Youngblood",
+     "player_id": 1642959,
+     "position": "G",
+     "starter": false,
+     "games": 9,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 12.3,
+     "ppg": 4.6,
+     "rpg": 1.3,
+     "apg": 0.7
     }
    ],
    "away": [
@@ -5060,10 +5071,10 @@
   "data_through": "2026-12-11",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 1.57,
+   "expected_margin": 0.37,
    "win_prob": {
-    "home": 54.3,
-    "away": 45.7
+    "home": 51.0,
+    "away": 49.0
    }
   },
   "returning_players": {
@@ -5071,7 +5082,7 @@
    "away": []
   },
   "creation_points": {
-   "home": 0.0,
+   "home": -0.9589921025524306,
    "away": 0.0
   },
   "transition_preview": {
@@ -5109,6 +5120,12 @@
     "pick": "ATL",
     "prob": 50.7,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-12T20:32-05:00",
+    "pick": "ATL",
+    "prob": 60.6,
+    "reason": "Damian Lillard (POR) now out"
    }
   ]
  }
