@@ -3579,28 +3579,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 44.6,
-   "away": 55.4
+   "home": 47.7,
+   "away": 52.3
   },
   "win_prob_band": {
-   "low": 44.6,
+   "low": 47.7,
    "high": 47.7,
-   "gtd_count": 1
+   "gtd_count": 0
   },
-  "expected_margin": -2.09,
+  "expected_margin": -0.88,
   "expected_score": {
-   "home": 110.0,
-   "away": 112.1
+   "home": 110.7,
+   "away": 111.6
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -6.31,
-    "detail": "Projected minutes and player ratings (-4.13), latest comparable games (5 home, 4 away; up to five, -2.18 points)"
+    "points": -5.09,
+    "detail": "Projected minutes and player ratings (-3.33), latest comparable games (5 home, 4 away; up to five, -1.76 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.99,
+    "points": -0.78,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -3615,7 +3615,7 @@
    },
    {
     "label": "Ball Creation",
-    "points": 1.5,
+    "points": 1.28,
     "detail": "Multiple confirmed absences; estimated assists lost after replacement, adjusted for opponent steals and transition"
    },
    {
@@ -3717,6 +3717,15 @@
      "ppg": 11.8
     },
     {
+     "player": "Joan Beringer",
+     "mpg": 18.2,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 6.0
+    },
+    {
      "player": "Jaylen Clark",
      "mpg": 14.4,
      "nth_out": 1,
@@ -3729,14 +3738,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Joan Beringer",
-     "status": "Questionable",
-     "mpg": 19.16,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -3917,19 +3919,6 @@
      "apg": 1.2
     },
     {
-     "player": "Joan Beringer",
-     "player_id": 1642866,
-     "position": "F",
-     "starter": false,
-     "games": 24,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 17.9,
-     "ppg": 5.5,
-     "rpg": 6.4,
-     "apg": 0.6
-    },
-    {
      "player": "Bones Hyland",
      "player_id": 1630538,
      "position": "G",
@@ -3954,6 +3943,19 @@
      "ppg": 4.3,
      "rpg": 1.5,
      "apg": 1.0
+    },
+    {
+     "player": "Cody Williams",
+     "player_id": 1642262,
+     "position": "F",
+     "starter": false,
+     "games": 13,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 5.5,
+     "ppg": 0.2,
+     "rpg": 0.5,
+     "apg": 0.1
     }
    ]
   },
@@ -3977,7 +3979,7 @@
   },
   "creation_points": {
    "home": 0.0,
-   "away": -1.4964024860135052
+   "away": -1.2759024578977374
   },
   "transition_preview": {
    "team": "PHX",
@@ -4038,6 +4040,12 @@
     "pick": "MIN",
     "prob": 55.4,
     "reason": "Duop Reath (PHX) now out; Luke Kennard (PHX) now out"
+   },
+   {
+    "at": "2026-12-12T20:02-05:00",
+    "pick": "MIN",
+    "prob": 52.3,
+    "reason": "Joan Beringer (MIN) now out"
    }
   ]
  },
