@@ -5773,28 +5773,28 @@
    "streak": 5
   },
   "win_prob": {
-   "home": 29.5,
-   "away": 70.5
+   "home": 39.2,
+   "away": 60.8
   },
   "win_prob_band": {
-   "low": 29.5,
+   "low": 39.2,
    "high": 39.2,
-   "gtd_count": 2
+   "gtd_count": 0
   },
-  "expected_margin": -7.62,
+  "expected_margin": -3.89,
   "expected_score": {
-   "home": 105.7,
-   "away": 113.3
+   "home": 107.6,
+   "away": 111.4
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -6.99,
-    "detail": "Projected minutes and player ratings (-6.99), latest comparable games (0 home, 0 away; up to five, +0.00 points)"
+    "points": -3.76,
+    "detail": "Projected minutes and player ratings (-3.76), latest comparable games (0 home, 0 away; up to five, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.85,
+    "points": -1.35,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -5874,6 +5874,15 @@
    ],
    "away": [
     {
+     "player": "Paul George",
+     "mpg": 30.0,
+     "nth_out": 1,
+     "value": 4.4,
+     "cost": -0.92,
+     "no_minutes": false,
+     "ppg": 17.7
+    },
+    {
      "player": "Payton Pritchard",
      "mpg": 28.2,
      "nth_out": 1,
@@ -5881,27 +5890,21 @@
      "cost": -0.28,
      "no_minutes": false,
      "ppg": 13.9
+    },
+    {
+     "player": "Neemias Queta",
+     "mpg": 23.4,
+     "nth_out": 1,
+     "value": 0.1,
+     "cost": -0.03,
+     "no_minutes": false,
+     "ppg": 10.6
     }
    ]
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Paul George",
-     "mpg": 30.0,
-     "value": 4.4,
-     "status": "Questionable",
-     "ppg": 17.7
-    },
-    {
-     "player": "Neemias Queta",
-     "mpg": 23.4,
-     "value": 0.1,
-     "status": "Questionable",
-     "ppg": 10.6
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -6030,19 +6033,6 @@
      "apg": 6.7
     },
     {
-     "player": "Paul George",
-     "player_id": 202331,
-     "position": "F",
-     "starter": true,
-     "games": 21,
-     "starts": 21,
-     "start_rate": 100,
-     "mpg": 30.8,
-     "ppg": 18.8,
-     "rpg": 5.3,
-     "apg": 4.0
-    },
-    {
      "player": "Derrick White",
      "player_id": 1628401,
      "position": "G",
@@ -6082,23 +6072,10 @@
      "apg": 0.4
     },
     {
-     "player": "Neemias Queta",
-     "player_id": 1629674,
-     "position": "C",
-     "starter": false,
-     "games": 24,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 23.5,
-     "ppg": 10.4,
-     "rpg": 7.2,
-     "apg": 2.0
-    },
-    {
      "player": "Sam Hauser",
      "player_id": 1630573,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 25,
      "starts": 0,
      "start_rate": 0,
@@ -6119,6 +6096,32 @@
      "ppg": 6.2,
      "rpg": 3.9,
      "apg": 1.4
+    },
+    {
+     "player": "Hugo González",
+     "player_id": 1642864,
+     "position": "G",
+     "starter": false,
+     "games": 24,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 13.8,
+     "ppg": 4.1,
+     "rpg": 2.5,
+     "apg": 0.8
+    },
+    {
+     "player": "Luka Garza",
+     "player_id": 1630568,
+     "position": "C",
+     "starter": false,
+     "games": 23,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 12.4,
+     "ppg": 5.1,
+     "rpg": 2.6,
+     "apg": 1.1
     }
    ]
   },
@@ -6130,10 +6133,10 @@
   "data_through": "2026-12-12",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -11.57,
+   "expected_margin": -10.63,
    "win_prob": {
-    "home": 21.2,
-    "away": 78.8
+    "home": 23.2,
+    "away": 76.8
    }
   },
   "returning_players": {
@@ -6193,6 +6196,12 @@
     "pick": "BOS",
     "prob": 70.5,
     "reason": "Payton Pritchard (BOS) now out"
+   },
+   {
+    "at": "2026-12-13T13:47-05:00",
+    "pick": "BOS",
+    "prob": 60.8,
+    "reason": "Neemias Queta (BOS) now out; Paul George (BOS) now out"
    }
   ]
  },
@@ -6295,15 +6304,15 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 61.9,
-   "away": 38.1
+   "home": 62.0,
+   "away": 38.0
   },
   "win_prob_band": {
-   "low": 61.9,
+   "low": 62.0,
    "high": 64.8,
    "gtd_count": 1
   },
-  "expected_margin": 4.28,
+  "expected_margin": 4.3,
   "expected_score": {
    "home": 114.2,
    "away": 109.9
@@ -6311,12 +6320,12 @@
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 2.09,
-    "detail": "Projected minutes and player ratings (+2.90), latest comparable games (5 home, 0 away; up to five, -0.81 points)"
+    "points": 2.17,
+    "detail": "Projected minutes and player ratings (+2.17), latest comparable games (0 home, 0 away; up to five, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.1,
+    "points": 0.04,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -6383,6 +6392,15 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 8.5
+    },
+    {
+     "player": "Isaiah Hartenstein",
+     "mpg": 25.6,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 7.3
     },
     {
      "player": "Thomas Sorber",
@@ -6483,19 +6501,6 @@
      "apg": 5.3
     },
     {
-     "player": "Isaiah Hartenstein",
-     "player_id": 1628392,
-     "position": "C",
-     "starter": true,
-     "games": 24,
-     "starts": 24,
-     "start_rate": 100,
-     "mpg": 26.5,
-     "ppg": 7.8,
-     "rpg": 11.1,
-     "apg": 3.5
-    },
-    {
      "player": "Ajay Mitchell",
      "player_id": 1642349,
      "position": "G",
@@ -6538,7 +6543,7 @@
      "player": "Aday Mara",
      "player_id": 1643530,
      "position": "C",
-     "starter": false,
+     "starter": true,
      "games": 19,
      "starts": 0,
      "start_rate": 0,
@@ -6572,6 +6577,19 @@
      "ppg": 8.7,
      "rpg": 1.7,
      "apg": 1.5
+    },
+    {
+     "player": "Jaylin Williams",
+     "player_id": 1631119,
+     "position": "F",
+     "starter": false,
+     "games": 9,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 17.1,
+     "ppg": 2.9,
+     "rpg": 3.4,
+     "apg": 1.4
     }
    ],
    "away": [
@@ -6738,6 +6756,12 @@
     "pick": "OKC",
     "prob": 61.9,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-13T13:47-05:00",
+    "pick": "OKC",
+    "prob": 62.0,
+    "reason": "Isaiah Hartenstein (OKC) now out"
    }
   ]
  },
@@ -7960,18 +7984,18 @@
      "no_minutes": true
     },
     {
-     "player": "Yanic Konan Niederhauser",
+     "player": "Cam Christie",
      "status": "Out",
-     "mpg": 12.42,
+     "mpg": 2.93,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "Cam Christie",
+     "player": "Yanic Konan Niederhauser",
      "status": "Out",
-     "mpg": 2.93,
+     "mpg": 12.42,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
