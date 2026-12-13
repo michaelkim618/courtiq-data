@@ -2316,7 +2316,7 @@
   "win_prob_band": {
    "low": 43.9,
    "high": 51.8,
-   "gtd_count": 2
+   "gtd_count": 1
   },
   "expected_margin": 0.65,
   "expected_score": {
@@ -2442,13 +2442,6 @@
   "gtd": {
    "home": [],
    "away": [
-    {
-     "player": "De'Anthony Melton",
-     "mpg": 22.2,
-     "value": 0.0,
-     "status": "Probable",
-     "ppg": 8.9
-    },
     {
      "player": "Charles Bassey",
      "status": "Questionable",
@@ -2692,7 +2685,15 @@
   },
   "returning_players": {
    "home": [],
-   "away": []
+   "away": [
+    {
+     "player": "De'Anthony Melton",
+     "mpg": 24.0,
+     "ppg": 9.0,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": 0.0,
@@ -2716,11 +2717,11 @@
     "player": "Stephen Curry",
     "guards": [
      "Brandin Podziemski",
-     "Will Richard"
+     "De'Anthony Melton"
     ],
     "games": 10,
-    "minutes": 28.1,
-    "assists": 4.5
+    "minutes": 27.5,
+    "assists": 4.1
    }
   },
   "tip_et": "2026-12-12T20:00-05:00",
@@ -2745,6 +2746,12 @@
     "pick": "CLE",
     "prob": 51.8,
     "reason": "Craig Porter Jr. (CLE) cleared to play; Meleek Thomas (CLE) cleared to play"
+   },
+   {
+    "at": "2026-12-12T19:02-05:00",
+    "pick": "CLE",
+    "prob": 51.8,
+    "reason": "De'Anthony Melton (GSW) cleared to play"
    }
   ]
  },
@@ -2852,8 +2859,8 @@
   },
   "win_prob_band": {
    "low": 52.8,
-   "high": 59.2,
-   "gtd_count": 1
+   "high": 52.8,
+   "gtd_count": 0
   },
   "expected_margin": 1.0,
   "expected_score": {
@@ -2937,15 +2944,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "OG Anunoby",
-     "mpg": 31.5,
-     "value": 0.9,
-     "status": "Questionable",
-     "ppg": 15.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -3197,7 +3196,15 @@
      "minutes_limit": null
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "OG Anunoby",
+     "mpg": 35.0,
+     "ppg": 15.8,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": 0.0,
@@ -3244,6 +3251,12 @@
     "pick": "MIA",
     "prob": 52.8,
     "reason": "Pelle Larsson (MIA) now out"
+   },
+   {
+    "at": "2026-12-12T19:02-05:00",
+    "pick": "MIA",
+    "prob": 52.8,
+    "reason": "OG Anunoby (NYK) cleared to play"
    }
   ]
  },
@@ -3464,6 +3477,15 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 11.8
+    },
+    {
+     "player": "Jaylen Clark",
+     "mpg": 14.4,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.9
     }
    ]
   },
@@ -3690,17 +3712,17 @@
      "apg": 3.2
     },
     {
-     "player": "Jaylen Clark",
-     "player_id": 1641740,
+     "player": "Zyon Pullin",
+     "player_id": 1642389,
      "position": "G",
      "starter": false,
-     "games": 12,
+     "games": 10,
      "starts": 0,
      "start_rate": 0,
-     "mpg": 13.6,
-     "ppg": 4.5,
-     "rpg": 2.1,
-     "apg": 0.8
+     "mpg": 9.2,
+     "ppg": 4.3,
+     "rpg": 1.5,
+     "apg": 1.0
     }
    ]
   },
@@ -3773,6 +3795,12 @@
     "pick": "MIN",
     "prob": 55.9,
     "reason": "Terrence Shannon Jr (MIN) now out"
+   },
+   {
+    "at": "2026-12-12T19:02-05:00",
+    "pick": "MIN",
+    "prob": 55.9,
+    "reason": "Jaylen Clark (MIN) now out"
    }
   ]
  },
