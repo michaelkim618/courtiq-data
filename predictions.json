@@ -6888,28 +6888,28 @@
    "streak": -3
   },
   "win_prob": {
-   "home": 75.4,
-   "away": 24.6
+   "home": 72.6,
+   "away": 27.4
   },
   "win_prob_band": {
-   "low": 62.0,
-   "high": 76.3,
-   "gtd_count": 6
+   "low": 60.2,
+   "high": 73.5,
+   "gtd_count": 4
   },
-  "expected_margin": 9.72,
+  "expected_margin": 8.48,
   "expected_score": {
-   "home": 118.9,
-   "away": 109.2
+   "home": 118.3,
+   "away": 109.8
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 7.83,
-    "detail": "Projected minutes and player ratings (+4.68), latest comparable games (5 home, 5 away; up to five, +3.14 points)"
+    "points": 7.0,
+    "detail": "Projected minutes and player ratings (+5.02), latest comparable games (5 home, 3 away; up to five, +1.98 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.68,
+    "points": 0.27,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -6973,6 +6973,24 @@
    ],
    "away": [
     {
+     "player": "Jaime Jaquez Jr.",
+     "mpg": 26.5,
+     "nth_out": 1,
+     "value": 1.8,
+     "cost": -0.38,
+     "no_minutes": false,
+     "ppg": 13.6
+    },
+    {
+     "player": "Kyle Kuzma",
+     "mpg": 26.6,
+     "nth_out": 2,
+     "value": 0.4,
+     "cost": -0.09,
+     "no_minutes": false,
+     "ppg": 12.3
+    },
+    {
      "player": "Myles Turner",
      "mpg": 26.0,
      "nth_out": 2,
@@ -7003,38 +7021,24 @@
     },
     {
      "player": "Jett Howard",
-     "status": "Questionable",
+     "status": "Doubtful",
      "mpg": 5.67,
      "value": 0.0
     },
     {
      "player": "Tobi Lawal",
-     "status": "Questionable",
+     "status": "Doubtful",
      "mpg": 8.97,
      "value": 0.0
     },
     {
      "player": "Moussa Cisse",
-     "status": "Questionable",
+     "status": "Probable",
      "mpg": 3.31,
      "value": 0.0
     }
    ],
-   "away": [
-    {
-     "player": "Kyle Kuzma",
-     "mpg": 26.6,
-     "value": 0.4,
-     "status": "Questionable",
-     "ppg": 12.3
-    },
-    {
-     "player": "Gary Trent Jr.",
-     "status": "Probable",
-     "mpg": 10.35,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -7163,32 +7167,6 @@
      "apg": 4.7
     },
     {
-     "player": "Jaime Jaquez Jr.",
-     "player_id": 1631170,
-     "position": "G",
-     "starter": true,
-     "games": 24,
-     "starts": 24,
-     "start_rate": 100,
-     "mpg": 27.7,
-     "ppg": 14.8,
-     "rpg": 5.0,
-     "apg": 3.0
-    },
-    {
-     "player": "Kyle Kuzma",
-     "player_id": 1628398,
-     "position": "F",
-     "starter": true,
-     "games": 23,
-     "starts": 23,
-     "start_rate": 100,
-     "mpg": 27.4,
-     "ppg": 12.7,
-     "rpg": 5.0,
-     "apg": 2.3
-    },
-    {
      "player": "Ryan Rollins",
      "player_id": 1631157,
      "position": "G",
@@ -7218,7 +7196,7 @@
      "player": "Kel'el Ware",
      "player_id": 1642276,
      "position": "C",
-     "starter": false,
+     "starter": true,
      "games": 26,
      "starts": 0,
      "start_rate": 0,
@@ -7231,7 +7209,7 @@
      "player": "Pete Nance",
      "player_id": 1631250,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 9,
      "starts": 0,
      "start_rate": 0,
@@ -7252,6 +7230,32 @@
      "ppg": 6.5,
      "rpg": 3.1,
      "apg": 0.6
+    },
+    {
+     "player": "Ousmane Dieng",
+     "player_id": 1631172,
+     "position": "F",
+     "starter": false,
+     "games": 16,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 16.2,
+     "ppg": 5.7,
+     "rpg": 2.4,
+     "apg": 2.6
+    },
+    {
+     "player": "AJ Green",
+     "player_id": 1631260,
+     "position": "G",
+     "starter": false,
+     "games": 24,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 15.9,
+     "ppg": 6.5,
+     "rpg": 1.4,
+     "apg": 1.2
     }
    ]
   },
@@ -7263,10 +7267,10 @@
   "data_through": "2026-12-13",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 13.13,
+   "expected_margin": 13.6,
    "win_prob": {
-    "home": 81.7,
-    "away": 18.3
+    "home": 82.6,
+    "away": 17.4
    }
   },
   "returning_players": {
@@ -7294,10 +7298,10 @@
    "creator": {
     "player": "Tyler Herro",
     "guards": [
-     "Jaime Jaquez Jr.",
-     "Ryan Rollins"
+     "Ryan Rollins",
+     "Brayden Burries"
     ],
-    "games": 21,
+    "games": 22,
     "minutes": 32.9,
     "assists": 4.8
    }
@@ -7312,6 +7316,12 @@
     "pick": "DAL",
     "prob": 75.4,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-14T14:03-05:00",
+    "pick": "DAL",
+    "prob": 72.6,
+    "reason": "Jaime Jaquez Jr. (MIL) now out; Kyle Kuzma (MIL) now out; Gary Trent Jr. (MIL) cleared to play"
    }
   ]
  },
@@ -7957,28 +7967,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 62.9,
-   "away": 37.1
+   "home": 60.1,
+   "away": 39.9
   },
   "win_prob_band": {
-   "low": 61.5,
-   "high": 66.8,
-   "gtd_count": 2
+   "low": 53.2,
+   "high": 64.0,
+   "gtd_count": 3
   },
-  "expected_margin": 4.64,
+  "expected_margin": 3.6,
   "expected_score": {
-   "home": 113.0,
-   "away": 108.4
+   "home": 112.5,
+   "away": 108.9
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 5.21,
-    "detail": "Projected minutes and player ratings (+5.20), latest comparable games (5 home, 0 away; up to five, +0.02 points)"
+    "points": 3.45,
+    "detail": "Projected minutes and player ratings (+3.45), latest comparable games (0 home, 0 away; up to five, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.72,
+    "points": 1.44,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -8013,7 +8023,17 @@
    }
   },
   "absences": {
-   "home": [],
+   "home": [
+    {
+     "player": "Fred VanVleet",
+     "mpg": 29.4,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 12.9
+    }
+   ],
    "away": [
     {
      "player": "Jordan Clarkson",
@@ -8036,7 +8056,15 @@
    ]
   },
   "gtd": {
-   "home": [],
+   "home": [
+    {
+     "player": "Alperen Sengun",
+     "mpg": 32.5,
+     "value": 7.5,
+     "status": "Questionable",
+     "ppg": 22.0
+    }
+   ],
    "away": [
     {
      "player": "Jalen Brunson",
@@ -8113,23 +8141,10 @@
      "apg": 1.9
     },
     {
-     "player": "Fred VanVleet",
-     "player_id": 1627832,
-     "position": "G",
-     "starter": true,
-     "games": 21,
-     "starts": 21,
-     "start_rate": 100,
-     "mpg": 29.9,
-     "ppg": 12.5,
-     "rpg": 2.7,
-     "apg": 5.9
-    },
-    {
      "player": "Reed Sheppard",
      "player_id": 1642263,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 22,
      "starts": 7,
      "start_rate": 32,
@@ -8163,6 +8178,19 @@
      "ppg": 6.5,
      "rpg": 2.6,
      "apg": 2.8
+    },
+    {
+     "player": "Steven Adams",
+     "player_id": 203500,
+     "position": "C",
+     "starter": false,
+     "games": 9,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 13.4,
+     "ppg": 4.0,
+     "rpg": 4.4,
+     "apg": 0.9
     }
    ],
    "away": [
@@ -8280,10 +8308,10 @@
   "data_through": "2026-12-13",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 5.15,
+   "expected_margin": 4.64,
    "win_prob": {
-    "home": 63.9,
-    "away": 36.1
+    "home": 62.6,
+    "away": 37.4
    }
   },
   "returning_players": {
@@ -8347,6 +8375,12 @@
     "pick": "HOU",
     "prob": 62.9,
     "reason": "Andre Drummond (NYK) now questionable"
+   },
+   {
+    "at": "2026-12-14T14:03-05:00",
+    "pick": "HOU",
+    "prob": 60.1,
+    "reason": "Fred VanVleet (HOU) now out; Alperen Sengun (HOU) now questionable"
    }
   ]
  },
