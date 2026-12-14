@@ -6378,28 +6378,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 30.6,
-   "away": 69.4
+   "home": 31.3,
+   "away": 68.7
   },
   "win_prob_band": {
-   "low": 30.6,
+   "low": 31.3,
    "high": 31.3,
-   "gtd_count": 1
+   "gtd_count": 0
   },
-  "expected_margin": -7.15,
+  "expected_margin": -6.89,
   "expected_score": {
-   "home": 113.5,
-   "away": 120.6
+   "home": 113.6,
+   "away": 120.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -4.39,
-    "detail": "Projected minutes and player ratings (-4.24), latest comparable games (3 home, 5 away; up to five, -0.15 points)"
+    "points": -4.21,
+    "detail": "Projected minutes and player ratings (-4.04), latest comparable games (3 home, 5 away; up to five, -0.17 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.51,
+    "points": -0.43,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -6450,6 +6450,15 @@
      "ppg": 18.1
     },
     {
+     "player": "Leonard Miller",
+     "mpg": 15.3,
+     "nth_out": 1,
+     "value": 1.6,
+     "cost": -0.33,
+     "no_minutes": false,
+     "ppg": 8.4
+    },
+    {
      "player": "Jaylin Sellers",
      "status": "Out",
      "mpg": 24.02,
@@ -6462,14 +6471,7 @@
    "away": []
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Leonard Miller",
-     "status": "Doubtful",
-     "mpg": 9.42,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -6699,10 +6701,10 @@
   "data_through": "2026-12-13",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -8.54,
+   "expected_margin": -8.87,
    "win_prob": {
-    "home": 27.8,
-    "away": 72.2
+    "home": 27.0,
+    "away": 73.0
    }
   },
   "returning_players": {
@@ -6786,6 +6788,12 @@
     "pick": "MIA",
     "prob": 69.4,
     "reason": "Pelle Larsson (MIA) cleared to play"
+   },
+   {
+    "at": "2026-12-14T15:33-05:00",
+    "pick": "MIA",
+    "prob": 68.7,
+    "reason": "Leonard Miller (CHI) now out"
    }
   ]
  },
