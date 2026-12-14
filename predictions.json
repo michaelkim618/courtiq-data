@@ -4742,28 +4742,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 64.6,
-   "away": 35.4
+   "home": 64.8,
+   "away": 35.2
   },
   "win_prob_band": {
    "low": 61.9,
-   "high": 64.6,
-   "gtd_count": 2
+   "high": 64.8,
+   "gtd_count": 1
   },
-  "expected_margin": 5.31,
+  "expected_margin": 5.38,
   "expected_score": {
-   "home": 113.0,
+   "home": 113.1,
    "away": 107.7
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 3.23,
-    "detail": "Projected minutes and player ratings (+3.97), latest comparable games (5 home, 5 away; up to five, -0.74 points)"
+    "points": 2.29,
+    "detail": "Projected minutes and player ratings (+2.19), latest comparable games (3 home, 5 away; up to five, +0.10 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 1.5,
+    "points": 1.38,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -4780,11 +4780,6 @@
     "label": "Missing Rotation Scorers",
     "points": 0.5,
     "detail": "Confirmed absences outside the rated rotation"
-   },
-   {
-    "label": "Tier 1 Absence Adjustment",
-    "points": -1.13,
-    "detail": "Additional Tier 1 cost after the rotation effect"
    }
   ],
   "ratings": {
@@ -4816,18 +4811,25 @@
      "value": 8.9,
      "cost": -1.87,
      "no_minutes": false,
-     "ppg": 23.5,
-     "source": "espn"
+     "ppg": 23.5
     },
     {
-     "player": "Jalen Duren",
-     "mpg": 27.5,
+     "player": "Paul Reed",
+     "mpg": 24.6,
      "nth_out": 3,
-     "value": 5.2,
-     "cost": -1.09,
+     "value": 0.2,
+     "cost": -0.03,
      "no_minutes": false,
-     "ppg": 17.4,
-     "source": "espn"
+     "ppg": 11.1
+    },
+    {
+     "player": "Javonte Green",
+     "mpg": 17.8,
+     "nth_out": 3,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 6.8
     },
     {
      "player": "Taurean Prince",
@@ -4836,8 +4838,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 2.0,
-     "source": "espn"
+     "ppg": 2.0
     }
    ],
    "away": [
@@ -4882,18 +4883,11 @@
   "gtd": {
    "home": [
     {
-     "player": "Paul Reed",
-     "mpg": 24.6,
-     "value": 0.2,
-     "status": "Questionable",
-     "ppg": 11.1
-    },
-    {
-     "player": "Javonte Green",
-     "status": "Questionable",
-     "source": "espn",
-     "mpg": 19.33,
-     "value": 0.0
+     "player": "Jalen Duren",
+     "mpg": 27.5,
+     "value": 5.2,
+     "status": "Doubtful",
+     "ppg": 17.4
     }
    ],
    "away": []
@@ -4945,17 +4939,17 @@
      "apg": 0.8
     },
     {
-     "player": "Paul Reed",
-     "player_id": 1630194,
-     "position": "F",
+     "player": "Jalen Duren",
+     "player_id": 1631105,
+     "position": "C",
      "starter": true,
-     "games": 21,
-     "starts": 10,
-     "start_rate": 48,
-     "mpg": 25.2,
-     "ppg": 11.3,
-     "rpg": 6.9,
-     "apg": 2.1
+     "games": 2,
+     "starts": 2,
+     "start_rate": 100,
+     "mpg": 19.1,
+     "ppg": 13.0,
+     "rpg": 7.5,
+     "apg": 2.0
     },
     {
      "player": "Daniss Jenkins",
@@ -4997,17 +4991,17 @@
      "apg": 2.7
     },
     {
-     "player": "Javonte Green",
-     "player_id": 1629750,
-     "position": "G",
+     "player": "Ronald Holland II",
+     "player_id": 1641842,
+     "position": "F",
      "starter": false,
-     "games": 22,
+     "games": 21,
      "starts": 0,
      "start_rate": 0,
-     "mpg": 18.4,
-     "ppg": 7.0,
-     "rpg": 2.9,
-     "apg": 0.4
+     "mpg": 16.4,
+     "ppg": 6.0,
+     "rpg": 3.7,
+     "apg": 1.8
     }
    ],
    "away": [
@@ -5125,10 +5119,10 @@
   "data_through": "2026-12-13",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 10.83,
+   "expected_margin": 11.88,
    "win_prob": {
-    "home": 77.2,
-    "away": 22.8
+    "home": 79.4,
+    "away": 20.6
    }
   },
   "returning_players": {
@@ -5198,6 +5192,12 @@
     "pick": "DET",
     "prob": 64.6,
     "reason": "Ben Saraf (BKN) now out; Trey Murphy III (BKN) now out; Grant Nelson (BKN) cleared to play"
+   },
+   {
+    "at": "2026-12-14T13:18-05:00",
+    "pick": "DET",
+    "prob": 64.8,
+    "reason": "Javonte Green (DET) now out; Paul Reed (DET) now out; Jalen Duren (DET) no longer out; Jalen Duren (DET) now questionable"
    }
   ]
  },
@@ -7002,15 +7002,15 @@
      "ppg": 20.0
     },
     {
-     "player": "Tobi Lawal",
-     "status": "Questionable",
-     "mpg": 8.97,
-     "value": 0.0
-    },
-    {
      "player": "Jett Howard",
      "status": "Questionable",
      "mpg": 5.67,
+     "value": 0.0
+    },
+    {
+     "player": "Tobi Lawal",
+     "status": "Questionable",
+     "mpg": 8.97,
      "value": 0.0
     },
     {
@@ -9055,7 +9055,7 @@
      "no_minutes": false
     },
     {
-     "player": "Jonas Aidoo",
+     "player": "Kobe Bufkin",
      "status": "Out",
      "mpg": 1.47,
      "nth_out": 1,
@@ -9064,7 +9064,7 @@
      "no_minutes": false
     },
     {
-     "player": "Kobe Bufkin",
+     "player": "Jonas Aidoo",
      "status": "Out",
      "mpg": 1.47,
      "nth_out": 1,
