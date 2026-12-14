@@ -5324,8 +5324,8 @@
   },
   "win_prob_band": {
    "low": 57.7,
-   "high": 62.5,
-   "gtd_count": 2
+   "high": 62.3,
+   "gtd_count": 1
   },
   "expected_margin": 2.73,
   "expected_score": {
@@ -5465,12 +5465,6 @@
      "value": 5.3,
      "status": "Probable",
      "ppg": 19.2
-    },
-    {
-     "player": "Dominick Barlow",
-     "status": "Probable",
-     "mpg": 19.21,
-     "value": 0.0
     }
    ]
   },
@@ -5756,6 +5750,12 @@
     "pick": "ORL",
     "prob": 57.7,
     "reason": "Joel Embiid (PHI) now questionable"
+   },
+   {
+    "at": "2026-12-14T18:17-05:00",
+    "pick": "ORL",
+    "prob": 57.7,
+    "reason": "Dominick Barlow (PHI) cleared to play"
    }
   ]
  },
@@ -5862,9 +5862,9 @@
    "away": 20.9
   },
   "win_prob_band": {
-   "low": 79.0,
+   "low": 79.1,
    "high": 79.1,
-   "gtd_count": 1
+   "gtd_count": 0
   },
   "expected_margin": 12.35,
   "expected_score": {
@@ -5985,15 +5985,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Kyshawn George",
-     "mpg": 32.5,
-     "value": 3.2,
-     "status": "Questionable",
-     "ppg": 17.7
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -6230,7 +6222,15 @@
   },
   "returning_players": {
    "home": [],
-   "away": []
+   "away": [
+    {
+     "player": "Kyshawn George",
+     "mpg": 34.9,
+     "ppg": 18.1,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": -0.8587971007275477,
@@ -6295,6 +6295,12 @@
     "pick": "BOS",
     "prob": 79.1,
     "reason": "Jayson Tatum (BOS) now out; Mitchell Robinson (BOS) now out; Payton Pritchard (BOS) now out; Neemias Queta (BOS) cleared to play; Paul George (BOS) cleared to play"
+   },
+   {
+    "at": "2026-12-14T18:17-05:00",
+    "pick": "BOS",
+    "prob": 79.1,
+    "reason": "Kyshawn George (WAS) cleared to play"
    }
   ]
  },
