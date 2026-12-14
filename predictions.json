@@ -5272,8 +5272,8 @@
   },
   "win_prob_band": {
    "low": 57.7,
-   "high": 59.2,
-   "gtd_count": 1
+   "high": 62.5,
+   "gtd_count": 2
   },
   "expected_margin": 2.73,
   "expected_score": {
@@ -5407,6 +5407,13 @@
   "gtd": {
    "home": [],
    "away": [
+    {
+     "player": "Joel Embiid",
+     "mpg": 31.3,
+     "value": 5.3,
+     "status": "Probable",
+     "ppg": 19.2
+    },
     {
      "player": "Dominick Barlow",
      "status": "Probable",
@@ -5691,6 +5698,12 @@
     "pick": "ORL",
     "prob": 57.7,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-14T12:18-05:00",
+    "pick": "ORL",
+    "prob": 57.7,
+    "reason": "Joel Embiid (PHI) now questionable"
    }
   ]
  },
@@ -6314,9 +6327,9 @@
    "away": 69.4
   },
   "win_prob_band": {
-   "low": 29.9,
+   "low": 30.6,
    "high": 31.3,
-   "gtd_count": 2
+   "gtd_count": 1
   },
   "expected_margin": -7.15,
   "expected_score": {
@@ -6402,15 +6415,7 @@
      "value": 0.0
     }
    ],
-   "away": [
-    {
-     "player": "Pelle Larsson",
-     "mpg": 27.0,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 11.2
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -6720,6 +6725,12 @@
     "pick": "MIA",
     "prob": 69.4,
     "reason": "Jaylin Sellers (CHI) now out; Norman Powell (CHI) cleared to play"
+   },
+   {
+    "at": "2026-12-14T12:18-05:00",
+    "pick": "MIA",
+    "prob": 69.4,
+    "reason": "Pelle Larsson (MIA) cleared to play"
    }
   ]
  },
