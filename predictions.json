@@ -8974,28 +8974,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 35.0,
-   "away": 65.0
+   "home": 30.0,
+   "away": 70.0
   },
   "win_prob_band": {
    "low": 30.0,
-   "high": 44.9,
-   "gtd_count": 4
+   "high": 42.5,
+   "gtd_count": 3
   },
-  "expected_margin": -5.45,
+  "expected_margin": -7.41,
   "expected_score": {
-   "home": 109.8,
-   "away": 115.3
+   "home": 108.9,
+   "away": 116.3
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -7.61,
-    "detail": "Projected minutes and player ratings (-7.21), latest comparable games (5 home, 3 away; up to five, -0.40 points)"
+    "points": -9.68,
+    "detail": "Projected minutes and player ratings (-9.38), latest comparable games (5 home, 3 away; up to five, -0.30 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.54,
+    "points": -1.43,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -9084,6 +9084,15 @@
      "ppg": 23.6
     },
     {
+     "player": "Terrence Shannon Jr",
+     "mpg": 23.3,
+     "nth_out": 1,
+     "value": 2.2,
+     "cost": -0.47,
+     "no_minutes": false,
+     "ppg": 12.6
+    },
+    {
      "player": "Donte DiVincenzo",
      "mpg": 29.5,
      "nth_out": 1,
@@ -9091,6 +9100,15 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 11.8
+    },
+    {
+     "player": "Jaylen Clark",
+     "mpg": 14.4,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.9
     }
    ]
   },
@@ -9111,13 +9129,6 @@
      "value": 3.9,
      "status": "Questionable",
      "ppg": 15.8
-    },
-    {
-     "player": "Terrence Shannon Jr",
-     "mpg": 23.3,
-     "value": 2.2,
-     "status": "Questionable",
-     "ppg": 12.6
     },
     {
      "player": "Joan Beringer",
@@ -9306,19 +9317,6 @@
      "apg": 3.7
     },
     {
-     "player": "Terrence Shannon Jr",
-     "player_id": 1630545,
-     "position": "G",
-     "starter": false,
-     "games": 22,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 24.7,
-     "ppg": 13.6,
-     "rpg": 3.0,
-     "apg": 3.0
-    },
-    {
      "player": "Trey Lyles",
      "player_id": 1626168,
      "position": "F",
@@ -9343,6 +9341,19 @@
      "ppg": 5.5,
      "rpg": 6.3,
      "apg": 0.6
+    },
+    {
+     "player": "Bones Hyland",
+     "player_id": 1630538,
+     "position": "G",
+     "starter": false,
+     "games": 26,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 17.6,
+     "ppg": 12.7,
+     "rpg": 2.0,
+     "apg": 3.3
     }
    ]
   },
@@ -9354,10 +9365,10 @@
   "data_through": "2026-12-13",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -8.25,
+   "expected_margin": -7.78,
    "win_prob": {
-    "home": 28.5,
-    "away": 71.5
+    "home": 29.6,
+    "away": 70.4
    }
   },
   "returning_players": {
@@ -9403,6 +9414,12 @@
     "pick": "MIN",
     "prob": 65.0,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-14T13:48-05:00",
+    "pick": "MIN",
+    "prob": 70.0,
+    "reason": "Jaylen Clark (MIN) now out; Terrence Shannon Jr (MIN) now out"
    }
   ]
  },
