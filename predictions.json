@@ -4609,7 +4609,7 @@
   },
   "tip_et": "2026-12-14T19:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "6:45 PM ET"
   },
   "pick_updates": [
    {
@@ -5173,7 +5173,7 @@
   },
   "tip_et": "2026-12-14T19:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "6:45 PM ET"
   },
   "pick_updates": [
    {
@@ -5736,7 +5736,7 @@
   },
   "tip_et": "2026-12-14T19:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "6:45 PM ET"
   },
   "pick_updates": [
    {
@@ -7467,9 +7467,9 @@
    "away": 44.7
   },
   "win_prob_band": {
-   "low": 48.3,
+   "low": 52.1,
    "high": 55.3,
-   "gtd_count": 2
+   "gtd_count": 1
   },
   "expected_margin": 2.05,
   "expected_score": {
@@ -7619,12 +7619,6 @@
      "value": 0.0,
      "status": "Questionable",
      "ppg": 4.0
-    },
-    {
-     "player": "Gary Payton II",
-     "status": "Questionable",
-     "mpg": 15.22,
-     "value": 0.0
     }
    ]
   },
@@ -7904,6 +7898,12 @@
     "pick": "MEM",
     "prob": 55.3,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-14T18:47-05:00",
+    "pick": "MEM",
+    "prob": 55.3,
+    "reason": "Gary Payton II (GSW) cleared to play"
    }
   ]
  },
@@ -8011,8 +8011,8 @@
   },
   "win_prob_band": {
    "low": 53.2,
-   "high": 64.0,
-   "gtd_count": 3
+   "high": 60.1,
+   "gtd_count": 2
   },
   "expected_margin": 3.6,
   "expected_score": {
@@ -8105,13 +8105,6 @@
     }
    ],
    "away": [
-    {
-     "player": "Jalen Brunson",
-     "mpg": 33.0,
-     "value": 9.6,
-     "status": "Questionable",
-     "ppg": 24.3
-    },
     {
      "player": "Andre Drummond",
      "status": "Questionable",
@@ -8355,7 +8348,15 @@
   },
   "returning_players": {
    "home": [],
-   "away": []
+   "away": [
+    {
+     "player": "Jalen Brunson",
+     "mpg": 36.0,
+     "ppg": 24.1,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": 0.0,
@@ -8376,14 +8377,14 @@
    "stolen_from_opponent": 8.4,
    "opponent_turnovers": 14.5,
    "creator": {
-    "player": "Josh Hart",
+    "player": "Jalen Brunson",
     "guards": [
-     "Mikal Bridges",
-     "Landry Shamet"
+     "Josh Hart",
+     "Mikal Bridges"
     ],
     "games": 20,
-    "minutes": 31.3,
-    "assists": 4.4
+    "minutes": 35.9,
+    "assists": 6.3
    }
   },
   "tip_et": "2026-12-14T20:30-05:00",
@@ -8420,6 +8421,12 @@
     "pick": "HOU",
     "prob": 60.1,
     "reason": "Fred VanVleet (HOU) now out; Alperen Sengun (HOU) now questionable"
+   },
+   {
+    "at": "2026-12-14T18:47-05:00",
+    "pick": "HOU",
+    "prob": 60.1,
+    "reason": "Jalen Brunson (NYK) cleared to play"
    }
   ]
  },
