@@ -8923,28 +8923,28 @@
    "streak": -3
   },
   "win_prob": {
-   "home": 41.1,
-   "away": 58.9
+   "home": 40.7,
+   "away": 59.3
   },
   "win_prob_band": {
-   "low": 40.6,
-   "high": 41.1,
-   "gtd_count": 2
+   "low": 40.7,
+   "high": 40.7,
+   "gtd_count": 0
   },
-  "expected_margin": -3.18,
+  "expected_margin": -3.34,
   "expected_score": {
-   "home": 112.6,
-   "away": 115.8
+   "home": 112.5,
+   "away": 115.9
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -3.74,
-    "detail": "Projected minutes and player ratings (-3.74), latest comparable games (0 home, 0 away; up to five, +0.00 points)"
+    "points": -3.89,
+    "detail": "Projected minutes and player ratings (-3.89), latest comparable games (0 home, 0 away; up to five, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.66,
+    "points": -0.67,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -9000,6 +9000,24 @@
    ],
    "away": [
     {
+     "player": "Karlo Matkovic",
+     "mpg": 16.0,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 6.1
+    },
+    {
+     "player": "Bennedict Mathurin",
+     "mpg": 15.7,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 6.4
+    },
+    {
      "player": "AJ Johnson",
      "status": "Out",
      "mpg": 7.62,
@@ -9021,20 +9039,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Bennedict Mathurin",
-     "status": "Questionable",
-     "mpg": 5.62,
-     "value": 0.0
-    },
-    {
-     "player": "Karlo Matkovic",
-     "status": "Probable",
-     "mpg": 10.22,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -9318,6 +9323,12 @@
     "pick": "NOP",
     "prob": 58.9,
     "reason": "Keegan Murray (SAC) now out"
+   },
+   {
+    "at": "2026-12-13T20:02-05:00",
+    "pick": "NOP",
+    "prob": 59.3,
+    "reason": "Bennedict Mathurin (NOP) now out; Karlo Matkovic (NOP) now out"
    }
   ]
  }
