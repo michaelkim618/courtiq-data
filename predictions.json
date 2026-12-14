@@ -7028,15 +7028,15 @@
      "ppg": 20.0
     },
     {
-     "player": "Jett Howard",
-     "status": "Doubtful",
-     "mpg": 5.67,
-     "value": 0.0
-    },
-    {
      "player": "Tobi Lawal",
      "status": "Doubtful",
      "mpg": 8.97,
+     "value": 0.0
+    },
+    {
+     "player": "Jett Howard",
+     "status": "Doubtful",
+     "mpg": 5.67,
      "value": 0.0
     },
     {
@@ -9564,24 +9564,24 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 72.1,
-   "away": 27.9
+   "home": 71.4,
+   "away": 28.6
   },
   "win_prob_band": {
-   "low": 72.1,
-   "high": 72.1,
+   "low": 71.4,
+   "high": 71.4,
    "gtd_count": 0
   },
-  "expected_margin": 8.26,
+  "expected_margin": 7.98,
   "expected_score": {
-   "home": 118.9,
-   "away": 110.7
+   "home": 118.8,
+   "away": 110.8
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 3.42,
-    "detail": "Projected minutes and player ratings (+3.42), latest comparable games (0 home, 0 away; up to five, +0.00 points)"
+    "points": 3.14,
+    "detail": "Projected minutes and player ratings (+3.14), latest comparable games (0 home, 0 away; up to five, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -9639,8 +9639,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 6.1,
-     "source": "espn"
+     "ppg": 6.1
     },
     {
      "player": "Bennedict Mathurin",
@@ -9649,8 +9648,25 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 6.4,
-     "source": "espn"
+     "ppg": 6.4
+    },
+    {
+     "player": "Jaron Pierre Jr.",
+     "status": "Out",
+     "mpg": 15.3,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "AJ Johnson",
+     "status": "Out",
+     "mpg": 7.62,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ]
   },
@@ -9953,6 +9969,12 @@
     "pick": "LAL",
     "prob": 72.1,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-14T15:48-05:00",
+    "pick": "LAL",
+    "prob": 71.4,
+    "reason": "AJ Johnson (NOP) now out; Jaron Pierre Jr. (NOP) now out"
    }
   ]
  }
