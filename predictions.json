@@ -4217,28 +4217,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 47.6,
-   "away": 52.4
+   "home": 51.0,
+   "away": 49.0
   },
   "win_prob_band": {
-   "low": 47.6,
+   "low": 51.0,
    "high": 51.0,
-   "gtd_count": 1
+   "gtd_count": 0
   },
-  "expected_margin": -0.85,
+  "expected_margin": 0.34,
   "expected_score": {
-   "home": 109.2,
-   "away": 110.1
+   "home": 109.8,
+   "away": 109.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -2.7,
-    "detail": "Projected minutes and player ratings (-1.71), latest comparable games (5 home, 5 away; up to five, -0.99 points)"
+    "points": -1.53,
+    "detail": "Projected minutes and player ratings (-0.47), latest comparable games (5 home, 5 away; up to five, -1.06 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.01,
+    "points": -0.99,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -4325,20 +4325,21 @@
      "cost": -0.1,
      "no_minutes": false,
      "ppg": 5.1
+    },
+    {
+     "player": "Collin Murray-Boyles",
+     "mpg": 22.8,
+     "nth_out": 1,
+     "value": 0.1,
+     "cost": -0.02,
+     "no_minutes": false,
+     "ppg": 10.2
     }
    ]
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Collin Murray-Boyles",
-     "mpg": 22.8,
-     "value": 0.1,
-     "status": "Questionable",
-     "ppg": 10.2
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -4519,19 +4520,6 @@
      "apg": 2.0
     },
     {
-     "player": "Collin Murray-Boyles",
-     "player_id": 1642867,
-     "position": "F",
-     "starter": false,
-     "games": 20,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 23.5,
-     "ppg": 10.0,
-     "rpg": 5.0,
-     "apg": 1.6
-    },
-    {
      "player": "Jamal Shead",
      "player_id": 1642347,
      "position": "G",
@@ -4556,18 +4544,31 @@
      "ppg": 9.5,
      "rpg": 2.6,
      "apg": 0.4
+    },
+    {
+     "player": "Allen Graves",
+     "player_id": 1643512,
+     "position": "F",
+     "starter": false,
+     "games": 24,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 19.1,
+     "ppg": 6.3,
+     "rpg": 3.8,
+     "apg": 0.8
     }
    ]
   },
   "actual_score": null,
   "actual_winner": null,
-  "model_winner": "Toronto Raptors",
+  "model_winner": "Charlotte Hornets",
   "model_correct": null,
   "model_version": "nba-v2.5",
   "data_through": "2026-12-13",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -1.97,
+   "expected_margin": -1.96,
    "win_prob": {
     "home": 44.6,
     "away": 55.4
@@ -4582,28 +4583,28 @@
    "away": 0.0
   },
   "transition_preview": {
-   "team": "CHA",
-   "opponent": "TOR",
+   "team": "TOR",
+   "opponent": "CHA",
    "games": [
     23,
     23
    ],
-   "scored": 10.1,
-   "allowed": 10.9,
+   "scored": 15,
+   "allowed": 13.4,
    "league": 13.8,
    "supported": false,
-   "steals": 6.9,
-   "stolen_from_opponent": 7.4,
-   "opponent_turnovers": 13.5,
+   "steals": 9.1,
+   "stolen_from_opponent": 8.8,
+   "opponent_turnovers": 17.5,
    "creator": {
-    "player": "Coby White",
+    "player": "Immanuel Quickley",
     "guards": [
-     "Grayson Allen",
-     "Dennis Schröder"
+     "Ja'Kobe Walter",
+     "Jamal Shead"
     ],
-    "games": 5,
-    "minutes": 26.2,
-    "assists": 5
+    "games": 21,
+    "minutes": 32.6,
+    "assists": 7.6
    }
   },
   "tip_et": "2026-12-14T19:00-05:00",
@@ -4640,6 +4641,12 @@
     "pick": "TOR",
     "prob": 52.4,
     "reason": "RJ Barrett (TOR) now out"
+   },
+   {
+    "at": "2026-12-14T17:47-05:00",
+    "pick": "CHA",
+    "prob": 51.0,
+    "reason": "Collin Murray-Boyles (TOR) now out; pick flipped to CHA"
    }
   ]
  },
