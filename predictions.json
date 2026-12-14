@@ -5324,8 +5324,8 @@
   },
   "win_prob_band": {
    "low": 57.7,
-   "high": 62.3,
-   "gtd_count": 1
+   "high": 57.7,
+   "gtd_count": 0
   },
   "expected_margin": 2.73,
   "expected_score": {
@@ -5458,15 +5458,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Joel Embiid",
-     "mpg": 31.3,
-     "value": 5.3,
-     "status": "Probable",
-     "ppg": 19.2
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -5703,7 +5695,15 @@
   },
   "returning_players": {
    "home": [],
-   "away": []
+   "away": [
+    {
+     "player": "Joel Embiid",
+     "mpg": 32.1,
+     "ppg": 20.5,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": 0.0,
@@ -5756,6 +5756,12 @@
     "pick": "ORL",
     "prob": 57.7,
     "reason": "Dominick Barlow (PHI) cleared to play"
+   },
+   {
+    "at": "2026-12-14T18:32-05:00",
+    "pick": "ORL",
+    "prob": 57.7,
+    "reason": "Joel Embiid (PHI) cleared to play"
    }
   ]
  },
