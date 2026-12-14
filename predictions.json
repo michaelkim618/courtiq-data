@@ -4728,28 +4728,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 63.4,
-   "away": 36.6
+   "home": 64.3,
+   "away": 35.7
   },
   "win_prob_band": {
-   "low": 60.7,
-   "high": 63.4,
-   "gtd_count": 2
+   "low": 61.6,
+   "high": 64.3,
+   "gtd_count": 3
   },
-  "expected_margin": 4.85,
+  "expected_margin": 5.18,
   "expected_score": {
-   "home": 112.8,
-   "away": 108.0
+   "home": 113.0,
+   "away": 107.8
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 3.28,
-    "detail": "Projected minutes and player ratings (+4.10), latest comparable games (5 home, 5 away; up to five, -0.82 points)"
+    "points": 3.58,
+    "detail": "Projected minutes and player ratings (+4.34), latest comparable games (5 home, 5 away; up to five, -0.76 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 1.49,
+    "points": 1.52,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -4841,16 +4841,6 @@
      "no_minutes": false,
      "ppg": 9.9,
      "source": "espn"
-    },
-    {
-     "player": "Grant Nelson",
-     "mpg": 12.7,
-     "nth_out": 2,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": false,
-     "ppg": 4.0,
-     "source": "espn"
     }
    ]
   },
@@ -4871,7 +4861,15 @@
      "value": 0.0
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Grant Nelson",
+     "status": "Questionable",
+     "source": "espn",
+     "mpg": 15.26,
+     "value": 0.0
+    }
+   ]
   },
   "lineups": {
    "season": "2026-27",
@@ -5161,6 +5159,12 @@
     "pick": "DET",
     "prob": 63.4,
     "reason": "Grant Nelson (BKN) now out; Javonte Green (DET) no longer out; Paul Reed (DET) no longer out; Javonte Green (DET) now questionable; Paul Reed (DET) now questionable"
+   },
+   {
+    "at": "2026-12-14T11:45-05:00",
+    "pick": "DET",
+    "prob": 64.3,
+    "reason": "Grant Nelson (BKN) no longer out; Grant Nelson (BKN) now questionable"
    }
   ]
  },
@@ -6306,28 +6310,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 29.6,
-   "away": 70.4
+   "home": 30.6,
+   "away": 69.4
   },
   "win_prob_band": {
-   "low": 25.9,
-   "high": 30.3,
-   "gtd_count": 3
+   "low": 29.9,
+   "high": 31.3,
+   "gtd_count": 2
   },
-  "expected_margin": -7.56,
+  "expected_margin": -7.15,
   "expected_score": {
-   "home": 113.3,
-   "away": 120.8
+   "home": 113.5,
+   "away": 120.6
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -4.92,
-    "detail": "Projected minutes and player ratings (-4.69), latest comparable games (0 home, 5 away; up to five, -0.23 points)"
+    "points": -4.39,
+    "detail": "Projected minutes and player ratings (-4.24), latest comparable games (3 home, 5 away; up to five, -0.15 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.39,
+    "points": -0.51,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -6375,8 +6379,16 @@
      "value": 4.6,
      "cost": -0.96,
      "no_minutes": false,
-     "ppg": 18.1,
-     "source": "espn"
+     "ppg": 18.1
+    },
+    {
+     "player": "Jaylin Sellers",
+     "status": "Out",
+     "mpg": 24.02,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ],
    "away": []
@@ -6384,16 +6396,8 @@
   "gtd": {
    "home": [
     {
-     "player": "Norman Powell",
-     "mpg": 26.7,
-     "value": 7.4,
-     "status": "Questionable",
-     "ppg": 19.2
-    },
-    {
      "player": "Leonard Miller",
-     "status": "Questionable",
-     "source": "espn",
+     "status": "Doubtful",
      "mpg": 9.42,
      "value": 0.0
     }
@@ -6674,12 +6678,12 @@
    "creator": {
     "player": "Josh Giddey",
     "guards": [
-     "Tre Jones",
-     "Buddy Hield"
+     "Norman Powell",
+     "Tre Jones"
     ],
-    "games": 20,
-    "minutes": 28.5,
-    "assists": 8.8
+    "games": 14,
+    "minutes": 27.9,
+    "assists": 7.7
    }
   },
   "tip_et": "2026-12-14T20:00-05:00",
@@ -6710,6 +6714,12 @@
     "pick": "MIA",
     "prob": 70.4,
     "reason": "Leonard Miller (CHI) no longer out; Norman Powell (CHI) no longer out; Leonard Miller (CHI) now questionable; Norman Powell (CHI) now questionable"
+   },
+   {
+    "at": "2026-12-14T11:45-05:00",
+    "pick": "MIA",
+    "prob": 69.4,
+    "reason": "Jaylin Sellers (CHI) now out; Norman Powell (CHI) cleared to play"
    }
   ]
  },
@@ -6926,12 +6936,6 @@
      "ppg": 20.0
     },
     {
-     "player": "Moussa Cisse",
-     "status": "Questionable",
-     "mpg": 3.31,
-     "value": 0.0
-    },
-    {
      "player": "Tobi Lawal",
      "status": "Questionable",
      "mpg": 8.97,
@@ -6941,6 +6945,12 @@
      "player": "Jett Howard",
      "status": "Questionable",
      "mpg": 5.67,
+     "value": 0.0
+    },
+    {
+     "player": "Moussa Cisse",
+     "status": "Questionable",
+     "mpg": 3.31,
      "value": 0.0
     }
    ],
@@ -7885,9 +7895,9 @@
    "away": 37.1
   },
   "win_prob_band": {
-   "low": 62.9,
+   "low": 61.5,
    "high": 66.8,
-   "gtd_count": 1
+   "gtd_count": 2
   },
   "expected_margin": 4.64,
   "expected_score": {
@@ -7968,6 +7978,12 @@
      "value": 9.6,
      "status": "Questionable",
      "ppg": 24.3
+    },
+    {
+     "player": "Andre Drummond",
+     "status": "Questionable",
+     "mpg": 14.28,
+     "value": 0.0
     }
    ]
   },
@@ -8259,6 +8275,12 @@
     "pick": "HOU",
     "prob": 62.9,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-14T11:45-05:00",
+    "pick": "HOU",
+    "prob": 62.9,
+    "reason": "Andre Drummond (NYK) now questionable"
    }
   ]
  },
@@ -8958,7 +8980,7 @@
      "ppg": 4.3
     },
     {
-     "player": "Jonas Aidoo",
+     "player": "Harrison Ingram",
      "status": "Out",
      "mpg": 1.47,
      "nth_out": 1,
@@ -8976,7 +8998,7 @@
      "no_minutes": false
     },
     {
-     "player": "Harrison Ingram",
+     "player": "Jonas Aidoo",
      "status": "Out",
      "mpg": 1.47,
      "nth_out": 1,
