@@ -4289,18 +4289,18 @@
      "ppg": 17.9
     },
     {
-     "player": "Liam McNeeley",
+     "player": "Hannes Steinbach",
      "status": "Out",
-     "mpg": 5.34,
+     "mpg": 9.92,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "Hannes Steinbach",
+     "player": "Liam McNeeley",
      "status": "Out",
-     "mpg": 9.92,
+     "mpg": 5.34,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -4742,28 +4742,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 64.3,
-   "away": 35.7
+   "home": 64.6,
+   "away": 35.4
   },
   "win_prob_band": {
-   "low": 61.6,
-   "high": 64.3,
-   "gtd_count": 3
+   "low": 61.9,
+   "high": 64.6,
+   "gtd_count": 2
   },
-  "expected_margin": 5.18,
+  "expected_margin": 5.31,
   "expected_score": {
    "home": 113.0,
-   "away": 107.8
+   "away": 107.7
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 3.58,
-    "detail": "Projected minutes and player ratings (+4.34), latest comparable games (5 home, 5 away; up to five, -0.76 points)"
+    "points": 3.23,
+    "detail": "Projected minutes and player ratings (+3.97), latest comparable games (5 home, 5 away; up to five, -0.74 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 1.52,
+    "points": 1.5,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -4775,6 +4775,11 @@
     "label": "Back-to-Back",
     "points": 0.0,
     "detail": "Detroit Pistons on no rest, Brooklyn Nets on no rest"
+   },
+   {
+    "label": "Missing Rotation Scorers",
+    "points": 0.5,
+    "detail": "Confirmed absences outside the rated rotation"
    },
    {
     "label": "Tier 1 Absence Adjustment",
@@ -4843,8 +4848,16 @@
      "value": 3.9,
      "cost": -0.82,
      "no_minutes": false,
-     "ppg": 13.4,
-     "source": "espn"
+     "ppg": 13.4
+    },
+    {
+     "player": "Trey Murphy III",
+     "mpg": 30.0,
+     "nth_out": 1,
+     "value": 2.4,
+     "cost": -0.5,
+     "no_minutes": false,
+     "ppg": 15.7
     },
     {
      "player": "Moritz Wagner",
@@ -4853,8 +4866,16 @@
      "value": 1.8,
      "cost": -0.39,
      "no_minutes": false,
-     "ppg": 9.9,
-     "source": "espn"
+     "ppg": 9.9
+    },
+    {
+     "player": "Ben Saraf",
+     "status": "Out",
+     "mpg": 8.53,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ]
   },
@@ -4875,15 +4896,7 @@
      "value": 0.0
     }
    ],
-   "away": [
-    {
-     "player": "Grant Nelson",
-     "status": "Questionable",
-     "source": "espn",
-     "mpg": 15.26,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -5112,10 +5125,10 @@
   "data_through": "2026-12-13",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 10.34,
+   "expected_margin": 10.83,
    "win_prob": {
-    "home": 76.2,
-    "away": 23.8
+    "home": 77.2,
+    "away": 22.8
    }
   },
   "returning_players": {
@@ -5179,6 +5192,12 @@
     "pick": "DET",
     "prob": 64.3,
     "reason": "Grant Nelson (BKN) no longer out; Grant Nelson (BKN) now questionable"
+   },
+   {
+    "at": "2026-12-14T13:03-05:00",
+    "pick": "DET",
+    "prob": 64.6,
+    "reason": "Ben Saraf (BKN) now out; Trey Murphy III (BKN) now out; Grant Nelson (BKN) cleared to play"
    }
   ]
  },
@@ -9036,7 +9055,7 @@
      "no_minutes": false
     },
     {
-     "player": "Kobe Bufkin",
+     "player": "Jonas Aidoo",
      "status": "Out",
      "mpg": 1.47,
      "nth_out": 1,
@@ -9045,7 +9064,7 @@
      "no_minutes": false
     },
     {
-     "player": "Jonas Aidoo",
+     "player": "Kobe Bufkin",
      "status": "Out",
      "mpg": 1.47,
      "nth_out": 1,
