@@ -8558,28 +8558,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 42.7,
-   "away": 57.3
+   "home": 43.0,
+   "away": 57.0
   },
   "win_prob_band": {
-   "low": 42.7,
-   "high": 42.7,
+   "low": 43.0,
+   "high": 43.0,
    "gtd_count": 0
   },
-  "expected_margin": -2.61,
+  "expected_margin": -2.51,
   "expected_score": {
-   "home": 111.7,
-   "away": 114.4
+   "home": 111.8,
+   "away": 114.3
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -3.39,
-    "detail": "Projected minutes and player ratings (-2.25), latest comparable games (5 home, 0 away; up to five, -1.14 points)"
+    "points": -3.32,
+    "detail": "Projected minutes and player ratings (-2.13), latest comparable games (5 home, 0 away; up to five, -1.19 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.94,
+    "points": -0.91,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -8646,6 +8646,24 @@
      "cost": -0.07,
      "no_minutes": false,
      "ppg": 2.7
+    },
+    {
+     "player": "Pat Spencer",
+     "status": "Out",
+     "mpg": 2.27,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Duop Reath",
+     "status": "Out",
+     "mpg": 2.06,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ],
    "away": [
@@ -8993,6 +9011,12 @@
     "pick": "ATL",
     "prob": 57.3,
     "reason": "Koa Peat (PHX) now out; Khaman Maluach (PHX) cleared to play"
+   },
+   {
+    "at": "2026-12-14T20:02-05:00",
+    "pick": "ATL",
+    "prob": 57.0,
+    "reason": "Duop Reath (PHX) now out; Pat Spencer (PHX) now out"
    }
   ]
  },
