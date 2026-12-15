@@ -8406,7 +8406,7 @@
   },
   "tip_et": "2026-12-14T20:30-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "8:15 PM ET"
   },
   "pick_updates": [
    {
@@ -9119,28 +9119,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 30.0,
-   "away": 70.0
+   "home": 31.7,
+   "away": 68.3
   },
   "win_prob_band": {
-   "low": 30.0,
-   "high": 30.0,
-   "gtd_count": 1
+   "low": 31.7,
+   "high": 31.7,
+   "gtd_count": 0
   },
-  "expected_margin": -7.41,
+  "expected_margin": -6.74,
   "expected_score": {
-   "home": 108.9,
-   "away": 116.3
+   "home": 109.2,
+   "away": 115.9
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -9.68,
-    "detail": "Projected minutes and player ratings (-9.38), latest comparable games (5 home, 3 away; up to five, -0.30 points)"
+    "points": -9.16,
+    "detail": "Projected minutes and player ratings (-9.00), latest comparable games (0 home, 3 away; up to five, -0.16 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.43,
+    "points": -1.28,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -9157,6 +9157,11 @@
     "label": "Missing Rotation Scorers",
     "points": 2.49,
     "detail": "Confirmed absences outside the rated rotation"
+   },
+   {
+    "label": "Returning Players",
+    "points": 0,
+    "detail": "Confirmed rotation minutes: Jaren Jackson Jr. 27.4 min"
    }
   ],
   "ratings": {
@@ -9258,15 +9263,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Jaren Jackson Jr.",
-     "mpg": 23.7,
-     "value": 4.0,
-     "status": "Questionable",
-     "ppg": 14.6
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -9503,7 +9500,15 @@
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Jaren Jackson Jr.",
+     "mpg": 27.4,
+     "ppg": 20.4,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": [
     {
      "player": "LaMelo Ball",
@@ -9565,6 +9570,12 @@
     "pick": "MIN",
     "prob": 70.0,
     "reason": "Joan Beringer (MIN) cleared to play; LaMelo Ball (MIN) cleared to play"
+   },
+   {
+    "at": "2026-12-14T20:17-05:00",
+    "pick": "MIN",
+    "prob": 68.3,
+    "reason": "Jaren Jackson Jr. (UTA) cleared to play"
    }
   ]
  },
