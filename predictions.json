@@ -6781,7 +6781,7 @@
   },
   "tip_et": "2026-12-14T20:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:45 PM ET"
   },
   "pick_updates": [
    {
@@ -7348,7 +7348,7 @@
   },
   "tip_et": "2026-12-14T20:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:45 PM ET"
   },
   "pick_updates": [
    {
@@ -7897,7 +7897,7 @@
   },
   "tip_et": "2026-12-14T20:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:45 PM ET"
   },
   "pick_updates": [
    {
@@ -8558,15 +8558,15 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 42.6,
-   "away": 57.4
+   "home": 42.7,
+   "away": 57.3
   },
   "win_prob_band": {
-   "low": 42.6,
-   "high": 44.7,
-   "gtd_count": 2
+   "low": 42.7,
+   "high": 42.7,
+   "gtd_count": 0
   },
-  "expected_margin": -2.64,
+  "expected_margin": -2.61,
   "expected_score": {
    "home": 111.7,
    "away": 114.4
@@ -8574,12 +8574,12 @@
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -3.37,
-    "detail": "Projected minutes and player ratings (-2.31), latest comparable games (5 home, 0 away; up to five, -1.06 points)"
+    "points": -3.39,
+    "detail": "Projected minutes and player ratings (-2.25), latest comparable games (5 home, 0 away; up to five, -1.14 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.99,
+    "points": -0.94,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -8637,6 +8637,15 @@
      "cost": -0.08,
      "no_minutes": false,
      "ppg": 8.1
+    },
+    {
+     "player": "Koa Peat",
+     "mpg": 5.3,
+     "nth_out": 1,
+     "value": 0.3,
+     "cost": -0.07,
+     "no_minutes": false,
+     "ppg": 2.7
     }
    ],
    "away": [
@@ -8687,20 +8696,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Koa Peat",
-     "status": "Questionable",
-     "mpg": 4.5,
-     "value": 0.0
-    },
-    {
-     "player": "Khaman Maluach",
-     "status": "Questionable",
-     "mpg": 20.47,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -8930,10 +8926,10 @@
   "data_through": "2026-12-13",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -0.77,
+   "expected_margin": -0.85,
    "win_prob": {
-    "home": 47.9,
-    "away": 52.1
+    "home": 47.7,
+    "away": 52.3
    }
   },
   "returning_players": {
@@ -8991,6 +8987,12 @@
     "pick": "ATL",
     "prob": 57.4,
     "reason": "Luguentz Dort (ATL) cleared to play"
+   },
+   {
+    "at": "2026-12-14T19:47-05:00",
+    "pick": "ATL",
+    "prob": 57.3,
+    "reason": "Koa Peat (PHX) now out; Khaman Maluach (PHX) cleared to play"
    }
   ]
  },
@@ -9098,8 +9100,8 @@
   },
   "win_prob_band": {
    "low": 30.0,
-   "high": 42.5,
-   "gtd_count": 3
+   "high": 30.0,
+   "gtd_count": 1
   },
   "expected_margin": -7.41,
   "expected_score": {
@@ -9241,21 +9243,7 @@
      "ppg": 14.6
     }
    ],
-   "away": [
-    {
-     "player": "LaMelo Ball",
-     "mpg": 26.8,
-     "value": 3.9,
-     "status": "Questionable",
-     "ppg": 15.8
-    },
-    {
-     "player": "Joan Beringer",
-     "status": "Questionable",
-     "mpg": 19.94,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -9492,7 +9480,15 @@
   },
   "returning_players": {
    "home": [],
-   "away": []
+   "away": [
+    {
+     "player": "LaMelo Ball",
+     "mpg": 30.1,
+     "ppg": 17.4,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": 0.0,
@@ -9539,6 +9535,12 @@
     "pick": "MIN",
     "prob": 70.0,
     "reason": "Jaylen Clark (MIN) now out; Terrence Shannon Jr (MIN) now out"
+   },
+   {
+    "at": "2026-12-14T19:47-05:00",
+    "pick": "MIN",
+    "prob": 70.0,
+    "reason": "Joan Beringer (MIN) cleared to play; LaMelo Ball (MIN) cleared to play"
    }
   ]
  },
