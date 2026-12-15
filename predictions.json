@@ -7474,9 +7474,9 @@
    "away": 44.7
   },
   "win_prob_band": {
-   "low": 52.1,
+   "low": 55.3,
    "high": 55.3,
-   "gtd_count": 1
+   "gtd_count": 0
   },
   "expected_margin": 2.05,
   "expected_score": {
@@ -7619,15 +7619,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Draymond Green",
-     "mpg": 24.5,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 4.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -7864,7 +7856,15 @@
   },
   "returning_players": {
    "home": [],
-   "away": []
+   "away": [
+    {
+     "player": "Draymond Green",
+     "mpg": 24.7,
+     "ppg": 5.2,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": -1.388999530622458,
@@ -7885,14 +7885,14 @@
    "stolen_from_opponent": 7.7,
    "opponent_turnovers": 15.8,
    "creator": {
-    "player": "Yaxel Lendeborg",
+    "player": "Draymond Green",
     "guards": [
      "Brandin Podziemski",
      "Stephen Curry"
     ],
-    "games": 12,
-    "minutes": 31.8,
-    "assists": 4.3
+    "games": 10,
+    "minutes": 27.4,
+    "assists": 7.6
    }
   },
   "tip_et": "2026-12-14T20:00-05:00",
@@ -7911,6 +7911,12 @@
     "pick": "MEM",
     "prob": 55.3,
     "reason": "Gary Payton II (GSW) cleared to play"
+   },
+   {
+    "at": "2026-12-14T19:32-05:00",
+    "pick": "MEM",
+    "prob": 55.3,
+    "reason": "Draymond Green (GSW) cleared to play"
    }
   ]
  },
@@ -8013,28 +8019,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 60.1,
-   "away": 39.9
+   "home": 53.2,
+   "away": 46.8
   },
   "win_prob_band": {
    "low": 53.2,
-   "high": 60.1,
-   "gtd_count": 1
+   "high": 53.2,
+   "gtd_count": 0
   },
-  "expected_margin": 3.6,
+  "expected_margin": 1.22,
   "expected_score": {
-   "home": 112.5,
-   "away": 108.9
+   "home": 110.5,
+   "away": 109.3
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 3.45,
-    "detail": "Projected minutes and player ratings (+3.45), latest comparable games (0 home, 0 away; up to five, +0.00 points)"
+    "points": 2.99,
+    "detail": "Projected minutes and player ratings (+2.99), latest comparable games (0 home, 0 away; up to five, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 1.44,
+    "points": 1.11,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -8046,6 +8052,16 @@
     "label": "Back-to-Back",
     "points": -2.5,
     "detail": "Houston Rockets on no rest"
+   },
+   {
+    "label": "Ball Creation",
+    "points": -1.59,
+    "detail": "Multiple confirmed absences; estimated assists lost after replacement, adjusted for opponent steals and transition"
+   },
+   {
+    "label": "Win Probability Calibration",
+    "points": 0.0,
+    "detail": "Wider outcome range for multiple confirmed ball-creator absences"
    }
   ],
   "ratings": {
@@ -8070,6 +8086,15 @@
   },
   "absences": {
    "home": [
+    {
+     "player": "Alperen Sengun",
+     "mpg": 32.5,
+     "nth_out": 1,
+     "value": 7.5,
+     "cost": -1.58,
+     "no_minutes": false,
+     "ppg": 22.0
+    },
     {
      "player": "Fred VanVleet",
      "mpg": 29.4,
@@ -8102,15 +8127,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Alperen Sengun",
-     "mpg": 32.5,
-     "value": 7.5,
-     "status": "Questionable",
-     "ppg": 22.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -8132,19 +8149,6 @@
      "ppg": 21.5,
      "rpg": 5.0,
      "apg": 4.0
-    },
-    {
-     "player": "Alperen Sengun",
-     "player_id": 1630578,
-     "position": "C",
-     "starter": true,
-     "games": 23,
-     "starts": 23,
-     "start_rate": 100,
-     "mpg": 33.4,
-     "ppg": 22.4,
-     "rpg": 9.1,
-     "apg": 7.5
     },
     {
      "player": "Amen Thompson",
@@ -8189,7 +8193,7 @@
      "player": "Tari Eason",
      "player_id": 1631106,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 25,
      "starts": 0,
      "start_rate": 0,
@@ -8223,6 +8227,19 @@
      "ppg": 4.0,
      "rpg": 4.4,
      "apg": 0.9
+    },
+    {
+     "player": "Bogdan Bogdanović",
+     "player_id": 203992,
+     "position": "G",
+     "starter": false,
+     "games": 22,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 12.0,
+     "ppg": 4.9,
+     "rpg": 1.3,
+     "apg": 1.2
     }
    ],
    "away": [
@@ -8340,10 +8357,10 @@
   "data_through": "2026-12-13",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 4.64,
+   "expected_margin": 3.07,
    "win_prob": {
-    "home": 62.6,
-    "away": 37.4
+    "home": 58.4,
+    "away": 41.6
    }
   },
   "returning_players": {
@@ -8359,7 +8376,7 @@
    ]
   },
   "creation_points": {
-   "home": 0.0,
+   "home": -1.5945476984352303,
    "away": 0.0
   },
   "transition_preview": {
@@ -8433,6 +8450,12 @@
     "pick": "HOU",
     "prob": 60.1,
     "reason": "Andre Drummond (NYK) cleared to play"
+   },
+   {
+    "at": "2026-12-14T19:32-05:00",
+    "pick": "HOU",
+    "prob": 53.2,
+    "reason": "Alperen Sengun (HOU) now out"
    }
   ]
  },
@@ -8539,9 +8562,9 @@
    "away": 57.4
   },
   "win_prob_band": {
-   "low": 39.5,
+   "low": 42.6,
    "high": 44.7,
-   "gtd_count": 3
+   "gtd_count": 2
   },
   "expected_margin": -2.64,
   "expected_score": {
@@ -8678,15 +8701,7 @@
      "value": 0.0
     }
    ],
-   "away": [
-    {
-     "player": "Luguentz Dort",
-     "mpg": 25.2,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 9.9
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -8970,6 +8985,12 @@
     "pick": "ATL",
     "prob": 57.4,
     "reason": "Koa Peat (PHX) now questionable"
+   },
+   {
+    "at": "2026-12-14T19:32-05:00",
+    "pick": "ATL",
+    "prob": 57.4,
+    "reason": "Luguentz Dort (ATL) cleared to play"
    }
   ]
  },
