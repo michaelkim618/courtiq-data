@@ -8026,9 +8026,9 @@
    "away": 69.3
   },
   "win_prob_band": {
-   "low": 30.7,
+   "low": 27.0,
    "high": 39.4,
-   "gtd_count": 1
+   "gtd_count": 2
   },
   "expected_margin": -7.11,
   "expected_score": {
@@ -8146,7 +8146,15 @@
    ]
   },
   "gtd": {
-   "home": [],
+   "home": [
+    {
+     "player": "Evan Mobley",
+     "mpg": 30.0,
+     "value": 1.7,
+     "status": "Questionable",
+     "ppg": 15.1
+    }
+   ],
    "away": [
     {
      "player": "Dylan Harper",
@@ -8439,6 +8447,12 @@
     "pick": "SAS",
     "prob": 69.3,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-15T12:48-05:00",
+    "pick": "SAS",
+    "prob": 69.3,
+    "reason": "Evan Mobley (CLE) now questionable"
    }
   ]
  },
