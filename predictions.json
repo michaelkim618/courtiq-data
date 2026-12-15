@@ -8022,28 +8022,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 30.7,
-   "away": 69.3
+   "home": 39.4,
+   "away": 60.6
   },
   "win_prob_band": {
-   "low": 27.0,
+   "low": 35.5,
    "high": 39.4,
-   "gtd_count": 2
+   "gtd_count": 1
   },
-  "expected_margin": -7.11,
+  "expected_margin": -4.1,
   "expected_score": {
-   "home": 109.7,
-   "away": 116.8
+   "home": 110.7,
+   "away": 114.8
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -6.41,
-    "detail": "Projected minutes and player ratings (-6.41), latest comparable games (0 home, 0 away; up to five, +0.00 points)"
+    "points": -4.75,
+    "detail": "Projected minutes and player ratings (-4.75), latest comparable games (0 home, 0 away; up to five, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.96,
+    "points": -1.72,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -8055,6 +8055,16 @@
     "label": "Back-to-Back",
     "points": 0.0,
     "detail": "Both teams rested"
+   },
+   {
+    "label": "Ball Creation",
+    "points": 1.11,
+    "detail": "Multiple confirmed absences; estimated assists lost after replacement, adjusted for opponent steals and transition"
+   },
+   {
+    "label": "Win Probability Calibration",
+    "points": 0.0,
+    "detail": "Wider outcome range for multiple confirmed ball-creator absences"
    }
   ],
   "ratings": {
@@ -8109,6 +8119,15 @@
    ],
    "away": [
     {
+     "player": "Dylan Harper",
+     "mpg": 28.6,
+     "nth_out": 1,
+     "value": 5.5,
+     "cost": -1.15,
+     "no_minutes": false,
+     "ppg": 18.2
+    },
+    {
      "player": "De'Aaron Fox",
      "mpg": 28.9,
      "nth_out": 1,
@@ -8155,15 +8174,7 @@
      "ppg": 15.1
     }
    ],
-   "away": [
-    {
-     "player": "Dylan Harper",
-     "mpg": 28.6,
-     "value": 5.5,
-     "status": "Questionable",
-     "ppg": 18.2
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -8318,19 +8329,6 @@
      "apg": 3.0
     },
     {
-     "player": "Dylan Harper",
-     "player_id": 1642844,
-     "position": "G",
-     "starter": true,
-     "games": 21,
-     "starts": 21,
-     "start_rate": 100,
-     "mpg": 30.1,
-     "ppg": 18.5,
-     "rpg": 4.9,
-     "apg": 4.3
-    },
-    {
      "player": "Julian Champagnie",
      "player_id": 1630577,
      "position": "F",
@@ -8347,7 +8345,7 @@
      "player": "Carter Bryant",
      "player_id": 1642868,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 26,
      "starts": 0,
      "start_rate": 0,
@@ -8381,6 +8379,19 @@
      "ppg": 2.6,
      "rpg": 1.5,
      "apg": 1.3
+    },
+    {
+     "player": "Ja'Kobi Gillespie",
+     "player_id": 1643551,
+     "position": "G",
+     "starter": false,
+     "games": 6,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 8.9,
+     "ppg": 4.2,
+     "rpg": 0.7,
+     "apg": 1.0
     }
    ]
   },
@@ -8392,10 +8403,10 @@
   "data_through": "2026-12-14",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -8.73,
+   "expected_margin": -7.58,
    "win_prob": {
-    "home": 27.4,
-    "away": 72.6
+    "home": 30.1,
+    "away": 69.9
    }
   },
   "returning_players": {
@@ -8404,7 +8415,7 @@
   },
   "creation_points": {
    "home": 0.0,
-   "away": 0.0
+   "away": -1.1101605688625529
   },
   "transition_preview": {
    "team": "CLE",
@@ -8453,6 +8464,12 @@
     "pick": "SAS",
     "prob": 69.3,
     "reason": "Evan Mobley (CLE) now questionable"
+   },
+   {
+    "at": "2026-12-15T18:32-05:00",
+    "pick": "SAS",
+    "prob": 60.6,
+    "reason": "Dylan Harper (SAS) now out"
    }
   ]
  },
