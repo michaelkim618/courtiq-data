@@ -6927,28 +6927,28 @@
    "streak": -3
   },
   "win_prob": {
-   "home": 72.6,
-   "away": 27.4
+   "home": 61.8,
+   "away": 38.2
   },
   "win_prob_band": {
-   "low": 60.2,
-   "high": 73.5,
-   "gtd_count": 4
+   "low": 61.8,
+   "high": 61.8,
+   "gtd_count": 0
   },
-  "expected_margin": 8.48,
+  "expected_margin": 4.23,
   "expected_score": {
-   "home": 118.3,
-   "away": 109.8
+   "home": 116.2,
+   "away": 112.0
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 7.0,
-    "detail": "Projected minutes and player ratings (+5.02), latest comparable games (5 home, 3 away; up to five, +1.98 points)"
+    "points": 2.36,
+    "detail": "Projected minutes and player ratings (+1.87), latest comparable games (0 home, 3 away; up to five, +0.49 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.27,
+    "points": 0.66,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -6985,6 +6985,15 @@
   "absences": {
    "home": [
     {
+     "player": "Kyrie Irving",
+     "mpg": 30.3,
+     "nth_out": 1,
+     "value": 6.5,
+     "cost": -1.37,
+     "no_minutes": false,
+     "ppg": 20.0
+    },
+    {
      "player": "Sergio de Larrea",
      "mpg": 20.4,
      "nth_out": 1,
@@ -7008,6 +7017,24 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": true
+    },
+    {
+     "player": "Jett Howard",
+     "status": "Out",
+     "mpg": 5.67,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Tobi Lawal",
+     "status": "Out",
+     "mpg": 8.97,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ],
    "away": [
@@ -7050,33 +7077,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Kyrie Irving",
-     "mpg": 30.3,
-     "value": 6.5,
-     "status": "Doubtful",
-     "ppg": 20.0
-    },
-    {
-     "player": "Jett Howard",
-     "status": "Doubtful",
-     "mpg": 5.67,
-     "value": 0.0
-    },
-    {
-     "player": "Moussa Cisse",
-     "status": "Probable",
-     "mpg": 3.31,
-     "value": 0.0
-    },
-    {
-     "player": "Tobi Lawal",
-     "status": "Doubtful",
-     "mpg": 8.97,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -7098,19 +7099,6 @@
      "ppg": 25.2,
      "rpg": 6.5,
      "apg": 7.0
-    },
-    {
-     "player": "Kyrie Irving",
-     "player_id": 202681,
-     "position": "G",
-     "starter": true,
-     "games": 19,
-     "starts": 19,
-     "start_rate": 100,
-     "mpg": 31.3,
-     "ppg": 20.2,
-     "rpg": 3.7,
-     "apg": 5.0
     },
     {
      "player": "P.J. Washington",
@@ -7155,7 +7143,7 @@
      "player": "Naji Marshall",
      "player_id": 1630230,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 20,
      "starts": 7,
      "start_rate": 35,
@@ -7189,6 +7177,19 @@
      "ppg": 6.6,
      "rpg": 3.5,
      "apg": 2.6
+    },
+    {
+     "player": "Morez Johnson Jr.",
+     "player_id": 1643516,
+     "position": "F",
+     "starter": false,
+     "games": 22,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 17.8,
+     "ppg": 6.6,
+     "rpg": 4.5,
+     "apg": 1.5
     }
    ],
    "away": [
@@ -7306,10 +7307,10 @@
   "data_through": "2026-12-13",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 13.6,
+   "expected_margin": 10.6,
    "win_prob": {
-    "home": 82.6,
-    "away": 17.4
+    "home": 76.8,
+    "away": 23.2
    }
   },
   "returning_players": {
@@ -7361,6 +7362,12 @@
     "pick": "DAL",
     "prob": 72.6,
     "reason": "Jaime Jaquez Jr. (MIL) now out; Kyle Kuzma (MIL) now out; Gary Trent Jr. (MIL) cleared to play"
+   },
+   {
+    "at": "2026-12-14T19:02-05:00",
+    "pick": "DAL",
+    "prob": 61.8,
+    "reason": "Jett Howard (DAL) now out; Kyrie Irving (DAL) now out; Tobi Lawal (DAL) now out; Moussa Cisse (DAL) cleared to play"
    }
   ]
  },
@@ -8012,7 +8019,7 @@
   "win_prob_band": {
    "low": 53.2,
    "high": 60.1,
-   "gtd_count": 2
+   "gtd_count": 1
   },
   "expected_margin": 3.6,
   "expected_score": {
@@ -8104,14 +8111,7 @@
      "ppg": 22.0
     }
    ],
-   "away": [
-    {
-     "player": "Andre Drummond",
-     "status": "Questionable",
-     "mpg": 14.28,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -8427,6 +8427,12 @@
     "pick": "HOU",
     "prob": 60.1,
     "reason": "Jalen Brunson (NYK) cleared to play"
+   },
+   {
+    "at": "2026-12-14T19:02-05:00",
+    "pick": "HOU",
+    "prob": 60.1,
+    "reason": "Andre Drummond (NYK) cleared to play"
    }
   ]
  },
@@ -8534,8 +8540,8 @@
   },
   "win_prob_band": {
    "low": 39.5,
-   "high": 44.3,
-   "gtd_count": 2
+   "high": 44.7,
+   "gtd_count": 3
   },
   "expected_margin": -2.64,
   "expected_score": {
@@ -8659,6 +8665,12 @@
   },
   "gtd": {
    "home": [
+    {
+     "player": "Koa Peat",
+     "status": "Questionable",
+     "mpg": 4.5,
+     "value": 0.0
+    },
     {
      "player": "Khaman Maluach",
      "status": "Questionable",
@@ -8952,6 +8964,12 @@
     "pick": "ATL",
     "prob": 57.4,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-14T19:02-05:00",
+    "pick": "ATL",
+    "prob": 57.4,
+    "reason": "Koa Peat (PHX) now questionable"
    }
   ]
  },
