@@ -4263,6 +4263,15 @@
      "ppg": 3.0
     },
     {
+     "player": "Tobi Lawal",
+     "mpg": 7.8,
+     "nth_out": 1,
+     "value": 0.4,
+     "cost": -0.09,
+     "no_minutes": false,
+     "ppg": 3.9
+    },
+    {
      "player": "P.J. Washington",
      "mpg": 29.4,
      "nth_out": 1,
@@ -4529,10 +4538,10 @@
   "data_through": "2026-12-15",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -5.88,
+   "expected_margin": -5.79,
    "win_prob": {
-    "home": 34.3,
-    "away": 65.7
+    "home": 34.5,
+    "away": 65.5
    }
   },
   "returning_players": {
@@ -4606,6 +4615,12 @@
     "pick": "DAL",
     "prob": 52.9,
     "reason": "Day'Ron Sharpe (BKN) cleared to play"
+   },
+   {
+    "at": "2026-12-16T13:33-05:00",
+    "pick": "DAL",
+    "prob": 52.9,
+    "reason": "Tobi Lawal (DAL) now out"
    }
   ]
  },
@@ -4708,28 +4723,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 34.9,
-   "away": 65.1
+   "home": 33.0,
+   "away": 67.0
   },
   "win_prob_band": {
-   "low": 31.5,
-   "high": 43.2,
+   "low": 29.7,
+   "high": 70.3,
    "gtd_count": 5
   },
-  "expected_margin": -5.47,
+  "expected_margin": -6.23,
   "expected_score": {
-   "home": 108.6,
-   "away": 114.1
+   "home": 108.3,
+   "away": 114.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -5.54,
-    "detail": "Projected minutes and player ratings (-4.48), latest comparable games (5 home, 0 away; up to five, -1.06 points)"
+    "points": -6.33,
+    "detail": "Projected minutes and player ratings (-5.28), latest comparable games (5 home, 0 away; up to five, -1.06 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.97,
+    "points": -0.94,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -4800,14 +4815,22 @@
    ],
    "away": [
     {
+     "player": "Tobias Harris",
+     "mpg": 28.7,
+     "nth_out": 1,
+     "value": 1.4,
+     "cost": -0.29,
+     "no_minutes": false,
+     "ppg": 14.1
+    },
+    {
      "player": "De'Aaron Fox",
      "mpg": 28.9,
      "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 12.7,
-     "source": "espn"
+     "ppg": 12.7
     },
     {
      "player": "Keldon Johnson",
@@ -4816,8 +4839,16 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 8.6,
-     "source": "espn"
+     "ppg": 8.6
+    },
+    {
+     "player": "Luke Kornet",
+     "mpg": 15.3,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 3.8
     },
     {
      "player": "Jayden Quaintance",
@@ -4825,8 +4856,7 @@
      "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
-     "no_minutes": true,
-     "source": "espn"
+     "no_minutes": true
     }
    ]
   },
@@ -4854,18 +4884,18 @@
    ],
    "away": [
     {
+     "player": "Victor Wembanyama",
+     "mpg": 30.3,
+     "value": 16.1,
+     "status": "Questionable",
+     "ppg": 29.6
+    },
+    {
      "player": "Dylan Harper",
      "mpg": 28.6,
      "value": 5.5,
      "status": "Questionable",
      "ppg": 18.2
-    },
-    {
-     "player": "Luke Kornet",
-     "status": "Questionable",
-     "source": "espn",
-     "mpg": 15.61,
-     "value": 0.0
     }
    ]
   },
@@ -5048,19 +5078,6 @@
      "apg": 1.7
     },
     {
-     "player": "Tobias Harris",
-     "player_id": 202699,
-     "position": "F",
-     "starter": false,
-     "games": 2,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 18.5,
-     "ppg": 8.5,
-     "rpg": 5.0,
-     "apg": 1.5
-    },
-    {
      "player": "Carter Bryant",
      "player_id": 1642868,
      "position": "F",
@@ -5074,17 +5091,30 @@
      "apg": 0.9
     },
     {
-     "player": "Luke Kornet",
-     "player_id": 1628436,
-     "position": "C",
+     "player": "Harrison Barnes",
+     "player_id": 203084,
+     "position": "F",
      "starter": false,
      "games": 25,
      "starts": 0,
      "start_rate": 0,
-     "mpg": 14.8,
-     "ppg": 3.8,
-     "rpg": 3.6,
-     "apg": 1.2
+     "mpg": 14.0,
+     "ppg": 4.6,
+     "rpg": 1.3,
+     "apg": 0.8
+    },
+    {
+     "player": "Jordan McLaughlin",
+     "player_id": 1629162,
+     "position": "G",
+     "starter": false,
+     "games": 20,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 10.7,
+     "ppg": 2.8,
+     "rpg": 1.5,
+     "apg": 1.4
     }
    ]
   },
@@ -5096,10 +5126,10 @@
   "data_through": "2026-12-15",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -5.72,
+   "expected_margin": -5.43,
    "win_prob": {
-    "home": 34.7,
-    "away": 65.3
+    "home": 35.4,
+    "away": 64.6
    }
   },
   "returning_players": {
@@ -5163,6 +5193,12 @@
     "pick": "SAS",
     "prob": 65.1,
     "reason": "Malachi Smith (TOR) no longer out; Jamison Battle (TOR) now questionable; Malachi Smith (TOR) now questionable"
+   },
+   {
+    "at": "2026-12-16T13:33-05:00",
+    "pick": "SAS",
+    "prob": 67.0,
+    "reason": "Luke Kornet (SAS) now out; Tobias Harris (SAS) now out; Victor Wembanyama (SAS) now questionable"
    }
   ]
  },
@@ -5366,6 +5402,15 @@
      "ppg": 4.3
     },
     {
+     "player": "Harrison Ingram",
+     "status": "Out",
+     "mpg": 1.47,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
      "player": "Kobe Bufkin",
      "status": "Out",
      "mpg": 1.47,
@@ -5376,15 +5421,6 @@
     },
     {
      "player": "Jonas Aidoo",
-     "status": "Out",
-     "mpg": 1.47,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
-    },
-    {
-     "player": "Harrison Ingram",
      "status": "Out",
      "mpg": 1.47,
      "nth_out": 1,
@@ -6355,18 +6391,18 @@
      "ppg": 6.4
     },
     {
-     "player": "Jaron Pierre Jr.",
+     "player": "AJ Johnson",
      "status": "Out",
-     "mpg": 24.77,
+     "mpg": 7.62,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "AJ Johnson",
+     "player": "Jaron Pierre Jr.",
      "status": "Out",
-     "mpg": 7.62,
+     "mpg": 24.77,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -6789,8 +6825,8 @@
   },
   "win_prob_band": {
    "low": 73.5,
-   "high": 77.2,
-   "gtd_count": 2
+   "high": 75.9,
+   "gtd_count": 1
   },
   "expected_margin": 8.88,
   "expected_score": {
@@ -6903,15 +6939,7 @@
      "ppg": 7.3
     }
    ],
-   "away": [
-    {
-     "player": "Keegan Murray",
-     "mpg": 28.7,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 10.3
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -7188,6 +7216,12 @@
     "pick": "OKC",
     "prob": 73.5,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-16T13:33-05:00",
+    "pick": "OKC",
+    "prob": 73.5,
+    "reason": "Keegan Murray (SAC) cleared to play"
    }
   ]
  },
