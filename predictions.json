@@ -1602,18 +1602,18 @@
      "ppg": 13.6
     },
     {
-     "player": "Dillon Mitchell",
+     "player": "Amari Williams",
      "status": "Out",
-     "mpg": 6.18,
+     "mpg": 3.0,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "Amari Williams",
+     "player": "Dillon Mitchell",
      "status": "Out",
-     "mpg": 3.0,
+     "mpg": 6.18,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -2058,7 +2058,7 @@
   "win_prob_band": {
    "low": 51.9,
    "high": 51.9,
-   "gtd_count": 1
+   "gtd_count": 0
   },
   "expected_margin": 0.68,
   "expected_score": {
@@ -2173,14 +2173,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Cam Christie",
-     "status": "Questionable",
-     "mpg": 3.89,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -2470,6 +2463,12 @@
     "pick": "CHA",
     "prob": 51.9,
     "reason": "Cam Christie (LAC) no longer out; Cam Christie (LAC) now questionable"
+   },
+   {
+    "at": "2026-12-16T18:02-05:00",
+    "pick": "CHA",
+    "prob": 51.9,
+    "reason": "Cam Christie (LAC) cleared to play"
    }
   ]
  },
@@ -2572,28 +2571,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 66.0,
-   "away": 34.0
+   "home": 65.8,
+   "away": 34.2
   },
   "win_prob_band": {
-   "low": 62.1,
-   "high": 66.6,
-   "gtd_count": 3
+   "low": 65.8,
+   "high": 65.8,
+   "gtd_count": 0
   },
-  "expected_margin": 5.82,
+  "expected_margin": 5.75,
   "expected_score": {
    "home": 113.4,
-   "away": 107.6
+   "away": 107.7
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 4.35,
-    "detail": "Projected minutes and player ratings (+4.29), latest comparable games (5 home, 5 away; up to five, +0.07 points)"
+    "points": 4.29,
+    "detail": "Projected minutes and player ratings (+3.40), latest comparable games (0 home, 5 away; up to five, +0.89 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.21,
+    "points": 0.2,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -2639,6 +2638,15 @@
      "ppg": 23.5
     },
     {
+     "player": "Isaiah Joe",
+     "mpg": 23.3,
+     "nth_out": 1,
+     "value": 2.5,
+     "cost": -0.53,
+     "no_minutes": false,
+     "ppg": 12.9
+    },
+    {
      "player": "Paul Reed",
      "mpg": 24.6,
      "nth_out": 1,
@@ -2677,6 +2685,15 @@
      "ppg": 11.5
     },
     {
+     "player": "Luke Kennard",
+     "mpg": 17.3,
+     "nth_out": 1,
+     "value": 0.4,
+     "cost": -0.08,
+     "no_minutes": false,
+     "ppg": 8.1
+    },
+    {
      "player": "Koa Peat",
      "mpg": 5.3,
      "nth_out": 1,
@@ -2693,34 +2710,21 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 9.4
+    },
+    {
+     "player": "Drew Timme",
+     "status": "Out",
+     "mpg": 2.8,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Jalen Duren",
-     "mpg": 27.5,
-     "value": 5.2,
-     "status": "Questionable",
-     "ppg": 17.4
-    },
-    {
-     "player": "Isaiah Joe",
-     "mpg": 23.3,
-     "value": 2.5,
-     "status": "Questionable",
-     "ppg": 12.9
-    }
-   ],
-   "away": [
-    {
-     "player": "Luke Kennard",
-     "status": "Doubtful",
-     "mpg": 17.07,
-     "value": 0.0
-    }
-   ]
+   "home": [],
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -2808,19 +2812,6 @@
      "apg": 3.0
     },
     {
-     "player": "Isaiah Joe",
-     "player_id": 1630198,
-     "position": "G",
-     "starter": false,
-     "games": 15,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 25.9,
-     "ppg": 14.2,
-     "rpg": 2.5,
-     "apg": 3.0
-    },
-    {
      "player": "Ronald Holland II",
      "player_id": 1641842,
      "position": "F",
@@ -2832,6 +2823,19 @@
      "ppg": 6.1,
      "rpg": 3.6,
      "apg": 1.7
+    },
+    {
+     "player": "Elijah Harkless",
+     "player_id": 1641989,
+     "position": "G",
+     "starter": false,
+     "games": 10,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 11.9,
+     "ppg": 3.8,
+     "rpg": 1.5,
+     "apg": 3.0
     }
    ],
    "away": [
@@ -2927,17 +2931,17 @@
      "apg": 2.6
     },
     {
-     "player": "Luke Kennard",
-     "player_id": 1628379,
-     "position": "G",
+     "player": "Ryan Dunn",
+     "player_id": 1642346,
+     "position": "F",
      "starter": false,
-     "games": 21,
+     "games": 25,
      "starts": 0,
      "start_rate": 0,
-     "mpg": 17.2,
-     "ppg": 7.3,
-     "rpg": 1.7,
-     "apg": 1.5
+     "mpg": 15.7,
+     "ppg": 4.2,
+     "rpg": 3.8,
+     "apg": 1.1
     }
    ]
   },
@@ -2949,14 +2953,22 @@
   "data_through": "2026-12-15",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 6.47,
+   "expected_margin": 6.03,
    "win_prob": {
-    "home": 67.2,
-    "away": 32.8
+    "home": 66.1,
+    "away": 33.9
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Jalen Duren",
+     "mpg": 28.0,
+     "ppg": 19.4,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": []
   },
   "creation_points": {
@@ -3010,6 +3022,12 @@
     "pick": "DET",
     "prob": 66.0,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-16T18:02-05:00",
+    "pick": "DET",
+    "prob": 65.8,
+    "reason": "Drew Timme (PHX) now out; Luke Kennard (PHX) now out; Isaiah Joe (DET) now out; Jalen Duren (DET) cleared to play"
    }
   ]
  },
