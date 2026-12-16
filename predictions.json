@@ -4171,9 +4171,9 @@
    "away": 52.9
   },
   "win_prob_band": {
-   "low": 39.5,
+   "low": 47.1,
    "high": 47.1,
-   "gtd_count": 1
+   "gtd_count": 0
   },
   "expected_margin": -1.02,
   "expected_score": {
@@ -4299,15 +4299,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Day'Ron Sharpe",
-     "mpg": 24.6,
-     "value": 0.0,
-     "status": "Probable",
-     "ppg": 9.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -4544,7 +4536,15 @@
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Day'Ron Sharpe",
+     "mpg": 27.8,
+     "ppg": 9.0,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": [
     {
      "player": "Kyrie Irving",
@@ -4600,6 +4600,12 @@
     "pick": "DAL",
     "prob": 52.9,
     "reason": "Jett Howard (DAL) now out; P.J. Washington (DAL) now out; Sergio de Larrea (DAL) now out; Kyrie Irving (DAL) cleared to play"
+   },
+   {
+    "at": "2026-12-16T13:18-05:00",
+    "pick": "DAL",
+    "prob": 52.9,
+    "reason": "Day'Ron Sharpe (BKN) cleared to play"
    }
   ]
  },
@@ -7284,28 +7290,28 @@
    "streak": -4
   },
   "win_prob": {
-   "home": 89.9,
-   "away": 10.1
+   "home": 85.9,
+   "away": 14.1
   },
   "win_prob_band": {
    "low": 85.4,
-   "high": 89.9,
-   "gtd_count": 3
+   "high": 86.7,
+   "gtd_count": 2
   },
-  "expected_margin": 18.05,
+  "expected_margin": 15.22,
   "expected_score": {
-   "home": 123.2,
-   "away": 105.1
+   "home": 121.8,
+   "away": 106.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 15.6,
-    "detail": "Projected minutes and player ratings (+13.80), latest comparable games (5 home, 5 away; up to five, +1.81 points)"
+    "points": 12.24,
+    "detail": "Projected minutes and player ratings (+13.40), latest comparable games (5 home, 3 away; up to five, -1.16 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 1.19,
+    "points": 1.72,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7361,6 +7367,15 @@
      "ppg": 8.2
     },
     {
+     "player": "Nate Ament",
+     "mpg": 18.0,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 6.5
+    },
+    {
      "player": "Kasparas Jakucionis",
      "status": "Out",
      "mpg": 8.2,
@@ -7386,14 +7401,8 @@
      "player": "Kyle Kuzma",
      "mpg": 26.6,
      "value": 0.4,
-     "status": "Probable",
-     "ppg": 12.3
-    },
-    {
-     "player": "Nate Ament",
      "status": "Questionable",
-     "mpg": 20.05,
-     "value": 0.0
+     "ppg": 12.3
     }
    ]
   },
@@ -7589,19 +7598,6 @@
      "apg": 1.8
     },
     {
-     "player": "Nate Ament",
-     "player_id": 1643417,
-     "position": "F",
-     "starter": false,
-     "games": 25,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 19.1,
-     "ppg": 7.0,
-     "rpg": 3.2,
-     "apg": 0.6
-    },
-    {
      "player": "Ousmane Dieng",
      "player_id": 1631172,
      "position": "F",
@@ -7613,6 +7609,19 @@
      "ppg": 5.6,
      "rpg": 2.4,
      "apg": 2.7
+    },
+    {
+     "player": "AJ Green",
+     "player_id": 1631260,
+     "position": "G",
+     "starter": false,
+     "games": 25,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 16.2,
+     "ppg": 6.6,
+     "rpg": 1.4,
+     "apg": 1.2
     }
    ]
   },
@@ -7673,6 +7682,12 @@
     "pick": "HOU",
     "prob": 89.9,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-16T13:18-05:00",
+    "pick": "HOU",
+    "prob": 85.9,
+    "reason": "Nate Ament (MIL) now out"
    }
   ]
  },
