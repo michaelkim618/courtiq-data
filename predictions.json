@@ -1602,18 +1602,18 @@
      "ppg": 13.6
     },
     {
-     "player": "Amari Williams",
+     "player": "Dillon Mitchell",
      "status": "Out",
-     "mpg": 3.0,
+     "mpg": 6.18,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "Dillon Mitchell",
+     "player": "Amari Williams",
      "status": "Out",
-     "mpg": 6.18,
+     "mpg": 3.0,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -2705,7 +2705,7 @@
      "player": "Isaiah Joe",
      "mpg": 23.3,
      "value": 2.5,
-     "status": "Probable",
+     "status": "Questionable",
      "ppg": 12.9
     }
    ],
@@ -3108,28 +3108,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 61.8,
-   "away": 38.2
+   "home": 76.1,
+   "away": 23.9
   },
   "win_prob_band": {
-   "low": 57.1,
+   "low": 72.2,
    "high": 76.1,
-   "gtd_count": 3
+   "gtd_count": 2
   },
-  "expected_margin": 4.24,
+  "expected_margin": 10.04,
   "expected_score": {
-   "home": 115.7,
-   "away": 111.4
+   "home": 118.6,
+   "away": 108.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 1.92,
-    "detail": "Projected minutes and player ratings (-0.64), latest comparable games (5 home, 4 away; up to five, +2.56 points)"
+    "points": 7.79,
+    "detail": "Projected minutes and player ratings (+4.14), latest comparable games (5 home, 5 away; up to five, +3.66 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.21,
+    "points": -0.28,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -3200,6 +3200,15 @@
    ],
    "away": [
     {
+     "player": "Stephen Curry",
+     "mpg": 24.6,
+     "nth_out": 1,
+     "value": 13.3,
+     "cost": -2.8,
+     "no_minutes": false,
+     "ppg": 24.3
+    },
+    {
      "player": "Jimmy Butler III",
      "mpg": 30.3,
      "nth_out": 1,
@@ -3239,13 +3248,6 @@
     }
    ],
    "away": [
-    {
-     "player": "Stephen Curry",
-     "mpg": 24.6,
-     "value": 13.3,
-     "status": "Questionable",
-     "ppg": 24.3
-    },
     {
      "player": "Draymond Green",
      "mpg": 24.6,
@@ -3395,19 +3397,6 @@
      "apg": 4.0
     },
     {
-     "player": "Stephen Curry",
-     "player_id": 201939,
-     "position": "G",
-     "starter": true,
-     "games": 14,
-     "starts": 14,
-     "start_rate": 100,
-     "mpg": 27.5,
-     "ppg": 29.4,
-     "rpg": 3.4,
-     "apg": 3.8
-    },
-    {
      "player": "Draymond Green",
      "player_id": 203110,
      "position": "F",
@@ -3437,7 +3426,7 @@
      "player": "Graham Ike",
      "player_id": 1643633,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 15,
      "starts": 8,
      "start_rate": 53,
@@ -3471,6 +3460,19 @@
      "ppg": 10.0,
      "rpg": 3.8,
      "apg": 3.2
+    },
+    {
+     "player": "Brandon Williams",
+     "player_id": 1630314,
+     "position": "G",
+     "starter": false,
+     "games": 18,
+     "starts": 4,
+     "start_rate": 22,
+     "mpg": 15.6,
+     "ppg": 10.9,
+     "rpg": 2.1,
+     "apg": 2.1
     }
    ]
   },
@@ -3482,10 +3484,10 @@
   "data_through": "2026-12-15",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 3.75,
+   "expected_margin": 6.55,
    "win_prob": {
-    "home": 60.2,
-    "away": 39.8
+    "home": 67.4,
+    "away": 32.6
    }
   },
   "returning_players": {
@@ -3543,6 +3545,12 @@
     "pick": "IND",
     "prob": 61.8,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-16T17:02-05:00",
+    "pick": "IND",
+    "prob": 76.1,
+    "reason": "Stephen Curry (GSW) now out"
    }
   ]
  },
@@ -5849,8 +5857,8 @@
   },
   "win_prob_band": {
    "low": 49.6,
-   "high": 49.6,
-   "gtd_count": 0
+   "high": 50.2,
+   "gtd_count": 1
   },
   "expected_margin": -0.17,
   "expected_score": {
@@ -5964,7 +5972,14 @@
    "away": []
   },
   "gtd": {
-   "home": [],
+   "home": [
+    {
+     "player": "Quinten Post",
+     "status": "Questionable",
+     "mpg": 6.31,
+     "value": 0.0
+    }
+   ],
    "away": []
   },
   "lineups": {
@@ -6249,6 +6264,12 @@
     "pick": "MIA",
     "prob": 50.4,
     "reason": "Nikola Jovic (MIA) cleared to play"
+   },
+   {
+    "at": "2026-12-16T17:02-05:00",
+    "pick": "MIA",
+    "prob": 50.4,
+    "reason": "Quinten Post (MEM) now questionable"
    }
   ]
  },
