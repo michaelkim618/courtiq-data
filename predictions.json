@@ -8593,28 +8593,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 44.3,
-   "away": 55.7
+   "home": 36.5,
+   "away": 63.5
   },
   "win_prob_band": {
-   "low": 32.6,
-   "high": 45.7,
-   "gtd_count": 2
+   "low": 36.5,
+   "high": 36.5,
+   "gtd_count": 0
   },
-  "expected_margin": -2.02,
+  "expected_margin": -5.27,
   "expected_score": {
-   "home": 113.0,
-   "away": 115.1
+   "home": 111.0,
+   "away": 116.3
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -1.62,
-    "detail": "Projected minutes and player ratings (-3.04), latest comparable games (0 home, 5 away; up to five, +1.42 points)"
+    "points": -4.82,
+    "detail": "Projected minutes and player ratings (-5.30), latest comparable games (3 home, 5 away; up to five, +0.48 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.18,
+    "points": 0.59,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -8628,9 +8628,19 @@
     "detail": "Both teams rested"
    },
    {
+    "label": "Ball Creation",
+    "points": -0.82,
+    "detail": "Multiple confirmed absences; estimated assists lost after replacement, adjusted for opponent steals and transition"
+   },
+   {
     "label": "Missing Rotation Scorers",
     "points": -1.48,
     "detail": "Confirmed absences outside the rated rotation"
+   },
+   {
+    "label": "Win Probability Calibration",
+    "points": 0.0,
+    "detail": "Wider outcome range for multiple confirmed ball-creator absences"
    }
   ],
   "ratings": {
@@ -8655,6 +8665,15 @@
   },
   "absences": {
    "home": [
+    {
+     "player": "Damian Lillard",
+     "mpg": 28.7,
+     "nth_out": 1,
+     "value": 7.2,
+     "cost": -1.51,
+     "no_minutes": false,
+     "ppg": 19.9
+    },
     {
      "player": "Shaedon Sharpe",
      "mpg": 27.8,
@@ -8731,22 +8750,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Damian Lillard",
-     "mpg": 28.7,
-     "value": 7.2,
-     "status": "Doubtful",
-     "ppg": 19.9
-    },
-    {
-     "player": "Toumani Camara",
-     "mpg": 29.5,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 12.2
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -8783,19 +8787,6 @@
      "apg": 1.6
     },
     {
-     "player": "Damian Lillard",
-     "player_id": 203081,
-     "position": "G",
-     "starter": true,
-     "games": 18,
-     "starts": 18,
-     "start_rate": 100,
-     "mpg": 30.0,
-     "ppg": 20.9,
-     "rpg": 3.2,
-     "apg": 4.2
-    },
-    {
      "player": "Ja Morant",
      "player_id": 1629630,
      "position": "G",
@@ -8825,7 +8816,7 @@
      "player": "Sidy Cissoko",
      "player_id": 1631321,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 25,
      "starts": 0,
      "start_rate": 0,
@@ -8859,6 +8850,19 @@
      "ppg": 5.6,
      "rpg": 6.4,
      "apg": 0.9
+    },
+    {
+     "player": "Chris Youngblood",
+     "player_id": 1642959,
+     "position": "G",
+     "starter": false,
+     "games": 9,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 12.3,
+     "ppg": 4.6,
+     "rpg": 1.3,
+     "apg": 0.7
     }
    ],
    "away": [
@@ -8976,18 +8980,26 @@
   "data_through": "2026-12-14",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 3.32,
+   "expected_margin": 2.11,
    "win_prob": {
-    "home": 59.0,
-    "away": 41.0
+    "home": 55.8,
+    "away": 44.2
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Toumani Camara",
+     "mpg": 33.7,
+     "ppg": 13.1,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": []
   },
   "creation_points": {
-   "home": 0.0,
+   "home": -0.820848048853353,
    "away": 0.0
   },
   "transition_preview": {
@@ -9025,6 +9037,12 @@
     "pick": "DEN",
     "prob": 55.7,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-15T22:32-05:00",
+    "pick": "DEN",
+    "prob": 63.5,
+    "reason": "Damian Lillard (POR) now out; Toumani Camara (POR) cleared to play"
    }
   ]
  }
