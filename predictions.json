@@ -7713,28 +7713,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 46.5,
-   "away": 53.5
+   "home": 43.8,
+   "away": 56.2
   },
   "win_prob_band": {
    "low": 43.8,
-   "high": 51.7,
-   "gtd_count": 3
+   "high": 49.5,
+   "gtd_count": 2
   },
-  "expected_margin": -1.23,
+  "expected_margin": -2.22,
   "expected_score": {
-   "home": 112.2,
-   "away": 113.4
+   "home": 111.7,
+   "away": 113.9
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -0.67,
-    "detail": "Projected minutes and player ratings (-1.41), latest comparable games (3 home, 5 away; up to five, +0.74 points)"
+    "points": -1.44,
+    "detail": "Projected minutes and player ratings (-2.04), latest comparable games (3 home, 5 away; up to five, +0.60 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.67,
+    "points": 0.45,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7792,6 +7792,15 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 11.8
+    },
+    {
+     "player": "Joan Beringer",
+     "mpg": 18.1,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 6.1
     }
    ],
    "away": [
@@ -7814,12 +7823,6 @@
      "value": 2.2,
      "status": "Questionable",
      "ppg": 12.6
-    },
-    {
-     "player": "Joan Beringer",
-     "status": "Questionable",
-     "mpg": 18.89,
-     "value": 0.0
     }
    ],
    "away": [
@@ -8116,6 +8119,12 @@
     "pick": "LAL",
     "prob": 53.5,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-16T12:48-05:00",
+    "pick": "LAL",
+    "prob": 56.2,
+    "reason": "Joan Beringer (MIN) now out"
    }
   ]
  }
