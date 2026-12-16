@@ -2058,9 +2058,9 @@
   "win_prob_band": {
    "low": 51.9,
    "high": 51.9,
-   "gtd_count": 0
+   "gtd_count": 1
   },
-  "expected_margin": 0.69,
+  "expected_margin": 0.68,
   "expected_score": {
    "home": 109.7,
    "away": 109.0
@@ -2068,12 +2068,12 @@
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 0.17,
-    "detail": "Projected minutes and player ratings (+1.39), latest comparable games (5 home, 5 away; up to five, -1.21 points)"
+    "points": 0.15,
+    "detail": "Projected minutes and player ratings (+1.35), latest comparable games (5 home, 5 away; up to five, -1.20 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.11,
+    "points": 0.12,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -2168,21 +2168,19 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": true
-    },
-    {
-     "player": "Cam Christie",
-     "status": "Out",
-     "mpg": 3.89,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
     }
    ]
   },
   "gtd": {
    "home": [],
-   "away": []
+   "away": [
+    {
+     "player": "Cam Christie",
+     "status": "Questionable",
+     "mpg": 3.89,
+     "value": 0.0
+    }
+   ]
   },
   "lineups": {
    "season": "2026-27",
@@ -2466,6 +2464,12 @@
     "pick": "CHA",
     "prob": 51.9,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-16T17:47-05:00",
+    "pick": "CHA",
+    "prob": 51.9,
+    "reason": "Cam Christie (LAC) no longer out; Cam Christie (LAC) now questionable"
    }
   ]
  },
