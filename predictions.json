@@ -3135,8 +3135,8 @@
   },
   "win_prob_band": {
    "low": 72.2,
-   "high": 76.1,
-   "gtd_count": 2
+   "high": 78.0,
+   "gtd_count": 3
   },
   "expected_margin": 10.04,
   "expected_score": {
@@ -3276,6 +3276,13 @@
      "value": 0.0,
      "status": "Questionable",
      "ppg": 4.0
+    },
+    {
+     "player": "De'Anthony Melton",
+     "mpg": 22.3,
+     "value": 0.0,
+     "status": "Questionable",
+     "ppg": 8.8
     }
    ]
   },
@@ -3538,9 +3545,9 @@
     "player": "Yaxel Lendeborg",
     "guards": [
      "Brandin Podziemski",
-     "De'Anthony Melton"
+     "Will Richard"
     ],
-    "games": 22,
+    "games": 20,
     "minutes": 31.9,
     "assists": 3.8
    }
@@ -3573,6 +3580,12 @@
     "pick": "IND",
     "prob": 76.1,
     "reason": "Stephen Curry (GSW) now out"
+   },
+   {
+    "at": "2026-12-16T18:17-05:00",
+    "pick": "IND",
+    "prob": 76.1,
+    "reason": "De'Anthony Melton (GSW) now questionable"
    }
   ]
  },
@@ -4783,28 +4796,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 32.7,
-   "away": 67.3
+   "home": 31.9,
+   "away": 68.1
   },
   "win_prob_band": {
-   "low": 29.0,
-   "high": 69.9,
-   "gtd_count": 5
+   "low": 31.9,
+   "high": 69.0,
+   "gtd_count": 3
   },
-  "expected_margin": -6.32,
+  "expected_margin": -6.66,
   "expected_score": {
-   "home": 108.2,
-   "away": 114.5
+   "home": 108.0,
+   "away": 114.7
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -6.4,
-    "detail": "Projected minutes and player ratings (-4.98), latest comparable games (5 home, 3 away; up to five, -1.42 points)"
+    "points": -6.64,
+    "detail": "Projected minutes and player ratings (-5.39), latest comparable games (5 home, 3 away; up to five, -1.25 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.96,
+    "points": -1.06,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -4855,6 +4868,15 @@
      "ppg": 26.7
     },
     {
+     "player": "Jamison Battle",
+     "mpg": 19.6,
+     "nth_out": 1,
+     "value": 0.8,
+     "cost": -0.17,
+     "no_minutes": false,
+     "ppg": 9.6
+    },
+    {
      "player": "Trayce Jackson-Davis",
      "mpg": 10.3,
      "nth_out": 1,
@@ -4862,6 +4884,15 @@
      "cost": -0.1,
      "no_minutes": false,
      "ppg": 5.1
+    },
+    {
+     "player": "Collin Murray-Boyles",
+     "mpg": 22.8,
+     "nth_out": 1,
+     "value": 0.1,
+     "cost": -0.02,
+     "no_minutes": false,
+     "ppg": 10.2
     },
     {
      "player": "Jaden Bradley",
@@ -4923,22 +4954,9 @@
   "gtd": {
    "home": [
     {
-     "player": "Collin Murray-Boyles",
-     "mpg": 22.8,
-     "value": 0.1,
-     "status": "Questionable",
-     "ppg": 10.2
-    },
-    {
      "player": "Malachi Smith",
      "status": "Questionable",
      "mpg": 12.01,
-     "value": 0.0
-    },
-    {
-     "player": "Jamison Battle",
-     "status": "Questionable",
-     "mpg": 22.66,
      "value": 0.0
     }
    ],
@@ -5032,19 +5050,6 @@
      "apg": 2.0
     },
     {
-     "player": "Collin Murray-Boyles",
-     "player_id": 1642867,
-     "position": "F",
-     "starter": false,
-     "games": 20,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 23.5,
-     "ppg": 10.0,
-     "rpg": 5.0,
-     "apg": 1.6
-    },
-    {
      "player": "Jamal Shead",
      "player_id": 1642347,
      "position": "G",
@@ -5058,17 +5063,30 @@
      "apg": 5.9
     },
     {
-     "player": "Jamison Battle",
-     "player_id": 1642419,
+     "player": "Allen Graves",
+     "player_id": 1643512,
      "position": "F",
      "starter": false,
      "games": 25,
      "starts": 0,
      "start_rate": 0,
-     "mpg": 20.2,
-     "ppg": 9.8,
-     "rpg": 3.0,
-     "apg": 0.5
+     "mpg": 18.9,
+     "ppg": 6.3,
+     "rpg": 3.7,
+     "apg": 0.8
+    },
+    {
+     "player": "Alijah Martin",
+     "player_id": 1642918,
+     "position": "G",
+     "starter": false,
+     "games": 23,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 12.9,
+     "ppg": 5.0,
+     "rpg": 1.9,
+     "apg": 0.8
     }
    ],
    "away": [
@@ -5186,10 +5204,10 @@
   "data_through": "2026-12-15",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -5.43,
+   "expected_margin": -5.62,
    "win_prob": {
-    "home": 35.4,
-    "away": 64.6
+    "home": 34.9,
+    "away": 65.1
    }
   },
   "returning_players": {
@@ -5265,6 +5283,12 @@
     "pick": "SAS",
     "prob": 67.3,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-16T18:17-05:00",
+    "pick": "SAS",
+    "prob": 68.1,
+    "reason": "Collin Murray-Boyles (TOR) now out; Jamison Battle (TOR) now out"
    }
   ]
  },
