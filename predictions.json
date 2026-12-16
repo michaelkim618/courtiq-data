@@ -3130,28 +3130,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 76.1,
-   "away": 23.9
+   "home": 78.1,
+   "away": 21.9
   },
   "win_prob_band": {
-   "low": 72.2,
-   "high": 78.0,
-   "gtd_count": 3
+   "low": 78.1,
+   "high": 78.1,
+   "gtd_count": 0
   },
-  "expected_margin": 10.04,
+  "expected_margin": 10.95,
   "expected_score": {
-   "home": 118.6,
-   "away": 108.5
+   "home": 119.0,
+   "away": 108.1
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 7.79,
-    "detail": "Projected minutes and player ratings (+4.14), latest comparable games (5 home, 5 away; up to five, +3.66 points)"
+    "points": 8.75,
+    "detail": "Projected minutes and player ratings (+5.90), latest comparable games (5 home, 5 away; up to five, +2.85 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.28,
+    "points": -0.33,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -3218,6 +3218,24 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 5.4
+    },
+    {
+     "player": "Braden Smith",
+     "status": "Out",
+     "mpg": 16.17,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Kobe Brown",
+     "status": "Out",
+     "mpg": 7.0,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ],
    "away": [
@@ -3256,35 +3274,21 @@
      "cost": -0.19,
      "no_minutes": false,
      "ppg": 12.2
-    }
-   ]
-  },
-  "gtd": {
-   "home": [
-    {
-     "player": "Tyrese Haliburton",
-     "mpg": 24.8,
-     "value": 8.9,
-     "status": "Questionable",
-     "ppg": 20.0
-    }
-   ],
-   "away": [
-    {
-     "player": "Draymond Green",
-     "mpg": 24.6,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 4.0
     },
     {
      "player": "De'Anthony Melton",
      "mpg": 22.3,
+     "nth_out": 1,
      "value": 0.0,
-     "status": "Questionable",
+     "cost": -0.0,
+     "no_minutes": false,
      "ppg": 8.8
     }
    ]
+  },
+  "gtd": {
+   "home": [],
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -3478,19 +3482,6 @@
      "apg": 1.2
     },
     {
-     "player": "De'Anthony Melton",
-     "player_id": 1629001,
-     "position": "G",
-     "starter": false,
-     "games": 24,
-     "starts": 6,
-     "start_rate": 25,
-     "mpg": 23.2,
-     "ppg": 10.0,
-     "rpg": 3.8,
-     "apg": 3.2
-    },
-    {
      "player": "Brandon Williams",
      "player_id": 1630314,
      "position": "G",
@@ -3502,6 +3493,19 @@
      "ppg": 10.9,
      "rpg": 2.1,
      "apg": 2.1
+    },
+    {
+     "player": "Georges Niang",
+     "player_id": 1627777,
+     "position": "F",
+     "starter": false,
+     "games": 25,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 18.4,
+     "ppg": 6.6,
+     "rpg": 2.6,
+     "apg": 1.3
     }
    ]
   },
@@ -3520,8 +3524,24 @@
    }
   },
   "returning_players": {
-   "home": [],
-   "away": []
+   "home": [
+    {
+     "player": "Tyrese Haliburton",
+     "mpg": 27.9,
+     "ppg": 20.9,
+     "games": 7,
+     "minutes_limit": null
+    }
+   ],
+   "away": [
+    {
+     "player": "Draymond Green",
+     "mpg": 25.2,
+     "ppg": 5.5,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": 0.0,
@@ -3542,14 +3562,14 @@
    "stolen_from_opponent": 7.6,
    "opponent_turnovers": 13.8,
    "creator": {
-    "player": "Yaxel Lendeborg",
+    "player": "Draymond Green",
     "guards": [
      "Brandin Podziemski",
      "Will Richard"
     ],
-    "games": 20,
-    "minutes": 31.9,
-    "assists": 3.8
+    "games": 17,
+    "minutes": 26.3,
+    "assists": 5.8
    }
   },
   "tip_et": "2026-12-16T19:00-05:00",
@@ -3586,6 +3606,12 @@
     "pick": "IND",
     "prob": 76.1,
     "reason": "De'Anthony Melton (GSW) now questionable"
+   },
+   {
+    "at": "2026-12-16T18:32-05:00",
+    "pick": "IND",
+    "prob": 78.1,
+    "reason": "De'Anthony Melton (GSW) now out; Draymond Green (GSW) cleared to play; Braden Smith (IND) now out; Kobe Brown (IND) now out; Tyrese Haliburton (IND) cleared to play"
    }
   ]
  },
@@ -4955,7 +4981,7 @@
    "home": [
     {
      "player": "Malachi Smith",
-     "status": "Questionable",
+     "status": "Probable",
      "mpg": 12.01,
      "value": 0.0
     }
@@ -5492,7 +5518,7 @@
      "ppg": 4.3
     },
     {
-     "player": "Harrison Ingram",
+     "player": "Jonas Aidoo",
      "status": "Out",
      "mpg": 1.47,
      "nth_out": 1,
@@ -5510,7 +5536,7 @@
      "no_minutes": false
     },
     {
-     "player": "Jonas Aidoo",
+     "player": "Harrison Ingram",
      "status": "Out",
      "mpg": 1.47,
      "nth_out": 1,
