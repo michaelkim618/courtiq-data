@@ -1535,28 +1535,28 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 89.5,
-   "away": 10.5
+   "home": 83.0,
+   "away": 17.0
   },
   "win_prob_band": {
-   "low": 81.3,
-   "high": 89.5,
-   "gtd_count": 2
+   "low": 83.0,
+   "high": 83.0,
+   "gtd_count": 0
   },
-  "expected_margin": 17.7,
+  "expected_margin": 13.49,
   "expected_score": {
-   "home": 118.6,
-   "away": 100.9
+   "home": 116.5,
+   "away": 103.0
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 13.84,
-    "detail": "Projected minutes and player ratings (+11.80), latest comparable games (5 home, 5 away; up to five, +2.04 points)"
+    "points": 9.76,
+    "detail": "Projected minutes and player ratings (+8.52), latest comparable games (0 home, 5 away; up to five, +1.24 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 2.6,
+    "points": 2.47,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -1592,6 +1592,15 @@
   },
   "absences": {
    "home": [
+    {
+     "player": "Derrick White",
+     "mpg": 29.9,
+     "nth_out": 1,
+     "value": 0.3,
+     "cost": -0.06,
+     "no_minutes": false,
+     "ppg": 13.6
+    },
     {
      "player": "Amari Williams",
      "status": "Out",
@@ -1642,22 +1651,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Payton Pritchard",
-     "mpg": 28.2,
-     "value": 1.3,
-     "status": "Probable",
-     "ppg": 13.9
-    },
-    {
-     "player": "Derrick White",
-     "mpg": 29.9,
-     "value": 0.3,
-     "status": "Doubtful",
-     "ppg": 13.6
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -1694,19 +1688,6 @@
      "apg": 4.0
     },
     {
-     "player": "Derrick White",
-     "player_id": 1628401,
-     "position": "G",
-     "starter": true,
-     "games": 26,
-     "starts": 26,
-     "start_rate": 100,
-     "mpg": 30.5,
-     "ppg": 13.8,
-     "rpg": 3.2,
-     "apg": 5.0
-    },
-    {
      "player": "Mitchell Robinson",
      "player_id": 1629011,
      "position": "C",
@@ -1736,7 +1717,7 @@
      "player": "Payton Pritchard",
      "player_id": 1630202,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 25,
      "starts": 0,
      "start_rate": 0,
@@ -1770,6 +1751,19 @@
      "ppg": 8.0,
      "rpg": 2.9,
      "apg": 1.3
+    },
+    {
+     "player": "Baylor Scheierman",
+     "player_id": 1631248,
+     "position": "G",
+     "starter": false,
+     "games": 27,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 19.6,
+     "ppg": 7.1,
+     "rpg": 4.3,
+     "apg": 1.6
     }
    ],
    "away": [
@@ -1887,14 +1881,22 @@
   "data_through": "2026-12-15",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 18.62,
+   "expected_margin": 18.56,
    "win_prob": {
     "home": 90.0,
     "away": 10.0
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Payton Pritchard",
+     "mpg": 29.8,
+     "ppg": 13.0,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": []
   },
   "creation_points": {
@@ -1942,6 +1944,12 @@
     "pick": "BOS",
     "prob": 89.5,
     "reason": "Alex Sarr (WAS) cleared to play"
+   },
+   {
+    "at": "2026-12-16T13:03-05:00",
+    "pick": "BOS",
+    "prob": 83.0,
+    "reason": "Derrick White (BOS) now out; Payton Pritchard (BOS) cleared to play"
    }
   ]
  },
@@ -2116,18 +2124,18 @@
      "ppg": 17.9
     },
     {
-     "player": "Hannes Steinbach",
+     "player": "Liam McNeeley",
      "status": "Out",
-     "mpg": 9.92,
+     "mpg": 7.91,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "Liam McNeeley",
+     "player": "Hannes Steinbach",
      "status": "Out",
-     "mpg": 7.91,
+     "mpg": 9.92,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -2558,9 +2566,9 @@
    "away": 33.9
   },
   "win_prob_band": {
-   "low": 62.6,
+   "low": 62.3,
    "high": 66.7,
-   "gtd_count": 2
+   "gtd_count": 3
   },
   "expected_margin": 5.87,
   "expected_score": {
@@ -2686,6 +2694,13 @@
      "value": 5.2,
      "status": "Questionable",
      "ppg": 17.4
+    },
+    {
+     "player": "Isaiah Joe",
+     "mpg": 23.3,
+     "value": 2.5,
+     "status": "Probable",
+     "ppg": 12.9
     }
    ],
    "away": [
@@ -2973,6 +2988,12 @@
     "pick": "DET",
     "prob": 66.1,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-16T13:03-05:00",
+    "pick": "DET",
+    "prob": 66.1,
+    "reason": "Isaiah Joe (DET) now questionable"
    }
   ]
  },
@@ -3606,15 +3627,15 @@
    "streak": -4
   },
   "win_prob": {
-   "home": 64.3,
-   "away": 35.7
+   "home": 64.2,
+   "away": 35.8
   },
   "win_prob_band": {
-   "low": 64.3,
-   "high": 64.3,
+   "low": 64.2,
+   "high": 64.2,
    "gtd_count": 0
   },
-  "expected_margin": 5.18,
+  "expected_margin": 5.14,
   "expected_score": {
    "home": 115.2,
    "away": 110.0
@@ -3622,12 +3643,12 @@
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 1.31,
-    "detail": "Projected minutes and player ratings (+1.31), latest comparable games (0 home, 0 away; up to five, +0.00 points)"
+    "points": 1.39,
+    "detail": "Projected minutes and player ratings (+1.39), latest comparable games (0 home, 0 away; up to five, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 2.09,
+    "points": 1.97,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -3721,8 +3742,34 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 5.4,
-     "source": "espn"
+     "ppg": 5.4
+    },
+    {
+     "player": "Ernest Udeh Jr.",
+     "status": "Out",
+     "mpg": 1.12,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Khalifa Diop",
+     "status": "Out",
+     "mpg": 1.94,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Zack Austin",
+     "status": "Out",
+     "mpg": 5.24,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ]
   },
@@ -4012,6 +4059,12 @@
     "pick": "ORL",
     "prob": 64.3,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-16T13:03-05:00",
+    "pick": "ORL",
+    "prob": 64.2,
+    "reason": "Ernest Udeh Jr. (CLE) now out; Khalifa Diop (CLE) now out; Zack Austin (CLE) now out"
    }
   ]
  },
@@ -4649,28 +4702,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 35.6,
-   "away": 64.4
+   "home": 34.9,
+   "away": 65.1
   },
   "win_prob_band": {
-   "low": 32.5,
-   "high": 43.9,
-   "gtd_count": 3
+   "low": 31.5,
+   "high": 43.2,
+   "gtd_count": 5
   },
-  "expected_margin": -5.21,
+  "expected_margin": -5.47,
   "expected_score": {
-   "home": 108.8,
-   "away": 114.0
+   "home": 108.6,
+   "away": 114.1
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -5.27,
-    "detail": "Projected minutes and player ratings (-4.25), latest comparable games (5 home, 0 away; up to five, -1.03 points)"
+    "points": -5.54,
+    "detail": "Projected minutes and player ratings (-4.48), latest comparable games (5 home, 0 away; up to five, -1.06 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.98,
+    "points": -0.97,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -4730,15 +4783,6 @@
      "ppg": 5.1
     },
     {
-     "player": "Malachi Smith",
-     "status": "Out",
-     "mpg": 12.01,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
-    },
-    {
      "player": "Jaden Bradley",
      "status": "Out",
      "mpg": 7.49,
@@ -4788,6 +4832,18 @@
      "value": 0.1,
      "status": "Questionable",
      "ppg": 10.2
+    },
+    {
+     "player": "Malachi Smith",
+     "status": "Questionable",
+     "mpg": 12.01,
+     "value": 0.0
+    },
+    {
+     "player": "Jamison Battle",
+     "status": "Questionable",
+     "mpg": 22.66,
+     "value": 0.0
     }
    ],
    "away": [
@@ -5095,6 +5151,12 @@
     "pick": "SAS",
     "prob": 64.4,
     "reason": "Dylan Harper (SAS) no longer out; Luke Kornet (SAS) no longer out; Dylan Harper (SAS) now questionable; Luke Kornet (SAS) now questionable"
+   },
+   {
+    "at": "2026-12-16T13:03-05:00",
+    "pick": "SAS",
+    "prob": 65.1,
+    "reason": "Malachi Smith (TOR) no longer out; Jamison Battle (TOR) now questionable; Malachi Smith (TOR) now questionable"
    }
   ]
  },
@@ -5298,7 +5360,7 @@
      "ppg": 4.3
     },
     {
-     "player": "Jonas Aidoo",
+     "player": "Kobe Bufkin",
      "status": "Out",
      "mpg": 1.47,
      "nth_out": 1,
@@ -5307,7 +5369,7 @@
      "no_minutes": false
     },
     {
-     "player": "Kobe Bufkin",
+     "player": "Jonas Aidoo",
      "status": "Out",
      "mpg": 1.47,
      "nth_out": 1,
