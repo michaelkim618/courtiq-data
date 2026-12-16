@@ -8026,9 +8026,9 @@
    "away": 60.7
   },
   "win_prob_band": {
-   "low": 35.7,
+   "low": 39.3,
    "high": 39.3,
-   "gtd_count": 1
+   "gtd_count": 0
   },
   "expected_margin": -4.13,
   "expected_score": {
@@ -8174,15 +8174,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Evan Mobley",
-     "mpg": 30.0,
-     "value": 1.7,
-     "status": "Questionable",
-     "ppg": 15.1
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -8419,7 +8411,15 @@
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Evan Mobley",
+     "mpg": 30.7,
+     "ppg": 15.0,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": []
   },
   "creation_points": {
@@ -8453,7 +8453,7 @@
   },
   "tip_et": "2026-12-15T20:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:45 PM ET"
   },
   "pick_updates": [
    {
@@ -8485,6 +8485,12 @@
     "pick": "SAS",
     "prob": 60.7,
     "reason": "Zack Austin (CLE) now out"
+   },
+   {
+    "at": "2026-12-15T19:47-05:00",
+    "pick": "SAS",
+    "prob": 60.7,
+    "reason": "Evan Mobley (CLE) cleared to play"
    }
   ]
  },
