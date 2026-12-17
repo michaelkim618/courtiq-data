@@ -9609,28 +9609,28 @@
    "streak": -4
   },
   "win_prob": {
-   "home": 60.8,
-   "away": 39.2
+   "home": 55.3,
+   "away": 44.7
   },
   "win_prob_band": {
-   "low": 55.3,
-   "high": 70.7,
+   "low": 54.2,
+   "high": 66.0,
    "gtd_count": 2
   },
-  "expected_margin": 3.86,
+  "expected_margin": 1.87,
   "expected_score": {
-   "home": 115.4,
-   "away": 111.6
+   "home": 114.4,
+   "away": 112.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 3.76,
-    "detail": "Projected minutes and player ratings (+0.27), latest comparable games (5 home, 3 away; up to five, +3.49 points)"
+    "points": 1.88,
+    "detail": "Projected minutes and player ratings (-1.48), latest comparable games (5 home, 3 away; up to five, +3.36 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.14,
+    "points": -0.25,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -9672,14 +9672,22 @@
   "absences": {
    "home": [
     {
+     "player": "Tyrese Haliburton",
+     "mpg": 25.0,
+     "nth_out": 1,
+     "value": 8.3,
+     "cost": -1.74,
+     "no_minutes": false,
+     "ppg": 19.4
+    },
+    {
      "player": "Ben Sheppard",
      "mpg": 21.2,
      "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 7.0,
-     "source": "espn"
+     "ppg": 7.0
     },
     {
      "player": "Quenton Jackson",
@@ -9688,8 +9696,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 8.5,
-     "source": "espn"
+     "ppg": 8.5
     },
     {
      "player": "Johnny Furphy",
@@ -9698,8 +9705,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 5.4,
-     "source": "espn"
+     "ppg": 5.4
     }
    ],
    "away": [
@@ -9743,11 +9749,10 @@
   "gtd": {
    "home": [
     {
-     "player": "Tyrese Haliburton",
-     "mpg": 25.0,
-     "value": 8.3,
+     "player": "T.J. McConnell",
      "status": "Questionable",
-     "ppg": 19.4
+     "mpg": 16.22,
+     "value": 0.0
     }
    ],
    "away": [
@@ -9794,19 +9799,6 @@
      "apg": 3.5
     },
     {
-     "player": "Tyrese Haliburton",
-     "player_id": 1630169,
-     "position": "G",
-     "starter": true,
-     "games": 8,
-     "starts": 8,
-     "start_rate": 100,
-     "mpg": 26.8,
-     "ppg": 19.9,
-     "rpg": 3.4,
-     "apg": 7.9
-    },
-    {
      "player": "Ivica Zubac",
      "player_id": 1627826,
      "position": "C",
@@ -9836,7 +9828,7 @@
      "player": "Kelly Oubre Jr.",
      "player_id": 1626162,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 24,
      "starts": 12,
      "start_rate": 50,
@@ -9870,6 +9862,19 @@
      "ppg": 5.4,
      "rpg": 4.3,
      "apg": 1.7
+    },
+    {
+     "player": "Obi Toppin",
+     "player_id": 1630167,
+     "position": "F",
+     "starter": false,
+     "games": 23,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 20.3,
+     "ppg": 11.2,
+     "rpg": 4.0,
+     "apg": 1.5
     }
    ],
    "away": [
@@ -9987,10 +9992,10 @@
   "data_through": "2026-12-16",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 0.58,
+   "expected_margin": -1.75,
    "win_prob": {
-    "home": 51.6,
-    "away": 48.4
+    "home": 45.2,
+    "away": 54.8
    }
   },
   "returning_players": {
@@ -10060,6 +10065,12 @@
     "pick": "IND",
     "prob": 60.8,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-17T13:03-05:00",
+    "pick": "IND",
+    "prob": 55.3,
+    "reason": "Tyrese Haliburton (IND) now out; T.J. McConnell (IND) now questionable"
    }
   ]
  },
@@ -10162,28 +10173,28 @@
    "streak": 3
   },
   "win_prob": {
-   "home": 52.1,
-   "away": 47.9
+   "home": 61.8,
+   "away": 38.2
   },
   "win_prob_band": {
-   "low": 42.4,
-   "high": 62.0,
-   "gtd_count": 6
+   "low": 57.4,
+   "high": 65.2,
+   "gtd_count": 5
   },
-  "expected_margin": 0.76,
+  "expected_margin": 4.23,
   "expected_score": {
-   "home": 113.0,
-   "away": 112.2
+   "home": 114.7,
+   "away": 110.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -1.9,
-    "detail": "Projected minutes and player ratings (-1.94), latest comparable games (0 home, 3 away; up to five, +0.04 points)"
+    "points": 1.4,
+    "detail": "Projected minutes and player ratings (+1.40), latest comparable games (0 home, 0 away; up to five, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.1,
+    "points": -0.93,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -10231,24 +10242,31 @@
    ],
    "away": [
     {
+     "player": "Kyrie Irving",
+     "mpg": 30.5,
+     "nth_out": 1,
+     "value": 6.3,
+     "cost": -1.33,
+     "no_minutes": false,
+     "ppg": 19.9
+    },
+    {
+     "player": "Jett Howard",
+     "mpg": 5.6,
+     "nth_out": 1,
+     "value": 0.5,
+     "cost": -0.11,
+     "no_minutes": false,
+     "ppg": 3.0
+    },
+    {
      "player": "P.J. Washington",
      "mpg": 29.4,
      "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 13.0,
-     "source": "espn"
-    },
-    {
-     "player": "Sergio de Larrea",
-     "mpg": 20.4,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": false,
-     "ppg": 8.4,
-     "source": "espn"
+     "ppg": 13.0
     },
     {
      "player": "Dereck Lively II",
@@ -10256,8 +10274,7 @@
      "nth_out": 2,
      "value": 0.0,
      "cost": -0.0,
-     "no_minutes": true,
-     "source": "espn"
+     "no_minutes": true
     },
     {
      "player": "Tarik Biberovic",
@@ -10265,8 +10282,7 @@
      "nth_out": 2,
      "value": 0.0,
      "cost": -0.0,
-     "no_minutes": true,
-     "source": "espn"
+     "no_minutes": true
     }
    ]
   },
@@ -10301,18 +10317,11 @@
    ],
    "away": [
     {
-     "player": "Kyrie Irving",
-     "mpg": 30.5,
-     "value": 6.3,
-     "status": "Questionable",
-     "ppg": 19.9
-    },
-    {
-     "player": "Jett Howard",
-     "status": "Questionable",
-     "source": "espn",
-     "mpg": 4.68,
-     "value": 0.0
+     "player": "Sergio de Larrea",
+     "mpg": 20.4,
+     "value": 0.0,
+     "status": "Doubtful",
+     "ppg": 8.4
     }
    ]
   },
@@ -10443,19 +10452,6 @@
      "apg": 7.5
     },
     {
-     "player": "Kyrie Irving",
-     "player_id": 202681,
-     "position": "G",
-     "starter": true,
-     "games": 20,
-     "starts": 20,
-     "start_rate": 100,
-     "mpg": 30.7,
-     "ppg": 19.4,
-     "rpg": 3.6,
-     "apg": 5.0
-    },
-    {
      "player": "Daniel Gafford",
      "player_id": 1629655,
      "position": "F",
@@ -10498,7 +10494,7 @@
      "player": "Zaccharie Risacher",
      "player_id": 1642258,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 25,
      "starts": 6,
      "start_rate": 24,
@@ -10532,6 +10528,19 @@
      "ppg": 6.6,
      "rpg": 4.9,
      "apg": 1.5
+    },
+    {
+     "player": "Walter Clayton Jr.",
+     "player_id": 1642383,
+     "position": "G",
+     "starter": false,
+     "games": 24,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 16.6,
+     "ppg": 7.2,
+     "rpg": 2.2,
+     "apg": 2.8
     }
    ]
   },
@@ -10543,10 +10552,10 @@
   "data_through": "2026-12-16",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 1.73,
+   "expected_margin": 4.78,
    "win_prob": {
-    "home": 54.8,
-    "away": 45.2
+    "home": 62.9,
+    "away": 37.1
    }
   },
   "returning_players": {
@@ -10574,11 +10583,12 @@
    "creator": {
     "player": "Cooper Flagg",
     "guards": [
+     "Walter Clayton Jr.",
      "Max Christie"
     ],
-    "games": 21,
-    "minutes": 34.8,
-    "assists": 7.9
+    "games": 20,
+    "minutes": 34.9,
+    "assists": 8.2
    }
   },
   "tip_et": "2026-12-17T19:00-05:00",
@@ -10627,6 +10637,12 @@
     "pick": "PHI",
     "prob": 52.1,
     "reason": "Jabari Walker (PHI) now questionable"
+   },
+   {
+    "at": "2026-12-17T13:03-05:00",
+    "pick": "PHI",
+    "prob": 61.8,
+    "reason": "Jett Howard (DAL) now out; Kyrie Irving (DAL) now out; Sergio de Larrea (DAL) no longer out; Sergio de Larrea (DAL) now questionable"
    }
   ]
  },
@@ -10801,6 +10817,15 @@
      "ppg": 3.8
     },
     {
+     "player": "DaRon Holmes II",
+     "status": "Out",
+     "mpg": 2.93,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
      "player": "Bryce Hopkins",
      "status": "Out",
      "mpg": 16.5,
@@ -10813,15 +10838,6 @@
      "player": "Cam Whitmore",
      "status": "Out",
      "mpg": 9.2,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
-    },
-    {
-     "player": "DaRon Holmes II",
-     "status": "Out",
-     "mpg": 2.93,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
