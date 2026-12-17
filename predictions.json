@@ -7504,28 +7504,28 @@
    "streak": -4
   },
   "win_prob": {
-   "home": 85.9,
-   "away": 14.1
+   "home": 85.4,
+   "away": 14.6
   },
   "win_prob_band": {
    "low": 85.4,
-   "high": 86.6,
-   "gtd_count": 2
+   "high": 85.4,
+   "gtd_count": 0
   },
-  "expected_margin": 15.22,
+  "expected_margin": 14.91,
   "expected_score": {
-   "home": 121.8,
-   "away": 106.5
+   "home": 121.6,
+   "away": 106.7
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 12.24,
-    "detail": "Projected minutes and player ratings (+13.39), latest comparable games (5 home, 3 away; up to five, -1.16 points)"
+    "points": 12.0,
+    "detail": "Projected minutes and player ratings (+12.47), latest comparable games (5 home, 0 away; up to five, -0.47 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 1.72,
+    "points": 1.65,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7572,6 +7572,15 @@
      "ppg": 13.6
     },
     {
+     "player": "Kyle Kuzma",
+     "mpg": 26.6,
+     "nth_out": 1,
+     "value": 0.4,
+     "cost": -0.09,
+     "no_minutes": false,
+     "ppg": 12.3
+    },
+    {
      "player": "Myles Turner",
      "mpg": 26.0,
      "nth_out": 1,
@@ -7601,24 +7610,8 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Alperen Sengun",
-     "mpg": 32.5,
-     "value": 7.5,
-     "status": "Questionable",
-     "ppg": 22.0
-    }
-   ],
-   "away": [
-    {
-     "player": "Kyle Kuzma",
-     "mpg": 26.6,
-     "value": 0.4,
-     "status": "Questionable",
-     "ppg": 12.3
-    }
-   ]
+   "home": [],
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -7747,19 +7740,6 @@
      "apg": 4.7
     },
     {
-     "player": "Kyle Kuzma",
-     "player_id": 1628398,
-     "position": "F",
-     "starter": true,
-     "games": 23,
-     "starts": 23,
-     "start_rate": 100,
-     "mpg": 27.4,
-     "ppg": 12.7,
-     "rpg": 5.0,
-     "apg": 2.3
-    },
-    {
      "player": "Ryan Rollins",
      "player_id": 1631157,
      "position": "G",
@@ -7802,7 +7782,7 @@
      "player": "Pete Nance",
      "player_id": 1631250,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 10,
      "starts": 0,
      "start_rate": 0,
@@ -7836,6 +7816,19 @@
      "ppg": 6.6,
      "rpg": 1.4,
      "apg": 1.2
+    },
+    {
+     "player": "Gary Trent Jr.",
+     "player_id": 1629018,
+     "position": "G",
+     "starter": false,
+     "games": 10,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 11.7,
+     "ppg": 4.1,
+     "rpg": 0.8,
+     "apg": 0.3
     }
    ]
   },
@@ -7847,14 +7840,22 @@
   "data_through": "2026-12-15",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 20.07,
+   "expected_margin": 20.16,
    "win_prob": {
-    "home": 91.7,
-    "away": 8.3
+    "home": 91.8,
+    "away": 8.2
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Alperen Sengun",
+     "mpg": 32.2,
+     "ppg": 21.9,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": []
   },
   "creation_points": {
@@ -7902,6 +7903,12 @@
     "pick": "HOU",
     "prob": 85.9,
     "reason": "Nate Ament (MIL) now out"
+   },
+   {
+    "at": "2026-12-16T19:32-05:00",
+    "pick": "HOU",
+    "prob": 85.4,
+    "reason": "Kyle Kuzma (MIL) now out; Alperen Sengun (HOU) cleared to play"
    }
   ]
  },
