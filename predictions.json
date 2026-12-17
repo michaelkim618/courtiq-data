@@ -10745,28 +10745,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 62.9,
-   "away": 37.1
+   "home": 57.6,
+   "away": 42.4
   },
   "win_prob_band": {
-   "low": 62.9,
-   "high": 62.9,
+   "low": 57.6,
+   "high": 57.6,
    "gtd_count": 0
   },
-  "expected_margin": 4.67,
+  "expected_margin": 2.72,
   "expected_score": {
-   "home": 116.7,
-   "away": 112.0
+   "home": 115.7,
+   "away": 113.0
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 3.12,
-    "detail": "Projected minutes and player ratings (+3.81), latest comparable games (5 home, 0 away; up to five, -0.68 points)"
+    "points": 1.19,
+    "detail": "Projected minutes and player ratings (+1.72), latest comparable games (5 home, 0 away; up to five, -0.53 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.22,
+    "points": -0.24,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -10783,6 +10783,11 @@
     "label": "Missing Rotation Scorers",
     "points": 0.51,
     "detail": "Confirmed absences outside the rated rotation"
+   },
+   {
+    "label": "Roster Transactions",
+    "points": 0.0,
+    "detail": "Aaron Gordon DEN to LAC, Zeke Nnaji DEN to LAC, Rui Hachimura LAC to DEN, Derrick Jones Jr. LAC to DEN, Kris Dunn LAC to DEN"
    }
   ],
   "ratings": {
@@ -10808,6 +10813,33 @@
   "absences": {
    "home": [
     {
+     "player": "Rui Hachimura",
+     "mpg": 28.8,
+     "nth_out": 1,
+     "value": 1.9,
+     "cost": -0.4,
+     "no_minutes": false,
+     "ppg": 14.7
+    },
+    {
+     "player": "Derrick Jones Jr.",
+     "mpg": 27.0,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 10.7
+    },
+    {
+     "player": "Kris Dunn",
+     "mpg": 23.1,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 6.0
+    },
+    {
      "player": "Spencer Jones",
      "mpg": 18.4,
      "nth_out": 1,
@@ -10815,24 +10847,6 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 3.8
-    },
-    {
-     "player": "DaRon Holmes II",
-     "status": "Out",
-     "mpg": 2.93,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
-    },
-    {
-     "player": "Bryce Hopkins",
-     "status": "Out",
-     "mpg": 16.5,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
     },
     {
      "player": "Cam Whitmore",
@@ -10955,17 +10969,17 @@
      "apg": 2.5
     },
     {
-     "player": "Aaron Gordon",
-     "player_id": 203932,
+     "player": "Bryce Hopkins",
+     "player_id": 1643624,
      "position": "F",
      "starter": true,
-     "games": 23,
-     "starts": 23,
-     "start_rate": 100,
-     "mpg": 28.2,
-     "ppg": 10.0,
-     "rpg": 4.9,
-     "apg": 2.4
+     "games": 9,
+     "starts": 6,
+     "start_rate": 67,
+     "mpg": 13.5,
+     "ppg": 4.4,
+     "rpg": 1.9,
+     "apg": 0.3
     },
     {
      "player": "DeMar DeRozan",
@@ -11122,10 +11136,10 @@
   "data_through": "2026-12-16",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 2.16,
+   "expected_margin": 1.76,
    "win_prob": {
-    "home": 55.9,
-    "away": 44.1
+    "home": 54.8,
+    "away": 45.2
    }
   },
   "returning_players": {
@@ -11177,6 +11191,12 @@
     "pick": "DEN",
     "prob": 62.9,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-17T14:44-05:00",
+    "pick": "DEN",
+    "prob": 57.6,
+    "reason": "Derrick Jones Jr. (DEN) now out; Kris Dunn (DEN) now out; Rui Hachimura (DEN) now out; Bryce Hopkins (DEN) no longer out; DaRon Holmes II (DEN) no longer out"
    }
   ]
  }
