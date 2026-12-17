@@ -9609,28 +9609,28 @@
    "streak": -4
   },
   "win_prob": {
-   "home": 55.3,
-   "away": 44.7
+   "home": 66.0,
+   "away": 34.0
   },
   "win_prob_band": {
-   "low": 54.2,
+   "low": 65.1,
    "high": 66.0,
-   "gtd_count": 2
+   "gtd_count": 1
   },
-  "expected_margin": 1.87,
+  "expected_margin": 6.3,
   "expected_score": {
-   "home": 114.4,
-   "away": 112.5
+   "home": 116.2,
+   "away": 109.9
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 1.88,
-    "detail": "Projected minutes and player ratings (-1.48), latest comparable games (5 home, 3 away; up to five, +3.36 points)"
+    "points": 6.21,
+    "detail": "Projected minutes and player ratings (-0.27), latest comparable games (5 home, 4 away; up to five, +6.49 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.25,
+    "points": -0.98,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -9644,9 +9644,19 @@
     "detail": "Indiana Pacers on no rest"
    },
    {
+    "label": "Ball Creation",
+    "points": 0.83,
+    "detail": "Multiple confirmed absences; estimated assists lost after replacement, adjusted for opponent steals and transition"
+   },
+   {
     "label": "Missing Rotation Scorers",
     "points": 1.48,
     "detail": "Confirmed absences outside the rated rotation"
+   },
+   {
+    "label": "Win Probability Calibration",
+    "points": 0.0,
+    "detail": "Wider outcome range for multiple confirmed ball-creator absences"
    }
   ],
   "ratings": {
@@ -9728,6 +9738,15 @@
      "ppg": 19.4
     },
     {
+     "player": "Jrue Holiday",
+     "mpg": 26.6,
+     "nth_out": 1,
+     "value": 1.0,
+     "cost": -0.22,
+     "no_minutes": false,
+     "ppg": 12.9
+    },
+    {
      "player": "Vit Krejci",
      "mpg": 12.3,
      "nth_out": 1,
@@ -9755,15 +9774,7 @@
      "value": 0.0
     }
    ],
-   "away": [
-    {
-     "player": "Jrue Holiday",
-     "mpg": 26.6,
-     "value": 1.0,
-     "status": "Doubtful",
-     "ppg": 12.9
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -9931,23 +9942,10 @@
      "apg": 2.2
     },
     {
-     "player": "Jrue Holiday",
-     "player_id": 201950,
-     "position": "G",
-     "starter": true,
-     "games": 22,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 28.1,
-     "ppg": 13.8,
-     "rpg": 3.8,
-     "apg": 4.5
-    },
-    {
      "player": "Sidy Cissoko",
      "player_id": 1631321,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 26,
      "starts": 0,
      "start_rate": 0,
@@ -9981,6 +9979,19 @@
      "ppg": 5.3,
      "rpg": 6.4,
      "apg": 0.9
+    },
+    {
+     "player": "Jayson Kent",
+     "player_id": 1643257,
+     "position": "F",
+     "starter": false,
+     "games": 15,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 13.1,
+     "ppg": 4.5,
+     "rpg": 1.8,
+     "apg": 0.3
     }
    ]
   },
@@ -9992,10 +10003,10 @@
   "data_through": "2026-12-16",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -1.75,
+   "expected_margin": -1.54,
    "win_prob": {
-    "home": 45.2,
-    "away": 54.8
+    "home": 45.8,
+    "away": 54.2
    }
   },
   "returning_players": {
@@ -10004,7 +10015,7 @@
   },
   "creation_points": {
    "home": 0.0,
-   "away": 0.0
+   "away": -0.8305818503677624
   },
   "transition_preview": {
    "team": "POR",
@@ -10071,6 +10082,12 @@
     "pick": "IND",
     "prob": 55.3,
     "reason": "Tyrese Haliburton (IND) now out; T.J. McConnell (IND) now questionable"
+   },
+   {
+    "at": "2026-12-17T17:32-05:00",
+    "pick": "IND",
+    "prob": 66.0,
+    "reason": "Jrue Holiday (POR) now out"
    }
   ]
  },
@@ -10173,28 +10190,28 @@
    "streak": 3
   },
   "win_prob": {
-   "home": 61.8,
-   "away": 38.2
+   "home": 63.5,
+   "away": 36.5
   },
   "win_prob_band": {
-   "low": 57.4,
-   "high": 65.2,
-   "gtd_count": 5
+   "low": 56.2,
+   "high": 63.5,
+   "gtd_count": 3
   },
-  "expected_margin": 4.23,
+  "expected_margin": 4.87,
   "expected_score": {
-   "home": 114.7,
-   "away": 110.5
+   "home": 115.0,
+   "away": 110.2
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 1.4,
-    "detail": "Projected minutes and player ratings (+1.40), latest comparable games (0 home, 0 away; up to five, +0.00 points)"
+    "points": 1.71,
+    "detail": "Projected minutes and player ratings (+2.16), latest comparable games (3 home, 0 away; up to five, -0.45 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.93,
+    "points": -0.6,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -10230,6 +10247,15 @@
   },
   "absences": {
    "home": [
+    {
+     "player": "Jabari Walker",
+     "mpg": 15.6,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 6.7
+    },
     {
      "player": "Ariel Hukporti",
      "mpg": 9.1,
@@ -10301,18 +10327,6 @@
      "value": 0.0,
      "status": "Questionable",
      "ppg": 4.4
-    },
-    {
-     "player": "Labaron Philon Jr.",
-     "status": "Probable",
-     "mpg": 10.07,
-     "value": 0.0
-    },
-    {
-     "player": "Jabari Walker",
-     "status": "Questionable",
-     "mpg": 15.34,
-     "value": 0.0
     }
    ],
    "away": [
@@ -10643,6 +10657,12 @@
     "pick": "PHI",
     "prob": 61.8,
     "reason": "Jett Howard (DAL) now out; Kyrie Irving (DAL) now out; Sergio de Larrea (DAL) no longer out; Sergio de Larrea (DAL) now questionable"
+   },
+   {
+    "at": "2026-12-17T17:32-05:00",
+    "pick": "PHI",
+    "prob": 63.5,
+    "reason": "Jabari Walker (PHI) now out; Labaron Philon Jr. (PHI) cleared to play"
    }
   ]
  },
