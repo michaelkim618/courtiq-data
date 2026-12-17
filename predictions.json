@@ -10156,28 +10156,28 @@
    "streak": 3
   },
   "win_prob": {
-   "home": 51.2,
-   "away": 48.8
+   "home": 51.7,
+   "away": 48.3
   },
   "win_prob_band": {
-   "low": 47.9,
-   "high": 63.1,
-   "gtd_count": 4
+   "low": 48.5,
+   "high": 63.2,
+   "gtd_count": 5
   },
-  "expected_margin": 0.43,
+  "expected_margin": 0.62,
   "expected_score": {
-   "home": 112.8,
-   "away": 112.4
+   "home": 112.9,
+   "away": 112.3
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -2.16,
-    "detail": "Projected minutes and player ratings (-2.16), latest comparable games (0 home, 0 away; up to five, +0.00 points)"
+    "points": -2.01,
+    "detail": "Projected minutes and player ratings (-2.01), latest comparable games (0 home, 0 away; up to five, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.17,
+    "points": -1.13,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -10216,7 +10216,7 @@
     {
      "player": "Ariel Hukporti",
      "mpg": 9.1,
-     "nth_out": 1,
+     "nth_out": 4,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
@@ -10224,26 +10224,6 @@
     }
    ],
    "away": [
-    {
-     "player": "Jett Howard",
-     "mpg": 5.6,
-     "nth_out": 1,
-     "value": 0.5,
-     "cost": -0.11,
-     "no_minutes": false,
-     "ppg": 3.0,
-     "source": "espn"
-    },
-    {
-     "player": "Tobi Lawal",
-     "mpg": 7.8,
-     "nth_out": 1,
-     "value": 0.4,
-     "cost": -0.09,
-     "no_minutes": false,
-     "ppg": 3.9,
-     "source": "espn"
-    },
     {
      "player": "P.J. Washington",
      "mpg": 29.4,
@@ -10267,7 +10247,7 @@
     {
      "player": "Dereck Lively II",
      "mpg": 0.0,
-     "nth_out": 1,
+     "nth_out": 2,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": true,
@@ -10276,7 +10256,7 @@
     {
      "player": "Tarik Biberovic",
      "mpg": 0.0,
-     "nth_out": 1,
+     "nth_out": 2,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": true,
@@ -10314,6 +10294,13 @@
      "value": 6.3,
      "status": "Questionable",
      "ppg": 19.9
+    },
+    {
+     "player": "Jett Howard",
+     "status": "Questionable",
+     "source": "espn",
+     "mpg": 4.68,
+     "value": 0.0
     }
    ]
   },
@@ -10544,10 +10531,10 @@
   "data_through": "2026-12-16",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 1.93,
+   "expected_margin": 1.73,
    "win_prob": {
-    "home": 55.3,
-    "away": 44.7
+    "home": 54.8,
+    "away": 45.2
    }
   },
   "returning_players": {
@@ -10610,6 +10597,12 @@
     "pick": "PHI",
     "prob": 51.2,
     "reason": "Kyrie Irving (DAL) now questionable; pick flipped to PHI"
+   },
+   {
+    "at": "2026-12-17T10:33-05:00",
+    "pick": "PHI",
+    "prob": 51.7,
+    "reason": "Jett Howard (DAL) no longer out; Tobi Lawal (DAL) no longer out; Jett Howard (DAL) now questionable"
    }
   ]
  },
