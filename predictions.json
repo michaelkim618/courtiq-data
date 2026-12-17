@@ -9613,9 +9613,9 @@
    "away": 34.0
   },
   "win_prob_band": {
-   "low": 65.1,
+   "low": 66.0,
    "high": 66.0,
-   "gtd_count": 1
+   "gtd_count": 0
   },
   "expected_margin": 6.3,
   "expected_score": {
@@ -9766,14 +9766,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "T.J. McConnell",
-     "status": "Questionable",
-     "mpg": 16.22,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -10088,6 +10081,12 @@
     "pick": "IND",
     "prob": 66.0,
     "reason": "Jrue Holiday (POR) now out"
+   },
+   {
+    "at": "2026-12-17T17:47-05:00",
+    "pick": "IND",
+    "prob": 66.0,
+    "reason": "T.J. McConnell (IND) cleared to play"
    }
   ]
  },
@@ -10196,7 +10195,7 @@
   "win_prob_band": {
    "low": 56.2,
    "high": 63.5,
-   "gtd_count": 3
+   "gtd_count": 2
   },
   "expected_margin": 4.87,
   "expected_score": {
@@ -10286,6 +10285,15 @@
      "ppg": 3.0
     },
     {
+     "player": "Tobi Lawal",
+     "mpg": 7.8,
+     "nth_out": 1,
+     "value": 0.4,
+     "cost": -0.09,
+     "no_minutes": false,
+     "ppg": 3.9
+    },
+    {
      "player": "P.J. Washington",
      "mpg": 29.4,
      "nth_out": 1,
@@ -10293,6 +10301,15 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 13.0
+    },
+    {
+     "player": "Sergio de Larrea",
+     "mpg": 20.4,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 8.4
     },
     {
      "player": "Dereck Lively II",
@@ -10329,15 +10346,7 @@
      "ppg": 4.4
     }
    ],
-   "away": [
-    {
-     "player": "Sergio de Larrea",
-     "mpg": 20.4,
-     "value": 0.0,
-     "status": "Doubtful",
-     "ppg": 8.4
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -10566,10 +10575,10 @@
   "data_through": "2026-12-16",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 4.78,
+   "expected_margin": 4.87,
    "win_prob": {
-    "home": 62.9,
-    "away": 37.1
+    "home": 63.2,
+    "away": 36.8
    }
   },
   "returning_players": {
@@ -10663,6 +10672,12 @@
     "pick": "PHI",
     "prob": 63.5,
     "reason": "Jabari Walker (PHI) now out; Labaron Philon Jr. (PHI) cleared to play"
+   },
+   {
+    "at": "2026-12-17T17:47-05:00",
+    "pick": "PHI",
+    "prob": 63.5,
+    "reason": "Sergio de Larrea (DAL) now out; Tobi Lawal (DAL) now out"
    }
   ]
  },
