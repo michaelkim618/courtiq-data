@@ -8011,28 +8011,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 47.9,
-   "away": 52.1
+   "home": 49.8,
+   "away": 50.2
   },
   "win_prob_band": {
-   "low": 47.9,
+   "low": 49.8,
    "high": 49.8,
-   "gtd_count": 1
+   "gtd_count": 0
   },
-  "expected_margin": -0.73,
+  "expected_margin": -0.07,
   "expected_score": {
-   "home": 112.4,
-   "away": 113.2
+   "home": 112.8,
+   "away": 112.8
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 0.12,
-    "detail": "Projected minutes and player ratings (-0.35), latest comparable games (3 home, 5 away; up to five, +0.46 points)"
+    "points": 0.9,
+    "detail": "Projected minutes and player ratings (+0.34), latest comparable games (3 home, 5 away; up to five, +0.57 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.38,
+    "points": 0.26,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -8081,6 +8081,15 @@
      "cost": -2.49,
      "no_minutes": false,
      "ppg": 23.6
+    },
+    {
+     "player": "Bones Hyland",
+     "mpg": 17.0,
+     "nth_out": 1,
+     "value": 4.4,
+     "cost": -0.92,
+     "no_minutes": false,
+     "ppg": 11.9
     },
     {
      "player": "Terrence Shannon Jr",
@@ -8132,14 +8141,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Bones Hyland",
-     "status": "Questionable",
-     "mpg": 24.29,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -8228,19 +8230,6 @@
      "apg": 1.1
     },
     {
-     "player": "Bones Hyland",
-     "player_id": 1630538,
-     "position": "G",
-     "starter": false,
-     "games": 27,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 17.9,
-     "ppg": 12.9,
-     "rpg": 2.3,
-     "apg": 3.4
-    },
-    {
      "player": "Jaylen Clark",
      "player_id": 1641740,
      "position": "G",
@@ -8252,6 +8241,19 @@
      "ppg": 4.5,
      "rpg": 2.1,
      "apg": 0.8
+    },
+    {
+     "player": "Zyon Pullin",
+     "player_id": 1642389,
+     "position": "G",
+     "starter": false,
+     "games": 12,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 11.0,
+     "ppg": 6.0,
+     "rpg": 1.4,
+     "apg": 1.4
     }
    ],
    "away": [
@@ -8369,10 +8371,10 @@
   "data_through": "2026-12-15",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 3.25,
+   "expected_margin": 2.33,
    "win_prob": {
-    "home": 58.9,
-    "away": 41.1
+    "home": 56.4,
+    "away": 43.6
    }
   },
   "returning_players": {
@@ -8463,6 +8465,12 @@
     "pick": "LAL",
     "prob": 52.1,
     "reason": "Cameron Carr (LAL) now out; Luka Doncic (LAL) cleared to play"
+   },
+   {
+    "at": "2026-12-16T20:47-05:00",
+    "pick": "LAL",
+    "prob": 50.2,
+    "reason": "Bones Hyland (MIN) now out"
    }
   ]
  }
