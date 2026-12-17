@@ -10193,9 +10193,9 @@
    "away": 36.5
   },
   "win_prob_band": {
-   "low": 56.2,
+   "low": 63.5,
    "high": 63.5,
-   "gtd_count": 2
+   "gtd_count": 0
   },
   "expected_margin": 4.87,
   "expected_score": {
@@ -10330,22 +10330,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Jaylen Brown",
-     "mpg": 32.6,
-     "value": 7.5,
-     "status": "Questionable",
-     "ppg": 22.0
-    },
-    {
-     "player": "Dean Wade",
-     "mpg": 24.3,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 4.4
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -10582,7 +10567,15 @@
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Jaylen Brown",
+     "mpg": 31.2,
+     "ppg": 22.3,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": []
   },
   "creation_points": {
@@ -10678,6 +10671,12 @@
     "pick": "PHI",
     "prob": 63.5,
     "reason": "Sergio de Larrea (DAL) now out; Tobi Lawal (DAL) now out"
+   },
+   {
+    "at": "2026-12-17T18:32-05:00",
+    "pick": "PHI",
+    "prob": 63.5,
+    "reason": "Dean Wade (PHI) cleared to play; Jaylen Brown (PHI) cleared to play"
    }
   ]
  },
