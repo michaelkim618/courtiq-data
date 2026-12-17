@@ -5838,7 +5838,7 @@
   },
   "tip_et": "2026-12-16T20:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:45 PM ET"
   },
   "pick_updates": [
    {
@@ -6354,7 +6354,7 @@
   },
   "tip_et": "2026-12-16T20:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:45 PM ET"
   },
   "pick_updates": [
    {
@@ -6877,7 +6877,7 @@
   },
   "tip_et": "2026-12-16T20:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:45 PM ET"
   },
   "pick_updates": [
    {
@@ -7382,7 +7382,7 @@
   },
   "tip_et": "2026-12-16T20:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:45 PM ET"
   },
   "pick_updates": [
    {
@@ -8011,28 +8011,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 49.3,
-   "away": 50.7
+   "home": 47.9,
+   "away": 52.1
   },
   "win_prob_band": {
    "low": 47.9,
-   "high": 54.8,
-   "gtd_count": 3
+   "high": 49.8,
+   "gtd_count": 1
   },
-  "expected_margin": -0.25,
+  "expected_margin": -0.73,
   "expected_score": {
-   "home": 112.7,
-   "away": 112.9
+   "home": 112.4,
+   "away": 113.2
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 0.58,
-    "detail": "Projected minutes and player ratings (+0.17), latest comparable games (3 home, 5 away; up to five, +0.41 points)"
+    "points": 0.12,
+    "detail": "Projected minutes and player ratings (-0.35), latest comparable games (3 home, 5 away; up to five, +0.46 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.4,
+    "points": 0.38,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -8112,6 +8112,15 @@
    ],
    "away": [
     {
+     "player": "Cameron Carr",
+     "mpg": 8.0,
+     "nth_out": 1,
+     "value": 0.5,
+     "cost": -0.1,
+     "no_minutes": false,
+     "ppg": 4.0
+    },
+    {
      "player": "Bronny James",
      "mpg": 8.9,
      "nth_out": 1,
@@ -8131,21 +8140,7 @@
      "value": 0.0
     }
    ],
-   "away": [
-    {
-     "player": "Luka Doncic",
-     "mpg": 34.2,
-     "value": 18.9,
-     "status": "Questionable",
-     "ppg": 34.1
-    },
-    {
-     "player": "Cameron Carr",
-     "status": "Questionable",
-     "mpg": 7.83,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -8374,15 +8369,22 @@
   "data_through": "2026-12-15",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 3.15,
+   "expected_margin": 3.25,
    "win_prob": {
-    "home": 58.6,
-    "away": 41.4
+    "home": 58.9,
+    "away": 41.1
    }
   },
   "returning_players": {
    "home": [],
    "away": [
+    {
+     "player": "Luka Doncic",
+     "mpg": 37.1,
+     "ppg": 32.8,
+     "games": 10,
+     "minutes_limit": null
+    },
     {
      "player": "Quentin Grimes",
      "mpg": 30.4,
@@ -8455,6 +8457,12 @@
     "pick": "LAL",
     "prob": 50.7,
     "reason": "Cameron Carr (LAL) now questionable"
+   },
+   {
+    "at": "2026-12-16T19:47-05:00",
+    "pick": "LAL",
+    "prob": 52.1,
+    "reason": "Cameron Carr (LAL) now out; Luka Doncic (LAL) cleared to play"
    }
   ]
  }
