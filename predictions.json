@@ -4713,7 +4713,7 @@
   },
   "tip_et": "2026-12-16T19:30-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:15 PM ET"
   },
   "pick_updates": [
    {
@@ -4852,8 +4852,8 @@
   },
   "win_prob_band": {
    "low": 31.9,
-   "high": 32.6,
-   "gtd_count": 1
+   "high": 31.9,
+   "gtd_count": 0
   },
   "expected_margin": -6.66,
   "expected_score": {
@@ -5003,14 +5003,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Malachi Smith",
-     "status": "Probable",
-     "mpg": 12.01,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -5296,7 +5289,7 @@
   },
   "tip_et": "2026-12-16T19:30-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:15 PM ET"
   },
   "pick_updates": [
    {
@@ -5346,6 +5339,12 @@
     "pick": "SAS",
     "prob": 68.1,
     "reason": "Dylan Harper (SAS) cleared to play; Victor Wembanyama (SAS) cleared to play"
+   },
+   {
+    "at": "2026-12-16T19:17-05:00",
+    "pick": "SAS",
+    "prob": 68.1,
+    "reason": "Malachi Smith (TOR) cleared to play"
    }
   ]
  },
@@ -6559,18 +6558,18 @@
      "ppg": 6.4
     },
     {
-     "player": "AJ Johnson",
+     "player": "Jaron Pierre Jr.",
      "status": "Out",
-     "mpg": 7.62,
+     "mpg": 24.77,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "Jaron Pierre Jr.",
+     "player": "AJ Johnson",
      "status": "Out",
-     "mpg": 24.77,
+     "mpg": 7.62,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -6994,28 +6993,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 73.5,
-   "away": 26.5
+   "home": 75.9,
+   "away": 24.1
   },
   "win_prob_band": {
-   "low": 73.5,
+   "low": 75.9,
    "high": 75.9,
-   "gtd_count": 1
+   "gtd_count": 0
   },
-  "expected_margin": 8.89,
+  "expected_margin": 9.92,
   "expected_score": {
-   "home": 116.9,
-   "away": 108.0
+   "home": 117.5,
+   "away": 107.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 7.58,
-    "detail": "Projected minutes and player ratings (+9.16), latest comparable games (5 home, 3 away; up to five, -1.58 points)"
+    "points": 8.75,
+    "detail": "Projected minutes and player ratings (+8.74), latest comparable games (0 home, 3 away; up to five, +0.01 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 1.9,
+    "points": 1.76,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7084,6 +7083,15 @@
      "ppg": 8.5
     },
     {
+     "player": "Isaiah Hartenstein",
+     "mpg": 25.6,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 7.3
+    },
+    {
      "player": "Thomas Sorber",
      "mpg": 0.0,
      "nth_out": 1,
@@ -7104,15 +7112,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Isaiah Hartenstein",
-     "mpg": 25.6,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 7.3
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -7134,19 +7134,6 @@
      "ppg": 31.3,
      "rpg": 4.2,
      "apg": 5.2
-    },
-    {
-     "player": "Isaiah Hartenstein",
-     "player_id": 1628392,
-     "position": "C",
-     "starter": true,
-     "games": 24,
-     "starts": 24,
-     "start_rate": 100,
-     "mpg": 26.5,
-     "ppg": 7.8,
-     "rpg": 11.1,
-     "apg": 3.5
     },
     {
      "player": "Ajay Mitchell",
@@ -7191,7 +7178,7 @@
      "player": "Aday Mara",
      "player_id": 1643530,
      "position": "C",
-     "starter": false,
+     "starter": true,
      "games": 20,
      "starts": 0,
      "start_rate": 0,
@@ -7225,6 +7212,19 @@
      "ppg": 8.8,
      "rpg": 1.7,
      "apg": 1.5
+    },
+    {
+     "player": "Josh Dix",
+     "player_id": 1643717,
+     "position": "G",
+     "starter": false,
+     "games": 10,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 17.3,
+     "ppg": 3.2,
+     "rpg": 1.8,
+     "apg": 1.1
     }
    ],
    "away": [
@@ -7396,6 +7396,12 @@
     "pick": "OKC",
     "prob": 73.5,
     "reason": "Keegan Murray (SAC) cleared to play"
+   },
+   {
+    "at": "2026-12-16T19:17-05:00",
+    "pick": "OKC",
+    "prob": 75.9,
+    "reason": "Isaiah Hartenstein (OKC) now out"
    }
   ]
  },
@@ -8002,9 +8008,9 @@
    "away": 50.7
   },
   "win_prob_band": {
-   "low": 49.3,
+   "low": 47.9,
    "high": 54.8,
-   "gtd_count": 2
+   "gtd_count": 3
   },
   "expected_margin": -0.25,
   "expected_score": {
@@ -8125,6 +8131,12 @@
      "value": 18.9,
      "status": "Questionable",
      "ppg": 34.1
+    },
+    {
+     "player": "Cameron Carr",
+     "status": "Questionable",
+     "mpg": 7.83,
+     "value": 0.0
     }
    ]
   },
@@ -8430,6 +8442,12 @@
     "pick": "LAL",
     "prob": 50.7,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-16T19:17-05:00",
+    "pick": "LAL",
+    "prob": 50.7,
+    "reason": "Cameron Carr (LAL) now questionable"
    }
   ]
  }
