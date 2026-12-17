@@ -4852,8 +4852,8 @@
   },
   "win_prob_band": {
    "low": 31.9,
-   "high": 69.0,
-   "gtd_count": 3
+   "high": 32.6,
+   "gtd_count": 1
   },
   "expected_margin": -6.66,
   "expected_score": {
@@ -5011,22 +5011,7 @@
      "value": 0.0
     }
    ],
-   "away": [
-    {
-     "player": "Victor Wembanyama",
-     "mpg": 30.3,
-     "value": 16.1,
-     "status": "Questionable",
-     "ppg": 29.6
-    },
-    {
-     "player": "Dylan Harper",
-     "mpg": 28.6,
-     "value": 5.5,
-     "status": "Questionable",
-     "ppg": 18.2
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -5263,7 +5248,22 @@
   },
   "returning_players": {
    "home": [],
-   "away": []
+   "away": [
+    {
+     "player": "Victor Wembanyama",
+     "mpg": 34.8,
+     "ppg": 38.3,
+     "games": 10,
+     "minutes_limit": null
+    },
+    {
+     "player": "Dylan Harper",
+     "mpg": 28.7,
+     "ppg": 19.1,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": 0.0,
@@ -5340,6 +5340,12 @@
     "pick": "SAS",
     "prob": 68.1,
     "reason": "Collin Murray-Boyles (TOR) now out; Jamison Battle (TOR) now out"
+   },
+   {
+    "at": "2026-12-16T19:02-05:00",
+    "pick": "SAS",
+    "prob": 68.1,
+    "reason": "Dylan Harper (SAS) cleared to play; Victor Wembanyama (SAS) cleared to play"
    }
   ]
  },
@@ -5949,28 +5955,28 @@
    "streak": 3
   },
   "win_prob": {
-   "home": 49.6,
-   "away": 50.4
+   "home": 50.2,
+   "away": 49.8
   },
   "win_prob_band": {
-   "low": 49.6,
+   "low": 50.2,
    "high": 50.2,
-   "gtd_count": 1
+   "gtd_count": 0
   },
-  "expected_margin": -0.17,
+  "expected_margin": 0.07,
   "expected_score": {
-   "home": 114.5,
-   "away": 114.7
+   "home": 114.7,
+   "away": 114.6
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 0.09,
-    "detail": "Projected minutes and player ratings (-0.38), latest comparable games (5 home, 5 away; up to five, +0.47 points)"
+    "points": 0.32,
+    "detail": "Projected minutes and player ratings (-0.09), latest comparable games (5 home, 5 away; up to five, +0.41 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.57,
+    "points": 0.55,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -5985,7 +5991,7 @@
    },
    {
     "label": "Ball Creation",
-    "points": -1.41,
+    "points": -1.38,
     "detail": "Multiple confirmed absences; estimated assists lost after replacement, adjusted for opponent steals and transition"
    },
    {
@@ -6049,6 +6055,15 @@
      "ppg": 8.6
     },
     {
+     "player": "Quinten Post",
+     "mpg": 11.3,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.2
+    },
+    {
      "player": "Karim Lopez",
      "mpg": 5.3,
      "nth_out": 1,
@@ -6069,14 +6084,7 @@
    "away": []
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Quinten Post",
-     "status": "Questionable",
-     "mpg": 6.31,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -6300,7 +6308,7 @@
   },
   "actual_score": null,
   "actual_winner": null,
-  "model_winner": "Miami Heat",
+  "model_winner": "Memphis Grizzlies",
   "model_correct": null,
   "model_version": "nba-v2.5",
   "data_through": "2026-12-15",
@@ -6317,32 +6325,32 @@
    "away": []
   },
   "creation_points": {
-   "home": -1.4107560732240767,
+   "home": -1.3816787296334418,
    "away": 0.0
   },
   "transition_preview": {
-   "team": "MEM",
-   "opponent": "MIA",
+   "team": "MIA",
+   "opponent": "MEM",
    "games": [
-    27,
-    25
+    25,
+    27
    ],
-   "scored": 13.9,
-   "allowed": 12.6,
+   "scored": 15.0,
+   "allowed": 11.2,
    "league": 13.8,
    "supported": false,
-   "steals": 7.6,
-   "stolen_from_opponent": 7.7,
-   "opponent_turnovers": 14.4,
+   "steals": 8.1,
+   "stolen_from_opponent": 7.5,
+   "opponent_turnovers": 15.7,
    "creator": {
-    "player": "Cam Spencer",
+    "player": "Davion Mitchell",
     "guards": [
-     "Cedric Coward",
-     "Javon Small"
+     "Pelle Larsson",
+     "Klay Thompson"
     ],
-    "games": 19,
-    "minutes": 27.1,
-    "assists": 6.2
+    "games": 21,
+    "minutes": 35.4,
+    "assists": 8.5
    }
   },
   "tip_et": "2026-12-16T20:00-05:00",
@@ -6367,6 +6375,12 @@
     "pick": "MIA",
     "prob": 50.4,
     "reason": "Quinten Post (MEM) now questionable"
+   },
+   {
+    "at": "2026-12-16T19:02-05:00",
+    "pick": "MEM",
+    "prob": 50.2,
+    "reason": "Quinten Post (MEM) now out; pick flipped to MEM"
    }
   ]
  },
