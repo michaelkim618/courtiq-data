@@ -2245,24 +2245,24 @@
    "streak": 3
   },
   "win_prob": {
-   "home": 51.9,
-   "away": 48.1
+   "home": 51.1,
+   "away": 48.9
   },
   "win_prob_band": {
-   "low": 51.9,
-   "high": 51.9,
+   "low": 51.1,
+   "high": 51.1,
    "gtd_count": 0
   },
-  "expected_margin": 0.68,
+  "expected_margin": 0.38,
   "expected_score": {
-   "home": 109.6,
-   "away": 108.9
+   "home": 109.4,
+   "away": 109.0
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -0.86,
-    "detail": "Projected minutes and player ratings (-1.45), latest comparable games (0 home, 5 away; up to five, +0.58 points)"
+    "points": -1.16,
+    "detail": "Projected minutes and player ratings (-1.45), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, +0.29 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -2319,25 +2319,25 @@
     {
      "player": "Kon Knueppel",
      "mpg": 31.1,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 4.1,
      "cost": -0.85,
      "no_minutes": false,
      "ppg": 17.9
     },
     {
-     "player": "Hannes Steinbach",
+     "player": "Liam McNeeley",
      "status": "Out",
-     "mpg": 9.92,
+     "mpg": 8.57,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "Liam McNeeley",
+     "player": "Hannes Steinbach",
      "status": "Out",
-     "mpg": 8.57,
+     "mpg": 9.92,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -2618,8 +2618,8 @@
   "actual_winner": null,
   "model_winner": "Charlotte Hornets",
   "model_correct": null,
-  "model_version": "nba-v2.5",
-  "data_through": "2026-12-16",
+  "model_version": "nba-v2.6",
+  "data_through": "2026-12-17",
   "team_model": {
    "model_version": "nba-v1.8",
    "expected_margin": -6.0,
@@ -2671,6 +2671,12 @@
     "pick": "CHA",
     "prob": 51.9,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-18T01:42-05:00",
+    "pick": "CHA",
+    "prob": 51.1,
+    "reason": "Model v2.6: recent comparable rotation margin weighted at 50% and capped at 3 points"
    }
   ]
  },
@@ -2773,28 +2779,28 @@
    "streak": -5
   },
   "win_prob": {
-   "home": 70.9,
-   "away": 29.1
+   "home": 77.8,
+   "away": 22.2
   },
   "win_prob_band": {
-   "low": 70.9,
-   "high": 70.9,
+   "low": 77.8,
+   "high": 77.8,
    "gtd_count": 0
   },
-  "expected_margin": 7.79,
+  "expected_margin": 10.8,
   "expected_score": {
-   "home": 118.2,
-   "away": 110.4
+   "home": 119.7,
+   "away": 108.9
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 5.71,
-    "detail": "Projected minutes and player ratings (+5.51), latest comparable games (5 home, 5 away; up to five, +0.19 points)"
+    "points": 9.09,
+    "detail": "Projected minutes and player ratings (+9.32), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.22 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.82,
+    "points": 0.45,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -2806,12 +2812,17 @@
     "label": "Back-to-Back",
     "points": 0.0,
     "detail": "Both teams rested"
+   },
+   {
+    "label": "Roster Transactions",
+    "points": 0.0,
+    "detail": "Aaron Gordon DEN to LAC, Zeke Nnaji DEN to LAC, Rui Hachimura LAC to DEN, Derrick Jones Jr. LAC to DEN, Kris Dunn LAC to DEN"
    }
   ],
   "ratings": {
    "home": {
     "net": 1.8,
-    "off": 116.3,
+    "off": 116.2,
     "def": 114.5,
     "pace": 101.8,
     "games": 26,
@@ -2843,7 +2854,7 @@
     {
      "player": "Jordan Miller",
      "mpg": 21.5,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 0.2,
      "cost": -0.04,
      "no_minutes": false,
@@ -2861,7 +2872,7 @@
     {
      "player": "Bradley Beal",
      "mpg": 0.0,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": true
@@ -2915,7 +2926,7 @@
      "start_rate": 100,
      "mpg": 32.3,
      "ppg": 27.2,
-     "rpg": 12.9,
+     "rpg": 13.0,
      "apg": 5.3
     },
     {
@@ -2999,45 +3010,6 @@
      "apg": 6.7
     },
     {
-     "player": "Rui Hachimura",
-     "player_id": 1629060,
-     "position": "F",
-     "starter": true,
-     "games": 22,
-     "starts": 22,
-     "start_rate": 100,
-     "mpg": 29.7,
-     "ppg": 14.0,
-     "rpg": 6.3,
-     "apg": 1.6
-    },
-    {
-     "player": "Derrick Jones Jr.",
-     "player_id": 1627884,
-     "position": "F",
-     "starter": true,
-     "games": 24,
-     "starts": 24,
-     "start_rate": 100,
-     "mpg": 27.8,
-     "ppg": 10.8,
-     "rpg": 4.4,
-     "apg": 1.1
-    },
-    {
-     "player": "Kris Dunn",
-     "player_id": 1627739,
-     "position": "G",
-     "starter": true,
-     "games": 25,
-     "starts": 25,
-     "start_rate": 100,
-     "mpg": 23.8,
-     "ppg": 6.1,
-     "rpg": 3.9,
-     "apg": 3.7
-    },
-    {
      "player": "Isaiah Jackson",
      "player_id": 1630543,
      "position": "F",
@@ -3054,7 +3026,7 @@
      "player": "Brandon Ingram",
      "player_id": 1627742,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 9,
      "starts": 0,
      "start_rate": 0,
@@ -3067,7 +3039,7 @@
      "player": "Brook Lopez",
      "player_id": 201572,
      "position": "C",
-     "starter": false,
+     "starter": true,
      "games": 25,
      "starts": 0,
      "start_rate": 0,
@@ -3080,7 +3052,7 @@
      "player": "Max Strus",
      "player_id": 1629622,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 19,
      "starts": 0,
      "start_rate": 0,
@@ -3088,6 +3060,45 @@
      "ppg": 7.3,
      "rpg": 4.2,
      "apg": 2.8
+    },
+    {
+     "player": "Keaton Wagler",
+     "player_id": 1643413,
+     "position": "G",
+     "starter": false,
+     "games": 25,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 20.9,
+     "ppg": 11.1,
+     "rpg": 3.3,
+     "apg": 2.5
+    },
+    {
+     "player": "Kobe Sanders",
+     "player_id": 1642920,
+     "position": "G",
+     "starter": false,
+     "games": 24,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 18.5,
+     "ppg": 6.5,
+     "rpg": 2.3,
+     "apg": 1.8
+    },
+    {
+     "player": "Gradey Dick",
+     "player_id": 1641711,
+     "position": "G",
+     "starter": false,
+     "games": 18,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 14.6,
+     "ppg": 6.6,
+     "rpg": 2.7,
+     "apg": 0.7
     }
    ]
   },
@@ -3095,8 +3106,8 @@
   "actual_winner": null,
   "model_winner": "Miami Heat",
   "model_correct": null,
-  "model_version": "nba-v2.5",
-  "data_through": "2026-12-16",
+  "model_version": "nba-v2.6",
+  "data_through": "2026-12-17",
   "team_model": {
    "model_version": "nba-v1.8",
    "expected_margin": 9.86,
@@ -3131,7 +3142,7 @@
     "player": "Darius Garland",
     "guards": [
      "Max Strus",
-     "Kris Dunn"
+     "Keaton Wagler"
     ],
     "games": 19,
     "minutes": 32.1,
@@ -3148,6 +3159,12 @@
     "pick": "MIA",
     "prob": 70.9,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-18T01:42-05:00",
+    "pick": "MIA",
+    "prob": 77.8,
+    "reason": "Model v2.6: recent comparable rotation margin weighted at 50% and capped at 3 points"
    }
   ]
  },
@@ -3250,24 +3267,24 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 29.8,
-   "away": 70.2
+   "home": 30.6,
+   "away": 69.4
   },
   "win_prob_band": {
-   "low": 29.8,
-   "high": 29.8,
+   "low": 30.6,
+   "high": 30.6,
    "gtd_count": 0
   },
-  "expected_margin": -7.49,
+  "expected_margin": -7.15,
   "expected_score": {
-   "home": 106.7,
-   "away": 114.1
+   "home": 106.8,
+   "away": 114.0
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -7.5,
-    "detail": "Projected minutes and player ratings (-6.82), latest comparable games (5 home, 3 away; up to five, -0.69 points)"
+    "points": -7.16,
+    "detail": "Projected minutes and player ratings (-6.82), latest comparable games (5 home, 3 away; up to five, 50% weight and capped at 3 points, -0.34 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -3297,7 +3314,7 @@
    },
    "away": {
     "net": 3.0,
-    "off": 113.8,
+    "off": 113.7,
     "def": 110.8,
     "pace": 96.4,
     "games": 27,
@@ -3310,7 +3327,7 @@
     {
      "player": "Tristan Vukcevic",
      "mpg": 13.7,
-     "nth_out": 5,
+     "nth_out": 1,
      "value": 3.0,
      "cost": -0.63,
      "no_minutes": false,
@@ -3319,7 +3336,7 @@
     {
      "player": "Justin Champagnie",
      "mpg": 18.1,
-     "nth_out": 5,
+     "nth_out": 1,
      "value": 0.2,
      "cost": -0.05,
      "no_minutes": false,
@@ -3328,7 +3345,7 @@
     {
      "player": "Jamir Watkins",
      "mpg": 20.1,
-     "nth_out": 5,
+     "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
@@ -3405,7 +3422,7 @@
      "mpg": 34.7,
      "ppg": 24.8,
      "rpg": 11.2,
-     "apg": 2.6
+     "apg": 2.5
     },
     {
      "player": "Trae Young",
@@ -3610,8 +3627,8 @@
   "actual_winner": null,
   "model_winner": "New York Knicks",
   "model_correct": null,
-  "model_version": "nba-v2.5",
-  "data_through": "2026-12-16",
+  "model_version": "nba-v2.6",
+  "data_through": "2026-12-17",
   "team_model": {
    "model_version": "nba-v1.8",
    "expected_margin": -7.89,
@@ -3663,6 +3680,12 @@
     "pick": "NYK",
     "prob": 70.2,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-18T01:42-05:00",
+    "pick": "NYK",
+    "prob": 69.4,
+    "reason": "Model v2.6: recent comparable rotation margin weighted at 50% and capped at 3 points"
    }
   ]
  },
@@ -3765,24 +3788,24 @@
    "streak": -3
   },
   "win_prob": {
-   "home": 85.6,
-   "away": 14.4
+   "home": 85.7,
+   "away": 14.3
   },
   "win_prob_band": {
-   "low": 82.9,
-   "high": 85.6,
+   "low": 83.2,
+   "high": 85.7,
    "gtd_count": 2
   },
-  "expected_margin": 14.99,
+  "expected_margin": 15.09,
   "expected_score": {
-   "home": 117.8,
+   "home": 117.9,
    "away": 102.8
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 11.06,
-    "detail": "Projected minutes and player ratings (+11.25), latest comparable games (5 home, 0 away; up to five, -0.19 points)"
+    "points": 11.16,
+    "detail": "Projected minutes and player ratings (+11.25), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.10 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -4139,8 +4162,8 @@
   "actual_winner": null,
   "model_winner": "Boston Celtics",
   "model_correct": null,
-  "model_version": "nba-v2.5",
-  "data_through": "2026-12-16",
+  "model_version": "nba-v2.6",
+  "data_through": "2026-12-17",
   "team_model": {
    "model_version": "nba-v1.8",
    "expected_margin": 17.61,
@@ -4182,6 +4205,12 @@
     "pick": "BOS",
     "prob": 85.6,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-18T01:42-05:00",
+    "pick": "BOS",
+    "prob": 85.7,
+    "reason": "Model v2.6: recent comparable rotation margin weighted at 50% and capped at 3 points"
    }
   ]
  },
@@ -4301,7 +4330,7 @@
    {
     "label": "Available Rotation",
     "points": -1.07,
-    "detail": "Projected minutes and player ratings (-1.07), latest comparable games (0 home, 0 away; up to five, +0.00 points)"
+    "detail": "Projected minutes and player ratings (-1.07), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -4655,8 +4684,8 @@
   "actual_winner": null,
   "model_winner": "Brooklyn Nets",
   "model_correct": null,
-  "model_version": "nba-v2.5",
-  "data_through": "2026-12-16",
+  "model_version": "nba-v2.6",
+  "data_through": "2026-12-17",
   "team_model": {
    "model_version": "nba-v1.8",
    "expected_margin": 0.04,
@@ -4708,6 +4737,12 @@
     "pick": "BKN",
     "prob": 53.7,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-18T01:42-05:00",
+    "pick": "BKN",
+    "prob": 53.7,
+    "reason": "Model v2.6: recent comparable rotation margin weighted at 50% and capped at 3 points"
    }
   ]
  },
@@ -4810,24 +4845,24 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 55.9,
-   "away": 44.1
+   "home": 57.4,
+   "away": 42.6
   },
   "win_prob_band": {
-   "low": 50.3,
-   "high": 55.9,
+   "low": 50.0,
+   "high": 57.4,
    "gtd_count": 3
   },
-  "expected_margin": 2.09,
+  "expected_margin": 2.62,
   "expected_score": {
-   "home": 113.2,
-   "away": 111.1
+   "home": 113.5,
+   "away": 110.9
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 0.25,
-    "detail": "Projected minutes and player ratings (+1.31), latest comparable games (5 home, 4 away; up to five, -1.06 points)"
+    "points": 0.78,
+    "detail": "Projected minutes and player ratings (+1.31), latest comparable games (5 home, 4 away; up to five, 50% weight and capped at 3 points, -0.53 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -4870,7 +4905,7 @@
     {
      "player": "Cade Cunningham",
      "mpg": 32.9,
-     "nth_out": 4,
+     "nth_out": 1,
      "value": 8.9,
      "cost": -1.87,
      "no_minutes": false,
@@ -4879,7 +4914,7 @@
     {
      "player": "Taurean Prince",
      "mpg": 8.2,
-     "nth_out": 4,
+     "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
@@ -4890,7 +4925,7 @@
     {
      "player": "Nae'Qwan Tomlin",
      "mpg": 14.5,
-     "nth_out": 4,
+     "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
@@ -5173,8 +5208,8 @@
   "actual_winner": null,
   "model_winner": "Detroit Pistons",
   "model_correct": null,
-  "model_version": "nba-v2.5",
-  "data_through": "2026-12-16",
+  "model_version": "nba-v2.6",
+  "data_through": "2026-12-17",
   "team_model": {
    "model_version": "nba-v1.8",
    "expected_margin": 5.87,
@@ -5226,6 +5261,12 @@
     "pick": "DET",
     "prob": 55.9,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-18T01:42-05:00",
+    "pick": "DET",
+    "prob": 57.4,
+    "reason": "Model v2.6: recent comparable rotation margin weighted at 50% and capped at 3 points"
    }
   ]
  },
@@ -5328,24 +5369,24 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 44.2,
-   "away": 55.8
+   "home": 44.0,
+   "away": 56.0
   },
   "win_prob_band": {
-   "low": 40.8,
-   "high": 61.3,
+   "low": 40.7,
+   "high": 60.0,
    "gtd_count": 5
   },
-  "expected_margin": -2.06,
+  "expected_margin": -2.12,
   "expected_score": {
-   "home": 111.3,
-   "away": 113.3
+   "home": 111.2,
+   "away": 113.4
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -2.07,
-    "detail": "Projected minutes and player ratings (-2.18), latest comparable games (0 home, 4 away; up to five, +0.11 points)"
+    "points": -2.13,
+    "detail": "Projected minutes and player ratings (-2.18), latest comparable games (0 home, 4 away; up to five, 50% weight and capped at 3 points, +0.05 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -5393,7 +5434,7 @@
     {
      "player": "Kawhi Leonard",
      "mpg": 30.9,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 12.9,
      "cost": -2.72,
      "no_minutes": false,
@@ -5411,7 +5452,7 @@
     {
      "player": "Trayce Jackson-Davis",
      "mpg": 10.3,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 0.5,
      "cost": -0.1,
      "no_minutes": false,
@@ -5431,7 +5472,7 @@
     {
      "player": "Jimmy Butler III",
      "mpg": 30.3,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 6.0,
      "cost": -1.27,
      "no_minutes": false,
@@ -5440,7 +5481,7 @@
     {
      "player": "Kristaps Porzingis",
      "mpg": 23.7,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 5.8,
      "cost": -1.22,
      "no_minutes": false,
@@ -5449,7 +5490,7 @@
     {
      "player": "Moses Moody",
      "mpg": 25.4,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 0.9,
      "cost": -0.19,
      "no_minutes": false,
@@ -5720,8 +5761,8 @@
   "actual_winner": null,
   "model_winner": "Golden State Warriors",
   "model_correct": null,
-  "model_version": "nba-v2.5",
-  "data_through": "2026-12-16",
+  "model_version": "nba-v2.6",
+  "data_through": "2026-12-17",
   "team_model": {
    "model_version": "nba-v1.8",
    "expected_margin": 0.56,
@@ -5773,6 +5814,12 @@
     "pick": "GSW",
     "prob": 55.8,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-18T01:42-05:00",
+    "pick": "GSW",
+    "prob": 56.0,
+    "reason": "Model v2.6: recent comparable rotation margin weighted at 50% and capped at 3 points"
    }
   ]
  },
@@ -5875,24 +5922,24 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 38.0,
-   "away": 62.0
+   "home": 34.7,
+   "away": 65.3
   },
   "win_prob_band": {
-   "low": 38.0,
-   "high": 39.3,
+   "low": 34.7,
+   "high": 35.9,
    "gtd_count": 2
   },
-  "expected_margin": -4.67,
+  "expected_margin": -6.02,
   "expected_score": {
-   "home": 110.1,
-   "away": 114.7
+   "home": 109.4,
+   "away": 115.4
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -3.15,
-    "detail": "Projected minutes and player ratings (-5.85), latest comparable games (5 home, 5 away; up to five, +2.70 points)"
+    "points": -4.5,
+    "detail": "Projected minutes and player ratings (-5.85), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +1.35 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -6245,8 +6292,8 @@
   "actual_winner": null,
   "model_winner": "Houston Rockets",
   "model_correct": null,
-  "model_version": "nba-v2.5",
-  "data_through": "2026-12-16",
+  "model_version": "nba-v2.6",
+  "data_through": "2026-12-17",
   "team_model": {
    "model_version": "nba-v1.8",
    "expected_margin": -2.44,
@@ -6298,6 +6345,12 @@
     "pick": "HOU",
     "prob": 62.0,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-18T01:42-05:00",
+    "pick": "HOU",
+    "prob": 65.3,
+    "reason": "Model v2.6: recent comparable rotation margin weighted at 50% and capped at 3 points"
    }
   ]
  },
@@ -6400,24 +6453,24 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 37.9,
-   "away": 62.1
+   "home": 39.0,
+   "away": 61.0
   },
   "win_prob_band": {
-   "low": 37.4,
-   "high": 43.1,
+   "low": 37.7,
+   "high": 43.4,
    "gtd_count": 4
   },
-  "expected_margin": -4.35,
+  "expected_margin": -3.96,
   "expected_score": {
-   "home": 111.8,
-   "away": 116.2
+   "home": 112.0,
+   "away": 116.0
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -4.73,
-    "detail": "Projected minutes and player ratings (-3.95), latest comparable games (3 home, 5 away; up to five, -0.79 points)"
+    "points": -4.34,
+    "detail": "Projected minutes and player ratings (-3.95), latest comparable games (3 home, 5 away; up to five, 50% weight and capped at 3 points, -0.39 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -6460,7 +6513,7 @@
     {
      "player": "Jaime Jaquez Jr.",
      "mpg": 26.5,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 1.8,
      "cost": -0.38,
      "no_minutes": false,
@@ -6469,7 +6522,7 @@
     {
      "player": "Myles Turner",
      "mpg": 26.0,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
@@ -6591,7 +6644,7 @@
      "mpg": 25.2,
      "ppg": 11.7,
      "rpg": 4.2,
-     "apg": 4.1
+     "apg": 4.2
     },
     {
      "player": "Brayden Burries",
@@ -6770,8 +6823,8 @@
   "actual_winner": null,
   "model_winner": "Phoenix Suns",
   "model_correct": null,
-  "model_version": "nba-v2.5",
-  "data_through": "2026-12-16",
+  "model_version": "nba-v2.6",
+  "data_through": "2026-12-17",
   "team_model": {
    "model_version": "nba-v1.8",
    "expected_margin": -6.39,
@@ -6823,6 +6876,12 @@
     "pick": "PHX",
     "prob": 62.1,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-18T01:42-05:00",
+    "pick": "PHX",
+    "prob": 61.0,
+    "reason": "Model v2.6: recent comparable rotation margin weighted at 50% and capped at 3 points"
    }
   ]
  },
@@ -6925,24 +6984,24 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 44.9,
-   "away": 55.1
+   "home": 44.4,
+   "away": 55.6
   },
   "win_prob_band": {
-   "low": 39.9,
+   "low": 39.5,
    "high": 51.2,
    "gtd_count": 4
   },
-  "expected_margin": -1.81,
+  "expected_margin": -1.98,
   "expected_score": {
-   "home": 112.1,
-   "away": 113.9
+   "home": 112.0,
+   "away": 114.0
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -1.19,
-    "detail": "Projected minutes and player ratings (-1.53), latest comparable games (0 home, 5 away; up to five, +0.34 points)"
+    "points": -1.36,
+    "detail": "Projected minutes and player ratings (-1.53), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, +0.17 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -7292,8 +7351,8 @@
   "actual_winner": null,
   "model_winner": "Los Angeles Lakers",
   "model_correct": null,
-  "model_version": "nba-v2.5",
-  "data_through": "2026-12-16",
+  "model_version": "nba-v2.6",
+  "data_through": "2026-12-17",
   "team_model": {
    "model_version": "nba-v1.8",
    "expected_margin": 3.35,
@@ -7344,6 +7403,12 @@
     "pick": "LAL",
     "prob": 55.1,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-18T01:42-05:00",
+    "pick": "LAL",
+    "prob": 55.6,
+    "reason": "Model v2.6: recent comparable rotation margin weighted at 50% and capped at 3 points"
    }
   ]
  },
@@ -7463,7 +7528,7 @@
    {
     "label": "Available Rotation",
     "points": 5.4,
-    "detail": "Projected minutes and player ratings (+5.40), latest comparable games (0 home, 0 away; up to five, +0.00 points)"
+    "detail": "Projected minutes and player ratings (+5.40), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -7785,8 +7850,8 @@
   "actual_winner": null,
   "model_winner": "New Orleans Pelicans",
   "model_correct": null,
-  "model_version": "nba-v2.5",
-  "data_through": "2026-12-16",
+  "model_version": "nba-v2.6",
+  "data_through": "2026-12-17",
   "team_model": {
    "model_version": "nba-v1.8",
    "expected_margin": 8.17,
@@ -7838,6 +7903,12 @@
     "pick": "NOP",
     "prob": 70.7,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-18T01:42-05:00",
+    "pick": "NOP",
+    "prob": 70.7,
+    "reason": "Model v2.6: recent comparable rotation margin weighted at 50% and capped at 3 points"
    }
   ]
  },
@@ -7863,7 +7934,7 @@
    "losses": 15,
    "win_pct": 0.423,
    "conference": "East",
-   "rank": 9
+   "rank": 8
   },
   "home_recent_form": {
    "games": [
@@ -7940,24 +8011,24 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 73.2,
-   "away": 26.8
+   "home": 74.0,
+   "away": 26.0
   },
   "win_prob_band": {
-   "low": 73.2,
-   "high": 73.8,
+   "low": 74.0,
+   "high": 74.6,
    "gtd_count": 1
   },
-  "expected_margin": 8.74,
+  "expected_margin": 9.08,
   "expected_score": {
-   "home": 117.9,
-   "away": 109.1
+   "home": 118.1,
+   "away": 109.0
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 5.37,
-    "detail": "Projected minutes and player ratings (+6.05), latest comparable games (3 home, 3 away; up to five, -0.68 points)"
+    "points": 5.71,
+    "detail": "Projected minutes and player ratings (+6.05), latest comparable games (3 home, 3 away; up to five, 50% weight and capped at 3 points, -0.34 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -8042,7 +8113,7 @@
     {
      "player": "Caleb Wilson",
      "mpg": 30.4,
-     "nth_out": 5,
+     "nth_out": 1,
      "value": 4.6,
      "cost": -0.96,
      "no_minutes": false,
@@ -8311,14 +8382,14 @@
   "actual_winner": null,
   "model_winner": "San Antonio Spurs",
   "model_correct": null,
-  "model_version": "nba-v2.5",
-  "data_through": "2026-12-16",
+  "model_version": "nba-v2.6",
+  "data_through": "2026-12-17",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 16.43,
+   "expected_margin": 16.44,
    "win_prob": {
-    "home": 87.1,
-    "away": 12.9
+    "home": 87.2,
+    "away": 12.8
    }
   },
   "returning_players": {
@@ -8364,6 +8435,12 @@
     "pick": "SAS",
     "prob": 73.2,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-18T01:42-05:00",
+    "pick": "SAS",
+    "prob": 74.0,
+    "reason": "Model v2.6: recent comparable rotation margin weighted at 50% and capped at 3 points"
    }
   ]
  }
