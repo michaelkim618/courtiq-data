@@ -7654,28 +7654,28 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 70.7,
-   "away": 29.3
+   "home": 69.5,
+   "away": 30.5
   },
   "win_prob_band": {
    "low": 69.5,
-   "high": 70.7,
-   "gtd_count": 1
+   "high": 69.5,
+   "gtd_count": 0
   },
-  "expected_margin": 7.68,
+  "expected_margin": 7.22,
   "expected_score": {
-   "home": 117.8,
-   "away": 110.1
+   "home": 117.5,
+   "away": 110.3
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 5.41,
-    "detail": "Projected minutes and player ratings (+5.41), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
+    "points": 5.0,
+    "detail": "Projected minutes and player ratings (+5.00), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 1.03,
+    "points": 0.98,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7728,6 +7728,15 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 6.4
+    },
+    {
+     "player": "Bryce McGowens",
+     "mpg": 14.3,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 6.3
     }
    ],
    "away": [
@@ -7760,14 +7769,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Bryce McGowens",
-     "status": "Questionable",
-     "mpg": 17.93,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -8052,6 +8054,12 @@
     "pick": "NOP",
     "prob": 70.7,
     "reason": "Model v2.6: recent comparable rotation margin weighted at 50% and capped at 3 points"
+   },
+   {
+    "at": "2026-12-18T13:33-05:00",
+    "pick": "NOP",
+    "prob": 69.5,
+    "reason": "Bryce McGowens (NOP) now out"
    }
   ]
  },
