@@ -3330,28 +3330,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 35.1,
-   "away": 64.9
+   "home": 28.4,
+   "away": 71.6
   },
   "win_prob_band": {
    "low": 28.4,
-   "high": 35.1,
-   "gtd_count": 1
+   "high": 28.4,
+   "gtd_count": 0
   },
-  "expected_margin": -5.42,
+  "expected_margin": -8.07,
   "expected_score": {
-   "home": 107.7,
-   "away": 113.1
+   "home": 106.4,
+   "away": 114.4
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -5.44,
-    "detail": "Projected minutes and player ratings (-5.02), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.42 points)"
+    "points": -7.8,
+    "detail": "Projected minutes and player ratings (-7.80), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.22,
+    "points": -1.51,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -3387,6 +3387,15 @@
   },
   "absences": {
    "home": [
+    {
+     "player": "Anthony Davis",
+     "mpg": 33.1,
+     "nth_out": 1,
+     "value": 8.5,
+     "cost": -1.78,
+     "no_minutes": false,
+     "ppg": 23.2
+    },
     {
      "player": "Tristan Vukcevic",
      "mpg": 13.7,
@@ -3473,15 +3482,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Anthony Davis",
-     "mpg": 33.1,
-     "value": 8.5,
-     "status": "Questionable",
-     "ppg": 23.2
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -3491,19 +3492,6 @@
     "away": 27
    },
    "home": [
-    {
-     "player": "Anthony Davis",
-     "player_id": 203076,
-     "position": "F",
-     "starter": true,
-     "games": 24,
-     "starts": 24,
-     "start_rate": 100,
-     "mpg": 34.7,
-     "ppg": 24.8,
-     "rpg": 11.2,
-     "apg": 2.5
-    },
     {
      "player": "Trae Young",
      "player_id": 1629027,
@@ -3560,7 +3548,7 @@
      "player": "AJ Dybantsa",
      "player_id": 1643407,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 23,
      "starts": 0,
      "start_rate": 0,
@@ -3594,6 +3582,19 @@
      "ppg": 4.3,
      "rpg": 1.4,
      "apg": 1.6
+    },
+    {
+     "player": "Khris Middleton",
+     "player_id": 203114,
+     "position": "F",
+     "starter": false,
+     "games": 19,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 14.6,
+     "ppg": 3.6,
+     "rpg": 1.9,
+     "apg": 1.1
     }
    ],
    "away": [
@@ -3711,10 +3712,10 @@
   "data_through": "2026-12-17",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -7.89,
+   "expected_margin": -9.67,
    "win_prob": {
-    "home": 29.3,
-    "away": 70.7
+    "home": 25.2,
+    "away": 74.8
    }
   },
   "returning_players": {
@@ -3778,6 +3779,12 @@
     "pick": "NYK",
     "prob": 64.9,
     "reason": "Landry Shamet (NYK) now out; Anthony Davis (WAS) now questionable; Alex Sarr (WAS) cleared to play"
+   },
+   {
+    "at": "2026-12-18T18:02-05:00",
+    "pick": "NYK",
+    "prob": 71.6,
+    "reason": "Anthony Davis (WAS) now out"
    }
   ]
  },
@@ -8368,7 +8375,7 @@
    "away": [
     {
      "player": "Noa Essengue",
-     "status": "Probable",
+     "status": "Questionable",
      "mpg": 14.44,
      "value": 0.0
     }
