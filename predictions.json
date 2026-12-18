@@ -2326,18 +2326,18 @@
      "ppg": 17.9
     },
     {
-     "player": "Hannes Steinbach",
+     "player": "Liam McNeeley",
      "status": "Out",
-     "mpg": 9.92,
+     "mpg": 8.57,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "Liam McNeeley",
+     "player": "Hannes Steinbach",
      "status": "Out",
-     "mpg": 8.57,
+     "mpg": 9.92,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -2779,24 +2779,24 @@
    "streak": -5
   },
   "win_prob": {
-   "home": 70.6,
-   "away": 29.4
+   "home": 74.5,
+   "away": 25.5
   },
   "win_prob_band": {
-   "low": 70.6,
-   "high": 70.6,
-   "gtd_count": 0
+   "low": 73.6,
+   "high": 74.5,
+   "gtd_count": 1
   },
-  "expected_margin": 7.67,
+  "expected_margin": 9.3,
   "expected_score": {
-   "home": 118.1,
-   "away": 110.4
+   "home": 118.9,
+   "away": 109.6
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 5.61,
-    "detail": "Projected minutes and player ratings (+5.52), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +0.09 points)"
+    "points": 7.24,
+    "detail": "Projected minutes and player ratings (+7.29), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -0.05 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -2835,7 +2835,26 @@
    }
   },
   "absences": {
-   "home": [],
+   "home": [
+    {
+     "player": "Andrew Wiggins",
+     "mpg": 23.3,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 9.4
+    },
+    {
+     "player": "Keshad Johnson",
+     "status": "Out",
+     "mpg": 5.93,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    }
+   ],
    "away": [
     {
      "player": "Zeke Nnaji",
@@ -2875,7 +2894,15 @@
    ]
   },
   "gtd": {
-   "home": [],
+   "home": [
+    {
+     "player": "Davion Mitchell",
+     "mpg": 33.0,
+     "value": 0.0,
+     "status": "Doubtful",
+     "ppg": 14.7
+    }
+   ],
    "away": []
   },
   "lineups": {
@@ -2938,23 +2965,10 @@
      "apg": 2.3
     },
     {
-     "player": "Andrew Wiggins",
-     "player_id": 203952,
-     "position": "F",
-     "starter": true,
-     "games": 26,
-     "starts": 26,
-     "start_rate": 100,
-     "mpg": 24.1,
-     "ppg": 8.5,
-     "rpg": 2.7,
-     "apg": 1.4
-    },
-    {
      "player": "Pelle Larsson",
      "player_id": 1641796,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 22,
      "starts": 0,
      "start_rate": 0,
@@ -2988,6 +3002,19 @@
      "ppg": 7.5,
      "rpg": 5.5,
      "apg": 1.1
+    },
+    {
+     "player": "Tim Hardaway Jr.",
+     "player_id": 203501,
+     "position": "G",
+     "starter": false,
+     "games": 13,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 13.8,
+     "ppg": 4.1,
+     "rpg": 1.2,
+     "apg": 0.7
     }
    ],
    "away": [
@@ -3172,6 +3199,12 @@
     "pick": "MIA",
     "prob": 70.6,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-18T13:03-05:00",
+    "pick": "MIA",
+    "prob": 74.5,
+    "reason": "Andrew Wiggins (MIA) now out; Keshad Johnson (MIA) now out; Davion Mitchell (MIA) now questionable"
    }
   ]
  },
@@ -3867,18 +3900,18 @@
   "absences": {
    "home": [
     {
-     "player": "Dillon Mitchell",
+     "player": "Amari Williams",
      "status": "Out",
-     "mpg": 6.18,
+     "mpg": 3.0,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "Amari Williams",
+     "player": "Dillon Mitchell",
      "status": "Out",
-     "mpg": 3.0,
+     "mpg": 6.18,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
