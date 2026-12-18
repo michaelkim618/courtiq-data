@@ -4418,28 +4418,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 51.9,
-   "away": 48.1
+   "home": 55.3,
+   "away": 44.7
   },
   "win_prob_band": {
-   "low": 51.9,
+   "low": 55.3,
    "high": 55.3,
-   "gtd_count": 1
+   "gtd_count": 0
   },
-  "expected_margin": 0.69,
+  "expected_margin": 1.88,
   "expected_score": {
-   "home": 111.5,
-   "away": 110.8
+   "home": 112.1,
+   "away": 110.2
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -1.71,
-    "detail": "Projected minutes and player ratings (-1.71), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
+    "points": -0.62,
+    "detail": "Projected minutes and player ratings (-0.62), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.82,
+    "points": -0.72,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -4537,6 +4537,15 @@
      "ppg": 23.0
     },
     {
+     "player": "Wendell Carter Jr.",
+     "mpg": 29.9,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 11.4
+    },
+    {
      "player": "Noah Penda",
      "mpg": 12.6,
      "nth_out": 1,
@@ -4566,15 +4575,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Wendell Carter Jr.",
-     "mpg": 29.9,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 11.4
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -4703,19 +4704,6 @@
      "apg": 3.0
     },
     {
-     "player": "Wendell Carter Jr.",
-     "player_id": 1628976,
-     "position": "C",
-     "starter": true,
-     "games": 25,
-     "starts": 25,
-     "start_rate": 100,
-     "mpg": 31.5,
-     "ppg": 12.1,
-     "rpg": 8.8,
-     "apg": 1.4
-    },
-    {
      "player": "Jalen Suggs",
      "player_id": 1630591,
      "position": "G",
@@ -4758,7 +4746,7 @@
      "player": "Tristan da Silva",
      "player_id": 1641783,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 23,
      "starts": 0,
      "start_rate": 0,
@@ -4792,6 +4780,19 @@
      "ppg": 4.8,
      "rpg": 1.1,
      "apg": 1.6
+    },
+    {
+     "player": "Nikola Vučević",
+     "player_id": 202696,
+     "position": "C",
+     "starter": false,
+     "games": 22,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 12.5,
+     "ppg": 4.2,
+     "rpg": 3.6,
+     "apg": 1.1
     }
    ]
   },
@@ -4882,6 +4883,12 @@
     "pick": "BKN",
     "prob": 51.9,
     "reason": "Egor Demin (BKN) now out"
+   },
+   {
+    "at": "2026-12-18T18:16-05:00",
+    "pick": "BKN",
+    "prob": 55.3,
+    "reason": "Wendell Carter Jr. (ORL) now out"
    }
   ]
  },
