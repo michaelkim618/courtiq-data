@@ -2326,18 +2326,18 @@
      "ppg": 17.9
     },
     {
-     "player": "Liam McNeeley",
+     "player": "Hannes Steinbach",
      "status": "Out",
-     "mpg": 8.57,
+     "mpg": 9.92,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "Hannes Steinbach",
+     "player": "Liam McNeeley",
      "status": "Out",
-     "mpg": 9.92,
+     "mpg": 8.57,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -3278,9 +3278,9 @@
    "away": 69.4
   },
   "win_prob_band": {
-   "low": 30.6,
+   "low": 30.4,
    "high": 30.6,
-   "gtd_count": 0
+   "gtd_count": 1
   },
   "expected_margin": -7.15,
   "expected_score": {
@@ -3408,7 +3408,15 @@
    ]
   },
   "gtd": {
-   "home": [],
+   "home": [
+    {
+     "player": "Alex Sarr",
+     "mpg": 26.1,
+     "value": 0.0,
+     "status": "Questionable",
+     "ppg": 10.1
+    }
+   ],
    "away": []
   },
   "lineups": {
@@ -3693,6 +3701,12 @@
     "pick": "NYK",
     "prob": 69.4,
     "reason": "Model v2.6: recent comparable rotation margin weighted at 50% and capped at 3 points"
+   },
+   {
+    "at": "2026-12-18T12:48-05:00",
+    "pick": "NYK",
+    "prob": 69.4,
+    "reason": "Alex Sarr (WAS) now questionable"
    }
   ]
  },
@@ -3853,18 +3867,18 @@
   "absences": {
    "home": [
     {
-     "player": "Amari Williams",
+     "player": "Dillon Mitchell",
      "status": "Out",
-     "mpg": 3.0,
+     "mpg": 6.18,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "Dillon Mitchell",
+     "player": "Amari Williams",
      "status": "Out",
-     "mpg": 6.18,
+     "mpg": 3.0,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -4885,28 +4899,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 57.4,
-   "away": 42.6
+   "home": 52.3,
+   "away": 47.7
   },
   "win_prob_band": {
-   "low": 49.9,
-   "high": 57.4,
-   "gtd_count": 3
+   "low": 50.4,
+   "high": 52.3,
+   "gtd_count": 1
   },
-  "expected_margin": 2.62,
+  "expected_margin": 0.82,
   "expected_score": {
-   "home": 113.5,
-   "away": 110.9
+   "home": 112.6,
+   "away": 111.8
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 0.8,
-    "detail": "Projected minutes and player ratings (+1.33), latest comparable games (5 home, 4 away; up to five, 50% weight and capped at 3 points, -0.53 points)"
+    "points": -0.78,
+    "detail": "Projected minutes and player ratings (-0.29), latest comparable games (5 home, 4 away; up to five, 50% weight and capped at 3 points, -0.49 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.58,
+    "points": 0.36,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -4952,6 +4966,24 @@
      "ppg": 23.5
     },
     {
+     "player": "Paul Reed",
+     "mpg": 24.6,
+     "nth_out": 4,
+     "value": 0.2,
+     "cost": -0.03,
+     "no_minutes": false,
+     "ppg": 11.1
+    },
+    {
+     "player": "Javonte Green",
+     "mpg": 17.8,
+     "nth_out": 4,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 6.8
+    },
+    {
      "player": "Taurean Prince",
      "mpg": 8.2,
      "nth_out": 4,
@@ -4959,6 +4991,15 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 2.0
+    },
+    {
+     "player": "Isaac Jones",
+     "status": "Out",
+     "mpg": 2.73,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ],
    "away": [
@@ -5008,19 +5049,6 @@
      "value": 2.5,
      "status": "Questionable",
      "ppg": 12.9
-    },
-    {
-     "player": "Paul Reed",
-     "mpg": 24.6,
-     "value": 0.2,
-     "status": "Doubtful",
-     "ppg": 11.1
-    },
-    {
-     "player": "Javonte Green",
-     "status": "Doubtful",
-     "mpg": 15.49,
-     "value": 0.0
     }
    ],
    "away": []
@@ -5085,23 +5113,10 @@
      "apg": 2.3
     },
     {
-     "player": "Paul Reed",
-     "player_id": 1630194,
-     "position": "F",
-     "starter": true,
-     "games": 21,
-     "starts": 10,
-     "start_rate": 48,
-     "mpg": 25.2,
-     "ppg": 11.3,
-     "rpg": 6.9,
-     "apg": 2.1
-    },
-    {
      "player": "Daniss Jenkins",
      "player_id": 1642450,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 26,
      "starts": 6,
      "start_rate": 23,
@@ -5135,6 +5150,19 @@
      "ppg": 14.2,
      "rpg": 2.5,
      "apg": 3.0
+    },
+    {
+     "player": "Ronald Holland II",
+     "player_id": 1641842,
+     "position": "F",
+     "starter": false,
+     "games": 23,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 16.6,
+     "ppg": 6.3,
+     "rpg": 3.6,
+     "apg": 1.7
     }
    ],
    "away": [
@@ -5252,10 +5280,10 @@
   "data_through": "2026-12-17",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 5.87,
+   "expected_margin": 5.83,
    "win_prob": {
-    "home": 65.7,
-    "away": 34.3
+    "home": 65.6,
+    "away": 34.4
    }
   },
   "returning_players": {
@@ -5307,6 +5335,12 @@
     "pick": "DET",
     "prob": 57.4,
     "reason": "Model v2.6: recent comparable rotation margin weighted at 50% and capped at 3 points"
+   },
+   {
+    "at": "2026-12-18T12:48-05:00",
+    "pick": "DET",
+    "prob": 52.3,
+    "reason": "Isaac Jones (DET) now out; Javonte Green (DET) now out; Paul Reed (DET) now out"
    }
   ]
  },
@@ -5409,28 +5443,28 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 44.1,
-   "away": 55.9
+   "home": 41.7,
+   "away": 58.3
   },
   "win_prob_band": {
-   "low": 40.8,
+   "low": 38.4,
    "high": 60.1,
-   "gtd_count": 5
+   "gtd_count": 4
   },
-  "expected_margin": -2.09,
+  "expected_margin": -2.95,
   "expected_score": {
-   "home": 111.3,
-   "away": 113.4
+   "home": 110.8,
+   "away": 113.8
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -2.08,
-    "detail": "Projected minutes and player ratings (-2.13), latest comparable games (0 home, 4 away; up to five, 50% weight and capped at 3 points, +0.05 points)"
+    "points": -2.99,
+    "detail": "Projected minutes and player ratings (-2.92), latest comparable games (0 home, 4 away; up to five, 50% weight and capped at 3 points, -0.07 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.2,
+    "points": 0.25,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -5535,6 +5569,15 @@
      "cost": -0.19,
      "no_minutes": false,
      "ppg": 12.2
+    },
+    {
+     "player": "Draymond Green",
+     "mpg": 24.9,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.2
     }
    ]
   },
@@ -5561,13 +5604,6 @@
      "value": 13.3,
      "status": "Questionable",
      "ppg": 24.3
-    },
-    {
-     "player": "Draymond Green",
-     "mpg": 24.9,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 4.2
     },
     {
      "player": "De'Anthony Melton",
@@ -5731,19 +5767,6 @@
      "apg": 3.8
     },
     {
-     "player": "Draymond Green",
-     "player_id": 203110,
-     "position": "F",
-     "starter": true,
-     "games": 21,
-     "starts": 21,
-     "start_rate": 100,
-     "mpg": 26.0,
-     "ppg": 4.1,
-     "rpg": 4.6,
-     "apg": 6.0
-    },
-    {
      "player": "Gui Santos",
      "player_id": 1630611,
      "position": "F",
@@ -5760,7 +5783,7 @@
      "player": "Graham Ike",
      "player_id": 1643633,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 16,
      "starts": 8,
      "start_rate": 50,
@@ -5794,6 +5817,19 @@
      "ppg": 5.7,
      "rpg": 2.3,
      "apg": 1.1
+    },
+    {
+     "player": "De'Anthony Melton",
+     "player_id": 1629001,
+     "position": "G",
+     "starter": false,
+     "games": 24,
+     "starts": 6,
+     "start_rate": 25,
+     "mpg": 23.2,
+     "ppg": 10.0,
+     "rpg": 3.8,
+     "apg": 3.2
     }
    ]
   },
@@ -5866,6 +5902,12 @@
     "pick": "GSW",
     "prob": 55.9,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-18T12:48-05:00",
+    "pick": "GSW",
+    "prob": 58.3,
+    "reason": "Draymond Green (GSW) now out"
    }
   ]
  },
@@ -7036,28 +7078,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 44.6,
-   "away": 55.4
+   "home": 49.8,
+   "away": 50.2
   },
   "win_prob_band": {
-   "low": 39.6,
-   "high": 51.5,
-   "gtd_count": 4
+   "low": 49.8,
+   "high": 56.7,
+   "gtd_count": 1
   },
-  "expected_margin": -1.92,
+  "expected_margin": -0.08,
   "expected_score": {
-   "home": 112.0,
-   "away": 114.0
+   "home": 113.0,
+   "away": 113.0
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -1.28,
-    "detail": "Projected minutes and player ratings (-1.45), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, +0.17 points)"
+    "points": 0.63,
+    "detail": "Projected minutes and player ratings (+0.46), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, +0.17 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.61,
+    "points": 0.54,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7108,6 +7150,15 @@
      "ppg": 23.6
     },
     {
+     "player": "Terrence Shannon Jr",
+     "mpg": 23.3,
+     "nth_out": 1,
+     "value": 2.2,
+     "cost": -0.47,
+     "no_minutes": false,
+     "ppg": 12.6
+    },
+    {
      "player": "Donte DiVincenzo",
      "mpg": 29.5,
      "nth_out": 1,
@@ -7148,28 +7199,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Terrence Shannon Jr",
-     "mpg": 23.3,
-     "value": 2.2,
-     "status": "Questionable",
-     "ppg": 12.6
-    },
-    {
-     "player": "Jonathan Kuminga",
-     "mpg": 30.4,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 13.5
-    },
-    {
-     "player": "Bones Hyland",
-     "status": "Questionable",
-     "mpg": 25.25,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": [
     {
      "player": "Luka Doncic",
@@ -7253,19 +7283,6 @@
      "apg": 3.6
     },
     {
-     "player": "Terrence Shannon Jr",
-     "player_id": 1630545,
-     "position": "G",
-     "starter": false,
-     "games": 22,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 24.7,
-     "ppg": 13.6,
-     "rpg": 3.0,
-     "apg": 3.0
-    },
-    {
      "player": "Trey Lyles",
      "player_id": 1626168,
      "position": "F",
@@ -7290,6 +7307,19 @@
      "ppg": 12.9,
      "rpg": 2.3,
      "apg": 3.4
+    },
+    {
+     "player": "Jaylen Clark",
+     "player_id": 1641740,
+     "position": "G",
+     "starter": false,
+     "games": 13,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 13.9,
+     "ppg": 4.5,
+     "rpg": 1.9,
+     "apg": 0.9
     }
    ],
    "away": [
@@ -7407,14 +7437,29 @@
   "data_through": "2026-12-17",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 3.35,
+   "expected_margin": 2.88,
    "win_prob": {
-    "home": 59.1,
-    "away": 40.9
+    "home": 57.9,
+    "away": 42.1
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Jonathan Kuminga",
+     "mpg": 33.7,
+     "ppg": 15.6,
+     "games": 10,
+     "minutes_limit": null
+    },
+    {
+     "player": "Bones Hyland",
+     "mpg": 24.4,
+     "ppg": 18.8,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": []
   },
   "creation_points": {
@@ -7438,11 +7483,12 @@
    "creator": {
     "player": "LaMelo Ball",
     "guards": [
-     "Ayo Dosunmu"
+     "Ayo Dosunmu",
+     "Bones Hyland"
     ],
-    "games": 21,
-    "minutes": 29.1,
-    "assists": 6.3
+    "games": 20,
+    "minutes": 28.6,
+    "assists": 5.8
    }
   },
   "tip_et": "2026-12-18T20:00-05:00",
@@ -7467,6 +7513,12 @@
     "pick": "LAL",
     "prob": 55.4,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-18T12:48-05:00",
+    "pick": "LAL",
+    "prob": 50.2,
+    "reason": "Terrence Shannon Jr (MIN) now out; Bones Hyland (MIN) cleared to play; Jonathan Kuminga (MIN) cleared to play"
    }
   ]
  },
