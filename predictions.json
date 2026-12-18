@@ -2779,28 +2779,28 @@
    "streak": -5
   },
   "win_prob": {
-   "home": 81.2,
-   "away": 18.8
+   "home": 80.3,
+   "away": 19.7
   },
   "win_prob_band": {
    "low": 80.3,
-   "high": 81.2,
-   "gtd_count": 1
+   "high": 80.3,
+   "gtd_count": 0
   },
-  "expected_margin": 12.49,
+  "expected_margin": 12.06,
   "expected_score": {
-   "home": 120.5,
-   "away": 108.0
+   "home": 120.3,
+   "away": 108.2
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 10.79,
-    "detail": "Projected minutes and player ratings (+11.08), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.30 points)"
+    "points": 10.0,
+    "detail": "Projected minutes and player ratings (+10.00), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.46,
+    "points": 0.82,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -2841,6 +2841,15 @@
   },
   "absences": {
    "home": [
+    {
+     "player": "Davion Mitchell",
+     "mpg": 33.0,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 14.7
+    },
     {
      "player": "Andrew Wiggins",
      "mpg": 23.3,
@@ -2899,15 +2908,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Davion Mitchell",
-     "mpg": 33.0,
-     "value": 0.0,
-     "status": "Doubtful",
-     "ppg": 14.7
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -2917,19 +2918,6 @@
     "away": 25
    },
    "home": [
-    {
-     "player": "Davion Mitchell",
-     "player_id": 1630558,
-     "position": "G",
-     "starter": true,
-     "games": 26,
-     "starts": 26,
-     "start_rate": 100,
-     "mpg": 35.5,
-     "ppg": 15.7,
-     "rpg": 2.5,
-     "apg": 8.9
-    },
     {
      "player": "Bam Adebayo",
      "player_id": 1628389,
@@ -2986,7 +2974,7 @@
      "player": "Ryan Conwell",
      "player_id": 1643553,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 24,
      "starts": 0,
      "start_rate": 0,
@@ -3020,6 +3008,19 @@
      "ppg": 4.1,
      "rpg": 1.2,
      "apg": 0.7
+    },
+    {
+     "player": "Nikola Jović",
+     "player_id": 1631107,
+     "position": "F",
+     "starter": false,
+     "games": 17,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 13.5,
+     "ppg": 5.1,
+     "rpg": 2.6,
+     "apg": 1.9
     }
    ],
    "away": [
@@ -3228,6 +3229,12 @@
     "pick": "MIA",
     "prob": 81.2,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-18T18:32-05:00",
+    "pick": "MIA",
+    "prob": 80.3,
+    "reason": "Davion Mitchell (MIA) now out"
    }
   ]
  },
@@ -3887,28 +3894,28 @@
    "streak": -3
   },
   "win_prob": {
-   "home": 86.0,
-   "away": 14.0
+   "home": 83.5,
+   "away": 16.5
   },
   "win_prob_band": {
    "low": 83.5,
-   "high": 86.0,
-   "gtd_count": 2
+   "high": 83.5,
+   "gtd_count": 0
   },
-  "expected_margin": 15.26,
+  "expected_margin": 13.78,
   "expected_score": {
-   "home": 118.0,
-   "away": 102.7
+   "home": 117.2,
+   "away": 103.4
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 11.35,
-    "detail": "Projected minutes and player ratings (+11.45), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.10 points)"
+    "points": 9.93,
+    "detail": "Projected minutes and player ratings (+10.13), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.21 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 2.67,
+    "points": 2.61,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -3944,6 +3951,15 @@
   },
   "absences": {
    "home": [
+    {
+     "player": "Baylor Scheierman",
+     "mpg": 19.6,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 7.2
+    },
     {
      "player": "Amari Williams",
      "status": "Out",
@@ -4021,21 +4037,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Payton Pritchard",
-     "mpg": 28.2,
-     "value": 1.3,
-     "status": "Questionable",
-     "ppg": 13.9
-    },
-    {
-     "player": "Baylor Scheierman",
-     "status": "Questionable",
-     "mpg": 21.67,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -4272,7 +4274,15 @@
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Payton Pritchard",
+     "mpg": 29.8,
+     "ppg": 13.0,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": []
   },
   "creation_points": {
@@ -4316,6 +4326,12 @@
     "pick": "BOS",
     "prob": 86.0,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-18T18:32-05:00",
+    "pick": "BOS",
+    "prob": 83.5,
+    "reason": "Baylor Scheierman (BOS) now out; Payton Pritchard (BOS) cleared to play"
    }
   ]
  },
@@ -5540,8 +5556,8 @@
   },
   "win_prob_band": {
    "low": 41.7,
-   "high": 61.0,
-   "gtd_count": 1
+   "high": 41.7,
+   "gtd_count": 0
   },
   "expected_margin": -2.97,
   "expected_score": {
@@ -5693,15 +5709,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Stephen Curry",
-     "mpg": 24.6,
-     "value": 13.3,
-     "status": "Questionable",
-     "ppg": 24.3
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -5938,7 +5946,15 @@
   },
   "returning_players": {
    "home": [],
-   "away": []
+   "away": [
+    {
+     "player": "Stephen Curry",
+     "mpg": 27.6,
+     "ppg": 29.7,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": 0.0,
@@ -6003,6 +6019,12 @@
     "pick": "GSW",
     "prob": 58.3,
     "reason": "De'Anthony Melton (GSW) now out; Jamison Battle (TOR) now out; Collin Murray-Boyles (TOR) cleared to play"
+   },
+   {
+    "at": "2026-12-18T18:32-05:00",
+    "pick": "GSW",
+    "prob": 58.3,
+    "reason": "Stephen Curry (GSW) cleared to play"
    }
   ]
  },
