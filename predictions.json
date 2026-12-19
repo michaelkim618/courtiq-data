@@ -5011,9 +5011,9 @@
    "away": 47.7
   },
   "win_prob_band": {
-   "low": 50.4,
+   "low": 52.3,
    "high": 52.3,
-   "gtd_count": 1
+   "gtd_count": 0
   },
   "expected_margin": 0.82,
   "expected_score": {
@@ -5150,15 +5150,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Isaiah Joe",
-     "mpg": 23.3,
-     "value": 2.5,
-     "status": "Questionable",
-     "ppg": 12.9
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -5395,7 +5387,15 @@
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Isaiah Joe",
+     "mpg": 31.3,
+     "ppg": 17.1,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": []
   },
   "creation_points": {
@@ -5449,6 +5449,12 @@
     "pick": "DET",
     "prob": 52.3,
     "reason": "Isaac Jones (DET) now out; Javonte Green (DET) now out; Paul Reed (DET) now out"
+   },
+   {
+    "at": "2026-12-18T19:02-05:00",
+    "pick": "DET",
+    "prob": 52.3,
+    "reason": "Isaiah Joe (DET) cleared to play"
    }
   ]
  },
@@ -6672,28 +6678,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 42.0,
-   "away": 58.0
+   "home": 41.9,
+   "away": 58.1
   },
   "win_prob_band": {
-   "low": 41.1,
-   "high": 42.4,
-   "gtd_count": 2
+   "low": 41.9,
+   "high": 41.9,
+   "gtd_count": 0
   },
-  "expected_margin": -2.85,
+  "expected_margin": -2.9,
   "expected_score": {
-   "home": 112.6,
+   "home": 112.5,
    "away": 115.4
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -3.47,
-    "detail": "Projected minutes and player ratings (-3.32), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, -0.15 points)"
+    "points": -3.88,
+    "detail": "Projected minutes and player ratings (-3.73), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, -0.15 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.62,
+    "points": -0.26,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -6730,6 +6736,15 @@
   "absences": {
    "home": [
     {
+     "player": "Tyler Herro",
+     "mpg": 30.4,
+     "nth_out": 1,
+     "value": 7.0,
+     "cost": -1.47,
+     "no_minutes": false,
+     "ppg": 20.6
+    },
+    {
      "player": "Jaime Jaquez Jr.",
      "mpg": 26.5,
      "nth_out": 1,
@@ -6755,6 +6770,15 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 6.5
+    },
+    {
+     "player": "Caris LeVert",
+     "mpg": 10.5,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 2.1
     },
     {
      "player": "Cormac Ryan",
@@ -6815,21 +6839,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Tyler Herro",
-     "mpg": 30.4,
-     "value": 7.0,
-     "status": "Questionable",
-     "ppg": 20.6
-    },
-    {
-     "player": "Caris LeVert",
-     "status": "Questionable",
-     "mpg": 12.79,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -6839,19 +6849,6 @@
     "away": 26
    },
    "home": [
-    {
-     "player": "Tyler Herro",
-     "player_id": 1629639,
-     "position": "G",
-     "starter": true,
-     "games": 26,
-     "starts": 26,
-     "start_rate": 100,
-     "mpg": 31.6,
-     "ppg": 20.9,
-     "rpg": 4.0,
-     "apg": 4.6
-    },
     {
      "player": "Kyle Kuzma",
      "player_id": 1628398,
@@ -6908,7 +6905,7 @@
      "player": "Pete Nance",
      "player_id": 1631250,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 11,
      "starts": 0,
      "start_rate": 0,
@@ -6942,6 +6939,19 @@
      "ppg": 5.9,
      "rpg": 2.6,
      "apg": 2.8
+    },
+    {
+     "player": "AJ Green",
+     "player_id": 1631260,
+     "position": "G",
+     "starter": false,
+     "games": 26,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 16.1,
+     "ppg": 6.7,
+     "rpg": 1.6,
+     "apg": 1.2
     }
    ],
    "away": [
@@ -7059,10 +7069,10 @@
   "data_through": "2026-12-17",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -6.31,
+   "expected_margin": -7.78,
    "win_prob": {
-    "home": 33.2,
-    "away": 66.8
+    "home": 29.6,
+    "away": 70.4
    }
   },
   "returning_players": {
@@ -7134,6 +7144,12 @@
     "pick": "PHX",
     "prob": 58.0,
     "reason": "Drew Timme (PHX) now out; Luke Kennard (PHX) now out"
+   },
+   {
+    "at": "2026-12-18T19:02-05:00",
+    "pick": "PHX",
+    "prob": 58.1,
+    "reason": "Caris LeVert (MIL) now out; Tyler Herro (MIL) now out"
    }
   ]
  },
