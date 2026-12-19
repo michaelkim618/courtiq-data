@@ -8568,28 +8568,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 47.2,
-   "away": 52.8
+   "home": 48.1,
+   "away": 51.9
   },
   "win_prob_band": {
-   "low": 42.6,
-   "high": 52.8,
+   "low": 43.6,
+   "high": 55.5,
    "gtd_count": 2
   },
-  "expected_margin": -1.0,
+  "expected_margin": -0.67,
   "expected_score": {
-   "home": 109.1,
-   "away": 110.1
+   "home": 109.2,
+   "away": 109.9
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -2.14,
-    "detail": "Projected minutes and player ratings (-2.28), latest comparable games (0 home, 3 away; up to five, 50% weight and capped at 3 points, +0.14 points)"
+    "points": -1.63,
+    "detail": "Projected minutes and player ratings (-2.06), latest comparable games (5 home, 3 away; up to five, 50% weight and capped at 3 points, +0.43 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.73,
+    "points": -0.91,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -8630,16 +8630,6 @@
   },
   "absences": {
    "home": [
-    {
-     "player": "Coby White",
-     "mpg": 25.5,
-     "nth_out": 1,
-     "value": 6.5,
-     "cost": -1.37,
-     "no_minutes": false,
-     "ppg": 17.9,
-     "source": "espn"
-    },
     {
      "player": "Kon Knueppel",
      "mpg": 31.1,
@@ -8805,6 +8795,19 @@
      "apg": 3.1
     },
     {
+     "player": "Coby White",
+     "player_id": 1629632,
+     "position": "G",
+     "starter": false,
+     "games": 18,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 25.7,
+     "ppg": 18.1,
+     "rpg": 2.8,
+     "apg": 4.3
+    },
+    {
      "player": "Grant Williams",
      "player_id": 1629684,
      "position": "F",
@@ -8816,19 +8819,6 @@
      "ppg": 7.5,
      "rpg": 2.6,
      "apg": 0.8
-    },
-    {
-     "player": "Royce O'Neale",
-     "player_id": 1626220,
-     "position": "F",
-     "starter": false,
-     "games": 18,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 19.5,
-     "ppg": 4.9,
-     "rpg": 3.1,
-     "apg": 0.7
     }
    ],
    "away": [
@@ -8946,10 +8936,10 @@
   "data_through": "2026-12-17",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -3.93,
+   "expected_margin": -2.56,
    "win_prob": {
-    "home": 39.3,
-    "away": 60.7
+    "home": 43.0,
+    "away": 57.0
    }
   },
   "returning_players": {
@@ -8975,14 +8965,14 @@
    "stolen_from_opponent": 9.4,
    "opponent_turnovers": 16.3,
    "creator": {
-    "player": "Dennis Schröder",
+    "player": "Coby White",
     "guards": [
      "Grayson Allen",
-     "Sion James"
+     "Dennis Schröder"
     ],
-    "games": 15,
-    "minutes": 25,
-    "assists": 4.1
+    "games": 7,
+    "minutes": 27,
+    "assists": 4.7
    }
   },
   "tip_et": "2026-12-19T18:00-05:00",
@@ -8995,6 +8985,12 @@
     "pick": "POR",
     "prob": 52.8,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-19T00:18-05:00",
+    "pick": "POR",
+    "prob": 51.9,
+    "reason": "Coby White (CHA) no longer out"
    }
   ]
  },
@@ -9661,7 +9657,7 @@
   "win_prob_band": {
    "low": 55.9,
    "high": 55.9,
-   "gtd_count": 1
+   "gtd_count": 2
   },
   "expected_margin": 2.09,
   "expected_score": {
@@ -9671,12 +9667,12 @@
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -0.35,
-    "detail": "Projected minutes and player ratings (-0.35), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
+    "points": -0.45,
+    "detail": "Projected minutes and player ratings (-0.45), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.24,
+    "points": 0.34,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -9763,16 +9759,6 @@
      "no_minutes": false,
      "ppg": 18.1,
      "source": "espn"
-    },
-    {
-     "player": "Noa Essengue",
-     "mpg": 14.4,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": false,
-     "ppg": 5.9,
-     "source": "espn"
     }
    ]
   },
@@ -9786,7 +9772,15 @@
      "ppg": 8.4
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Noa Essengue",
+     "status": "Questionable",
+     "source": "espn",
+     "mpg": 14.44,
+     "value": 0.0
+    }
+   ]
   },
   "lineups": {
    "season": "2026-27",
@@ -10064,6 +10058,12 @@
     "pick": "DAL",
     "prob": 55.9,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-19T00:18-05:00",
+    "pick": "DAL",
+    "prob": 55.9,
+    "reason": "Noa Essengue (CHI) no longer out; Noa Essengue (CHI) now questionable"
    }
   ]
  },
