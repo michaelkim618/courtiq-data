@@ -4306,7 +4306,7 @@
   },
   "tip_et": "2026-12-18T19:30-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:15 PM ET"
   },
   "pick_updates": [
    {
@@ -4861,7 +4861,7 @@
   },
   "tip_et": "2026-12-18T19:30-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:15 PM ET"
   },
   "pick_updates": [
    {
@@ -5429,7 +5429,7 @@
   },
   "tip_et": "2026-12-18T19:30-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:15 PM ET"
   },
   "pick_updates": [
    {
@@ -6133,28 +6133,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 35.8,
-   "away": 64.2
+   "home": 36.6,
+   "away": 63.4
   },
   "win_prob_band": {
-   "low": 35.8,
+   "low": 36.6,
    "high": 36.6,
-   "gtd_count": 1
+   "gtd_count": 0
   },
-  "expected_margin": -5.55,
+  "expected_margin": -5.24,
   "expected_score": {
-   "home": 109.6,
-   "away": 115.2
+   "home": 109.8,
+   "away": 115.1
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -3.93,
-    "detail": "Projected minutes and player ratings (-5.30), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +1.37 points)"
+    "points": -3.63,
+    "detail": "Projected minutes and player ratings (-4.97), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +1.34 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.82,
+    "points": -0.84,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -6169,7 +6169,7 @@
    },
    {
     "label": "Ball Creation",
-    "points": -1.36,
+    "points": -1.33,
     "detail": "Multiple confirmed absences; estimated assists lost after replacement, adjusted for opponent steals and transition"
    },
    {
@@ -6233,6 +6233,15 @@
      "ppg": 8.6
     },
     {
+     "player": "Quinten Post",
+     "mpg": 11.3,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.2
+    },
+    {
      "player": "Karim Lopez",
      "mpg": 5.3,
      "nth_out": 1,
@@ -6272,14 +6281,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Quinten Post",
-     "status": "Doubtful",
-     "mpg": 6.95,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -6520,7 +6522,7 @@
    "away": []
   },
   "creation_points": {
-   "home": -1.3617498190569097,
+   "home": -1.3255280989140603,
    "away": 0.0
   },
   "transition_preview": {
@@ -6576,6 +6578,12 @@
     "pick": "HOU",
     "prob": 64.2,
     "reason": "Steven Adams (HOU) now out"
+   },
+   {
+    "at": "2026-12-18T19:17-05:00",
+    "pick": "HOU",
+    "prob": 63.4,
+    "reason": "Quinten Post (MEM) now out"
    }
   ]
  },
@@ -7257,8 +7265,8 @@
   },
   "win_prob_band": {
    "low": 49.8,
-   "high": 56.7,
-   "gtd_count": 1
+   "high": 49.8,
+   "gtd_count": 0
   },
   "expected_margin": -0.08,
   "expected_score": {
@@ -7374,15 +7382,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Luka Doncic",
-     "mpg": 34.4,
-     "value": 18.5,
-     "status": "Questionable",
-     "ppg": 33.8
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -7634,7 +7634,15 @@
      "minutes_limit": null
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Luka Doncic",
+     "mpg": 37.0,
+     "ppg": 32.7,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": 0.0,
@@ -7693,6 +7701,12 @@
     "pick": "LAL",
     "prob": 50.2,
     "reason": "Terrence Shannon Jr (MIN) now out; Bones Hyland (MIN) cleared to play; Jonathan Kuminga (MIN) cleared to play"
+   },
+   {
+    "at": "2026-12-18T19:17-05:00",
+    "pick": "LAL",
+    "prob": 50.2,
+    "reason": "Luka Doncic (LAL) cleared to play"
    }
   ]
  },
