@@ -9859,15 +9859,15 @@
      "value": 0.0
     },
     {
-     "player": "Noa Essengue",
-     "status": "Questionable",
-     "mpg": 15.57,
-     "value": 0.0
-    },
-    {
      "player": "Tre Jones",
      "status": "Questionable",
      "mpg": 21.74,
+     "value": 0.0
+    },
+    {
+     "player": "Noa Essengue",
+     "status": "Questionable",
+     "mpg": 15.57,
      "value": 0.0
     }
    ]
@@ -10264,28 +10264,28 @@
    "streak": 3
   },
   "win_prob": {
-   "home": 52.2,
-   "away": 47.8
+   "home": 61.4,
+   "away": 38.6
   },
   "win_prob_band": {
-   "low": 50.3,
-   "high": 53.0,
-   "gtd_count": 4
+   "low": 60.6,
+   "high": 61.8,
+   "gtd_count": 2
   },
-  "expected_margin": 0.78,
+  "expected_margin": 4.09,
   "expected_score": {
-   "home": 115.3,
-   "away": 114.5
+   "home": 116.9,
+   "away": 112.8
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -2.29,
-    "detail": "Projected minutes and player ratings (-2.26), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, -0.03 points)"
+    "points": 1.32,
+    "detail": "Projected minutes and player ratings (+1.32), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.65,
+    "points": -0.95,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -10336,6 +10336,24 @@
      "ppg": 6.6
     },
     {
+     "player": "DaRon Holmes II",
+     "status": "Out",
+     "mpg": 2.93,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Bryce Hopkins",
+     "status": "Out",
+     "mpg": 16.5,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
      "player": "Cam Whitmore",
      "status": "Out",
      "mpg": 9.2,
@@ -10347,41 +10365,27 @@
    ],
    "away": [
     {
+     "player": "Luka Doncic",
+     "mpg": 34.4,
+     "nth_out": 1,
+     "value": 18.9,
+     "cost": -3.96,
+     "no_minutes": false,
+     "ppg": 34.2
+    },
+    {
      "player": "Bronny James",
      "mpg": 8.9,
      "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 1.7,
-     "source": "espn"
+     "ppg": 1.7
     }
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Rui Hachimura",
-     "mpg": 28.8,
-     "value": 1.9,
-     "status": "Questionable",
-     "ppg": 14.7
-    },
-    {
-     "player": "Derrick Jones Jr.",
-     "mpg": 27.0,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 10.7
-    },
-    {
-     "player": "Kris Dunn",
-     "mpg": 23.1,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 6.0
-    }
-   ],
+   "home": [],
    "away": [
     {
      "player": "Matisse Thybulle",
@@ -10389,6 +10393,12 @@
      "value": 0.0,
      "status": "Questionable",
      "ppg": 6.7
+    },
+    {
+     "player": "Adou Thiero",
+     "status": "Questionable",
+     "mpg": 9.6,
+     "value": 0.0
     }
    ]
   },
@@ -10491,33 +10501,20 @@
      "apg": 3.7
     },
     {
-     "player": "Bryce Hopkins",
-     "player_id": 1643624,
-     "position": "F",
+     "player": "DeMar DeRozan",
+     "player_id": 201942,
+     "position": "G",
      "starter": false,
-     "games": 9,
-     "starts": 6,
-     "start_rate": 67,
-     "mpg": 13.5,
-     "ppg": 4.4,
-     "rpg": 1.9,
-     "apg": 0.3
+     "games": 23,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 21.8,
+     "ppg": 10.5,
+     "rpg": 2.2,
+     "apg": 2.3
     }
    ],
    "away": [
-    {
-     "player": "Luka Dončić",
-     "player_id": 1629029,
-     "position": "F",
-     "starter": true,
-     "games": 23,
-     "starts": 23,
-     "start_rate": 100,
-     "mpg": 36.4,
-     "ppg": 36.4,
-     "rpg": 6.7,
-     "apg": 7.8
-    },
     {
      "player": "Austin Reaves",
      "player_id": 1630559,
@@ -10574,7 +10571,7 @@
      "player": "Quentin Grimes",
      "player_id": 1629656,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 25,
      "starts": 0,
      "start_rate": 0,
@@ -10608,6 +10605,19 @@
      "ppg": 8.2,
      "rpg": 3.9,
      "apg": 1.5
+    },
+    {
+     "player": "Collin Sexton",
+     "player_id": 1629012,
+     "position": "G",
+     "starter": false,
+     "games": 26,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 17.4,
+     "ppg": 9.9,
+     "rpg": 1.9,
+     "apg": 2.2
     }
    ]
   },
@@ -10619,14 +10629,22 @@
   "data_through": "2026-12-18",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 0.12,
+   "expected_margin": 4.08,
    "win_prob": {
-    "home": 50.3,
-    "away": 49.7
+    "home": 61.1,
+    "away": 38.9
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Rui Hachimura",
+     "mpg": 30.4,
+     "ppg": 14.5,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": []
   },
   "creation_points": {
@@ -10648,14 +10666,14 @@
    "stolen_from_opponent": 7.9,
    "opponent_turnovers": 13.8,
    "creator": {
-    "player": "Luka Dončić",
+    "player": "Austin Reaves",
     "guards": [
-     "Austin Reaves",
-     "Quentin Grimes"
+     "Quentin Grimes",
+     "Collin Sexton"
     ],
-    "games": 16,
-    "minutes": 36.4,
-    "assists": 7.9
+    "games": 19,
+    "minutes": 37.1,
+    "assists": 5
    }
   },
   "tip_et": "2026-12-19T21:00-05:00",
@@ -10686,6 +10704,12 @@
     "pick": "DEN",
     "prob": 52.2,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-19T15:02-05:00",
+    "pick": "DEN",
+    "prob": 61.4,
+    "reason": "Luka Doncic (LAL) now out; Adou Thiero (LAL) now questionable; Bryce Hopkins (DEN) now out; DaRon Holmes II (DEN) now out; Derrick Jones Jr. (DEN) cleared to play; Kris Dunn (DEN) cleared to play; Rui Hachimura (DEN) cleared to play"
    }
   ]
  }
