@@ -8572,9 +8572,9 @@
    "away": 55.5
   },
   "win_prob_band": {
-   "low": 40.9,
-   "high": 52.1,
-   "gtd_count": 2
+   "low": 44.5,
+   "high": 44.5,
+   "gtd_count": 0
   },
   "expected_margin": -1.95,
   "expected_score": {
@@ -8698,24 +8698,8 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Brandon Miller",
-     "mpg": 31.0,
-     "value": 5.5,
-     "status": "Probable",
-     "ppg": 19.3
-    }
-   ],
-   "away": [
-    {
-     "player": "Jrue Holiday",
-     "mpg": 26.6,
-     "value": 1.0,
-     "status": "Questionable",
-     "ppg": 12.9
-    }
-   ]
+   "home": [],
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -8951,8 +8935,24 @@
    }
   },
   "returning_players": {
-   "home": [],
-   "away": []
+   "home": [
+    {
+     "player": "Brandon Miller",
+     "mpg": 31.3,
+     "ppg": 18.2,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
+   "away": [
+    {
+     "player": "Jrue Holiday",
+     "mpg": 30.3,
+     "ppg": 15.1,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": 0.0,
@@ -9017,6 +9017,12 @@
     "pick": "POR",
     "prob": 55.5,
     "reason": "Hannes Steinbach (CHA) now out"
+   },
+   {
+    "at": "2026-12-19T16:32-05:00",
+    "pick": "POR",
+    "prob": 55.5,
+    "reason": "Jrue Holiday (POR) cleared to play; Brandon Miller (CHA) cleared to play"
    }
   ]
  },
