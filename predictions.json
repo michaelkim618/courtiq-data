@@ -3987,28 +3987,28 @@
    "streak": 3
   },
   "win_prob": {
-   "home": 58.3,
-   "away": 41.7
+   "home": 60.5,
+   "away": 39.5
   },
   "win_prob_band": {
-   "low": 58.3,
-   "high": 61.3,
-   "gtd_count": 3
+   "low": 60.5,
+   "high": 62.2,
+   "gtd_count": 2
   },
-  "expected_margin": 3.2,
+  "expected_margin": 4.08,
   "expected_score": {
-   "home": 113.9,
-   "away": 110.7
+   "home": 114.3,
+   "away": 110.2
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 3.2,
-    "detail": "Projected minutes and player ratings (+4.14), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -0.93 points)"
+    "points": 4.22,
+    "detail": "Projected minutes and player ratings (+4.57), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.35 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.81,
+    "points": 0.67,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -4115,6 +4115,15 @@
    ],
    "away": [
     {
+     "player": "Dillon Brooks",
+     "mpg": 28.8,
+     "nth_out": 1,
+     "value": 4.8,
+     "cost": -1.02,
+     "no_minutes": false,
+     "ppg": 17.7
+    },
+    {
      "player": "Mark Williams",
      "mpg": 23.6,
      "nth_out": 1,
@@ -4153,13 +4162,6 @@
     }
    ],
    "away": [
-    {
-     "player": "Dillon Brooks",
-     "mpg": 28.8,
-     "value": 4.8,
-     "status": "Doubtful",
-     "ppg": 17.7
-    },
     {
      "player": "Luke Kennard",
      "status": "Questionable",
@@ -4308,19 +4310,6 @@
      "apg": 2.9
     },
     {
-     "player": "Dillon Brooks",
-     "player_id": 1628415,
-     "position": "G",
-     "starter": true,
-     "games": 27,
-     "starts": 27,
-     "start_rate": 100,
-     "mpg": 29.1,
-     "ppg": 17.3,
-     "rpg": 3.4,
-     "apg": 2.3
-    },
-    {
      "player": "Jalen Green",
      "player_id": 1630224,
      "position": "G",
@@ -4350,7 +4339,7 @@
      "player": "Oso Ighodaro",
      "player_id": 1642345,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 25,
      "starts": 0,
      "start_rate": 0,
@@ -4384,6 +4373,19 @@
      "ppg": 7.3,
      "rpg": 1.7,
      "apg": 1.5
+    },
+    {
+     "player": "Ryan Dunn",
+     "player_id": 1642346,
+     "position": "F",
+     "starter": false,
+     "games": 27,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 16.0,
+     "ppg": 4.1,
+     "rpg": 3.9,
+     "apg": 1.1
     }
    ]
   },
@@ -4395,10 +4397,10 @@
   "data_through": "2026-12-19",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 5.76,
+   "expected_margin": 6.77,
    "win_prob": {
-    "home": 65.4,
-    "away": 34.6
+    "home": 68.0,
+    "away": 32.0
    }
   },
   "returning_players": {
@@ -4462,6 +4464,12 @@
     "pick": "MEM",
     "prob": 58.3,
     "reason": "Olivier-Maxence Prosper (MEM) now questionable"
+   },
+   {
+    "at": "2026-12-20T15:02-05:00",
+    "pick": "MEM",
+    "prob": 60.5,
+    "reason": "Dillon Brooks (PHX) now out"
    }
   ]
  },
