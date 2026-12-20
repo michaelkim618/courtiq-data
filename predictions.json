@@ -10138,7 +10138,7 @@
   },
   "tip_et": "2026-12-19T20:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:45 PM ET"
   },
   "pick_updates": [
    {
@@ -10290,28 +10290,28 @@
    "streak": 3
   },
   "win_prob": {
-   "home": 61.4,
-   "away": 38.6
+   "home": 60.9,
+   "away": 39.1
   },
   "win_prob_band": {
-   "low": 60.6,
-   "high": 61.8,
-   "gtd_count": 2
+   "low": 60.9,
+   "high": 60.9,
+   "gtd_count": 0
   },
-  "expected_margin": 4.09,
+  "expected_margin": 3.91,
   "expected_score": {
-   "home": 116.9,
-   "away": 112.8
+   "home": 116.8,
+   "away": 112.9
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 1.32,
-    "detail": "Projected minutes and player ratings (+1.32), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
+    "points": 0.98,
+    "detail": "Projected minutes and player ratings (+0.98), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.95,
+    "points": -0.79,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -10400,6 +10400,24 @@
      "ppg": 34.2
     },
     {
+     "player": "Matisse Thybulle",
+     "mpg": 23.8,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 6.7
+    },
+    {
+     "player": "Adou Thiero",
+     "mpg": 10.1,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 2.5
+    },
+    {
      "player": "Bronny James",
      "mpg": 8.9,
      "nth_out": 1,
@@ -10412,21 +10430,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Matisse Thybulle",
-     "mpg": 23.8,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 6.7
-    },
-    {
-     "player": "Adou Thiero",
-     "status": "Questionable",
-     "mpg": 9.6,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -10568,19 +10572,6 @@
      "apg": 2.1
     },
     {
-     "player": "Matisse Thybulle",
-     "player_id": 1629680,
-     "position": "G",
-     "starter": true,
-     "games": 27,
-     "starts": 27,
-     "start_rate": 100,
-     "mpg": 23.5,
-     "ppg": 6.7,
-     "rpg": 2.5,
-     "apg": 1.0
-    },
-    {
      "player": "Ziaire Williams",
      "player_id": 1630533,
      "position": "F",
@@ -10610,7 +10601,7 @@
      "player": "Jake LaRavia",
      "player_id": 1631222,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 26,
      "starts": 0,
      "start_rate": 0,
@@ -10644,6 +10635,19 @@
      "ppg": 9.9,
      "rpg": 1.9,
      "apg": 2.2
+    },
+    {
+     "player": "Jarred Vanderbilt",
+     "player_id": 1629020,
+     "position": "F",
+     "starter": false,
+     "games": 19,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 10.5,
+     "ppg": 1.5,
+     "rpg": 3.3,
+     "apg": 0.8
     }
    ]
   },
@@ -10736,6 +10740,12 @@
     "pick": "DEN",
     "prob": 61.4,
     "reason": "Luka Doncic (LAL) now out; Adou Thiero (LAL) now questionable; Bryce Hopkins (DEN) now out; DaRon Holmes II (DEN) now out; Derrick Jones Jr. (DEN) cleared to play; Kris Dunn (DEN) cleared to play; Rui Hachimura (DEN) cleared to play"
+   },
+   {
+    "at": "2026-12-19T19:47-05:00",
+    "pick": "DEN",
+    "prob": 60.9,
+    "reason": "Adou Thiero (LAL) now out; Matisse Thybulle (LAL) now out"
    }
   ]
  }
