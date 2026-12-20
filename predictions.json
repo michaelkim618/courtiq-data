@@ -9692,9 +9692,9 @@
    "away": 39.0
   },
   "win_prob_band": {
-   "low": 60.8,
-   "high": 77.9,
-   "gtd_count": 4
+   "low": 61.0,
+   "high": 61.0,
+   "gtd_count": 0
   },
   "expected_margin": 3.93,
   "expected_score": {
@@ -9853,34 +9853,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Norman Powell",
-     "mpg": 26.9,
-     "value": 7.5,
-     "status": "Probable",
-     "ppg": 19.4
-    },
-    {
-     "player": "Josh Giddey",
-     "mpg": 27.5,
-     "value": 0.0,
-     "status": "Probable",
-     "ppg": 10.4
-    },
-    {
-     "player": "Patrick Williams",
-     "status": "Probable",
-     "mpg": 18.99,
-     "value": 0.0
-    },
-    {
-     "player": "Tre Jones",
-     "status": "Probable",
-     "mpg": 21.74,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -10117,7 +10090,22 @@
   },
   "returning_players": {
    "home": [],
-   "away": []
+   "away": [
+    {
+     "player": "Norman Powell",
+     "mpg": 29.1,
+     "ppg": 21.5,
+     "games": 10,
+     "minutes_limit": null
+    },
+    {
+     "player": "Josh Giddey",
+     "mpg": 30.1,
+     "ppg": 12.0,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": 0.0,
@@ -10138,13 +10126,14 @@
    "stolen_from_opponent": 8,
    "opponent_turnovers": 15.1,
    "creator": {
-    "player": "Matas Buzelis",
+    "player": "Josh Giddey",
     "guards": [
-     "Buddy Hield"
+     "Norman Powell",
+     "Tre Jones"
     ],
-    "games": 25,
-    "minutes": 28.0,
-    "assists": 2.0
+    "games": 17,
+    "minutes": 28.2,
+    "assists": 7.7
    }
   },
   "tip_et": "2026-12-19T20:00-05:00",
@@ -10193,6 +10182,12 @@
     "pick": "DAL",
     "prob": 61.0,
     "reason": "Sergio de Larrea (DAL) now out"
+   },
+   {
+    "at": "2026-12-19T19:17-05:00",
+    "pick": "DAL",
+    "prob": 61.0,
+    "reason": "Josh Giddey (CHI) cleared to play; Norman Powell (CHI) cleared to play; Patrick Williams (CHI) cleared to play; Tre Jones (CHI) cleared to play"
    }
   ]
  },
