@@ -2986,7 +2986,7 @@
     {
      "player": "Nolan Traore",
      "mpg": 21.3,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 3.9,
      "cost": -0.82,
      "no_minutes": false,
@@ -3015,7 +3015,7 @@
     {
      "player": "Tristan Vukcevic",
      "mpg": 13.7,
-     "nth_out": 6,
+     "nth_out": 1,
      "value": 3.0,
      "cost": -0.63,
      "no_minutes": false,
@@ -3024,7 +3024,7 @@
     {
      "player": "Justin Champagnie",
      "mpg": 18.1,
-     "nth_out": 6,
+     "nth_out": 1,
      "value": 0.2,
      "cost": -0.05,
      "no_minutes": false,
@@ -3033,7 +3033,7 @@
     {
      "player": "Jamir Watkins",
      "mpg": 20.1,
-     "nth_out": 6,
+     "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
@@ -3201,7 +3201,7 @@
      "mpg": 34.7,
      "ppg": 24.8,
      "rpg": 11.2,
-     "apg": 2.6
+     "apg": 2.5
     },
     {
      "player": "Trae Young",
@@ -3227,7 +3227,7 @@
      "mpg": 33.6,
      "ppg": 17.1,
      "rpg": 4.9,
-     "apg": 4.3
+     "apg": 4.4
     },
     {
      "player": "Alex Sarr",
@@ -3526,7 +3526,7 @@
     {
      "player": "Kawhi Leonard",
      "mpg": 30.9,
-     "nth_out": 3,
+     "nth_out": 1,
      "value": 12.9,
      "cost": -2.72,
      "no_minutes": false,
@@ -3535,7 +3535,7 @@
     {
      "player": "Scottie Barnes",
      "mpg": 32.9,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 11.9,
      "cost": -2.51,
      "no_minutes": false,
@@ -3544,7 +3544,7 @@
     {
      "player": "Trayce Jackson-Davis",
      "mpg": 10.3,
-     "nth_out": 3,
+     "nth_out": 1,
      "value": 0.5,
      "cost": -0.1,
      "no_minutes": false,
@@ -3983,18 +3983,18 @@
    "streak": 3
   },
   "win_prob": {
-   "home": 64.4,
-   "away": 35.6
+   "home": 58.3,
+   "away": 41.7
   },
   "win_prob_band": {
    "low": 58.3,
-   "high": 67.5,
-   "gtd_count": 3
+   "high": 61.3,
+   "gtd_count": 2
   },
-  "expected_margin": 5.23,
+  "expected_margin": 3.2,
   "expected_score": {
-   "home": 115.6,
-   "away": 110.3
+   "home": 113.9,
+   "away": 110.7
   },
   "margin_breakdown": [
    {
@@ -4016,6 +4016,21 @@
     "label": "Back-to-Back",
     "points": 0.0,
     "detail": "Both teams rested"
+   },
+   {
+    "label": "Ball Creation",
+    "points": -1.35,
+    "detail": "Multiple confirmed absences; estimated assists lost after replacement, adjusted for opponent steals and transition"
+   },
+   {
+    "label": "Missing Rotation Scorers",
+    "points": -0.68,
+    "detail": "Confirmed absences outside the rated rotation"
+   },
+   {
+    "label": "Win Probability Calibration",
+    "points": 0.0,
+    "detail": "Wider outcome range for multiple confirmed ball-creator absences"
    }
   ],
   "ratings": {
@@ -4048,6 +4063,15 @@
      "cost": -1.88,
      "no_minutes": false,
      "ppg": 21.0
+    },
+    {
+     "player": "Cameron Boozer",
+     "mpg": 28.8,
+     "nth_out": 1,
+     "value": 3.2,
+     "cost": -0.68,
+     "no_minutes": false,
+     "ppg": 16.1
     },
     {
      "player": "GG Jackson",
@@ -4116,15 +4140,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Cameron Boozer",
-     "mpg": 28.8,
-     "value": 3.2,
-     "status": "Doubtful",
-     "ppg": 16.1
-    }
-   ],
+   "home": [],
    "away": [
     {
      "player": "Dillon Brooks",
@@ -4148,19 +4164,6 @@
     "away": 27
    },
    "home": [
-    {
-     "player": "Cameron Boozer",
-     "player_id": 1643409,
-     "position": "F",
-     "starter": true,
-     "games": 16,
-     "starts": 16,
-     "start_rate": 100,
-     "mpg": 30.8,
-     "ppg": 16.6,
-     "rpg": 9.2,
-     "apg": 5.3
-    },
     {
      "player": "Cedric Coward",
      "player_id": 1642907,
@@ -4217,7 +4220,7 @@
      "player": "Cam Spencer",
      "player_id": 1642285,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 29,
      "starts": 0,
      "start_rate": 0,
@@ -4251,6 +4254,19 @@
      "ppg": 4.2,
      "rpg": 3.0,
      "apg": 1.4
+    },
+    {
+     "player": "Javon Small",
+     "player_id": 1642914,
+     "position": "G",
+     "starter": false,
+     "games": 21,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 18.5,
+     "ppg": 9.0,
+     "rpg": 2.8,
+     "apg": 4.6
     }
    ],
    "away": [
@@ -4368,10 +4384,10 @@
   "data_through": "2026-12-19",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 6.43,
+   "expected_margin": 5.76,
    "win_prob": {
-    "home": 67.1,
-    "away": 32.9
+    "home": 65.4,
+    "away": 34.6
    }
   },
   "returning_players": {
@@ -4379,7 +4395,7 @@
    "away": []
   },
   "creation_points": {
-   "home": 0.0,
+   "home": -1.3512424486979748,
    "away": 0.0
   },
   "transition_preview": {
@@ -4423,6 +4439,12 @@
     "pick": "MEM",
     "prob": 64.4,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-20T11:02-05:00",
+    "pick": "MEM",
+    "prob": 58.3,
+    "reason": "Cameron Boozer (MEM) now out"
    }
   ]
  },
@@ -4585,7 +4607,7 @@
     {
      "player": "Nae'Qwan Tomlin",
      "mpg": 14.5,
-     "nth_out": 5,
+     "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
@@ -4623,7 +4645,7 @@
     {
      "player": "Darryn Peterson",
      "mpg": 30.6,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 2.1,
      "cost": -0.45,
      "no_minutes": false,
@@ -4632,7 +4654,7 @@
     {
      "player": "Josh Green",
      "mpg": 19.2,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
@@ -5067,8 +5089,8 @@
    "home": {
     "net": 2.1,
     "off": 116.0,
-    "def": 114.0,
-    "pace": 101.9,
+    "def": 113.9,
+    "pace": 102.0,
     "games": 27,
     "carry": 0.141,
     "roster": 0.134
@@ -5592,7 +5614,7 @@
     {
      "player": "Jalen Johnson",
      "mpg": 32.7,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 5.4,
      "cost": -1.13,
      "no_minutes": false,
@@ -5602,7 +5624,7 @@
     {
      "player": "Aaron Wiggins",
      "mpg": 25.3,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 2.6,
      "cost": -0.55,
      "no_minutes": false,
@@ -5612,7 +5634,7 @@
     {
      "player": "CJ McCollum",
      "mpg": 24.9,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 2.4,
      "cost": -0.51,
      "no_minutes": false,
@@ -5622,7 +5644,7 @@
     {
      "player": "Asa Newell",
      "mpg": 14.8,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 0.8,
      "cost": -0.16,
      "no_minutes": false,
@@ -5632,7 +5654,7 @@
     {
      "player": "Mouhamed Gueye",
      "mpg": 14.7,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
@@ -5642,7 +5664,7 @@
     {
      "player": "Henri Veesaar",
      "mpg": 0.0,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": true,
@@ -6154,7 +6176,7 @@
    "away": {
     "net": 8.8,
     "off": 116.2,
-    "def": 107.4,
+    "def": 107.5,
     "pace": 98.7,
     "games": 30,
     "carry": 0.1,
@@ -6166,7 +6188,7 @@
     {
      "player": "Karlo Matkovic",
      "mpg": 16.0,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
@@ -6175,7 +6197,7 @@
     {
      "player": "Bennedict Mathurin",
      "mpg": 15.7,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
@@ -6708,7 +6730,7 @@
     {
      "player": "Cade Cunningham",
      "mpg": 32.9,
-     "nth_out": 5,
+     "nth_out": 1,
      "value": 8.9,
      "cost": -1.87,
      "no_minutes": false,
@@ -6717,7 +6739,7 @@
     {
      "player": "Taurean Prince",
      "mpg": 8.2,
-     "nth_out": 5,
+     "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
@@ -7233,7 +7255,7 @@
     {
      "player": "Jimmy Butler III",
      "mpg": 30.3,
-     "nth_out": 3,
+     "nth_out": 1,
      "value": 6.0,
      "cost": -1.27,
      "no_minutes": false,
@@ -7242,7 +7264,7 @@
     {
      "player": "Kristaps Porzingis",
      "mpg": 23.7,
-     "nth_out": 3,
+     "nth_out": 1,
      "value": 5.8,
      "cost": -1.22,
      "no_minutes": false,
@@ -7251,7 +7273,7 @@
     {
      "player": "Moses Moody",
      "mpg": 25.4,
-     "nth_out": 3,
+     "nth_out": 1,
      "value": 0.9,
      "cost": -0.19,
      "no_minutes": false,
@@ -7349,7 +7371,7 @@
      "mpg": 25.5,
      "ppg": 11.9,
      "rpg": 4.2,
-     "apg": 4.2
+     "apg": 4.3
     },
     {
      "player": "Brayden Burries",
@@ -7689,28 +7711,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 43.1,
-   "away": 56.9
+   "home": 36.1,
+   "away": 63.9
   },
   "win_prob_band": {
-   "low": 42.2,
-   "high": 46.3,
+   "low": 35.8,
+   "high": 37.4,
    "gtd_count": 4
   },
-  "expected_margin": -2.47,
+  "expected_margin": -5.04,
   "expected_score": {
-   "home": 111.2,
-   "away": 113.7
+   "home": 109.9,
+   "away": 115.0
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -3.12,
-    "detail": "Projected minutes and player ratings (-2.05), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -1.07 points)"
+    "points": -5.91,
+    "detail": "Projected minutes and player ratings (-5.64), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, -0.27 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.57,
+    "points": -0.35,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7722,12 +7744,17 @@
     "label": "Back-to-Back",
     "points": 0.0,
     "detail": "Both teams rested"
+   },
+   {
+    "label": "Roster Transactions",
+    "points": 0.0,
+    "detail": "Aaron Gordon DEN to LAC, Zeke Nnaji DEN to LAC, Rui Hachimura LAC to DEN, Derrick Jones Jr. LAC to DEN, Kris Dunn LAC to DEN"
    }
   ],
   "ratings": {
    "home": {
     "net": -5.8,
-    "off": 109.3,
+    "off": 109.4,
     "def": 115.2,
     "pace": 99.0,
     "games": 26,
@@ -7749,7 +7776,7 @@
     {
      "player": "Jordan Miller",
      "mpg": 21.5,
-     "nth_out": 3,
+     "nth_out": 1,
      "value": 0.2,
      "cost": -0.04,
      "no_minutes": false,
@@ -7758,7 +7785,7 @@
     {
      "player": "Aaron Gordon",
      "mpg": 26.2,
-     "nth_out": 2,
+     "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
@@ -7767,7 +7794,7 @@
     {
      "player": "Bradley Beal",
      "mpg": 0.0,
-     "nth_out": 3,
+     "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": true
@@ -7855,45 +7882,6 @@
      "apg": 6.7
     },
     {
-     "player": "Rui Hachimura",
-     "player_id": 1629060,
-     "position": "F",
-     "starter": true,
-     "games": 23,
-     "starts": 23,
-     "start_rate": 100,
-     "mpg": 29.8,
-     "ppg": 13.8,
-     "rpg": 6.3,
-     "apg": 1.6
-    },
-    {
-     "player": "Derrick Jones Jr.",
-     "player_id": 1627884,
-     "position": "F",
-     "starter": true,
-     "games": 25,
-     "starts": 25,
-     "start_rate": 100,
-     "mpg": 27.5,
-     "ppg": 10.9,
-     "rpg": 4.4,
-     "apg": 1.1
-    },
-    {
-     "player": "Kris Dunn",
-     "player_id": 1627739,
-     "position": "G",
-     "starter": true,
-     "games": 26,
-     "starts": 26,
-     "start_rate": 100,
-     "mpg": 23.5,
-     "ppg": 6.1,
-     "rpg": 3.8,
-     "apg": 3.6
-    },
-    {
      "player": "Isaiah Jackson",
      "player_id": 1630543,
      "position": "F",
@@ -7910,7 +7898,7 @@
      "player": "Brandon Ingram",
      "player_id": 1627742,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 10,
      "starts": 0,
      "start_rate": 0,
@@ -7923,7 +7911,7 @@
      "player": "Max Strus",
      "player_id": 1629622,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 20,
      "starts": 0,
      "start_rate": 0,
@@ -7936,7 +7924,7 @@
      "player": "Brook Lopez",
      "player_id": 201572,
      "position": "C",
-     "starter": false,
+     "starter": true,
      "games": 26,
      "starts": 0,
      "start_rate": 0,
@@ -7944,6 +7932,45 @@
      "ppg": 12.8,
      "rpg": 5.0,
      "apg": 1.7
+    },
+    {
+     "player": "Keaton Wagler",
+     "player_id": 1643413,
+     "position": "G",
+     "starter": false,
+     "games": 26,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 21.0,
+     "ppg": 11.5,
+     "rpg": 3.3,
+     "apg": 2.5
+    },
+    {
+     "player": "Kobe Sanders",
+     "player_id": 1642920,
+     "position": "G",
+     "starter": false,
+     "games": 25,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 18.8,
+     "ppg": 6.4,
+     "rpg": 2.3,
+     "apg": 1.7
+    },
+    {
+     "player": "Gradey Dick",
+     "player_id": 1641711,
+     "position": "G",
+     "starter": false,
+     "games": 19,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 14.8,
+     "ppg": 6.5,
+     "rpg": 2.5,
+     "apg": 0.6
     }
    ],
    "away": [
@@ -8061,7 +8088,7 @@
   "data_through": "2026-12-19",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -1.12,
+   "expected_margin": -1.13,
    "win_prob": {
     "home": 46.9,
     "away": 53.1
@@ -8093,10 +8120,10 @@
     "player": "Darius Garland",
     "guards": [
      "Max Strus",
-     "Kris Dunn"
+     "Keaton Wagler"
     ],
-    "games": 19,
-    "minutes": 32.1,
+    "games": 20,
+    "minutes": 31.9,
     "assists": 6.8
    }
   },
@@ -8121,6 +8148,12 @@
     "at": "2026-12-20T10:33-05:00",
     "pick": "IND",
     "prob": 56.9,
+    "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-20T11:02-05:00",
+    "pick": "IND",
+    "prob": 63.9,
     "reason": "win probability moved with the latest report"
    }
   ]
