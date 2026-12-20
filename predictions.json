@@ -3993,7 +3993,7 @@
   "win_prob_band": {
    "low": 58.3,
    "high": 61.3,
-   "gtd_count": 2
+   "gtd_count": 3
   },
   "expected_margin": 3.2,
   "expected_score": {
@@ -4144,7 +4144,14 @@
    ]
   },
   "gtd": {
-   "home": [],
+   "home": [
+    {
+     "player": "Olivier-Maxence Prosper",
+     "status": "Questionable",
+     "mpg": 9.17,
+     "value": 0.0
+    }
+   ],
    "away": [
     {
      "player": "Dillon Brooks",
@@ -4449,6 +4456,12 @@
     "pick": "MEM",
     "prob": 58.3,
     "reason": "Cameron Boozer (MEM) now out"
+   },
+   {
+    "at": "2026-12-20T14:17-05:00",
+    "pick": "MEM",
+    "prob": 58.3,
+    "reason": "Olivier-Maxence Prosper (MEM) now questionable"
    }
   ]
  },
@@ -6710,18 +6723,18 @@
   "absences": {
    "home": [
     {
-     "player": "Dillon Mitchell",
+     "player": "Devin Carter",
      "status": "Out",
-     "mpg": 6.18,
+     "mpg": 5.16,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "Devin Carter",
+     "player": "Dillon Mitchell",
      "status": "Out",
-     "mpg": 5.16,
+     "mpg": 6.18,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
