@@ -7179,28 +7179,28 @@
    "streak": -3
   },
   "win_prob": {
-   "home": 36.5,
-   "away": 63.5
+   "home": 34.3,
+   "away": 65.7
   },
   "win_prob_band": {
-   "low": 34.3,
+   "low": 33.4,
    "high": 59.0,
-   "gtd_count": 4
+   "gtd_count": 3
   },
-  "expected_margin": -4.86,
+  "expected_margin": -5.73,
   "expected_score": {
-   "home": 111.7,
-   "away": 116.6
+   "home": 111.3,
+   "away": 117.0
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -6.87,
-    "detail": "Projected minutes and player ratings (-7.04), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, +0.17 points)"
+    "points": -7.79,
+    "detail": "Projected minutes and player ratings (-7.87), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, +0.08 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.48,
+    "points": -0.43,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7305,6 +7305,15 @@
      "cost": -0.19,
      "no_minutes": false,
      "ppg": 12.2
+    },
+    {
+     "player": "Draymond Green",
+     "mpg": 24.9,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.2
     }
    ]
   },
@@ -7319,13 +7328,6 @@
      "ppg": 25.1
     },
     {
-     "player": "Draymond Green",
-     "mpg": 24.9,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 4.2
-    },
-    {
      "player": "De'Anthony Melton",
      "mpg": 22.3,
      "value": 0.0,
@@ -7336,7 +7338,7 @@
      "player": "Gui Santos",
      "mpg": 20.3,
      "value": 0.0,
-     "status": "Questionable",
+     "status": "Probable",
      "ppg": 8.6
     }
    ]
@@ -7494,19 +7496,6 @@
      "apg": 4.0
     },
     {
-     "player": "Draymond Green",
-     "player_id": 203110,
-     "position": "F",
-     "starter": true,
-     "games": 21,
-     "starts": 21,
-     "start_rate": 100,
-     "mpg": 26.0,
-     "ppg": 4.1,
-     "rpg": 4.6,
-     "apg": 6.0
-    },
-    {
      "player": "Gui Santos",
      "player_id": 1630611,
      "position": "F",
@@ -7523,7 +7512,7 @@
      "player": "Graham Ike",
      "player_id": 1643633,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 16,
      "starts": 8,
      "start_rate": 50,
@@ -7557,6 +7546,19 @@
      "ppg": 6.0,
      "rpg": 2.2,
      "apg": 1.1
+    },
+    {
+     "player": "Brandon Williams",
+     "player_id": 1630314,
+     "position": "G",
+     "starter": false,
+     "games": 20,
+     "starts": 5,
+     "start_rate": 25,
+     "mpg": 15.8,
+     "ppg": 11.0,
+     "rpg": 2.0,
+     "apg": 2.0
     }
    ]
   },
@@ -7629,6 +7631,12 @@
     "pick": "GSW",
     "prob": 63.5,
     "reason": "Caris LeVert (MIL) now out; Nate Ament (MIL) now out"
+   },
+   {
+    "at": "2026-12-20T13:47-05:00",
+    "pick": "GSW",
+    "prob": 65.7,
+    "reason": "Draymond Green (GSW) now out"
    }
   ]
  },
