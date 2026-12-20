@@ -5054,9 +5054,9 @@
    "away": 20.6
   },
   "win_prob_band": {
-   "low": 76.5,
-   "high": 79.9,
-   "gtd_count": 2
+   "low": 79.4,
+   "high": 79.4,
+   "gtd_count": 0
   },
   "expected_margin": 11.59,
   "expected_score": {
@@ -5147,22 +5147,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Davion Mitchell",
-     "mpg": 33.0,
-     "value": 0.0,
-     "status": "Probable",
-     "ppg": 14.7
-    },
-    {
-     "player": "Andrew Wiggins",
-     "mpg": 23.3,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 9.4
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -5399,7 +5384,15 @@
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Davion Mitchell",
+     "mpg": 35.5,
+     "ppg": 13.7,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": []
   },
   "creation_points": {
@@ -5447,6 +5440,12 @@
     "pick": "MIA",
     "prob": 79.4,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-20T13:02-05:00",
+    "pick": "MIA",
+    "prob": 79.4,
+    "reason": "Andrew Wiggins (MIA) cleared to play; Davion Mitchell (MIA) cleared to play"
    }
   ]
  },
@@ -5618,8 +5617,7 @@
      "value": 5.4,
      "cost": -1.13,
      "no_minutes": false,
-     "ppg": 19.9,
-     "source": "espn"
+     "ppg": 19.9
     },
     {
      "player": "Aaron Wiggins",
@@ -5628,8 +5626,7 @@
      "value": 2.6,
      "cost": -0.55,
      "no_minutes": false,
-     "ppg": 13.9,
-     "source": "espn"
+     "ppg": 13.9
     },
     {
      "player": "CJ McCollum",
@@ -5638,8 +5635,7 @@
      "value": 2.4,
      "cost": -0.51,
      "no_minutes": false,
-     "ppg": 13.5,
-     "source": "espn"
+     "ppg": 13.5
     },
     {
      "player": "Asa Newell",
@@ -5648,8 +5644,7 @@
      "value": 0.8,
      "cost": -0.16,
      "no_minutes": false,
-     "ppg": 7.3,
-     "source": "espn"
+     "ppg": 7.3
     },
     {
      "player": "Mouhamed Gueye",
@@ -5658,8 +5653,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 4.2,
-     "source": "espn"
+     "ppg": 4.2
     },
     {
      "player": "Henri Veesaar",
@@ -5667,8 +5661,7 @@
      "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
-     "no_minutes": true,
-     "source": "espn"
+     "no_minutes": true
     }
    ],
    "away": [
@@ -6254,15 +6247,15 @@
   "gtd": {
    "home": [
     {
-     "player": "Trendon Watford",
-     "status": "Questionable",
-     "mpg": 16.92,
-     "value": 0.0
-    },
-    {
      "player": "Bryce McGowens",
      "status": "Probable",
      "mpg": 19.67,
+     "value": 0.0
+    },
+    {
+     "player": "Trendon Watford",
+     "status": "Questionable",
+     "mpg": 16.92,
      "value": 0.0
     }
    ],
@@ -6708,18 +6701,18 @@
   "absences": {
    "home": [
     {
-     "player": "Devin Carter",
+     "player": "Dillon Mitchell",
      "status": "Out",
-     "mpg": 5.16,
+     "mpg": 6.18,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "Dillon Mitchell",
+     "player": "Devin Carter",
      "status": "Out",
-     "mpg": 6.18,
+     "mpg": 5.16,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -7170,28 +7163,28 @@
    "streak": -3
   },
   "win_prob": {
-   "home": 35.5,
-   "away": 64.5
+   "home": 36.5,
+   "away": 63.5
   },
   "win_prob_band": {
-   "low": 33.0,
-   "high": 57.6,
-   "gtd_count": 6
+   "low": 34.3,
+   "high": 59.0,
+   "gtd_count": 4
   },
-  "expected_margin": -5.26,
+  "expected_margin": -4.86,
   "expected_score": {
-   "home": 111.5,
-   "away": 116.8
+   "home": 111.7,
+   "away": 116.6
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -7.11,
-    "detail": "Projected minutes and player ratings (-7.34), latest comparable games (3 home, 5 away; up to five, 50% weight and capped at 3 points, +0.23 points)"
+    "points": -6.87,
+    "detail": "Projected minutes and player ratings (-7.04), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, +0.17 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.64,
+    "points": -0.48,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7249,6 +7242,24 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 8.2
+    },
+    {
+     "player": "Nate Ament",
+     "mpg": 18.0,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 6.5
+    },
+    {
+     "player": "Caris LeVert",
+     "mpg": 10.5,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 2.1
     }
    ],
    "away": [
@@ -7282,20 +7293,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Caris LeVert",
-     "status": "Questionable",
-     "mpg": 13.63,
-     "value": 0.0
-    },
-    {
-     "player": "Nate Ament",
-     "status": "Questionable",
-     "mpg": 20.25,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": [
     {
      "player": "Stephen Curry",
@@ -7413,19 +7411,6 @@
      "apg": 1.6
     },
     {
-     "player": "Nate Ament",
-     "player_id": 1643417,
-     "position": "F",
-     "starter": false,
-     "games": 25,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 19.1,
-     "ppg": 7.0,
-     "rpg": 3.2,
-     "apg": 0.6
-    },
-    {
      "player": "Kasparas Jakučionis",
      "player_id": 1642857,
      "position": "G",
@@ -7437,6 +7422,19 @@
      "ppg": 8.2,
      "rpg": 2.5,
      "apg": 3.0
+    },
+    {
+     "player": "Ousmane Dieng",
+     "player_id": 1631172,
+     "position": "F",
+     "starter": false,
+     "games": 19,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 16.8,
+     "ppg": 5.7,
+     "rpg": 2.5,
+     "apg": 2.7
     }
    ],
    "away": [
@@ -7609,6 +7607,12 @@
     "pick": "GSW",
     "prob": 64.5,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-20T13:02-05:00",
+    "pick": "GSW",
+    "prob": 63.5,
+    "reason": "Caris LeVert (MIL) now out; Nate Ament (MIL) now out"
    }
   ]
  },
@@ -7840,15 +7844,15 @@
      "ppg": 18.0
     },
     {
-     "player": "Yanic Konan Niederhauser",
-     "status": "Questionable",
-     "mpg": 15.77,
-     "value": 0.0
-    },
-    {
      "player": "Isaiah Jackson",
      "status": "Questionable",
      "mpg": 14.35,
+     "value": 0.0
+    },
+    {
+     "player": "Yanic Konan Niederhauser",
+     "status": "Questionable",
+     "mpg": 15.77,
      "value": 0.0
     }
    ],
