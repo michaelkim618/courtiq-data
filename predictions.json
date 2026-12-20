@@ -5082,28 +5082,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 79.4,
-   "away": 20.6
+   "home": 79.9,
+   "away": 20.1
   },
   "win_prob_band": {
-   "low": 79.4,
-   "high": 79.4,
+   "low": 79.9,
+   "high": 79.9,
    "gtd_count": 0
   },
-  "expected_margin": 11.59,
+  "expected_margin": 11.85,
   "expected_score": {
-   "home": 120.8,
-   "away": 109.2
+   "home": 121.0,
+   "away": 109.1
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 9.19,
-    "detail": "Projected minutes and player ratings (+9.50), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.31 points)"
+    "points": 9.47,
+    "detail": "Projected minutes and player ratings (+9.66), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.19 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 1.18,
+    "points": 1.16,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -5139,6 +5139,15 @@
   },
   "absences": {
    "home": [
+    {
+     "player": "Andrew Wiggins",
+     "mpg": 23.3,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 9.4
+    },
     {
      "player": "Keshad Johnson",
      "status": "Out",
@@ -5242,23 +5251,10 @@
      "apg": 2.2
     },
     {
-     "player": "Andrew Wiggins",
-     "player_id": 203952,
-     "position": "F",
-     "starter": true,
-     "games": 26,
-     "starts": 26,
-     "start_rate": 100,
-     "mpg": 24.1,
-     "ppg": 8.5,
-     "rpg": 2.7,
-     "apg": 1.4
-    },
-    {
      "player": "Pelle Larsson",
      "player_id": 1641796,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 23,
      "starts": 0,
      "start_rate": 0,
@@ -5292,6 +5288,19 @@
      "ppg": 7.3,
      "rpg": 5.4,
      "apg": 1.1
+    },
+    {
+     "player": "Tim Hardaway Jr.",
+     "player_id": 203501,
+     "position": "G",
+     "starter": false,
+     "games": 14,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 14.2,
+     "ppg": 4.8,
+     "rpg": 1.5,
+     "apg": 0.7
     }
    ],
    "away": [
@@ -5478,6 +5487,12 @@
     "pick": "MIA",
     "prob": 79.4,
     "reason": "Andrew Wiggins (MIA) cleared to play; Davion Mitchell (MIA) cleared to play"
+   },
+   {
+    "at": "2026-12-20T17:17-05:00",
+    "pick": "MIA",
+    "prob": 79.9,
+    "reason": "Andrew Wiggins (MIA) now out"
    }
   ]
  },
