@@ -3992,8 +3992,8 @@
   },
   "win_prob_band": {
    "low": 60.3,
-   "high": 62.0,
-   "gtd_count": 1
+   "high": 60.3,
+   "gtd_count": 0
   },
   "expected_margin": 4.0,
   "expected_score": {
@@ -4162,14 +4162,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Olivier-Maxence Prosper",
-     "status": "Questionable",
-     "mpg": 9.17,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -4478,6 +4471,12 @@
     "pick": "MEM",
     "prob": 60.3,
     "reason": "Drew Timme (PHX) now out; Luke Kennard (PHX) cleared to play"
+   },
+   {
+    "at": "2026-12-20T15:32-05:00",
+    "pick": "MEM",
+    "prob": 60.3,
+    "reason": "Olivier-Maxence Prosper (MEM) cleared to play"
    }
   ]
  },
@@ -7772,28 +7771,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 36.1,
-   "away": 63.9
+   "home": 36.5,
+   "away": 63.5
   },
   "win_prob_band": {
-   "low": 35.8,
-   "high": 37.4,
-   "gtd_count": 4
+   "low": 36.3,
+   "high": 37.9,
+   "gtd_count": 3
   },
-  "expected_margin": -5.04,
+  "expected_margin": -4.87,
   "expected_score": {
-   "home": 109.9,
-   "away": 115.0
+   "home": 110.0,
+   "away": 114.9
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -5.91,
-    "detail": "Projected minutes and player ratings (-5.64), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, -0.27 points)"
+    "points": -5.73,
+    "detail": "Projected minutes and player ratings (-5.46), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, -0.27 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.35,
+    "points": -0.36,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7853,6 +7852,15 @@
      "ppg": 10.8
     },
     {
+     "player": "Yanic Konan Niederhauser",
+     "mpg": 12.6,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 3.2
+    },
+    {
      "player": "Bradley Beal",
      "mpg": 0.0,
      "nth_out": 1,
@@ -7897,19 +7905,13 @@
      "player": "Brandon Ingram",
      "mpg": 32.0,
      "value": 3.8,
-     "status": "Questionable",
+     "status": "Probable",
      "ppg": 18.0
     },
     {
      "player": "Isaiah Jackson",
-     "status": "Questionable",
+     "status": "Probable",
      "mpg": 14.35,
-     "value": 0.0
-    },
-    {
-     "player": "Yanic Konan Niederhauser",
-     "status": "Questionable",
-     "mpg": 15.77,
      "value": 0.0
     }
    ],
@@ -8216,6 +8218,12 @@
     "pick": "IND",
     "prob": 63.9,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-20T15:32-05:00",
+    "pick": "IND",
+    "prob": 63.5,
+    "reason": "Yanic Konan Niederhauser (LAC) now out"
    }
   ]
  }
