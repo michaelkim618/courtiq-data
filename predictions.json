@@ -5595,28 +5595,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 55.2,
-   "away": 44.8
+   "home": 55.3,
+   "away": 44.7
   },
   "win_prob_band": {
-   "low": 55.2,
+   "low": 55.3,
    "high": 55.3,
-   "gtd_count": 1
+   "gtd_count": 0
   },
-  "expected_margin": 1.86,
+  "expected_margin": 1.9,
   "expected_score": {
    "home": 113.3,
-   "away": 111.5
+   "away": 111.4
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 1.14,
-    "detail": "Projected minutes and player ratings (+1.23), latest comparable games (3 home, 0 away; up to five, 50% weight and capped at 3 points, -0.09 points)"
+    "points": 1.26,
+    "detail": "Projected minutes and player ratings (+1.35), latest comparable games (3 home, 0 away; up to five, 50% weight and capped at 3 points, -0.09 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.66,
+    "points": 0.58,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -5758,6 +5758,15 @@
      "ppg": 8.8
     },
     {
+     "player": "Jaylin Williams",
+     "mpg": 17.3,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 2.7
+    },
+    {
      "player": "Thomas Sorber",
      "mpg": 0.0,
      "nth_out": 1,
@@ -5769,14 +5778,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Jaylin Williams",
-     "status": "Questionable",
-     "mpg": 17.58,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -5970,19 +5972,6 @@
      "apg": 1.5
     },
     {
-     "player": "Jaylin Williams",
-     "player_id": 1631119,
-     "position": "F",
-     "starter": false,
-     "games": 12,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 17.2,
-     "ppg": 2.8,
-     "rpg": 4.1,
-     "apg": 1.4
-    },
-    {
      "player": "Micah Peavy",
      "player_id": 1642877,
      "position": "G",
@@ -5994,6 +5983,19 @@
      "ppg": 3.2,
      "rpg": 3.6,
      "apg": 0.5
+    },
+    {
+     "player": "Josh Dix",
+     "player_id": 1643717,
+     "position": "G",
+     "starter": false,
+     "games": 11,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 16.0,
+     "ppg": 2.9,
+     "rpg": 1.6,
+     "apg": 1.0
     }
    ]
   },
@@ -6066,6 +6068,12 @@
     "pick": "ATL",
     "prob": 55.2,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-20T17:32-05:00",
+    "pick": "ATL",
+    "prob": 55.3,
+    "reason": "Jaylin Williams (OKC) now out"
    }
   ]
  },
@@ -6168,28 +6176,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 30.7,
-   "away": 69.3
+   "home": 30.3,
+   "away": 69.7
   },
   "win_prob_band": {
-   "low": 29.6,
-   "high": 30.7,
-   "gtd_count": 2
+   "low": 30.3,
+   "high": 30.3,
+   "gtd_count": 0
   },
-  "expected_margin": -7.11,
+  "expected_margin": -7.28,
   "expected_score": {
-   "home": 109.2,
-   "away": 116.3
+   "home": 109.1,
+   "away": 116.4
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -6.67,
-    "detail": "Projected minutes and player ratings (-6.67), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
+    "points": -6.86,
+    "detail": "Projected minutes and player ratings (-6.86), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.66,
+    "points": -1.64,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -6225,6 +6233,15 @@
   },
   "absences": {
    "home": [
+    {
+     "player": "Trendon Watford",
+     "mpg": 16.4,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 5.2
+    },
     {
      "player": "Karlo Matkovic",
      "mpg": 16.0,
@@ -6292,20 +6309,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Bryce McGowens",
-     "status": "Probable",
-     "mpg": 19.67,
-     "value": 0.0
-    },
-    {
-     "player": "Trendon Watford",
-     "status": "Questionable",
-     "mpg": 16.92,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -6583,6 +6587,12 @@
     "pick": "SAS",
     "prob": 69.3,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-20T17:32-05:00",
+    "pick": "SAS",
+    "prob": 69.7,
+    "reason": "Trendon Watford (NOP) now out; Bryce McGowens (NOP) cleared to play"
    }
   ]
  },
