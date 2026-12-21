@@ -9778,8 +9778,8 @@
   },
   "win_prob_band": {
    "low": 65.4,
-   "high": 69.5,
-   "gtd_count": 2
+   "high": 69.1,
+   "gtd_count": 1
   },
   "expected_margin": 5.61,
   "expected_score": {
@@ -9912,15 +9912,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Terrence Shannon Jr",
-     "mpg": 23.3,
-     "value": 2.2,
-     "status": "Questionable",
-     "ppg": 12.6
-    }
-   ],
+   "home": [],
    "away": [
     {
      "player": "Collin Gillespie",
@@ -10165,7 +10157,15 @@
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Terrence Shannon Jr",
+     "mpg": 27.0,
+     "ppg": 14.5,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": []
   },
   "creation_points": {
@@ -10231,6 +10231,12 @@
     "pick": "MIN",
     "prob": 65.4,
     "reason": "Collin Gillespie (PHX) no longer out; Collin Gillespie (PHX) now questionable; Bones Hyland (MIN) now out"
+   },
+   {
+    "at": "2026-12-21T18:32-05:00",
+    "pick": "MIN",
+    "prob": 65.4,
+    "reason": "Terrence Shannon Jr (MIN) cleared to play"
    }
   ]
  },
