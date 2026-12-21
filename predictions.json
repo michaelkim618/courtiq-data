@@ -7541,28 +7541,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 46.6,
-   "away": 53.4
+   "home": 46.9,
+   "away": 53.1
   },
   "win_prob_band": {
-   "low": 46.6,
+   "low": 46.9,
    "high": 46.9,
-   "gtd_count": 1
+   "gtd_count": 0
   },
-  "expected_margin": -1.21,
+  "expected_margin": -1.11,
   "expected_score": {
-   "home": 111.4,
+   "home": 111.5,
    "away": 112.6
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 0.89,
-    "detail": "Projected minutes and player ratings (+1.27), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.38 points)"
+    "points": 0.75,
+    "detail": "Projected minutes and player ratings (+0.75), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.8,
+    "points": -0.56,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7598,6 +7598,15 @@
   },
   "absences": {
    "home": [
+    {
+     "player": "Peyton Watson",
+     "mpg": 26.4,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 10.7
+    },
     {
      "player": "Nae'Qwan Tomlin",
      "mpg": 14.5,
@@ -7684,15 +7693,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Peyton Watson",
-     "mpg": 26.4,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 10.7
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -7755,23 +7756,10 @@
      "apg": 1.7
     },
     {
-     "player": "Peyton Watson",
-     "player_id": 1631212,
-     "position": "G",
-     "starter": true,
-     "games": 25,
-     "starts": 25,
-     "start_rate": 100,
-     "mpg": 27.1,
-     "ppg": 11.3,
-     "rpg": 4.2,
-     "apg": 2.0
-    },
-    {
      "player": "Sam Merrill",
      "player_id": 1630241,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 23,
      "starts": 0,
      "start_rate": 0,
@@ -7805,6 +7793,19 @@
      "ppg": 11.7,
      "rpg": 2.5,
      "apg": 1.6
+    },
+    {
+     "player": "Tyrese Proctor",
+     "player_id": 1642878,
+     "position": "G",
+     "starter": false,
+     "games": 26,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 18.6,
+     "ppg": 7.1,
+     "rpg": 2.6,
+     "apg": 2.0
     }
    ],
    "away": [
@@ -7995,6 +7996,12 @@
     "pick": "NYK",
     "prob": 53.4,
     "reason": "Ernest Udeh Jr. (CLE) now out; Khalifa Diop (CLE) now out; Zack Austin (CLE) now out; Peyton Watson (CLE) now questionable"
+   },
+   {
+    "at": "2026-12-21T18:17-05:00",
+    "pick": "NYK",
+    "prob": 53.1,
+    "reason": "Peyton Watson (CLE) now out"
    }
   ]
  },
