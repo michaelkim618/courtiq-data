@@ -7413,7 +7413,7 @@
   },
   "tip_et": "2026-12-21T19:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "6:45 PM ET"
   },
   "pick_updates": [
    {
@@ -7964,7 +7964,7 @@
   },
   "tip_et": "2026-12-21T19:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "6:45 PM ET"
   },
   "pick_updates": [
    {
@@ -8521,7 +8521,7 @@
   },
   "tip_et": "2026-12-21T19:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "6:45 PM ET"
   },
   "pick_updates": [
    {
@@ -9773,28 +9773,28 @@
    "streak": 4
   },
   "win_prob": {
-   "home": 65.4,
-   "away": 34.6
+   "home": 68.9,
+   "away": 31.1
   },
   "win_prob_band": {
-   "low": 65.4,
-   "high": 69.1,
-   "gtd_count": 1
+   "low": 68.9,
+   "high": 68.9,
+   "gtd_count": 0
   },
-  "expected_margin": 5.61,
+  "expected_margin": 6.98,
   "expected_score": {
-   "home": 115.2,
-   "away": 109.6
+   "home": 115.9,
+   "away": 108.9
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 3.76,
-    "detail": "Projected minutes and player ratings (+3.76), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
+    "points": 5.26,
+    "detail": "Projected minutes and player ratings (+5.26), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.64,
+    "points": 0.51,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -9908,20 +9908,30 @@
      "cost": -0.07,
      "no_minutes": false,
      "ppg": 2.7
+    },
+    {
+     "player": "Collin Gillespie",
+     "mpg": 24.3,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 9.4
+    },
+    {
+     "player": "Drew Timme",
+     "status": "Out",
+     "mpg": 2.8,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ]
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Collin Gillespie",
-     "mpg": 24.3,
-     "value": 0.0,
-     "status": "Doubtful",
-     "ppg": 9.4
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -10089,23 +10099,10 @@
      "apg": 0.9
     },
     {
-     "player": "Collin Gillespie",
-     "player_id": 1631221,
-     "position": "G",
-     "starter": true,
-     "games": 25,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 25.7,
-     "ppg": 10.4,
-     "rpg": 3.3,
-     "apg": 3.9
-    },
-    {
      "player": "Oso Ighodaro",
      "player_id": 1642345,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 26,
      "starts": 0,
      "start_rate": 0,
@@ -10139,6 +10136,19 @@
      "ppg": 7.0,
      "rpg": 1.7,
      "apg": 1.4
+    },
+    {
+     "player": "Ryan Dunn",
+     "player_id": 1642346,
+     "position": "F",
+     "starter": false,
+     "games": 28,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 16.2,
+     "ppg": 4.1,
+     "rpg": 4.0,
+     "apg": 1.1
     }
    ]
   },
@@ -10237,6 +10247,12 @@
     "pick": "MIN",
     "prob": 65.4,
     "reason": "Terrence Shannon Jr (MIN) cleared to play"
+   },
+   {
+    "at": "2026-12-21T18:47-05:00",
+    "pick": "MIN",
+    "prob": 68.9,
+    "reason": "Collin Gillespie (PHX) now out; Drew Timme (PHX) now out"
    }
   ]
  },
