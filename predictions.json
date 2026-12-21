@@ -7700,28 +7700,28 @@
    "streak": -3
   },
   "win_prob": {
-   "home": 33.6,
-   "away": 66.4
+   "home": 32.8,
+   "away": 67.2
   },
   "win_prob_band": {
    "low": 32.8,
-   "high": 58.3,
-   "gtd_count": 3
+   "high": 32.8,
+   "gtd_count": 0
   },
-  "expected_margin": -5.98,
+  "expected_margin": -6.31,
   "expected_score": {
-   "home": 111.2,
-   "away": 117.1
+   "home": 111.0,
+   "away": 117.3
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -8.25,
-    "detail": "Projected minutes and player ratings (-8.33), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, +0.08 points)"
+    "points": -8.55,
+    "detail": "Projected minutes and player ratings (-8.61), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, +0.06 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.22,
+    "points": -0.25,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7844,34 +7844,21 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 4.2
+    },
+    {
+     "player": "De'Anthony Melton",
+     "mpg": 22.3,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 8.8
     }
    ]
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Stephen Curry",
-     "mpg": 25.0,
-     "value": 14.0,
-     "status": "Questionable",
-     "ppg": 25.1
-    },
-    {
-     "player": "De'Anthony Melton",
-     "mpg": 22.3,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 8.8
-    },
-    {
-     "player": "Gui Santos",
-     "mpg": 20.3,
-     "value": 0.0,
-     "status": "Probable",
-     "ppg": 8.6
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -8052,19 +8039,6 @@
      "apg": 1.0
     },
     {
-     "player": "De'Anthony Melton",
-     "player_id": 1629001,
-     "position": "G",
-     "starter": false,
-     "games": 24,
-     "starts": 6,
-     "start_rate": 25,
-     "mpg": 23.2,
-     "ppg": 10.0,
-     "rpg": 3.8,
-     "apg": 3.2
-    },
-    {
      "player": "Will Richard",
      "player_id": 1642954,
      "position": "G",
@@ -8089,6 +8063,19 @@
      "ppg": 11.0,
      "rpg": 2.0,
      "apg": 2.0
+    },
+    {
+     "player": "Georges Niang",
+     "player_id": 1627777,
+     "position": "F",
+     "starter": false,
+     "games": 27,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 18.1,
+     "ppg": 6.3,
+     "rpg": 2.6,
+     "apg": 1.3
     }
    ]
   },
@@ -8108,7 +8095,15 @@
   },
   "returning_players": {
    "home": [],
-   "away": []
+   "away": [
+    {
+     "player": "Stephen Curry",
+     "mpg": 27.9,
+     "ppg": 28.5,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": 0.0,
@@ -8179,6 +8174,12 @@
     "pick": "GSW",
     "prob": 66.4,
     "reason": "Tyler Herro (MIL) now out"
+   },
+   {
+    "at": "2026-12-20T19:17-05:00",
+    "pick": "GSW",
+    "prob": 67.2,
+    "reason": "De'Anthony Melton (GSW) now out; Gui Santos (GSW) cleared to play; Stephen Curry (GSW) cleared to play"
    }
   ]
  },
