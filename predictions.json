@@ -7030,28 +7030,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 49.9,
-   "away": 50.1
+   "home": 50.7,
+   "away": 49.3
   },
   "win_prob_band": {
-   "low": 49.9,
-   "high": 50.1,
+   "low": 50.7,
+   "high": 51.1,
    "gtd_count": 1
   },
-  "expected_margin": -0.02,
+  "expected_margin": 0.25,
   "expected_score": {
-   "home": 109.3,
-   "away": 109.3
+   "home": 109.4,
+   "away": 109.1
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -0.3,
-    "detail": "Projected minutes and player ratings (-0.16), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.14 points)"
+    "points": -0.05,
+    "detail": "Projected minutes and player ratings (+0.09), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.14 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.07,
+    "points": -0.05,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7138,15 +7138,6 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 2.2
-    },
-    {
-     "player": "Caleb Love",
-     "status": "Out",
-     "mpg": 9.15,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
     }
    ]
   },
@@ -7382,7 +7373,7 @@
   },
   "actual_score": null,
   "actual_winner": null,
-  "model_winner": "Philadelphia 76ers",
+  "model_winner": "Charlotte Hornets",
   "model_correct": null,
   "model_version": "nba-v2.6",
   "data_through": "2026-12-20",
@@ -7403,28 +7394,28 @@
    "away": 0.0
   },
   "transition_preview": {
-   "team": "CHA",
-   "opponent": "PHI",
+   "team": "PHI",
+   "opponent": "CHA",
    "games": [
-    27,
-    28
+    28,
+    27
    ],
-   "scored": 9.8,
-   "allowed": 15.6,
+   "scored": 16.5,
+   "allowed": 12.8,
    "league": 13.7,
    "supported": false,
-   "steals": 7.1,
-   "stolen_from_opponent": 6.5,
-   "opponent_turnovers": 12.2,
+   "steals": 8.1,
+   "stolen_from_opponent": 8.6,
+   "opponent_turnovers": 17.2,
    "creator": {
-    "player": "Coby White",
+    "player": "LeBron James",
     "guards": [
-     "Grayson Allen",
-     "Dennis Schröder"
+     "Tyrese Maxey",
+     "VJ Edgecombe"
     ],
-    "games": 8,
-    "minutes": 28.1,
-    "assists": 4.6
+    "games": 20,
+    "minutes": 32.9,
+    "assists": 6.5
    }
   },
   "tip_et": "2026-12-21T19:00-05:00",
@@ -7443,6 +7434,12 @@
     "pick": "PHI",
     "prob": 50.1,
     "reason": "Rayan Rupert (PHI) now out; pick flipped to PHI"
+   },
+   {
+    "at": "2026-12-21T17:03-05:00",
+    "pick": "CHA",
+    "prob": 50.7,
+    "reason": "Caleb Love (PHI) no longer out; pick flipped to CHA"
    }
   ]
  },
@@ -8652,28 +8649,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 44.5,
-   "away": 55.5
+   "home": 37.1,
+   "away": 62.9
   },
   "win_prob_band": {
    "low": 35.6,
-   "high": 51.6,
-   "gtd_count": 3
+   "high": 44.5,
+   "gtd_count": 2
   },
-  "expected_margin": -1.97,
+  "expected_margin": -4.67,
   "expected_score": {
-   "home": 111.1,
-   "away": 113.0
+   "home": 109.7,
+   "away": 114.4
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -3.02,
-    "detail": "Projected minutes and player ratings (-3.20), latest comparable games (0 home, 4 away; up to five, 50% weight and capped at 3 points, +0.19 points)"
+    "points": -5.87,
+    "detail": "Projected minutes and player ratings (-6.06), latest comparable games (0 home, 4 away; up to five, 50% weight and capped at 3 points, +0.19 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.64,
+    "points": -0.49,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -8740,6 +8737,15 @@
      "cost": -0.42,
      "no_minutes": false,
      "ppg": 15.6
+    },
+    {
+     "player": "Day'Ron Sharpe",
+     "mpg": 25.1,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 8.9
     }
    ],
    "away": [
@@ -8798,13 +8804,6 @@
      "value": 0.9,
      "status": "Probable",
      "ppg": 10.7
-    },
-    {
-     "player": "Day'Ron Sharpe",
-     "mpg": 25.1,
-     "value": 0.0,
-     "status": "Doubtful",
-     "ppg": 8.9
     }
    ],
    "away": [
@@ -8851,19 +8850,6 @@
      "apg": 1.9
     },
     {
-     "player": "Day'Ron Sharpe",
-     "player_id": 1630549,
-     "position": "C",
-     "starter": true,
-     "games": 28,
-     "starts": 28,
-     "start_rate": 100,
-     "mpg": 25.8,
-     "ppg": 9.1,
-     "rpg": 8.0,
-     "apg": 3.9
-    },
-    {
      "player": "Egor Dëmin",
      "player_id": 1642856,
      "position": "G",
@@ -8893,7 +8879,7 @@
      "player": "Danny Wolf",
      "player_id": 1642874,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 23,
      "starts": 0,
      "start_rate": 0,
@@ -8927,6 +8913,19 @@
      "ppg": 8.8,
      "rpg": 3.2,
      "apg": 1.5
+    },
+    {
+     "player": "Grant Nelson",
+     "player_id": 1641761,
+     "position": "F",
+     "starter": false,
+     "games": 12,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 15.2,
+     "ppg": 2.9,
+     "rpg": 3.2,
+     "apg": 2.2
     }
    ],
    "away": [
@@ -9116,6 +9115,12 @@
     "pick": "POR",
     "prob": 55.5,
     "reason": "Mikel Brown Jr. (BKN) now out; Trey Murphy III (BKN) now out; Day'Ron Sharpe (BKN) now questionable; Egor Demin (BKN) now questionable"
+   },
+   {
+    "at": "2026-12-21T17:03-05:00",
+    "pick": "POR",
+    "prob": 62.9,
+    "reason": "Day'Ron Sharpe (BKN) now out"
    }
   ]
  },
