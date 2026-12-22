@@ -6867,8 +6867,8 @@
   },
   "win_prob_band": {
    "low": 46.0,
-   "high": 50.7,
-   "gtd_count": 3
+   "high": 49.1,
+   "gtd_count": 2
   },
   "expected_margin": -1.03,
   "expected_score": {
@@ -6997,12 +6997,6 @@
      "player": "Tre Johnson",
      "status": "Questionable",
      "mpg": 17.22,
-     "value": 0.0
-    },
-    {
-     "player": "Will Riley",
-     "status": "Questionable",
-     "mpg": 20.81,
      "value": 0.0
     }
    ],
@@ -7327,6 +7321,12 @@
     "pick": "TOR",
     "prob": 52.9,
     "reason": "Model v2.7: fatigue based on rest, travel, prior rotation minutes and overtime"
+   },
+   {
+    "at": "2026-12-22T15:02-05:00",
+    "pick": "TOR",
+    "prob": 52.9,
+    "reason": "Will Riley (WAS) cleared to play"
    }
   ]
  },
@@ -7433,9 +7433,9 @@
    "away": 51.2
   },
   "win_prob_band": {
-   "low": 48.8,
+   "low": 47.1,
    "high": 48.9,
-   "gtd_count": 1
+   "gtd_count": 2
   },
   "expected_margin": -0.43,
   "expected_score": {
@@ -7598,7 +7598,15 @@
      "value": 0.0
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "John Collins",
+     "mpg": 25.1,
+     "value": 0.7,
+     "status": "Questionable",
+     "ppg": 11.9
+    }
+   ]
   },
   "lineups": {
    "season": "2026-27",
@@ -7911,6 +7919,12 @@
     "pick": "DET",
     "prob": 51.2,
     "reason": "Model v2.7: fatigue based on rest, travel, prior rotation minutes and overtime"
+   },
+   {
+    "at": "2026-12-22T15:02-05:00",
+    "pick": "DET",
+    "prob": 51.2,
+    "reason": "John Collins (DET) now questionable"
    }
   ]
  },
