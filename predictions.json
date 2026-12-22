@@ -11453,28 +11453,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 78.5,
-   "away": 21.5
+   "home": 78.7,
+   "away": 21.3
   },
   "win_prob_band": {
-   "low": 78.5,
-   "high": 78.9,
-   "gtd_count": 2
+   "low": 78.7,
+   "high": 78.7,
+   "gtd_count": 0
   },
-  "expected_margin": 11.16,
+  "expected_margin": 11.25,
   "expected_score": {
-   "home": 119.8,
-   "away": 108.7
+   "home": 119.9,
+   "away": 108.6
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
     "points": 6.97,
-    "detail": "Projected minutes and player ratings (+7.27), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -0.31 points)"
+    "detail": "Projected minutes and player ratings (+7.24), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -0.27 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.49,
+    "points": 0.58,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -11531,6 +11531,15 @@
      "ppg": 19.4
     },
     {
+     "player": "T.J. McConnell",
+     "mpg": 14.9,
+     "nth_out": 1,
+     "value": 0.7,
+     "cost": -0.14,
+     "no_minutes": false,
+     "ppg": 7.3
+    },
+    {
      "player": "Ben Sheppard",
      "mpg": 21.2,
      "nth_out": 1,
@@ -11561,20 +11570,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "T.J. McConnell",
-     "status": "Questionable",
-     "mpg": 16.12,
-     "value": 0.0
-    },
-    {
-     "player": "Johnny Furphy",
-     "status": "Questionable",
-     "mpg": 7.48,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -11803,10 +11799,10 @@
   "data_through": "2026-12-20",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 11.42,
+   "expected_margin": 11.56,
    "win_prob": {
-    "home": 78.4,
-    "away": 21.6
+    "home": 78.7,
+    "away": 21.3
    }
   },
   "returning_players": {
@@ -11895,6 +11891,12 @@
     "pick": "LAL",
     "prob": 78.5,
     "reason": "Matisse Thybulle (LAL) cleared to play"
+   },
+   {
+    "at": "2026-12-21T21:17-05:00",
+    "pick": "LAL",
+    "prob": 78.7,
+    "reason": "T.J. McConnell (IND) now out; Johnny Furphy (IND) cleared to play"
    }
   ]
  },
