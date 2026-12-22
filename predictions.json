@@ -9082,7 +9082,7 @@
   },
   "tip_et": "2026-12-21T19:30-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:15 PM ET"
   },
   "pick_updates": [
    {
@@ -9626,7 +9626,7 @@
   },
   "tip_et": "2026-12-21T19:30-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:15 PM ET"
   },
   "pick_updates": [
    {
@@ -10354,28 +10354,28 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 42.1,
-   "away": 57.9
+   "home": 41.7,
+   "away": 58.3
   },
   "win_prob_band": {
    "low": 38.6,
-   "high": 48.5,
-   "gtd_count": 4
+   "high": 48.6,
+   "gtd_count": 2
   },
-  "expected_margin": -2.83,
+  "expected_margin": -2.96,
   "expected_score": {
-   "home": 112.2,
-   "away": 115.0
+   "home": 112.1,
+   "away": 115.1
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -3.02,
-    "detail": "Projected minutes and player ratings (-3.48), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, +0.46 points)"
+    "points": -3.16,
+    "detail": "Projected minutes and player ratings (-3.58), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, +0.42 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.01,
+    "points": -1.0,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -10474,25 +10474,20 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": true
+    },
+    {
+     "player": "Jahmai Mashack",
+     "status": "Out",
+     "mpg": 14.12,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Michael Porter Jr.",
-     "mpg": 32.5,
-     "value": 6.0,
-     "status": "Questionable",
-     "ppg": 20.4
-    },
-    {
-     "player": "Trendon Watford",
-     "status": "Questionable",
-     "mpg": 16.76,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": [
     {
      "player": "Cameron Boozer",
@@ -10743,7 +10738,15 @@
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Michael Porter Jr.",
+     "mpg": 34.9,
+     "ppg": 21.6,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": []
   },
   "creation_points": {
@@ -10790,6 +10793,12 @@
     "pick": "MEM",
     "prob": 57.9,
     "reason": "Cameron Boozer (MEM) no longer out; Cameron Boozer (MEM) now questionable; Isaiah Stewart (MEM) now questionable; Lawson Lovering (MEM) cleared to play; Trendon Watford (NOP) no longer out; Michael Porter Jr. (NOP) now questionable; Trendon Watford (NOP) now questionable"
+   },
+   {
+    "at": "2026-12-21T19:17-05:00",
+    "pick": "MEM",
+    "prob": 58.3,
+    "reason": "Jahmai Mashack (MEM) now out; Michael Porter Jr. (NOP) cleared to play; Trendon Watford (NOP) cleared to play"
    }
   ]
  },
@@ -11557,15 +11566,15 @@
    ],
    "away": [
     {
-     "player": "Johnny Furphy",
-     "status": "Questionable",
-     "mpg": 7.48,
-     "value": 0.0
-    },
-    {
      "player": "T.J. McConnell",
      "status": "Questionable",
      "mpg": 16.12,
+     "value": 0.0
+    },
+    {
+     "player": "Johnny Furphy",
+     "status": "Questionable",
+     "mpg": 7.48,
      "value": 0.0
     }
    ]
