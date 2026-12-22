@@ -7435,15 +7435,15 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 48.8,
-   "away": 51.2
+   "home": 48.9,
+   "away": 51.1
   },
   "win_prob_band": {
-   "low": 47.1,
+   "low": 47.2,
    "high": 48.9,
-   "gtd_count": 2
+   "gtd_count": 1
   },
-  "expected_margin": -0.43,
+  "expected_margin": -0.38,
   "expected_score": {
    "home": 110.2,
    "away": 110.6
@@ -7451,12 +7451,12 @@
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -2.68,
-    "detail": "Projected minutes and player ratings (-2.87), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, +0.19 points)"
+    "points": -2.71,
+    "detail": "Projected minutes and player ratings (-2.90), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, +0.19 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.15,
+    "points": -0.07,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7548,6 +7548,15 @@
      "ppg": 8.8
     },
     {
+     "player": "Jaylin Williams",
+     "mpg": 17.3,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 2.7
+    },
+    {
      "player": "Thomas Sorber",
      "mpg": 0.0,
      "nth_out": 1,
@@ -7596,14 +7605,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Jaylin Williams",
-     "status": "Questionable",
-     "mpg": 17.58,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": [
     {
      "player": "John Collins",
@@ -7700,19 +7702,6 @@
      "apg": 1.6
     },
     {
-     "player": "Jaylin Williams",
-     "player_id": 1631119,
-     "position": "F",
-     "starter": false,
-     "games": 12,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 17.2,
-     "ppg": 2.8,
-     "rpg": 4.1,
-     "apg": 1.4
-    },
-    {
      "player": "Micah Peavy",
      "player_id": 1642877,
      "position": "G",
@@ -7724,6 +7713,19 @@
      "ppg": 3.2,
      "rpg": 3.6,
      "apg": 0.5
+    },
+    {
+     "player": "Josh Dix",
+     "player_id": 1643717,
+     "position": "G",
+     "starter": false,
+     "games": 12,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 15.8,
+     "ppg": 2.7,
+     "rpg": 1.6,
+     "apg": 0.9
     }
    ],
    "away": [
@@ -7875,8 +7877,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -0.43,
-   "p_home": 48.8
+   "margin": -0.38,
+   "p_home": 48.9
   },
   "transition_preview": {
    "team": "OKC",
@@ -7931,6 +7933,12 @@
     "pick": "DET",
     "prob": 51.2,
     "reason": "John Collins (DET) now questionable"
+   },
+   {
+    "at": "2026-12-22T18:17-05:00",
+    "pick": "DET",
+    "prob": 51.1,
+    "reason": "Jaylin Williams (OKC) now out"
    }
   ]
  },
