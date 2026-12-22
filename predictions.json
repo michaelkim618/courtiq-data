@@ -10354,28 +10354,28 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 41.7,
-   "away": 58.3
+   "home": 41.2,
+   "away": 58.8
   },
   "win_prob_band": {
-   "low": 38.6,
-   "high": 48.6,
-   "gtd_count": 2
+   "low": 41.2,
+   "high": 41.2,
+   "gtd_count": 0
   },
-  "expected_margin": -2.96,
+  "expected_margin": -3.13,
   "expected_score": {
    "home": 112.1,
-   "away": 115.1
+   "away": 115.2
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -3.16,
-    "detail": "Projected minutes and player ratings (-3.58), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, +0.42 points)"
+    "points": -3.26,
+    "detail": "Projected minutes and player ratings (-3.26), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.0,
+    "points": -1.07,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -10387,6 +10387,11 @@
     "label": "Back-to-Back",
     "points": 0.0,
     "detail": "New Orleans Pelicans on no rest, Memphis Grizzlies on no rest"
+   },
+   {
+    "label": "Returning Players",
+    "points": 0,
+    "detail": "Confirmed rotation minutes: Cameron Boozer 30.6 min"
    }
   ],
   "ratings": {
@@ -10488,21 +10493,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Cameron Boozer",
-     "mpg": 28.8,
-     "value": 3.2,
-     "status": "Questionable",
-     "ppg": 16.1
-    },
-    {
-     "player": "Isaiah Stewart",
-     "status": "Questionable",
-     "mpg": 20.28,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -10747,7 +10738,15 @@
      "minutes_limit": null
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Cameron Boozer",
+     "mpg": 30.6,
+     "ppg": 16.1,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": 0.0,
@@ -10799,6 +10798,12 @@
     "pick": "MEM",
     "prob": 58.3,
     "reason": "Jahmai Mashack (MEM) now out; Michael Porter Jr. (NOP) cleared to play; Trendon Watford (NOP) cleared to play"
+   },
+   {
+    "at": "2026-12-21T19:32-05:00",
+    "pick": "MEM",
+    "prob": 58.8,
+    "reason": "Cameron Boozer (MEM) cleared to play; Isaiah Stewart (MEM) cleared to play"
    }
   ]
  },
