@@ -6862,28 +6862,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 47.1,
-   "away": 52.9
+   "home": 49.1,
+   "away": 50.9
   },
   "win_prob_band": {
-   "low": 46.0,
+   "low": 48.0,
    "high": 49.1,
-   "gtd_count": 2
+   "gtd_count": 1
   },
-  "expected_margin": -1.03,
+  "expected_margin": -0.31,
   "expected_score": {
-   "home": 111.2,
-   "away": 112.2
+   "home": 111.5,
+   "away": 111.8
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -4.22,
-    "detail": "Projected minutes and player ratings (-3.71), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.51 points)"
+    "points": -3.43,
+    "detail": "Projected minutes and player ratings (-2.92), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.51 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.73,
+    "points": -0.8,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -6894,7 +6894,7 @@
    {
     "label": "Back-to-Back",
     "points": 0.0,
-    "detail": "WAS: 2 days since last game, 203 miles, top five averaged 34.0 min, fatigue -0.00 pts; TOR: 2 days since last game, 350 miles, top five averaged 31.0 min, fatigue -0.00 pts"
+    "detail": "WAS: 2 days since last game, 203 miles, top five averaged 34.0 min, fatigue -0.00 pts; TOR: 2 days since last game, 350 miles, top five averaged 31.6 min, fatigue -0.00 pts"
    },
    {
     "label": "Missing Rotation Scorers",
@@ -6981,6 +6981,15 @@
      "ppg": 5.1
     },
     {
+     "player": "Jakob Poeltl",
+     "mpg": 25.5,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 10.2
+    },
+    {
      "player": "Jaden Bradley",
      "status": "Out",
      "mpg": 7.49,
@@ -7000,15 +7009,7 @@
      "value": 0.0
     }
    ],
-   "away": [
-    {
-     "player": "Jakob Poeltl",
-     "mpg": 25.5,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 10.2
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -7150,19 +7151,6 @@
      "apg": 7.2
     },
     {
-     "player": "Jakob Poeltl",
-     "player_id": 1627751,
-     "position": "C",
-     "starter": true,
-     "games": 25,
-     "starts": 25,
-     "start_rate": 100,
-     "mpg": 25.9,
-     "ppg": 10.6,
-     "rpg": 7.3,
-     "apg": 1.7
-    },
-    {
      "player": "Ja'Kobe Walter",
      "player_id": 1642266,
      "position": "G",
@@ -7192,7 +7180,7 @@
      "player": "Jamal Shead",
      "player_id": 1642347,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 28,
      "starts": 0,
      "start_rate": 0,
@@ -7225,6 +7213,19 @@
      "mpg": 20.1,
      "ppg": 6.4,
      "rpg": 4.1,
+     "apg": 0.8
+    },
+    {
+     "player": "Alijah Martin",
+     "player_id": 1642918,
+     "position": "G",
+     "starter": false,
+     "games": 26,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 13.2,
+     "ppg": 5.1,
+     "rpg": 2.1,
      "apg": 0.8
     }
    ]
@@ -7264,15 +7265,15 @@
     "away": {
      "gap": 2,
      "travel_miles": 350,
-     "prior_top5_minutes": 31.0,
+     "prior_top5_minutes": 31.6,
      "overtime": false,
      "penalty": 0.0
     }
    }
   },
   "v2_6_comparison": {
-   "margin": -1.03,
-   "p_home": 47.1
+   "margin": -0.31,
+   "p_home": 49.1
   },
   "transition_preview": {
    "team": "WAS",
@@ -7327,6 +7328,12 @@
     "pick": "TOR",
     "prob": 52.9,
     "reason": "Will Riley (WAS) cleared to play"
+   },
+   {
+    "at": "2026-12-22T17:47-05:00",
+    "pick": "TOR",
+    "prob": 50.9,
+    "reason": "Jakob Poeltl (TOR) now out"
    }
   ]
  },
