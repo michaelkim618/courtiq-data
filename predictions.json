@@ -9481,7 +9481,7 @@
   "win_prob_band": {
    "low": 31.4,
    "high": 35.9,
-   "gtd_count": 3
+   "gtd_count": 4
   },
   "expected_margin": -5.5,
   "expected_score": {
@@ -9558,8 +9558,7 @@
      "value": 6.3,
      "cost": -1.33,
      "no_minutes": false,
-     "ppg": 19.9,
-     "source": "espn"
+     "ppg": 19.9
     },
     {
      "player": "Jett Howard",
@@ -9568,8 +9567,16 @@
      "value": 0.5,
      "cost": -0.11,
      "no_minutes": false,
-     "ppg": 3.0,
-     "source": "espn"
+     "ppg": 3.0
+    },
+    {
+     "player": "Tobi Lawal",
+     "mpg": 7.8,
+     "nth_out": 1,
+     "value": 0.4,
+     "cost": -0.09,
+     "no_minutes": false,
+     "ppg": 3.9
     },
     {
      "player": "P.J. Washington",
@@ -9578,8 +9585,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 13.0,
-     "source": "espn"
+     "ppg": 13.0
     },
     {
      "player": "Dereck Lively II",
@@ -9587,17 +9593,7 @@
      "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
-     "no_minutes": true,
-     "source": "espn"
-    },
-    {
-     "player": "Tarik Biberovic",
-     "mpg": 0.0,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": true,
-     "source": "espn"
+     "no_minutes": true
     }
    ]
   },
@@ -9611,19 +9607,27 @@
      "ppg": 14.0
     },
     {
-     "player": "Leaky Black",
-     "status": "Doubtful",
-     "mpg": 14.93,
-     "value": 0.0
-    },
-    {
      "player": "Daeqwon Plowden",
      "status": "Questionable",
      "mpg": 9.47,
      "value": 0.0
+    },
+    {
+     "player": "Leaky Black",
+     "status": "Doubtful",
+     "mpg": 14.93,
+     "value": 0.0
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Naji Marshall",
+     "mpg": 22.4,
+     "value": 0.5,
+     "status": "Questionable",
+     "ppg": 10.5
+    }
+   ]
   },
   "lineups": {
    "season": "2026-27",
@@ -9852,10 +9856,10 @@
   "data_through": "2026-12-22",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -6.48,
+   "expected_margin": -6.39,
    "win_prob": {
-    "home": 32.8,
-    "away": 67.2
+    "home": 33.0,
+    "away": 67.0
    }
   },
   "returning_players": {
@@ -9930,6 +9934,12 @@
     "pick": "DAL",
     "prob": 65.1,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-23T16:02-05:00",
+    "pick": "DAL",
+    "prob": 65.1,
+    "reason": "Tobi Lawal (DAL) now out; Tarik Biberovic (DAL) no longer out; Naji Marshall (DAL) now questionable"
    }
   ]
  },
@@ -10032,28 +10042,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 44.6,
-   "away": 55.4
+   "home": 49.0,
+   "away": 51.0
   },
   "win_prob_band": {
-   "low": 44.6,
-   "high": 63.1,
-   "gtd_count": 2
+   "low": 42.8,
+   "high": 62.3,
+   "gtd_count": 3
   },
-  "expected_margin": -1.92,
+  "expected_margin": -0.34,
   "expected_score": {
-   "home": 111.4,
-   "away": 113.3
+   "home": 112.2,
+   "away": 112.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -5.75,
-    "detail": "Projected minutes and player ratings (-5.64), latest comparable games (0 home, 4 away; up to five, 50% weight and capped at 3 points, -0.11 points)"
+    "points": -4.25,
+    "detail": "Projected minutes and player ratings (-4.18), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, -0.07 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.32,
+    "points": -0.24,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -10143,8 +10153,7 @@
      "value": 6.0,
      "cost": -1.27,
      "no_minutes": false,
-     "ppg": 19.5,
-     "source": "espn"
+     "ppg": 19.5
     },
     {
      "player": "Kristaps Porzingis",
@@ -10153,8 +10162,7 @@
      "value": 5.8,
      "cost": -1.22,
      "no_minutes": false,
-     "ppg": 16.4,
-     "source": "espn"
+     "ppg": 16.4
     },
     {
      "player": "Moses Moody",
@@ -10163,18 +10171,7 @@
      "value": 0.9,
      "cost": -0.19,
      "no_minutes": false,
-     "ppg": 12.2,
-     "source": "espn"
-    },
-    {
-     "player": "Draymond Green",
-     "mpg": 24.9,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": false,
-     "ppg": 4.2,
-     "source": "espn"
+     "ppg": 12.2
     },
     {
      "player": "De'Anthony Melton",
@@ -10183,8 +10180,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 8.8,
-     "source": "espn"
+     "ppg": 8.8
     }
    ]
   },
@@ -10199,10 +10195,16 @@
      "ppg": 24.8
     },
     {
-     "player": "Al Horford",
+     "player": "Draymond Green",
+     "mpg": 24.9,
+     "value": 0.0,
      "status": "Questionable",
-     "source": "espn",
-     "mpg": 15.97,
+     "ppg": 4.2
+    },
+    {
+     "player": "Charles Bassey",
+     "status": "Probable",
+     "mpg": 22.37,
      "value": 0.0
     }
    ]
@@ -10360,6 +10362,19 @@
      "apg": 4.1
     },
     {
+     "player": "Draymond Green",
+     "player_id": 203110,
+     "position": "F",
+     "starter": true,
+     "games": 21,
+     "starts": 21,
+     "start_rate": 100,
+     "mpg": 26.0,
+     "ppg": 4.1,
+     "rpg": 4.6,
+     "apg": 6.0
+    },
+    {
      "player": "Gui Santos",
      "player_id": 1630611,
      "position": "F",
@@ -10376,7 +10391,7 @@
      "player": "Graham Ike",
      "player_id": 1643633,
      "position": "F",
-     "starter": true,
+     "starter": false,
      "games": 17,
      "starts": 8,
      "start_rate": 47,
@@ -10410,19 +10425,6 @@
      "ppg": 6.2,
      "rpg": 2.4,
      "apg": 1.1
-    },
-    {
-     "player": "Charles Bassey",
-     "player_id": 1629646,
-     "position": "F",
-     "starter": false,
-     "games": 27,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 18.7,
-     "ppg": 9.6,
-     "rpg": 7.0,
-     "apg": 1.2
     }
    ]
   },
@@ -10468,8 +10470,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -1.09,
-   "p_home": 46.9
+   "margin": 0.49,
+   "p_home": 51.4
   },
   "transition_preview": {
    "team": "LAC",
@@ -10512,6 +10514,12 @@
     "pick": "GSW",
     "prob": 55.4,
     "reason": "Al Horford (GSW) no longer out; Stephen Curry (GSW) no longer out; Al Horford (GSW) now questionable; Stephen Curry (GSW) now questionable; pick flipped to GSW"
+   },
+   {
+    "at": "2026-12-23T16:02-05:00",
+    "pick": "GSW",
+    "prob": 51.0,
+    "reason": "Draymond Green (GSW) no longer out; Charles Bassey (GSW) now questionable; Draymond Green (GSW) now questionable; Al Horford (GSW) cleared to play"
    }
   ]
  }
