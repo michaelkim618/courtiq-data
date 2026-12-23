@@ -2794,7 +2794,7 @@
   },
   "tip_et": "2026-12-23T19:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "6:45 PM ET"
   },
   "pick_updates": [
    {
@@ -3351,7 +3351,7 @@
   },
   "tip_et": "2026-12-23T19:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "6:45 PM ET"
   },
   "pick_updates": [
    {
@@ -3904,7 +3904,7 @@
   },
   "tip_et": "2026-12-23T19:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "6:45 PM ET"
   },
   "pick_updates": [
    {
@@ -6674,24 +6674,24 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 74.8,
-   "away": 25.2
+   "home": 76.0,
+   "away": 24.0
   },
   "win_prob_band": {
-   "low": 69.5,
+   "low": 70.8,
    "high": 76.4,
-   "gtd_count": 4
+   "gtd_count": 2
   },
-  "expected_margin": 9.45,
+  "expected_margin": 9.98,
   "expected_score": {
-   "home": 116.3,
-   "away": 106.8
+   "home": 116.6,
+   "away": 106.6
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 1.88,
-    "detail": "Projected minutes and player ratings (+2.50), latest comparable games (5 home, 3 away; up to five, 50% weight and capped at 3 points, -0.63 points)"
+    "points": 2.41,
+    "detail": "Projected minutes and player ratings (+3.06), latest comparable games (5 home, 3 away; up to five, 50% weight and capped at 3 points, -0.64 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -6801,6 +6801,15 @@
      "ppg": 26.6
     },
     {
+     "player": "Jamison Battle",
+     "mpg": 20.1,
+     "nth_out": 1,
+     "value": 0.8,
+     "cost": -0.18,
+     "no_minutes": false,
+     "ppg": 9.8
+    },
+    {
      "player": "Trayce Jackson-Davis",
      "mpg": 10.3,
      "nth_out": 1,
@@ -6808,6 +6817,15 @@
      "cost": -0.1,
      "no_minutes": false,
      "ppg": 5.1
+    },
+    {
+     "player": "Jakob Poeltl",
+     "mpg": 25.5,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 10.2
     },
     {
      "player": "Jaden Bradley",
@@ -6837,22 +6855,7 @@
      "ppg": 9.8
     }
    ],
-   "away": [
-    {
-     "player": "Jamison Battle",
-     "mpg": 20.1,
-     "value": 0.8,
-     "status": "Questionable",
-     "ppg": 9.8
-    },
-    {
-     "player": "Jakob Poeltl",
-     "mpg": 25.5,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 10.2
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -6994,19 +6997,6 @@
      "apg": 7.2
     },
     {
-     "player": "Jakob Poeltl",
-     "player_id": 1627751,
-     "position": "C",
-     "starter": true,
-     "games": 25,
-     "starts": 25,
-     "start_rate": 100,
-     "mpg": 25.9,
-     "ppg": 10.6,
-     "rpg": 7.3,
-     "apg": 1.7
-    },
-    {
      "player": "Ja'Kobe Walter",
      "player_id": 1642266,
      "position": "G",
@@ -7036,7 +7026,7 @@
      "player": "Jamal Shead",
      "player_id": 1642347,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 29,
      "starts": 0,
      "start_rate": 0,
@@ -7044,19 +7034,6 @@
      "ppg": 7.8,
      "rpg": 1.8,
      "apg": 5.9
-    },
-    {
-     "player": "Jamison Battle",
-     "player_id": 1642419,
-     "position": "F",
-     "starter": false,
-     "games": 27,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 20.4,
-     "ppg": 9.8,
-     "rpg": 3.1,
-     "apg": 0.5
     },
     {
      "player": "Allen Graves",
@@ -7070,6 +7047,32 @@
      "ppg": 6.2,
      "rpg": 4.1,
      "apg": 0.7
+    },
+    {
+     "player": "Alijah Martin",
+     "player_id": 1642918,
+     "position": "G",
+     "starter": false,
+     "games": 27,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 13.3,
+     "ppg": 5.0,
+     "rpg": 2.2,
+     "apg": 0.7
+    },
+    {
+     "player": "Malachi Smith",
+     "player_id": 1641869,
+     "position": "G",
+     "starter": false,
+     "games": 10,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 7.8,
+     "ppg": 2.6,
+     "rpg": 0.8,
+     "apg": 0.5
     }
    ]
   },
@@ -7081,10 +7084,10 @@
   "data_through": "2026-12-22",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 12.61,
+   "expected_margin": 12.78,
    "win_prob": {
-    "home": 80.8,
-    "away": 19.2
+    "home": 81.1,
+    "away": 18.9
    }
   },
   "returning_players": {
@@ -7115,8 +7118,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 9.31,
-   "p_home": 74.5
+   "margin": 9.84,
+   "p_home": 75.7
   },
   "transition_preview": {
    "team": "TOR",
@@ -7159,6 +7162,12 @@
     "pick": "MEM",
     "prob": 74.8,
     "reason": "Jaden Bradley (TOR) now out; Jakob Poeltl (TOR) no longer out; Jakob Poeltl (TOR) now questionable; Jamison Battle (TOR) now questionable"
+   },
+   {
+    "at": "2026-12-23T18:47-05:00",
+    "pick": "MEM",
+    "prob": 76.0,
+    "reason": "Jakob Poeltl (TOR) now out; Jamison Battle (TOR) now out"
    }
   ]
  },
