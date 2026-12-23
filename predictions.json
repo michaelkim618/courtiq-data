@@ -3467,28 +3467,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 33.0,
-   "away": 67.0
+   "home": 28.9,
+   "away": 71.1
   },
   "win_prob_band": {
-   "low": 28.9,
-   "high": 33.0,
-   "gtd_count": 2
+   "low": 26.9,
+   "high": 28.9,
+   "gtd_count": 1
   },
-  "expected_margin": -6.22,
+  "expected_margin": -7.87,
   "expected_score": {
-   "home": 110.5,
-   "away": 116.8
+   "home": 109.7,
+   "away": 117.6
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -5.95,
-    "detail": "Projected minutes and player ratings (-5.79), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -0.16 points)"
+    "points": -7.4,
+    "detail": "Projected minutes and player ratings (-7.66), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, +0.26 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.16,
+    "points": -0.39,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -3498,8 +3498,8 @@
    },
    {
     "label": "Back-to-Back",
-    "points": -1.32,
-    "detail": "WAS: 1 days since last game, 0 miles, top five averaged 33.2 min, fatigue -1.32 pts; CLE: 2 days since last game, 305 miles, top five averaged 34.4 min, fatigue -0.00 pts"
+    "points": -1.29,
+    "detail": "WAS: 1 days since last game, 0 miles, top five averaged 31.8 min, fatigue -1.29 pts; CLE: 2 days since last game, 305 miles, top five averaged 34.4 min, fatigue -0.00 pts"
    }
   ],
   "ratings": {
@@ -3524,6 +3524,15 @@
   },
   "absences": {
    "home": [
+    {
+     "player": "Anthony Davis",
+     "mpg": 33.3,
+     "nth_out": 1,
+     "value": 8.6,
+     "cost": -1.81,
+     "no_minutes": false,
+     "ppg": 23.5
+    },
     {
      "player": "Tristan Vukcevic",
      "mpg": 13.7,
@@ -3601,15 +3610,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Anthony Davis",
-     "mpg": 33.3,
-     "value": 8.6,
-     "status": "Questionable",
-     "ppg": 23.5
-    }
-   ],
+   "home": [],
    "away": [
     {
      "player": "Peyton Watson",
@@ -3627,19 +3628,6 @@
     "away": 30
    },
    "home": [
-    {
-     "player": "Anthony Davis",
-     "player_id": 203076,
-     "position": "F",
-     "starter": true,
-     "games": 26,
-     "starts": 26,
-     "start_rate": 100,
-     "mpg": 34.6,
-     "ppg": 24.3,
-     "rpg": 11.3,
-     "apg": 2.5
-    },
     {
      "player": "Trae Young",
      "player_id": 1629027,
@@ -3696,7 +3684,7 @@
      "player": "AJ Dybantsa",
      "player_id": 1643407,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 26,
      "starts": 0,
      "start_rate": 0,
@@ -3730,6 +3718,19 @@
      "ppg": 4.2,
      "rpg": 1.4,
      "apg": 1.5
+    },
+    {
+     "player": "Khris Middleton",
+     "player_id": 203114,
+     "position": "F",
+     "starter": false,
+     "games": 22,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 14.2,
+     "ppg": 3.4,
+     "rpg": 1.9,
+     "apg": 1.0
     }
    ],
    "away": [
@@ -3847,10 +3848,10 @@
   "data_through": "2026-12-22",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -5.33,
+   "expected_margin": -7.14,
    "win_prob": {
-    "home": 35.7,
-    "away": 64.3
+    "home": 31.1,
+    "away": 68.9
    }
   },
   "returning_players": {
@@ -3867,9 +3868,9 @@
     "home": {
      "gap": 1,
      "travel_miles": 0,
-     "prior_top5_minutes": 33.2,
+     "prior_top5_minutes": 31.8,
      "overtime": false,
-     "penalty": 1.3166666666666664
+     "penalty": 1.2875
     },
     "away": {
      "gap": 2,
@@ -3881,8 +3882,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -7.4,
-   "p_home": 30.0
+   "margin": -9.08,
+   "p_home": 26.0
   },
   "transition_preview": {
    "team": "WAS",
@@ -3925,6 +3926,12 @@
     "pick": "CLE",
     "prob": 67.0,
     "reason": "Jaylon Tyson (CLE) now out; Norchad Omier (CLE) now out; Khalifa Diop (CLE) no longer out; Anthony Davis (WAS) now questionable"
+   },
+   {
+    "at": "2026-12-23T18:02-05:00",
+    "pick": "CLE",
+    "prob": 71.1,
+    "reason": "Anthony Davis (WAS) now out"
    }
   ]
  },
