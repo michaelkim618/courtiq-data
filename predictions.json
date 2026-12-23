@@ -2339,33 +2339,33 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 61.6,
-   "away": 38.4
+   "home": 59.5,
+   "away": 40.5
   },
   "win_prob_band": {
-   "low": 61.6,
-   "high": 61.6,
+   "low": 59.5,
+   "high": 59.5,
    "gtd_count": 0
   },
-  "expected_margin": 4.16,
+  "expected_margin": 3.38,
   "expected_score": {
-   "home": 113.1,
-   "away": 108.9
+   "home": 112.7,
+   "away": 109.3
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -2.59,
-    "detail": "Projected minutes and player ratings (-2.25), latest comparable games (4 home, 5 away; up to five, 50% weight and capped at 3 points, -0.35 points)"
+    "points": -3.02,
+    "detail": "Projected minutes and player ratings (-2.62), latest comparable games (4 home, 5 away; up to five, 50% weight and capped at 3 points, -0.40 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.3,
+    "points": 0.13,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
     "label": "Home Advantage",
-    "points": 1.2,
+    "points": 1.21,
     "detail": "Fitted with the player ratings"
    },
    {
@@ -2380,7 +2380,7 @@
    },
    {
     "label": "Tier 1 Absence Adjustment",
-    "points": 1.37,
+    "points": 1.18,
     "detail": "Additional Tier 1 cost after the rotation effect"
    }
   ],
@@ -2468,8 +2468,7 @@
      "value": 8.9,
      "cost": -1.87,
      "no_minutes": false,
-     "ppg": 23.5,
-     "source": "espn"
+     "ppg": 23.5
     },
     {
      "player": "Jalen Duren",
@@ -2478,8 +2477,7 @@
      "value": 5.2,
      "cost": -1.09,
      "no_minutes": false,
-     "ppg": 17.4,
-     "source": "espn"
+     "ppg": 17.4
     },
     {
      "player": "Taurean Prince",
@@ -2488,8 +2486,16 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 2.0,
-     "source": "espn"
+     "ppg": 2.0
+    },
+    {
+     "player": "Isaac Jones",
+     "status": "Out",
+     "mpg": 2.73,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ]
   },
@@ -2758,8 +2764,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 4.14,
-   "p_home": 61.5
+   "margin": 3.36,
+   "p_home": 59.4
   },
   "transition_preview": {
    "team": "DET",
@@ -2796,6 +2802,12 @@
     "pick": "ATL",
     "prob": 61.6,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-23T15:02-05:00",
+    "pick": "ATL",
+    "prob": 59.5,
+    "reason": "Isaac Jones (DET) now out"
    }
   ]
  },
@@ -2898,33 +2910,33 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 54.7,
-   "away": 45.3
+   "home": 55.7,
+   "away": 44.3
   },
   "win_prob_band": {
-   "low": 54.7,
-   "high": 54.7,
+   "low": 55.7,
+   "high": 55.7,
    "gtd_count": 0
   },
-  "expected_margin": 1.68,
+  "expected_margin": 2.02,
   "expected_score": {
-   "home": 108.6,
-   "away": 106.9
+   "home": 108.8,
+   "away": 106.7
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 1.49,
-    "detail": "Projected minutes and player ratings (+1.25), latest comparable games (4 home, 0 away; up to five, 50% weight and capped at 3 points, +0.23 points)"
+    "points": 1.79,
+    "detail": "Projected minutes and player ratings (+1.60), latest comparable games (4 home, 0 away; up to five, 50% weight and capped at 3 points, +0.19 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.12,
+    "points": 0.15,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
     "label": "Home Advantage",
-    "points": 1.2,
+    "points": 1.21,
     "detail": "Fitted with the player ratings"
    },
    {
@@ -2986,6 +2998,15 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 5.9
+    },
+    {
+     "player": "Jase Richardson",
+     "mpg": 15.6,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.7
     },
     {
      "player": "Noah Penda",
@@ -3086,19 +3107,6 @@
      "apg": 5.0
     },
     {
-     "player": "Jase Richardson",
-     "player_id": 1642859,
-     "position": "G",
-     "starter": true,
-     "games": 19,
-     "starts": 6,
-     "start_rate": 32,
-     "mpg": 14.6,
-     "ppg": 4.3,
-     "rpg": 1.3,
-     "apg": 1.7
-    },
-    {
      "player": "Anthony Black",
      "player_id": 1641710,
      "position": "G",
@@ -3115,7 +3123,7 @@
      "player": "Tristan da Silva",
      "player_id": 1641783,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 26,
      "starts": 0,
      "start_rate": 0,
@@ -3149,6 +3157,19 @@
      "ppg": 4.5,
      "rpg": 1.1,
      "apg": 1.5
+    },
+    {
+     "player": "Jamal Cain",
+     "player_id": 1631288,
+     "position": "F",
+     "starter": false,
+     "games": 21,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 12.1,
+     "ppg": 4.0,
+     "rpg": 2.3,
+     "apg": 0.2
     }
    ],
    "away": [
@@ -3300,8 +3321,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 1.68,
-   "p_home": 54.7
+   "margin": 2.02,
+   "p_home": 55.7
   },
   "transition_preview": {
    "team": "CHA",
@@ -3338,6 +3359,12 @@
     "pick": "ORL",
     "prob": 54.7,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-23T15:02-05:00",
+    "pick": "ORL",
+    "prob": 55.7,
+    "reason": "Jase Richardson (ORL) now out"
    }
   ]
  },
@@ -3440,33 +3467,33 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 33.2,
-   "away": 66.8
+   "home": 33.0,
+   "away": 67.0
   },
   "win_prob_band": {
-   "low": 29.4,
-   "high": 33.2,
+   "low": 28.9,
+   "high": 33.0,
    "gtd_count": 2
   },
-  "expected_margin": -6.15,
+  "expected_margin": -6.22,
   "expected_score": {
-   "home": 110.6,
-   "away": 116.7
+   "home": 110.5,
+   "away": 116.8
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -5.84,
-    "detail": "Projected minutes and player ratings (-5.51), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -0.33 points)"
+    "points": -5.95,
+    "detail": "Projected minutes and player ratings (-5.79), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -0.16 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.19,
+    "points": -0.16,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
     "label": "Home Advantage",
-    "points": 1.2,
+    "points": 1.21,
     "detail": "Fitted with the player ratings"
    },
    {
@@ -3504,8 +3531,7 @@
      "value": 3.0,
      "cost": -0.63,
      "no_minutes": false,
-     "ppg": 9.1,
-     "source": "espn"
+     "ppg": 9.1
     },
     {
      "player": "Justin Champagnie",
@@ -3514,8 +3540,7 @@
      "value": 0.2,
      "cost": -0.05,
      "no_minutes": false,
-     "ppg": 8.3,
-     "source": "espn"
+     "ppg": 8.3
     },
     {
      "player": "Jamir Watkins",
@@ -3524,11 +3549,19 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 7.2,
-     "source": "espn"
+     "ppg": 7.2
     }
    ],
    "away": [
+    {
+     "player": "Jaylon Tyson",
+     "mpg": 23.4,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 8.0
+    },
     {
      "player": "Nae'Qwan Tomlin",
      "mpg": 14.5,
@@ -3537,6 +3570,15 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 5.4
+    },
+    {
+     "player": "Ernest Udeh Jr.",
+     "status": "Out",
+     "mpg": 1.12,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     },
     {
      "player": "Zack Austin",
@@ -3548,18 +3590,9 @@
      "no_minutes": false
     },
     {
-     "player": "Khalifa Diop",
+     "player": "Norchad Omier",
      "status": "Out",
-     "mpg": 1.94,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
-    },
-    {
-     "player": "Ernest Udeh Jr.",
-     "status": "Out",
-     "mpg": 1.12,
+     "mpg": 10.67,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -3568,7 +3601,15 @@
    ]
   },
   "gtd": {
-   "home": [],
+   "home": [
+    {
+     "player": "Anthony Davis",
+     "mpg": 33.3,
+     "value": 8.6,
+     "status": "Questionable",
+     "ppg": 23.5
+    }
+   ],
    "away": [
     {
      "player": "Peyton Watson",
@@ -3576,13 +3617,6 @@
      "value": 0.0,
      "status": "Questionable",
      "ppg": 10.7
-    },
-    {
-     "player": "Jaylon Tyson",
-     "mpg": 23.4,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 8.0
     }
    ]
   },
@@ -3778,19 +3812,6 @@
      "apg": 2.2
     },
     {
-     "player": "Jaylon Tyson",
-     "player_id": 1642281,
-     "position": "G",
-     "starter": false,
-     "games": 17,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 22.6,
-     "ppg": 6.6,
-     "rpg": 3.1,
-     "apg": 2.0
-    },
-    {
      "player": "Meleek Thomas",
      "player_id": 1643509,
      "position": "G",
@@ -3802,6 +3823,19 @@
      "ppg": 11.4,
      "rpg": 2.6,
      "apg": 1.7
+    },
+    {
+     "player": "Tyrese Proctor",
+     "player_id": 1642878,
+     "position": "G",
+     "starter": false,
+     "games": 26,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 18.6,
+     "ppg": 7.1,
+     "rpg": 2.6,
+     "apg": 2.0
     }
    ]
   },
@@ -3847,8 +3881,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -7.33,
-   "p_home": 30.2
+   "margin": -7.4,
+   "p_home": 30.0
   },
   "transition_preview": {
    "team": "WAS",
@@ -3885,6 +3919,12 @@
     "pick": "CLE",
     "prob": 66.8,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-23T15:02-05:00",
+    "pick": "CLE",
+    "prob": 67.0,
+    "reason": "Jaylon Tyson (CLE) now out; Norchad Omier (CLE) now out; Khalifa Diop (CLE) no longer out; Anthony Davis (WAS) now questionable"
    }
   ]
  },
@@ -3987,44 +4027,54 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 80.5,
-   "away": 19.5
+   "home": 83.9,
+   "away": 16.1
   },
   "win_prob_band": {
-   "low": 79.1,
-   "high": 83.6,
-   "gtd_count": 6
+   "low": 80.7,
+   "high": 84.5,
+   "gtd_count": 4
   },
-  "expected_margin": 12.16,
+  "expected_margin": 15.11,
   "expected_score": {
-   "home": 116.2,
-   "away": 104.0
+   "home": 116.8,
+   "away": 101.7
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 6.87,
-    "detail": "Projected minutes and player ratings (+6.08), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +0.79 points)"
+    "points": 8.24,
+    "detail": "Projected minutes and player ratings (+8.27), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.03 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 1.1,
+    "points": 1.02,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
     "label": "Home Advantage",
-    "points": 1.2,
+    "points": 1.21,
     "detail": "Fitted with the player ratings"
    },
    {
     "label": "Back-to-Back",
     "points": 0.0,
-    "detail": "BOS: 3 days since last game, 0 miles, top five averaged 30.6 min, fatigue -0.00 pts; POR: 2 days since last game, 190 miles, top five averaged 28.8 min, fatigue -0.00 pts"
+    "detail": "BOS: 3 days since last game, 0 miles, top five averaged 27.0 min, fatigue -0.00 pts; POR: 2 days since last game, 190 miles, top five averaged 28.8 min, fatigue -0.00 pts"
+   },
+   {
+    "label": "Ball Creation",
+    "points": 1.65,
+    "detail": "Multiple confirmed absences; estimated assists lost after replacement, adjusted for opponent steals and transition"
    },
    {
     "label": "Missing Rotation Scorers",
     "points": 2.99,
     "detail": "Confirmed absences outside the rated rotation"
+   },
+   {
+    "label": "Win Probability Calibration",
+    "points": 0.0,
+    "detail": "Wider outcome range for multiple confirmed ball-creator absences"
    }
   ],
   "ratings": {
@@ -4048,7 +4098,17 @@
    }
   },
   "absences": {
-   "home": [],
+   "home": [
+    {
+     "player": "Amari Williams",
+     "mpg": 6.3,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 1.4
+    }
+   ],
    "away": [
     {
      "player": "Damian Lillard",
@@ -4067,6 +4127,15 @@
      "cost": -1.48,
      "no_minutes": false,
      "ppg": 19.4
+    },
+    {
+     "player": "Ja Morant",
+     "mpg": 28.4,
+     "nth_out": 1,
+     "value": 4.4,
+     "cost": -0.93,
+     "no_minutes": false,
+     "ppg": 17.1
     },
     {
      "player": "Vit Krejci",
@@ -4104,12 +4173,6 @@
      "value": 0.0
     },
     {
-     "player": "Amari Williams",
-     "status": "Questionable",
-     "mpg": 3.0,
-     "value": 0.0
-    },
-    {
      "player": "Devin Carter",
      "status": "Questionable",
      "mpg": 5.16,
@@ -4117,13 +4180,6 @@
     }
    ],
    "away": [
-    {
-     "player": "Ja Morant",
-     "mpg": 28.4,
-     "value": 4.4,
-     "status": "Doubtful",
-     "ppg": 17.1
-    },
     {
      "player": "Robert Williams III",
      "status": "Questionable",
@@ -4272,19 +4328,6 @@
      "apg": 1.5
     },
     {
-     "player": "Ja Morant",
-     "player_id": 1629630,
-     "position": "G",
-     "starter": true,
-     "games": 14,
-     "starts": 14,
-     "start_rate": 100,
-     "mpg": 29.7,
-     "ppg": 18.2,
-     "rpg": 2.9,
-     "apg": 5.4
-    },
-    {
      "player": "Donovan Clingan",
      "player_id": 1642270,
      "position": "C",
@@ -4314,7 +4357,7 @@
      "player": "Scoot Henderson",
      "player_id": 1630703,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 29,
      "starts": 0,
      "start_rate": 0,
@@ -4348,6 +4391,19 @@
      "ppg": 5.7,
      "rpg": 6.4,
      "apg": 0.9
+    },
+    {
+     "player": "Jayson Kent",
+     "player_id": 1643257,
+     "position": "F",
+     "starter": false,
+     "games": 18,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 14.9,
+     "ppg": 5.1,
+     "rpg": 2.1,
+     "apg": 0.3
     }
    ]
   },
@@ -4359,10 +4415,10 @@
   "data_through": "2026-12-22",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 12.09,
+   "expected_margin": 13.02,
    "win_prob": {
-    "home": 79.8,
-    "away": 20.2
+    "home": 81.5,
+    "away": 18.5
    }
   },
   "returning_players": {
@@ -4371,7 +4427,7 @@
   },
   "creation_points": {
    "home": 0.0,
-   "away": 0.0
+   "away": -1.651826058540427
   },
   "rest_fatigue": {
    "legacy_points": 0.0,
@@ -4379,7 +4435,7 @@
     "home": {
      "gap": 3,
      "travel_miles": 0,
-     "prior_top5_minutes": 30.6,
+     "prior_top5_minutes": 27.0,
      "overtime": false,
      "penalty": 0.0
     },
@@ -4393,8 +4449,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 12.16,
-   "p_home": 80.5
+   "margin": 15.11,
+   "p_home": 83.9
   },
   "transition_preview": {
    "team": "POR",
@@ -4431,6 +4487,12 @@
     "pick": "BOS",
     "prob": 80.5,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-23T15:02-05:00",
+    "pick": "BOS",
+    "prob": 83.9,
+    "reason": "Ja Morant (POR) now out; Amari Williams (BOS) now out"
    }
   ]
  },
@@ -4537,11 +4599,11 @@
    "away": 68.9
   },
   "win_prob_band": {
-   "low": 24.5,
+   "low": 31.1,
    "high": 31.1,
-   "gtd_count": 1
+   "gtd_count": 0
   },
-  "expected_margin": -6.98,
+  "expected_margin": -6.96,
   "expected_score": {
    "home": 107.4,
    "away": 114.4
@@ -4549,8 +4611,8 @@
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -6.89,
-    "detail": "Projected minutes and player ratings (-6.94), latest comparable games (0 home, 3 away; up to five, 50% weight and capped at 3 points, +0.05 points)"
+    "points": -6.88,
+    "detail": "Projected minutes and player ratings (-6.93), latest comparable games (0 home, 3 away; up to five, 50% weight and capped at 3 points, +0.05 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -4559,7 +4621,7 @@
    },
    {
     "label": "Home Advantage",
-    "points": 1.2,
+    "points": 1.21,
     "detail": "Fitted with the player ratings"
    },
    {
@@ -4630,15 +4692,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Day'Ron Sharpe",
-     "mpg": 25.1,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 8.9
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -4902,7 +4956,7 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -6.98,
+   "margin": -6.96,
    "p_home": 31.1
   },
   "transition_preview": {
@@ -4940,6 +4994,12 @@
     "pick": "SAS",
     "prob": 68.9,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-23T15:02-05:00",
+    "pick": "SAS",
+    "prob": 68.9,
+    "reason": "Day'Ron Sharpe (BKN) cleared to play"
    }
   ]
  },
@@ -5042,24 +5102,24 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 64.6,
-   "away": 35.4
+   "home": 67.1,
+   "away": 32.9
   },
   "win_prob_band": {
-   "low": 64.6,
-   "high": 68.6,
-   "gtd_count": 4
+   "low": 67.1,
+   "high": 69.2,
+   "gtd_count": 2
   },
-  "expected_margin": 5.28,
+  "expected_margin": 6.25,
   "expected_score": {
-   "home": 119.6,
-   "away": 114.3
+   "home": 120.0,
+   "away": 113.8
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
     "points": 3.39,
-    "detail": "Projected minutes and player ratings (+3.70), latest comparable games (5 home, 4 away; up to five, 50% weight and capped at 3 points, -0.30 points)"
+    "detail": "Projected minutes and player ratings (+3.69), latest comparable games (5 home, 4 away; up to five, 50% weight and capped at 3 points, -0.30 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -5068,13 +5128,18 @@
    },
    {
     "label": "Home Advantage",
-    "points": 1.2,
+    "points": 1.21,
     "detail": "Fitted with the player ratings"
    },
    {
     "label": "Back-to-Back",
     "points": 0.0,
     "detail": "MIA: 2 days since last game, 0 miles, top five averaged 32.2 min, fatigue -0.00 pts; CHI: 2 days since last game, 0 miles, top five averaged 31.8 min, fatigue -0.00 pts"
+   },
+   {
+    "label": "Missing Rotation Scorers",
+    "points": 0.96,
+    "detail": "Confirmed absences outside the rated rotation"
    }
   ],
   "ratings": {
@@ -5101,6 +5166,15 @@
    "home": [],
    "away": [
     {
+     "player": "Caleb Wilson",
+     "mpg": 30.4,
+     "nth_out": 1,
+     "value": 4.6,
+     "cost": -0.96,
+     "no_minutes": false,
+     "ppg": 18.1
+    },
+    {
      "player": "Jalen Smith",
      "mpg": 24.2,
      "nth_out": 1,
@@ -5112,32 +5186,18 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Keshad Johnson",
-     "status": "Questionable",
-     "mpg": 5.93,
-     "value": 0.0
-    },
-    {
-     "player": "Tre Donaldson",
-     "status": "Questionable",
-     "mpg": 1.58,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": [
     {
-     "player": "Caleb Wilson",
-     "mpg": 30.4,
-     "value": 4.6,
+     "player": "Noa Essengue",
      "status": "Doubtful",
-     "ppg": 18.1
+     "mpg": 16.34,
+     "value": 0.0
     },
     {
-     "player": "Noa Essengue",
+     "player": "Patrick Williams",
      "status": "Questionable",
-     "mpg": 16.34,
+     "mpg": 19.65,
      "value": 0.0
     }
    ]
@@ -5256,19 +5316,6 @@
    ],
    "away": [
     {
-     "player": "Caleb Wilson",
-     "player_id": 1643410,
-     "position": "F",
-     "starter": true,
-     "games": 10,
-     "starts": 10,
-     "start_rate": 100,
-     "mpg": 30.8,
-     "ppg": 18.9,
-     "rpg": 6.2,
-     "apg": 1.9
-    },
-    {
      "player": "Norman Powell",
      "player_id": 1626181,
      "position": "G",
@@ -5324,7 +5371,7 @@
      "player": "Nic Claxton",
      "player_id": 1629651,
      "position": "C",
-     "starter": false,
+     "starter": true,
      "games": 19,
      "starts": 0,
      "start_rate": 0,
@@ -5358,6 +5405,19 @@
      "ppg": 6.6,
      "rpg": 3.0,
      "apg": 1.5
+    },
+    {
+     "player": "Buddy Hield",
+     "player_id": 1627741,
+     "position": "G",
+     "starter": false,
+     "games": 27,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 19.2,
+     "ppg": 10.1,
+     "rpg": 3.2,
+     "apg": 2.1
     }
    ]
   },
@@ -5369,10 +5429,10 @@
   "data_through": "2026-12-22",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 9.65,
+   "expected_margin": 10.6,
    "win_prob": {
-    "home": 74.7,
-    "away": 25.3
+    "home": 76.8,
+    "away": 23.2
    }
   },
   "returning_players": {
@@ -5403,8 +5463,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 5.28,
-   "p_home": 64.6
+   "margin": 6.25,
+   "p_home": 67.1
   },
   "transition_preview": {
    "team": "CHI",
@@ -5441,6 +5501,12 @@
     "pick": "MIA",
     "prob": 64.6,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-23T15:02-05:00",
+    "pick": "MIA",
+    "prob": 67.1,
+    "reason": "Caleb Wilson (CHI) now out; Patrick Williams (CHI) now questionable; Keshad Johnson (MIA) cleared to play; Tre Donaldson (MIA) cleared to play"
    }
   ]
  },
@@ -5543,24 +5609,24 @@
    "streak": -5
   },
   "win_prob": {
-   "home": 66.4,
-   "away": 33.6
+   "home": 66.5,
+   "away": 33.5
   },
   "win_prob_band": {
-   "low": 63.2,
-   "high": 66.4,
+   "low": 63.3,
+   "high": 66.5,
    "gtd_count": 1
   },
-  "expected_margin": 5.97,
+  "expected_margin": 6.03,
   "expected_score": {
-   "home": 114.0,
-   "away": 108.1
+   "home": 114.1,
+   "away": 108.0
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 4.57,
-    "detail": "Projected minutes and player ratings (+4.18), latest comparable games (0 home, 3 away; up to five, 50% weight and capped at 3 points, +0.39 points)"
+    "points": 4.62,
+    "detail": "Projected minutes and player ratings (+4.24), latest comparable games (0 home, 3 away; up to five, 50% weight and capped at 3 points, +0.39 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -5569,7 +5635,7 @@
    },
    {
     "label": "Home Advantage",
-    "points": 1.2,
+    "points": 1.21,
     "detail": "Fitted with the player ratings"
    },
    {
@@ -5931,8 +5997,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 5.97,
-   "p_home": 66.4
+   "margin": 6.03,
+   "p_home": 66.5
   },
   "transition_preview": {
    "team": "UTA",
@@ -5969,6 +6035,12 @@
     "pick": "NYK",
     "prob": 66.4,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-23T15:02-05:00",
+    "pick": "NYK",
+    "prob": 66.5,
+    "reason": "win probability moved with the latest report"
    }
   ]
  },
@@ -6079,7 +6151,7 @@
    "high": 24.1,
    "gtd_count": 3
   },
-  "expected_margin": -12.43,
+  "expected_margin": -12.41,
   "expected_score": {
    "home": 105.6,
    "away": 118.0
@@ -6087,8 +6159,8 @@
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -10.37,
-    "detail": "Projected minutes and player ratings (-10.37), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
+    "points": -10.36,
+    "detail": "Projected minutes and player ratings (-10.36), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -6097,7 +6169,7 @@
    },
    {
     "label": "Home Advantage",
-    "points": 1.2,
+    "points": 1.21,
     "detail": "Fitted with the player ratings"
    },
    {
@@ -6182,7 +6254,7 @@
    "home": [
     {
      "player": "Rayan Rupert",
-     "status": "Doubtful",
+     "status": "Probable",
      "mpg": 15.17,
      "value": 0.0
     }
@@ -6465,7 +6537,7 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -12.43,
+   "margin": -12.41,
    "p_home": 20.8
   },
   "transition_preview": {
@@ -6605,39 +6677,39 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 76.4,
-   "away": 23.6
+   "home": 74.8,
+   "away": 25.2
   },
   "win_prob_band": {
-   "low": 70.5,
-   "high": 76.5,
-   "gtd_count": 2
+   "low": 69.5,
+   "high": 76.4,
+   "gtd_count": 4
   },
-  "expected_margin": 10.17,
+  "expected_margin": 9.45,
   "expected_score": {
-   "home": 116.7,
-   "away": 106.5
+   "home": 116.3,
+   "away": 106.8
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 2.87,
-    "detail": "Projected minutes and player ratings (+3.36), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.50 points)"
+    "points": 1.88,
+    "detail": "Projected minutes and player ratings (+2.50), latest comparable games (5 home, 3 away; up to five, 50% weight and capped at 3 points, -0.63 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.81,
+    "points": 1.0,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
     "label": "Home Advantage",
-    "points": 1.2,
+    "points": 1.21,
     "detail": "Fitted with the player ratings"
    },
    {
     "label": "Back-to-Back",
-    "points": 2.57,
-    "detail": "MEM: 2 days since last game, 359 miles, top five averaged 23.8 min, fatigue -0.00 pts; TOR: 1 days since last game, 764 miles, top five averaged 31.6 min, fatigue -2.57 pts"
+    "points": 2.64,
+    "detail": "MEM: 2 days since last game, 359 miles, top five averaged 23.8 min, fatigue -0.00 pts; TOR: 1 days since last game, 764 miles, top five averaged 33.4 min, fatigue -2.64 pts"
    },
    {
     "label": "Missing Rotation Scorers",
@@ -6720,8 +6792,7 @@
      "value": 12.9,
      "cost": -2.72,
      "no_minutes": false,
-     "ppg": 26.7,
-     "source": "espn"
+     "ppg": 26.7
     },
     {
      "player": "Scottie Barnes",
@@ -6730,8 +6801,7 @@
      "value": 11.9,
      "cost": -2.51,
      "no_minutes": false,
-     "ppg": 26.6,
-     "source": "espn"
+     "ppg": 26.6
     },
     {
      "player": "Trayce Jackson-Davis",
@@ -6740,18 +6810,16 @@
      "value": 0.5,
      "cost": -0.1,
      "no_minutes": false,
-     "ppg": 5.1,
-     "source": "espn"
+     "ppg": 5.1
     },
     {
-     "player": "Jakob Poeltl",
-     "mpg": 25.5,
+     "player": "Jaden Bradley",
+     "status": "Out",
+     "mpg": 7.49,
      "nth_out": 1,
      "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": false,
-     "ppg": 10.2,
-     "source": "espn"
+     "cost": 0.0,
+     "no_minutes": false
     }
    ]
   },
@@ -6768,11 +6836,26 @@
      "player": "Jaylen Wells",
      "mpg": 24.8,
      "value": 0.0,
-     "status": "Doubtful",
+     "status": "Questionable",
      "ppg": 9.8
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Jamison Battle",
+     "mpg": 20.1,
+     "value": 0.8,
+     "status": "Questionable",
+     "ppg": 9.8
+    },
+    {
+     "player": "Jakob Poeltl",
+     "mpg": 25.5,
+     "value": 0.0,
+     "status": "Questionable",
+     "ppg": 10.2
+    }
+   ]
   },
   "lineups": {
    "season": "2026-27",
@@ -6914,6 +6997,19 @@
      "apg": 7.2
     },
     {
+     "player": "Jakob Poeltl",
+     "player_id": 1627751,
+     "position": "C",
+     "starter": true,
+     "games": 25,
+     "starts": 25,
+     "start_rate": 100,
+     "mpg": 25.9,
+     "ppg": 10.6,
+     "rpg": 7.3,
+     "apg": 1.7
+    },
+    {
      "player": "Ja'Kobe Walter",
      "player_id": 1642266,
      "position": "G",
@@ -6943,7 +7039,7 @@
      "player": "Jamal Shead",
      "player_id": 1642347,
      "position": "G",
-     "starter": true,
+     "starter": false,
      "games": 29,
      "starts": 0,
      "start_rate": 0,
@@ -6976,19 +7072,6 @@
      "mpg": 20.2,
      "ppg": 6.2,
      "rpg": 4.1,
-     "apg": 0.7
-    },
-    {
-     "player": "Alijah Martin",
-     "player_id": 1642918,
-     "position": "G",
-     "starter": false,
-     "games": 27,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 13.3,
-     "ppg": 5.0,
-     "rpg": 2.2,
      "apg": 0.7
     }
    ]
@@ -7028,15 +7111,15 @@
     "away": {
      "gap": 1,
      "travel_miles": 764,
-     "prior_top5_minutes": 31.6,
+     "prior_top5_minutes": 33.4,
      "overtime": false,
-     "penalty": 2.5666666666666673
+     "penalty": 2.6416666666666666
     }
    }
   },
   "v2_6_comparison": {
-   "margin": 10.1,
-   "p_home": 76.3
+   "margin": 9.31,
+   "p_home": 74.5
   },
   "transition_preview": {
    "team": "TOR",
@@ -7073,6 +7156,12 @@
     "pick": "MEM",
     "prob": 76.4,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-23T15:02-05:00",
+    "pick": "MEM",
+    "prob": 74.8,
+    "reason": "Jaden Bradley (TOR) now out; Jakob Poeltl (TOR) no longer out; Jakob Poeltl (TOR) now questionable; Jamison Battle (TOR) now questionable"
    }
   ]
  },
@@ -7175,33 +7264,33 @@
    "streak": -3
   },
   "win_prob": {
-   "home": 28.2,
-   "away": 71.8
+   "home": 25.5,
+   "away": 74.5
   },
   "win_prob_band": {
-   "low": 25.0,
-   "high": 28.6,
-   "gtd_count": 4
+   "low": 24.9,
+   "high": 25.9,
+   "gtd_count": 2
   },
-  "expected_margin": -8.17,
+  "expected_margin": -9.31,
   "expected_score": {
-   "home": 109.5,
-   "away": 117.7
+   "home": 108.9,
+   "away": 118.2
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -10.19,
-    "detail": "Projected minutes and player ratings (-10.19), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
+    "points": -11.64,
+    "detail": "Projected minutes and player ratings (-11.90), latest comparable games (3 home, 3 away; up to five, 50% weight and capped at 3 points, +0.26 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.67,
+    "points": -1.37,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
     "label": "Home Advantage",
-    "points": 1.2,
+    "points": 1.21,
     "detail": "Fitted with the player ratings"
    },
    {
@@ -7237,6 +7326,15 @@
   },
   "absences": {
    "home": [
+    {
+     "player": "Tyler Herro",
+     "mpg": 30.4,
+     "nth_out": 1,
+     "value": 7.0,
+     "cost": -1.47,
+     "no_minutes": false,
+     "ppg": 20.6
+    },
     {
      "player": "Jaime Jaquez Jr.",
      "mpg": 26.5,
@@ -7276,6 +7374,15 @@
      "ppg": 23.6
     },
     {
+     "player": "Terrence Shannon Jr",
+     "mpg": 23.3,
+     "nth_out": 1,
+     "value": 2.2,
+     "cost": -0.47,
+     "no_minutes": false,
+     "ppg": 12.6
+    },
+    {
      "player": "Donte DiVincenzo",
      "mpg": 29.5,
      "nth_out": 1,
@@ -7292,27 +7399,11 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 6.1
-    },
-    {
-     "player": "Isaiah Evans",
-     "status": "Out",
-     "mpg": 1.75,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
     }
    ]
   },
   "gtd": {
    "home": [
-    {
-     "player": "Tyler Herro",
-     "mpg": 30.4,
-     "value": 7.0,
-     "status": "Questionable",
-     "ppg": 20.6
-    },
     {
      "player": "Nate Ament",
      "status": "Questionable",
@@ -7321,13 +7412,6 @@
     }
    ],
    "away": [
-    {
-     "player": "Terrence Shannon Jr",
-     "mpg": 23.3,
-     "value": 2.2,
-     "status": "Questionable",
-     "ppg": 12.6
-    },
     {
      "player": "Bones Hyland",
      "status": "Questionable",
@@ -7343,19 +7427,6 @@
     "away": 30
    },
    "home": [
-    {
-     "player": "Tyler Herro",
-     "player_id": 1629639,
-     "position": "G",
-     "starter": true,
-     "games": 26,
-     "starts": 26,
-     "start_rate": 100,
-     "mpg": 31.6,
-     "ppg": 20.9,
-     "rpg": 4.0,
-     "apg": 4.6
-    },
     {
      "player": "Kyle Kuzma",
      "player_id": 1628398,
@@ -7412,7 +7483,7 @@
      "player": "Pete Nance",
      "player_id": 1631250,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 14,
      "starts": 0,
      "start_rate": 0,
@@ -7446,6 +7517,19 @@
      "ppg": 6.2,
      "rpg": 2.8,
      "apg": 3.1
+    },
+    {
+     "player": "AJ Green",
+     "player_id": 1631260,
+     "position": "G",
+     "starter": false,
+     "games": 29,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 16.9,
+     "ppg": 6.8,
+     "rpg": 1.7,
+     "apg": 1.3
     }
    ],
    "away": [
@@ -7515,19 +7599,6 @@
      "apg": 3.5
     },
     {
-     "player": "Terrence Shannon Jr",
-     "player_id": 1630545,
-     "position": "G",
-     "starter": false,
-     "games": 23,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 24.7,
-     "ppg": 13.7,
-     "rpg": 3.0,
-     "apg": 3.0
-    },
-    {
      "player": "Trey Lyles",
      "player_id": 1626168,
      "position": "F",
@@ -7552,6 +7623,19 @@
      "ppg": 12.8,
      "rpg": 2.2,
      "apg": 3.5
+    },
+    {
+     "player": "Jaylen Clark",
+     "player_id": 1641740,
+     "position": "G",
+     "starter": false,
+     "games": 15,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 13.9,
+     "ppg": 4.5,
+     "rpg": 1.9,
+     "apg": 0.9
     }
    ]
   },
@@ -7563,10 +7647,10 @@
   "data_through": "2026-12-22",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -12.33,
+   "expected_margin": -13.33,
    "win_prob": {
-    "home": 19.8,
-    "away": 80.2
+    "home": 17.9,
+    "away": 82.1
    }
   },
   "returning_players": {
@@ -7597,8 +7681,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -8.17,
-   "p_home": 28.2
+   "margin": -9.31,
+   "p_home": 25.5
   },
   "transition_preview": {
    "team": "MIL",
@@ -7617,11 +7701,12 @@
    "creator": {
     "player": "Ryan Rollins",
     "guards": [
-     "Brayden Burries"
+     "Brayden Burries",
+     "AJ Green"
     ],
-    "games": 28,
-    "minutes": 26.0,
-    "assists": 4.4
+    "games": 26,
+    "minutes": 26.3,
+    "assists": 4.3
    }
   },
   "tip_et": "2026-12-23T20:00-05:00",
@@ -7634,6 +7719,12 @@
     "pick": "MIN",
     "prob": 71.8,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-23T15:02-05:00",
+    "pick": "MIN",
+    "prob": 74.5,
+    "reason": "Terrence Shannon Jr (MIN) now out; Isaiah Evans (MIN) no longer out; Tyler Herro (MIL) now out"
    }
   ]
  },
@@ -7736,39 +7827,39 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 56.5,
-   "away": 43.5
+   "home": 51.0,
+   "away": 49.0
   },
   "win_prob_band": {
-   "low": 56.5,
-   "high": 57.2,
-   "gtd_count": 1
+   "low": 51.0,
+   "high": 51.0,
+   "gtd_count": 0
   },
-  "expected_margin": 2.3,
+  "expected_margin": 0.36,
   "expected_score": {
-   "home": 114.4,
-   "away": 112.1
+   "home": 113.5,
+   "away": 113.1
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -2.26,
-    "detail": "Projected minutes and player ratings (-2.26), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
+    "points": -4.57,
+    "detail": "Projected minutes and player ratings (-4.57), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.75,
+    "points": -0.39,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
     "label": "Home Advantage",
-    "points": 1.2,
+    "points": 1.21,
     "detail": "Fitted with the player ratings"
    },
    {
     "label": "Back-to-Back",
     "points": 2.26,
-    "detail": "NOP: 2 days since last game, 0 miles, top five averaged 23.8 min, fatigue -0.00 pts; OKC: 1 days since last game, 576 miles, top five averaged 31.4 min, fatigue -2.26 pts"
+    "detail": "NOP: 2 days since last game, 0 miles, top five averaged 25.4 min, fatigue -0.00 pts; OKC: 1 days since last game, 576 miles, top five averaged 31.4 min, fatigue -2.26 pts"
    },
    {
     "label": "Missing Rotation Scorers",
@@ -7799,6 +7890,24 @@
   "absences": {
    "home": [
     {
+     "player": "Zion Williamson",
+     "mpg": 31.9,
+     "nth_out": 1,
+     "value": 7.1,
+     "cost": -1.5,
+     "no_minutes": false,
+     "ppg": 21.3
+    },
+    {
+     "player": "Karlo Matkovic",
+     "mpg": 16.0,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 6.1
+    },
+    {
      "player": "Bennedict Mathurin",
      "mpg": 15.7,
      "nth_out": 1,
@@ -7816,8 +7925,7 @@
      "value": 5.2,
      "cost": -1.1,
      "no_minutes": false,
-     "ppg": 16.6,
-     "source": "espn"
+     "ppg": 16.6
     },
     {
      "player": "Ajay Mitchell",
@@ -7826,8 +7934,7 @@
      "value": 3.6,
      "cost": -0.75,
      "no_minutes": false,
-     "ppg": 16.2,
-     "source": "espn"
+     "ppg": 16.2
     },
     {
      "player": "Chet Holmgren",
@@ -7836,8 +7943,7 @@
      "value": 3.6,
      "cost": -0.75,
      "no_minutes": false,
-     "ppg": 16.2,
-     "source": "espn"
+     "ppg": 16.2
     },
     {
      "player": "Cason Wallace",
@@ -7846,8 +7952,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 8.5,
-     "source": "espn"
+     "ppg": 8.5
     },
     {
      "player": "Alex Caruso",
@@ -7856,8 +7961,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 8.8,
-     "source": "espn"
+     "ppg": 8.8
     },
     {
      "player": "Jaylin Williams",
@@ -7866,8 +7970,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 2.7,
-     "source": "espn"
+     "ppg": 2.7
     },
     {
      "player": "Thomas Sorber",
@@ -7875,20 +7978,12 @@
      "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
-     "no_minutes": true,
-     "source": "espn"
+     "no_minutes": true
     }
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Karlo Matkovic",
-     "status": "Questionable",
-     "mpg": 10.03,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -7898,19 +7993,6 @@
     "away": 29
    },
    "home": [
-    {
-     "player": "Zion Williamson",
-     "player_id": 1629627,
-     "position": "F",
-     "starter": true,
-     "games": 28,
-     "starts": 28,
-     "start_rate": 100,
-     "mpg": 33.7,
-     "ppg": 22.5,
-     "rpg": 5.5,
-     "apg": 3.0
-    },
     {
      "player": "Trey Murphy III",
      "player_id": 1630530,
@@ -7967,7 +8049,7 @@
      "player": "DeAndre Jordan",
      "player_id": 201599,
      "position": "C",
-     "starter": false,
+     "starter": true,
      "games": 7,
      "starts": 7,
      "start_rate": 100,
@@ -8001,6 +8083,19 @@
      "ppg": 5.7,
      "rpg": 2.7,
      "apg": 1.5
+    },
+    {
+     "player": "Derik Queen",
+     "player_id": 1642852,
+     "position": "C",
+     "starter": false,
+     "games": 31,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 21.7,
+     "ppg": 11.3,
+     "rpg": 7.0,
+     "apg": 2.1
     }
    ],
    "away": [
@@ -8118,10 +8213,10 @@
   "data_through": "2026-12-22",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -0.94,
+   "expected_margin": -2.44,
    "win_prob": {
-    "home": 47.4,
-    "away": 52.6
+    "home": 43.3,
+    "away": 56.7
    }
   },
   "returning_players": {
@@ -8138,7 +8233,7 @@
     "home": {
      "gap": 2,
      "travel_miles": 0,
-     "prior_top5_minutes": 23.8,
+     "prior_top5_minutes": 25.4,
      "overtime": false,
      "penalty": 0.0
     },
@@ -8152,8 +8247,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 2.54,
-   "p_home": 57.1
+   "margin": 0.6,
+   "p_home": 51.7
   },
   "transition_preview": {
    "team": "OKC",
@@ -8190,6 +8285,12 @@
     "pick": "NOP",
     "prob": 56.5,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-23T15:02-05:00",
+    "pick": "NOP",
+    "prob": 51.0,
+    "reason": "Karlo Matkovic (NOP) now out; Zion Williamson (NOP) now out"
    }
   ]
  },
@@ -8297,8 +8398,8 @@
   },
   "win_prob_band": {
    "low": 52.3,
-   "high": 59.6,
-   "gtd_count": 6
+   "high": 59.7,
+   "gtd_count": 7
   },
   "expected_margin": 1.87,
   "expected_score": {
@@ -8308,7 +8409,7 @@
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 0.44,
+    "points": 0.43,
     "detail": "Projected minutes and player ratings (+0.70), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, -0.26 points)"
    },
    {
@@ -8318,7 +8419,7 @@
    },
    {
     "label": "Home Advantage",
-    "points": 1.2,
+    "points": 1.21,
     "detail": "Fitted with the player ratings"
    },
    {
@@ -8426,6 +8527,13 @@
    ],
    "away": [
     {
+     "player": "Kelly Oubre Jr.",
+     "mpg": 24.9,
+     "value": 1.6,
+     "status": "Questionable",
+     "ppg": 12.7
+    },
+    {
      "player": "Ivica Zubac",
      "mpg": 24.9,
      "value": 0.6,
@@ -8433,9 +8541,9 @@
      "ppg": 11.7
     },
     {
-     "player": "Braden Smith",
+     "player": "Johnny Furphy",
      "status": "Questionable",
-     "mpg": 11.36,
+     "mpg": 8.68,
      "value": 0.0
     },
     {
@@ -8445,9 +8553,9 @@
      "value": 0.0
     },
     {
-     "player": "Johnny Furphy",
+     "player": "Braden Smith",
      "status": "Questionable",
-     "mpg": 8.68,
+     "mpg": 11.36,
      "value": 0.0
     }
    ]
@@ -8750,6 +8858,12 @@
     "pick": "PHX",
     "prob": 55.3,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-23T15:02-05:00",
+    "pick": "PHX",
+    "prob": 55.3,
+    "reason": "Kelly Oubre Jr. (IND) now questionable"
    }
   ]
  },
@@ -8852,24 +8966,24 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 55.8,
-   "away": 44.2
+   "home": 55.7,
+   "away": 44.3
   },
   "win_prob_band": {
-   "low": 55.8,
-   "high": 58.0,
+   "low": 55.7,
+   "high": 57.9,
    "gtd_count": 1
   },
-  "expected_margin": 2.05,
+  "expected_margin": 2.03,
   "expected_score": {
    "home": 115.5,
-   "away": 113.4
+   "away": 113.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 0.63,
-    "detail": "Projected minutes and player ratings (+0.87), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.24 points)"
+    "points": 0.6,
+    "detail": "Projected minutes and player ratings (+0.84), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.24 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -8878,7 +8992,7 @@
    },
    {
     "label": "Home Advantage",
-    "points": 1.2,
+    "points": 1.21,
     "detail": "Fitted with the player ratings"
    },
    {
@@ -9215,8 +9329,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 2.05,
-   "p_home": 55.8
+   "margin": 2.03,
+   "p_home": 55.7
   },
   "transition_preview": {
    "team": "DEN",
@@ -9253,6 +9367,12 @@
     "pick": "LAL",
     "prob": 55.8,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-23T15:02-05:00",
+    "pick": "LAL",
+    "prob": 55.7,
+    "reason": "win probability moved with the latest report"
    }
   ]
  },
@@ -9355,39 +9475,39 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 37.4,
-   "away": 62.6
+   "home": 34.9,
+   "away": 65.1
   },
   "win_prob_band": {
-   "low": 33.9,
-   "high": 38.3,
+   "low": 31.4,
+   "high": 35.9,
    "gtd_count": 3
   },
-  "expected_margin": -4.55,
+  "expected_margin": -5.5,
   "expected_score": {
-   "home": 110.9,
-   "away": 115.5
+   "home": 110.5,
+   "away": 116.0
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -5.47,
-    "detail": "Projected minutes and player ratings (-5.13), latest comparable games (4 home, 0 away; up to five, 50% weight and capped at 3 points, -0.34 points)"
+    "points": -6.75,
+    "detail": "Projected minutes and player ratings (-5.43), latest comparable games (4 home, 3 away; up to five, 50% weight and capped at 3 points, -1.32 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.59,
+    "points": -1.36,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
     "label": "Home Advantage",
-    "points": 1.2,
+    "points": 1.21,
     "detail": "Fitted with the player ratings"
    },
    {
     "label": "Back-to-Back",
-    "points": 1.31,
-    "detail": "SAC: 2 days since last game, 2391 miles, top five averaged 24.0 min, fatigue -0.00 pts; DAL: 1 days since last game, 74 miles, top five averaged 27.4 min, fatigue -1.31 pts"
+    "points": 1.4,
+    "detail": "SAC: 2 days since last game, 2391 miles, top five averaged 24.0 min, fatigue -0.00 pts; DAL: 1 days since last game, 74 miles, top five averaged 31.2 min, fatigue -1.40 pts"
    }
   ],
   "ratings": {
@@ -9759,15 +9879,15 @@
     "away": {
      "gap": 1,
      "travel_miles": 74,
-     "prior_top5_minutes": 27.4,
+     "prior_top5_minutes": 31.2,
      "overtime": false,
-     "penalty": 1.3137530098989756
+     "penalty": 1.4007262056762597
     }
    }
   },
   "v2_6_comparison": {
-   "margin": -3.36,
-   "p_home": 40.6
+   "margin": -4.4,
+   "p_home": 37.8
   },
   "transition_preview": {
    "team": "SAC",
@@ -9804,6 +9924,12 @@
     "pick": "DAL",
     "prob": 62.6,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-23T15:02-05:00",
+    "pick": "DAL",
+    "prob": 65.1,
+    "reason": "win probability moved with the latest report"
    }
   ]
  },
@@ -9906,54 +10032,44 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 62.0,
-   "away": 38.0
+   "home": 44.6,
+   "away": 55.4
   },
   "win_prob_band": {
-   "low": 62.0,
-   "high": 62.0,
-   "gtd_count": 0
+   "low": 44.6,
+   "high": 63.1,
+   "gtd_count": 2
   },
-  "expected_margin": 4.66,
+  "expected_margin": -1.92,
   "expected_score": {
-   "home": 113.9,
-   "away": 109.3
+   "home": 111.4,
+   "away": 113.3
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -0.41,
-    "detail": "Projected minutes and player ratings (-0.41), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
+    "points": -5.75,
+    "detail": "Projected minutes and player ratings (-5.64), latest comparable games (0 home, 4 away; up to five, 50% weight and capped at 3 points, -0.11 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.7,
+    "points": -0.32,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
     "label": "Home Advantage",
-    "points": 1.2,
+    "points": 1.21,
     "detail": "Fitted with the player ratings"
    },
    {
     "label": "Back-to-Back",
-    "points": 1.76,
-    "detail": "LAC: 3 days since last game, 0 miles, top five averaged 26.2 min, fatigue -0.00 pts; GSW: 1 days since last game, 348 miles, top five averaged 27.6 min, fatigue -1.76 pts"
-   },
-   {
-    "label": "Ball Creation",
-    "points": 1.54,
-    "detail": "Multiple confirmed absences; estimated assists lost after replacement, adjusted for opponent steals and transition"
+    "points": 1.67,
+    "detail": "LAC: 3 days since last game, 0 miles, top five averaged 26.2 min, fatigue -0.00 pts; GSW: 1 days since last game, 348 miles, top five averaged 24.6 min, fatigue -1.67 pts"
    },
    {
     "label": "Missing Rotation Scorers",
     "points": 1.27,
     "detail": "Confirmed absences outside the rated rotation"
-   },
-   {
-    "label": "Win Probability Calibration",
-    "points": 0.0,
-    "detail": "Wider outcome range for multiple confirmed ball-creator absences"
    },
    {
     "label": "Roster Transactions",
@@ -10021,16 +10137,6 @@
    ],
    "away": [
     {
-     "player": "Stephen Curry",
-     "mpg": 25.5,
-     "nth_out": 1,
-     "value": 13.5,
-     "cost": -2.83,
-     "no_minutes": false,
-     "ppg": 24.8,
-     "source": "espn"
-    },
-    {
      "player": "Jimmy Butler III",
      "mpg": 30.3,
      "nth_out": 1,
@@ -10079,22 +10185,27 @@
      "no_minutes": false,
      "ppg": 8.8,
      "source": "espn"
-    },
-    {
-     "player": "Al Horford",
-     "mpg": 16.5,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": false,
-     "ppg": 4.6,
-     "source": "espn"
     }
    ]
   },
   "gtd": {
    "home": [],
-   "away": []
+   "away": [
+    {
+     "player": "Stephen Curry",
+     "mpg": 25.5,
+     "value": 13.5,
+     "status": "Questionable",
+     "ppg": 24.8
+    },
+    {
+     "player": "Al Horford",
+     "status": "Questionable",
+     "source": "espn",
+     "mpg": 15.97,
+     "value": 0.0
+    }
+   ]
   },
   "lineups": {
    "season": "2026-27",
@@ -10236,6 +10347,19 @@
      "apg": 4.1
     },
     {
+     "player": "Stephen Curry",
+     "player_id": 201939,
+     "position": "G",
+     "starter": true,
+     "games": 16,
+     "starts": 16,
+     "start_rate": 100,
+     "mpg": 28.2,
+     "ppg": 28.9,
+     "rpg": 3.6,
+     "apg": 4.1
+    },
+    {
      "player": "Gui Santos",
      "player_id": 1630611,
      "position": "F",
@@ -10265,7 +10389,7 @@
      "player": "Brandon Williams",
      "player_id": 1630314,
      "position": "G",
-     "starter": true,
+     "starter": false,
      "games": 22,
      "starts": 6,
      "start_rate": 27,
@@ -10299,34 +10423,21 @@
      "ppg": 9.6,
      "rpg": 7.0,
      "apg": 1.2
-    },
-    {
-     "player": "Georges Niang",
-     "player_id": 1627777,
-     "position": "F",
-     "starter": false,
-     "games": 29,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 18.0,
-     "ppg": 6.3,
-     "rpg": 2.5,
-     "apg": 1.4
     }
    ]
   },
   "actual_score": null,
   "actual_winner": null,
-  "model_winner": "LA Clippers",
+  "model_winner": "Golden State Warriors",
   "model_correct": null,
   "model_version": "nba-v2.7",
   "data_through": "2026-12-22",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 3.18,
+   "expected_margin": 0.36,
    "win_prob": {
-    "home": 58.7,
-    "away": 41.3
+    "home": 51.0,
+    "away": 49.0
    }
   },
   "returning_players": {
@@ -10335,7 +10446,7 @@
   },
   "creation_points": {
    "home": 0.0,
-   "away": -1.5355024350716127
+   "away": 0.0
   },
   "rest_fatigue": {
    "legacy_points": 2.5,
@@ -10350,39 +10461,39 @@
     "away": {
      "gap": 1,
      "travel_miles": 348,
-     "prior_top5_minutes": 27.6,
+     "prior_top5_minutes": 24.6,
      "overtime": false,
-     "penalty": 1.7566836137799244
+     "penalty": 1.66518967556222
     }
    }
   },
   "v2_6_comparison": {
-   "margin": 5.4,
-   "p_home": 63.8
+   "margin": -1.09,
+   "p_home": 46.9
   },
   "transition_preview": {
-   "team": "GSW",
-   "opponent": "LAC",
+   "team": "LAC",
+   "opponent": "GSW",
    "games": [
-    29,
-    27
+    27,
+    29
    ],
-   "scored": 11.3,
-   "allowed": 15.6,
+   "scored": 13.7,
+   "allowed": 15.7,
    "league": 13.7,
-   "supported": false,
-   "steals": 8.2,
-   "stolen_from_opponent": 8.4,
-   "opponent_turnovers": 16.3,
+   "supported": true,
+   "steals": 8.6,
+   "stolen_from_opponent": 9.0,
+   "opponent_turnovers": 16.8,
    "creator": {
-    "player": "Brandin Podziemski",
+    "player": "Darius Garland",
     "guards": [
-     "Will Richard",
-     "Brandon Williams"
+     "Max Strus",
+     "Kobe Sanders"
     ],
-    "games": 17,
-    "minutes": 34.2,
-    "assists": 4.6
+    "games": 20,
+    "minutes": 32.0,
+    "assists": 7.2
    }
   },
   "tip_et": "2026-12-23T22:30-05:00",
@@ -10395,6 +10506,12 @@
     "pick": "LAC",
     "prob": 62.0,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-23T15:02-05:00",
+    "pick": "GSW",
+    "prob": 55.4,
+    "reason": "Al Horford (GSW) no longer out; Stephen Curry (GSW) no longer out; Al Horford (GSW) now questionable; Stephen Curry (GSW) now questionable; pick flipped to GSW"
    }
   ]
  }
