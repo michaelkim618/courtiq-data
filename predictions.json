@@ -3572,15 +3572,6 @@
      "ppg": 5.4
     },
     {
-     "player": "Ernest Udeh Jr.",
-     "status": "Out",
-     "mpg": 1.12,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
-    },
-    {
      "player": "Zack Austin",
      "status": "Out",
      "mpg": 5.24,
@@ -3593,6 +3584,15 @@
      "player": "Norchad Omier",
      "status": "Out",
      "mpg": 10.67,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Ernest Udeh Jr.",
+     "status": "Out",
+     "mpg": 1.12,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -9475,28 +9475,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 34.9,
-   "away": 65.1
+   "home": 35.7,
+   "away": 64.3
   },
   "win_prob_band": {
-   "low": 31.4,
-   "high": 35.9,
-   "gtd_count": 4
+   "low": 34.9,
+   "high": 35.7,
+   "gtd_count": 1
   },
-  "expected_margin": -5.5,
+  "expected_margin": -5.17,
   "expected_score": {
-   "home": 110.5,
-   "away": 116.0
+   "home": 110.6,
+   "away": 115.8
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -6.75,
-    "detail": "Projected minutes and player ratings (-5.43), latest comparable games (4 home, 3 away; up to five, 50% weight and capped at 3 points, -1.32 points)"
+    "points": -6.5,
+    "detail": "Projected minutes and player ratings (-5.24), latest comparable games (4 home, 3 away; up to five, 50% weight and capped at 3 points, -1.26 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.36,
+    "points": -1.28,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -9540,6 +9540,15 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 10.6
+    },
+    {
+     "player": "Leaky Black",
+     "mpg": 17.0,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.1
     },
     {
      "player": "Ben Simmons",
@@ -9598,27 +9607,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Domantas Sabonis",
-     "mpg": 30.7,
-     "value": 0.3,
-     "status": "Questionable",
-     "ppg": 14.0
-    },
-    {
-     "player": "Daeqwon Plowden",
-     "status": "Questionable",
-     "mpg": 9.47,
-     "value": 0.0
-    },
-    {
-     "player": "Leaky Black",
-     "status": "Doubtful",
-     "mpg": 14.93,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": [
     {
      "player": "Naji Marshall",
@@ -9728,17 +9717,17 @@
      "apg": 2.6
     },
     {
-     "player": "Leaky Black",
-     "player_id": 1641778,
-     "position": "F",
+     "player": "Malik Monk",
+     "player_id": 1628370,
+     "position": "G",
      "starter": false,
      "games": 24,
      "starts": 0,
      "start_rate": 0,
-     "mpg": 16.5,
-     "ppg": 3.6,
-     "rpg": 2.8,
-     "apg": 1.3
+     "mpg": 15.8,
+     "ppg": 7.8,
+     "rpg": 1.2,
+     "apg": 3.0
     }
    ],
    "away": [
@@ -9890,8 +9879,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -4.4,
-   "p_home": 37.8
+   "margin": -4.07,
+   "p_home": 38.7
   },
   "transition_preview": {
    "team": "SAC",
@@ -9940,6 +9929,12 @@
     "pick": "DAL",
     "prob": 65.1,
     "reason": "Tobi Lawal (DAL) now out; Tarik Biberovic (DAL) no longer out; Naji Marshall (DAL) now questionable"
+   },
+   {
+    "at": "2026-12-23T17:03-05:00",
+    "pick": "DAL",
+    "prob": 64.3,
+    "reason": "Leaky Black (SAC) now out; Daeqwon Plowden (SAC) cleared to play; Domantas Sabonis (SAC) cleared to play"
    }
   ]
  },
