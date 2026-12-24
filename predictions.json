@@ -4457,7 +4457,7 @@
   },
   "tip_et": "2026-12-23T19:30-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:15 PM ET"
   },
   "pick_updates": [
    {
@@ -4976,7 +4976,7 @@
   },
   "tip_et": "2026-12-23T19:30-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:15 PM ET"
   },
   "pick_updates": [
    {
@@ -5488,7 +5488,7 @@
   },
   "tip_et": "2026-12-23T19:30-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:15 PM ET"
   },
   "pick_updates": [
    {
@@ -6028,7 +6028,7 @@
   },
   "tip_et": "2026-12-23T19:30-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:15 PM ET"
   },
   "pick_updates": [
    {
@@ -6552,7 +6552,7 @@
   },
   "tip_et": "2026-12-23T19:30-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:15 PM ET"
   },
   "pick_updates": [
    {
@@ -6674,28 +6674,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 76.0,
-   "away": 24.0
+   "home": 76.3,
+   "away": 23.7
   },
   "win_prob_band": {
-   "low": 70.8,
-   "high": 76.4,
-   "gtd_count": 2
+   "low": 76.3,
+   "high": 76.3,
+   "gtd_count": 0
   },
-  "expected_margin": 9.98,
+  "expected_margin": 10.11,
   "expected_score": {
    "home": 116.6,
-   "away": 106.6
+   "away": 106.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 2.41,
-    "detail": "Projected minutes and player ratings (+3.06), latest comparable games (5 home, 3 away; up to five, 50% weight and capped at 3 points, -0.64 points)"
+    "points": 2.58,
+    "detail": "Projected minutes and player ratings (+3.01), latest comparable games (5 home, 3 away; up to five, 50% weight and capped at 3 points, -0.44 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 1.0,
+    "points": 0.96,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -6706,7 +6706,7 @@
    {
     "label": "Back-to-Back",
     "points": 2.64,
-    "detail": "MEM: 2 days since last game, 359 miles, top five averaged 23.8 min, fatigue -0.00 pts; TOR: 1 days since last game, 764 miles, top five averaged 33.4 min, fatigue -2.64 pts"
+    "detail": "MEM: 2 days since last game, 359 miles, top five averaged 26.0 min, fatigue -0.00 pts; TOR: 1 days since last game, 764 miles, top five averaged 33.4 min, fatigue -2.64 pts"
    },
    {
     "label": "Missing Rotation Scorers",
@@ -6779,6 +6779,15 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": true
+    },
+    {
+     "player": "Jahmai Mashack",
+     "status": "Out",
+     "mpg": 13.61,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ],
    "away": [
@@ -6839,22 +6848,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Cedric Coward",
-     "mpg": 28.4,
-     "value": 3.9,
-     "status": "Questionable",
-     "ppg": 16.5
-    },
-    {
-     "player": "Jaylen Wells",
-     "mpg": 24.8,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 9.8
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -7091,7 +7085,15 @@
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Cedric Coward",
+     "mpg": 31.3,
+     "ppg": 21.8,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": []
   },
   "creation_points": {
@@ -7104,7 +7106,7 @@
     "home": {
      "gap": 2,
      "travel_miles": 359,
-     "prior_top5_minutes": 23.8,
+     "prior_top5_minutes": 26.0,
      "overtime": false,
      "penalty": 0.0
     },
@@ -7118,8 +7120,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 9.84,
-   "p_home": 75.7
+   "margin": 9.97,
+   "p_home": 76.0
   },
   "transition_preview": {
    "team": "TOR",
@@ -7168,6 +7170,12 @@
     "pick": "MEM",
     "prob": 76.0,
     "reason": "Jakob Poeltl (TOR) now out; Jamison Battle (TOR) now out"
+   },
+   {
+    "at": "2026-12-23T19:17-05:00",
+    "pick": "MEM",
+    "prob": 76.3,
+    "reason": "Jahmai Mashack (MEM) now out; Cedric Coward (MEM) cleared to play; Jaylen Wells (MEM) cleared to play"
    }
   ]
  },
