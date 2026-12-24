@@ -9892,7 +9892,7 @@
   },
   "tip_et": "2026-12-23T22:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "9:45 PM ET"
   },
   "pick_updates": [
    {
@@ -10014,28 +10014,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 35.7,
-   "away": 64.3
+   "home": 34.9,
+   "away": 65.1
   },
   "win_prob_band": {
    "low": 34.9,
-   "high": 35.7,
-   "gtd_count": 1
+   "high": 34.9,
+   "gtd_count": 0
   },
-  "expected_margin": -5.17,
+  "expected_margin": -5.49,
   "expected_score": {
-   "home": 110.6,
-   "away": 115.8
+   "home": 110.5,
+   "away": 116.0
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -6.5,
-    "detail": "Projected minutes and player ratings (-5.24), latest comparable games (4 home, 3 away; up to five, 50% weight and capped at 3 points, -1.26 points)"
+    "points": -6.85,
+    "detail": "Projected minutes and player ratings (-5.65), latest comparable games (4 home, 3 away; up to five, 50% weight and capped at 3 points, -1.21 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.28,
+    "points": -1.25,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -10109,6 +10109,15 @@
      "ppg": 19.9
     },
     {
+     "player": "Naji Marshall",
+     "mpg": 22.4,
+     "nth_out": 1,
+     "value": 0.5,
+     "cost": -0.11,
+     "no_minutes": false,
+     "ppg": 10.5
+    },
+    {
      "player": "Jett Howard",
      "mpg": 5.6,
      "nth_out": 1,
@@ -10142,20 +10151,20 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": true
+    },
+    {
+     "player": "Tarik Biberovic",
+     "mpg": 0.0,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": true
     }
    ]
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Naji Marshall",
-     "mpg": 22.4,
-     "value": 0.5,
-     "status": "Questionable",
-     "ppg": 10.5
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -10310,19 +10319,6 @@
      "apg": 0.9
     },
     {
-     "player": "Naji Marshall",
-     "player_id": 1630230,
-     "position": "F",
-     "starter": true,
-     "games": 25,
-     "starts": 8,
-     "start_rate": 32,
-     "mpg": 22.6,
-     "ppg": 10.2,
-     "rpg": 2.4,
-     "apg": 2.8
-    },
-    {
      "player": "Zaccharie Risacher",
      "player_id": 1642258,
      "position": "F",
@@ -10339,7 +10335,7 @@
      "player": "Caleb Martin",
      "player_id": 1628997,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 21,
      "starts": 0,
      "start_rate": 0,
@@ -10373,6 +10369,19 @@
      "ppg": 7.3,
      "rpg": 3.5,
      "apg": 1.4
+    },
+    {
+     "player": "Walter Clayton Jr.",
+     "player_id": 1642383,
+     "position": "G",
+     "starter": false,
+     "games": 27,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 16.6,
+     "ppg": 7.4,
+     "rpg": 2.1,
+     "apg": 2.9
     }
    ]
   },
@@ -10384,10 +10393,10 @@
   "data_through": "2026-12-22",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -6.39,
+   "expected_margin": -6.28,
    "win_prob": {
-    "home": 33.0,
-    "away": 67.0
+    "home": 33.3,
+    "away": 66.7
    }
   },
   "returning_players": {
@@ -10418,8 +10427,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -4.07,
-   "p_home": 38.7
+   "margin": -4.39,
+   "p_home": 37.8
   },
   "transition_preview": {
    "team": "SAC",
@@ -10448,7 +10457,7 @@
   },
   "tip_et": "2026-12-23T22:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "9:45 PM ET"
   },
   "pick_updates": [
    {
@@ -10474,6 +10483,12 @@
     "pick": "DAL",
     "prob": 64.3,
     "reason": "Leaky Black (SAC) now out; Daeqwon Plowden (SAC) cleared to play; Domantas Sabonis (SAC) cleared to play"
+   },
+   {
+    "at": "2026-12-23T21:47-05:00",
+    "pick": "DAL",
+    "prob": 65.1,
+    "reason": "Naji Marshall (DAL) now out; Tarik Biberovic (DAL) now out"
    }
   ]
  },
@@ -10580,9 +10595,9 @@
    "away": 51.0
   },
   "win_prob_band": {
-   "low": 42.8,
-   "high": 62.3,
-   "gtd_count": 3
+   "low": 49.0,
+   "high": 49.0,
+   "gtd_count": 0
   },
   "expected_margin": -0.34,
   "expected_score": {
@@ -10720,28 +10735,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Stephen Curry",
-     "mpg": 25.5,
-     "value": 13.5,
-     "status": "Questionable",
-     "ppg": 24.8
-    },
-    {
-     "player": "Draymond Green",
-     "mpg": 24.9,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 4.2
-    },
-    {
-     "player": "Charles Bassey",
-     "status": "Probable",
-     "mpg": 22.37,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -10978,7 +10972,22 @@
   },
   "returning_players": {
    "home": [],
-   "away": []
+   "away": [
+    {
+     "player": "Stephen Curry",
+     "mpg": 27.7,
+     "ppg": 28.2,
+     "games": 10,
+     "minutes_limit": null
+    },
+    {
+     "player": "Draymond Green",
+     "mpg": 26.1,
+     "ppg": 5.1,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": 0.0,
@@ -11054,6 +11063,12 @@
     "pick": "GSW",
     "prob": 51.0,
     "reason": "Draymond Green (GSW) no longer out; Charles Bassey (GSW) now questionable; Draymond Green (GSW) now questionable; Al Horford (GSW) cleared to play"
+   },
+   {
+    "at": "2026-12-23T21:47-05:00",
+    "pick": "GSW",
+    "prob": 51.0,
+    "reason": "Charles Bassey (GSW) cleared to play; Draymond Green (GSW) cleared to play; Stephen Curry (GSW) cleared to play"
    }
   ]
  }
