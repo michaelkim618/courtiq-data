@@ -8416,28 +8416,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 55.2,
-   "away": 44.8
+   "home": 52.4,
+   "away": 47.6
   },
   "win_prob_band": {
-   "low": 52.2,
-   "high": 57.9,
-   "gtd_count": 2
+   "low": 52.4,
+   "high": 52.4,
+   "gtd_count": 0
   },
-  "expected_margin": 1.84,
+  "expected_margin": 0.84,
   "expected_score": {
-   "home": 114.3,
-   "away": 112.5
+   "home": 113.8,
+   "away": 113.0
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 0.43,
-    "detail": "Projected minutes and player ratings (+0.71), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, -0.28 points)"
+    "points": -0.74,
+    "detail": "Projected minutes and player ratings (-0.46), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, -0.28 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.2,
+    "points": 0.37,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -8499,6 +8499,24 @@
      "cost": -0.07,
      "no_minutes": false,
      "ppg": 2.7
+    },
+    {
+     "player": "Collin Gillespie",
+     "mpg": 24.3,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 9.4
+    },
+    {
+     "player": "Drew Timme",
+     "status": "Out",
+     "mpg": 2.8,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ],
    "away": [
@@ -8541,22 +8559,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Miles Bridges",
-     "mpg": 28.1,
-     "value": 1.7,
-     "status": "Questionable",
-     "ppg": 14.2
-    },
-    {
-     "player": "Collin Gillespie",
-     "mpg": 24.3,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 9.4
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -8619,23 +8622,10 @@
      "apg": 0.9
     },
     {
-     "player": "Collin Gillespie",
-     "player_id": 1631221,
-     "position": "G",
-     "starter": true,
-     "games": 25,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 25.7,
-     "ppg": 10.4,
-     "rpg": 3.3,
-     "apg": 3.9
-    },
-    {
      "player": "Oso Ighodaro",
      "player_id": 1642345,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 27,
      "starts": 0,
      "start_rate": 0,
@@ -8669,6 +8659,19 @@
      "ppg": 7.3,
      "rpg": 1.7,
      "apg": 1.4
+    },
+    {
+     "player": "Ryan Dunn",
+     "player_id": 1642346,
+     "position": "F",
+     "starter": false,
+     "games": 29,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 16.2,
+     "ppg": 4.1,
+     "rpg": 3.9,
+     "apg": 1.1
     }
    ],
    "away": [
@@ -8793,7 +8796,15 @@
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Miles Bridges",
+     "mpg": 30.9,
+     "ppg": 18.0,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": [
     {
      "player": "Kelly Oubre Jr.",
@@ -8835,8 +8846,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 1.84,
-   "p_home": 55.2
+   "margin": 0.84,
+   "p_home": 52.4
   },
   "transition_preview": {
    "team": "IND",
@@ -8884,6 +8895,12 @@
     "pick": "PHX",
     "prob": 55.2,
     "reason": "Braden Smith (IND) now out; Ivica Zubac (IND) cleared to play; Johnny Furphy (IND) cleared to play; Kelly Oubre Jr. (IND) cleared to play; T.J. McConnell (IND) cleared to play"
+   },
+   {
+    "at": "2026-12-23T20:17-05:00",
+    "pick": "PHX",
+    "prob": 52.4,
+    "reason": "Collin Gillespie (PHX) now out; Drew Timme (PHX) now out; Miles Bridges (PHX) cleared to play"
    }
   ]
  },
@@ -8991,8 +9008,8 @@
   },
   "win_prob_band": {
    "low": 55.7,
-   "high": 57.9,
-   "gtd_count": 1
+   "high": 55.7,
+   "gtd_count": 0
   },
   "expected_margin": 2.03,
   "expected_score": {
@@ -9070,14 +9087,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Adou Thiero",
-     "status": "Questionable",
-     "mpg": 9.6,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -9393,6 +9403,12 @@
     "pick": "LAL",
     "prob": 55.7,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-23T20:17-05:00",
+    "pick": "LAL",
+    "prob": 55.7,
+    "reason": "Adou Thiero (LAL) cleared to play"
    }
   ]
  },
