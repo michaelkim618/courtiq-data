@@ -8416,15 +8416,15 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 55.3,
-   "away": 44.7
+   "home": 55.2,
+   "away": 44.8
   },
   "win_prob_band": {
-   "low": 52.3,
-   "high": 59.7,
-   "gtd_count": 7
+   "low": 52.2,
+   "high": 57.9,
+   "gtd_count": 2
   },
-  "expected_margin": 1.87,
+  "expected_margin": 1.84,
   "expected_score": {
    "home": 114.3,
    "away": 112.5
@@ -8433,11 +8433,11 @@
    {
     "label": "Available Rotation",
     "points": 0.43,
-    "detail": "Projected minutes and player ratings (+0.70), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, -0.26 points)"
+    "detail": "Projected minutes and player ratings (+0.71), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, -0.28 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.23,
+    "points": 0.2,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -8528,6 +8528,15 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 8.5
+    },
+    {
+     "player": "Braden Smith",
+     "status": "Out",
+     "mpg": 11.36,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ]
   },
@@ -8548,40 +8557,7 @@
      "ppg": 9.4
     }
    ],
-   "away": [
-    {
-     "player": "Kelly Oubre Jr.",
-     "mpg": 24.9,
-     "value": 1.6,
-     "status": "Questionable",
-     "ppg": 12.7
-    },
-    {
-     "player": "Ivica Zubac",
-     "mpg": 24.9,
-     "value": 0.6,
-     "status": "Questionable",
-     "ppg": 11.7
-    },
-    {
-     "player": "Johnny Furphy",
-     "status": "Questionable",
-     "mpg": 8.68,
-     "value": 0.0
-    },
-    {
-     "player": "T.J. McConnell",
-     "status": "Questionable",
-     "mpg": 16.12,
-     "value": 0.0
-    },
-    {
-     "player": "Braden Smith",
-     "status": "Questionable",
-     "mpg": 11.36,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -8818,7 +8794,22 @@
   },
   "returning_players": {
    "home": [],
-   "away": []
+   "away": [
+    {
+     "player": "Kelly Oubre Jr.",
+     "mpg": 29.7,
+     "ppg": 15.3,
+     "games": 10,
+     "minutes_limit": null
+    },
+    {
+     "player": "Ivica Zubac",
+     "mpg": 28.1,
+     "ppg": 13.6,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": 0.0,
@@ -8844,8 +8835,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 1.87,
-   "p_home": 55.3
+   "margin": 1.84,
+   "p_home": 55.2
   },
   "transition_preview": {
    "team": "IND",
@@ -8887,6 +8878,12 @@
     "pick": "PHX",
     "prob": 55.3,
     "reason": "Kelly Oubre Jr. (IND) now questionable"
+   },
+   {
+    "at": "2026-12-23T20:02-05:00",
+    "pick": "PHX",
+    "prob": 55.2,
+    "reason": "Braden Smith (IND) now out; Ivica Zubac (IND) cleared to play; Johnny Furphy (IND) cleared to play; Kelly Oubre Jr. (IND) cleared to play; T.J. McConnell (IND) cleared to play"
    }
   ]
  },
