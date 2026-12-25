@@ -981,7 +981,7 @@
   },
   "tip_et": "2026-12-25T14:30-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "2:15 PM ET"
   },
   "pick_updates": [
    {
@@ -1618,15 +1618,15 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 56.6,
-   "away": 43.4
+   "home": 56.9,
+   "away": 43.1
   },
   "win_prob_band": {
-   "low": 56.6,
+   "low": 56.9,
    "high": 56.9,
-   "gtd_count": 2
+   "gtd_count": 1
   },
-  "expected_margin": 2.35,
+  "expected_margin": 2.46,
   "expected_score": {
    "home": 113.2,
    "away": 110.8
@@ -1634,12 +1634,12 @@
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 1.3,
-    "detail": "Projected minutes and player ratings (+2.46), latest comparable games (4 home, 3 away; up to five, 50% weight and capped at 3 points, -1.16 points)"
+    "points": 1.76,
+    "detail": "Projected minutes and player ratings (+1.76), latest comparable games (0 home, 3 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.52,
+    "points": 0.17,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -1650,7 +1650,7 @@
    {
     "label": "Back-to-Back",
     "points": 0.0,
-    "detail": "MIN: 2 days since last game, 298 miles, top five averaged 36.0 min, fatigue -0.00 pts; OKC: 2 days since last game, 1053 miles, top five averaged 32.8 min, fatigue -0.00 pts"
+    "detail": "MIN: 2 days since last game, 298 miles, top five averaged 32.6 min, fatigue -0.00 pts; OKC: 2 days since last game, 1053 miles, top five averaged 32.8 min, fatigue -0.00 pts"
    },
    {
     "label": "Missing Rotation Scorers",
@@ -1706,6 +1706,15 @@
      "cost": -0.47,
      "no_minutes": false,
      "ppg": 12.6
+    },
+    {
+     "player": "Jonathan Kuminga",
+     "mpg": 30.7,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 13.6
     },
     {
      "player": "Joan Beringer",
@@ -1776,13 +1785,6 @@
   "gtd": {
    "home": [
     {
-     "player": "Jonathan Kuminga",
-     "mpg": 30.7,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 13.6
-    },
-    {
      "player": "Donte DiVincenzo",
      "mpg": 29.5,
      "value": 0.0,
@@ -1811,19 +1813,6 @@
      "ppg": 17.0,
      "rpg": 6.5,
      "apg": 3.8
-    },
-    {
-     "player": "Jonathan Kuminga",
-     "player_id": 1630228,
-     "position": "F",
-     "starter": true,
-     "games": 30,
-     "starts": 30,
-     "start_rate": 100,
-     "mpg": 32.1,
-     "ppg": 14.4,
-     "rpg": 5.6,
-     "apg": 2.6
     },
     {
      "player": "Rudy Gobert",
@@ -1868,7 +1857,7 @@
      "player": "Trey Lyles",
      "player_id": 1626168,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 31,
      "starts": 0,
      "start_rate": 0,
@@ -1902,6 +1891,19 @@
      "ppg": 5.1,
      "rpg": 1.4,
      "apg": 1.7
+    },
+    {
+     "player": "Cody Williams",
+     "player_id": 1642262,
+     "position": "F",
+     "starter": false,
+     "games": 14,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 5.2,
+     "ppg": 0.1,
+     "rpg": 0.4,
+     "apg": 0.1
     }
    ],
    "away": [
@@ -2039,7 +2041,7 @@
     "home": {
      "gap": 2,
      "travel_miles": 298,
-     "prior_top5_minutes": 36.0,
+     "prior_top5_minutes": 32.6,
      "overtime": false,
      "penalty": 0.0
     },
@@ -2053,8 +2055,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 2.35,
-   "p_home": 56.6
+   "margin": 2.46,
+   "p_home": 56.9
   },
   "transition_preview": {
    "team": "OKC",
@@ -2097,6 +2099,12 @@
     "pick": "MIN",
     "prob": 56.6,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-25T14:17-05:00",
+    "pick": "MIN",
+    "prob": 56.9,
+    "reason": "Jonathan Kuminga (MIN) now out"
    }
   ]
  },
