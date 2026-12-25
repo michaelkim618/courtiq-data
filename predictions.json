@@ -1228,7 +1228,7 @@
   "win_prob_band": {
    "low": 64.4,
    "high": 69.4,
-   "gtd_count": 2
+   "gtd_count": 1
   },
   "expected_margin": 5.2,
   "expected_score": {
@@ -1319,12 +1319,6 @@
      "value": 2.8,
      "status": "Probable",
      "ppg": 17.0
-    },
-    {
-     "player": "Adem Bona",
-     "status": "Probable",
-     "mpg": 16.02,
-     "value": 0.0
     }
    ]
   },
@@ -1641,6 +1635,12 @@
     "pick": "LAL",
     "prob": 64.4,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-25T15:32-05:00",
+    "pick": "LAL",
+    "prob": 64.4,
+    "reason": "Adem Bona (PHI) cleared to play"
    }
   ]
  },
@@ -2332,28 +2332,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 31.3,
-   "away": 68.7
+   "home": 32.1,
+   "away": 67.9
   },
   "win_prob_band": {
-   "low": 20.6,
-   "high": 35.3,
+   "low": 21.2,
+   "high": 35.6,
    "gtd_count": 2
   },
-  "expected_margin": -6.9,
+  "expected_margin": -6.55,
   "expected_score": {
-   "home": 110.7,
-   "away": 117.6
+   "home": 110.9,
+   "away": 117.4
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -6.57,
-    "detail": "Projected minutes and player ratings (-5.33), latest comparable games (5 home, 3 away; up to five, 50% weight and capped at 3 points, -1.24 points)"
+    "points": -5.72,
+    "detail": "Projected minutes and player ratings (-5.35), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.37 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.23,
+    "points": -0.73,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -2364,7 +2364,7 @@
    {
     "label": "Back-to-Back",
     "points": 0.0,
-    "detail": "GSW: 2 days since last game, 348 miles, top five averaged 28.2 min, fatigue -0.00 pts; DEN: 2 days since last game, 346 miles, top five averaged 25.6 min, fatigue -0.00 pts"
+    "detail": "GSW: 2 days since last game, 348 miles, top five averaged 28.2 min, fatigue -0.00 pts; DEN: 2 days since last game, 346 miles, top five averaged 23.8 min, fatigue -0.00 pts"
    },
    {
     "label": "Missing Rotation Scorers",
@@ -2437,6 +2437,15 @@
     }
    ],
    "away": [
+    {
+     "player": "Rui Hachimura",
+     "mpg": 28.4,
+     "nth_out": 1,
+     "value": 1.9,
+     "cost": -0.39,
+     "no_minutes": false,
+     "ppg": 14.5
+    },
     {
      "player": "DeMar DeRozan",
      "mpg": 20.3,
@@ -2638,19 +2647,6 @@
      "apg": 2.6
     },
     {
-     "player": "Rui Hachimura",
-     "player_id": 1629060,
-     "position": "F",
-     "starter": true,
-     "games": 25,
-     "starts": 25,
-     "start_rate": 100,
-     "mpg": 29.5,
-     "ppg": 14.1,
-     "rpg": 6.1,
-     "apg": 1.5
-    },
-    {
      "player": "Cameron Johnson",
      "player_id": 1629661,
      "position": "F",
@@ -2667,7 +2663,7 @@
      "player": "Derrick Jones Jr.",
      "player_id": 1627884,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 27,
      "starts": 27,
      "start_rate": 100,
@@ -2701,6 +2697,19 @@
      "ppg": 4.4,
      "rpg": 1.9,
      "apg": 0.3
+    },
+    {
+     "player": "Julian Strawther",
+     "player_id": 1631124,
+     "position": "G",
+     "starter": false,
+     "games": 12,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 17.9,
+     "ppg": 10.5,
+     "rpg": 3.2,
+     "apg": 2.0
     }
    ]
   },
@@ -2712,10 +2721,10 @@
   "data_through": "2026-12-23",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -1.82,
+   "expected_margin": -1.43,
    "win_prob": {
-    "home": 45.0,
-    "away": 55.0
+    "home": 46.1,
+    "away": 53.9
    }
   },
   "returning_players": {
@@ -2739,15 +2748,15 @@
     "away": {
      "gap": 2,
      "travel_miles": 346,
-     "prior_top5_minutes": 25.6,
+     "prior_top5_minutes": 23.8,
      "overtime": false,
      "penalty": 0.0
     }
    }
   },
   "v2_6_comparison": {
-   "margin": -6.9,
-   "p_home": 31.3
+   "margin": -6.55,
+   "p_home": 32.1
   },
   "transition_preview": {
    "team": "GSW",
@@ -2790,6 +2799,12 @@
     "pick": "DEN",
     "prob": 68.7,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-25T15:32-05:00",
+    "pick": "DEN",
+    "prob": 67.9,
+    "reason": "Rui Hachimura (DEN) now out"
    }
   ]
  }
