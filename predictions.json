@@ -1227,8 +1227,8 @@
   },
   "win_prob_band": {
    "low": 64.4,
-   "high": 69.4,
-   "gtd_count": 1
+   "high": 64.4,
+   "gtd_count": 0
   },
   "expected_margin": 5.2,
   "expected_score": {
@@ -1312,15 +1312,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "LeBron James",
-     "mpg": 31.9,
-     "value": 2.8,
-     "status": "Probable",
-     "ppg": 17.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -1565,7 +1557,15 @@
      "minutes_limit": null
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "LeBron James",
+     "mpg": 33.2,
+     "ppg": 20.1,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": 0.0,
@@ -1609,14 +1609,14 @@
    "stolen_from_opponent": 9.1,
    "opponent_turnovers": 16.1,
    "creator": {
-    "player": "Tyrese Maxey",
+    "player": "LeBron James",
     "guards": [
-     "VJ Edgecombe",
-     "Jaylen Brown"
+     "Tyrese Maxey",
+     "VJ Edgecombe"
     ],
-    "games": 18,
-    "minutes": 35.7,
-    "assists": 5.5
+    "games": 21,
+    "minutes": 33.0,
+    "assists": 6.6
    }
   },
   "tip_et": "2026-12-25T17:00-05:00",
@@ -1641,6 +1641,12 @@
     "pick": "LAL",
     "prob": 64.4,
     "reason": "Adem Bona (PHI) cleared to play"
+   },
+   {
+    "at": "2026-12-25T16:17-05:00",
+    "pick": "LAL",
+    "prob": 64.4,
+    "reason": "LeBron James (PHI) cleared to play"
    }
   ]
  },
