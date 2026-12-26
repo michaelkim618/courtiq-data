@@ -6209,8 +6209,8 @@
   },
   "win_prob_band": {
    "low": 63.4,
-   "high": 66.2,
-   "gtd_count": 1
+   "high": 63.4,
+   "gtd_count": 0
   },
   "expected_margin": 4.85,
   "expected_score": {
@@ -6379,15 +6379,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Jakob Poeltl",
-     "mpg": 25.5,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 10.2
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -6624,7 +6616,15 @@
   },
   "returning_players": {
    "home": [],
-   "away": []
+   "away": [
+    {
+     "player": "Jakob Poeltl",
+     "mpg": 28.4,
+     "ppg": 13.4,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": 0.0,
@@ -6706,6 +6706,12 @@
     "pick": "ORL",
     "prob": 63.4,
     "reason": "Jamison Battle (TOR) now out"
+   },
+   {
+    "at": "2026-12-26T18:32-05:00",
+    "pick": "ORL",
+    "prob": 63.4,
+    "reason": "Jakob Poeltl (TOR) cleared to play"
    }
   ]
  },
