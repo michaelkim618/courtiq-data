@@ -2862,9 +2862,9 @@
    "away": 67.9
   },
   "win_prob_band": {
-   "low": 21.2,
-   "high": 35.6,
-   "gtd_count": 2
+   "low": 32.1,
+   "high": 32.1,
+   "gtd_count": 0
   },
   "expected_margin": -6.55,
   "expected_score": {
@@ -3002,22 +3002,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Stephen Curry",
-     "mpg": 25.8,
-     "value": 13.6,
-     "status": "Questionable",
-     "ppg": 25.1
-    },
-    {
-     "player": "Draymond Green",
-     "mpg": 24.9,
-     "value": 0.0,
-     "status": "Probable",
-     "ppg": 4.1
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -3254,7 +3239,22 @@
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Stephen Curry",
+     "mpg": 28.0,
+     "ppg": 28.5,
+     "games": 10,
+     "minutes_limit": null
+    },
+    {
+     "player": "Draymond Green",
+     "mpg": 26.7,
+     "ppg": 5.3,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": []
   },
   "creation_points": {
@@ -3299,14 +3299,14 @@
    "stolen_from_opponent": 8.0,
    "opponent_turnovers": 13.8,
    "creator": {
-    "player": "Yaxel Lendeborg",
+    "player": "Draymond Green",
     "guards": [
      "Brandin Podziemski",
-     "Will Richard"
+     "Stephen Curry"
     ],
-    "games": 25,
-    "minutes": 31.9,
-    "assists": 4.2
+    "games": 12,
+    "minutes": 28.1,
+    "assists": 7.6
    }
   },
   "tip_et": "2026-12-25T22:30-05:00",
@@ -3331,6 +3331,12 @@
     "pick": "DEN",
     "prob": 67.9,
     "reason": "Rui Hachimura (DEN) now out"
+   },
+   {
+    "at": "2026-12-25T21:17-05:00",
+    "pick": "DEN",
+    "prob": 67.9,
+    "reason": "Draymond Green (GSW) cleared to play; Stephen Curry (GSW) cleared to play"
    }
   ]
  }
