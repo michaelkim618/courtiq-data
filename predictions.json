@@ -5012,28 +5012,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 40.2,
-   "away": 59.8
+   "home": 39.7,
+   "away": 60.3
   },
   "win_prob_band": {
-   "low": 32.1,
-   "high": 40.2,
+   "low": 31.7,
+   "high": 39.7,
    "gtd_count": 2
   },
-  "expected_margin": -3.52,
+  "expected_margin": -3.68,
   "expected_score": {
-   "home": 112.1,
-   "away": 115.6
+   "home": 112.0,
+   "away": 115.7
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -4.12,
-    "detail": "Projected minutes and player ratings (-3.00), latest comparable games (4 home, 5 away; up to five, 50% weight and capped at 3 points, -1.12 points)"
+    "points": -4.26,
+    "detail": "Projected minutes and player ratings (-3.05), latest comparable games (4 home, 5 away; up to five, 50% weight and capped at 3 points, -1.21 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.57,
+    "points": -0.59,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -5115,6 +5115,24 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 8.5
+    },
+    {
+     "player": "Braden Smith",
+     "status": "Out",
+     "mpg": 11.36,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Kobe Brown",
+     "status": "Out",
+     "mpg": 1.12,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ]
   },
@@ -5398,8 +5416,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -3.52,
-   "p_home": 40.2
+   "margin": -3.68,
+   "p_home": 39.7
   },
   "transition_preview": {
    "team": "UTA",
@@ -5441,6 +5459,12 @@
     "pick": "IND",
     "prob": 59.8,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-26T16:02-05:00",
+    "pick": "IND",
+    "prob": 60.3,
+    "reason": "Braden Smith (IND) now out; Kobe Brown (IND) now out"
    }
   ]
  },
