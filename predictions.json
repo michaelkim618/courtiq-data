@@ -6204,28 +6204,28 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 62.6,
-   "away": 37.4
+   "home": 63.4,
+   "away": 36.6
   },
   "win_prob_band": {
-   "low": 62.6,
+   "low": 63.4,
    "high": 66.2,
-   "gtd_count": 2
+   "gtd_count": 1
   },
-  "expected_margin": 4.55,
+  "expected_margin": 4.85,
   "expected_score": {
-   "home": 112.8,
-   "away": 108.2
+   "home": 112.9,
+   "away": 108.1
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 2.29,
-    "detail": "Projected minutes and player ratings (+2.10), latest comparable games (5 home, 4 away; up to five, 50% weight and capped at 3 points, +0.19 points)"
+    "points": 2.56,
+    "detail": "Projected minutes and player ratings (+2.32), latest comparable games (5 home, 4 away; up to five, 50% weight and capped at 3 points, +0.23 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.35,
+    "points": 0.38,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -6349,6 +6349,15 @@
      "ppg": 26.6
     },
     {
+     "player": "Jamison Battle",
+     "mpg": 20.1,
+     "nth_out": 1,
+     "value": 0.8,
+     "cost": -0.18,
+     "no_minutes": false,
+     "ppg": 9.8
+    },
+    {
      "player": "Trayce Jackson-Davis",
      "mpg": 10.3,
      "nth_out": 1,
@@ -6371,13 +6380,6 @@
   "gtd": {
    "home": [],
    "away": [
-    {
-     "player": "Jamison Battle",
-     "mpg": 20.1,
-     "value": 0.8,
-     "status": "Questionable",
-     "ppg": 9.8
-    },
     {
      "player": "Jakob Poeltl",
      "mpg": 25.5,
@@ -6592,17 +6594,17 @@
      "apg": 0.7
     },
     {
-     "player": "Jamison Battle",
-     "player_id": 1642419,
-     "position": "F",
+     "player": "Alijah Martin",
+     "player_id": 1642918,
+     "position": "G",
      "starter": false,
-     "games": 27,
+     "games": 28,
      "starts": 0,
      "start_rate": 0,
-     "mpg": 20.4,
-     "ppg": 9.8,
-     "rpg": 3.1,
-     "apg": 0.5
+     "mpg": 13.6,
+     "ppg": 5.2,
+     "rpg": 2.2,
+     "apg": 0.8
     }
    ]
   },
@@ -6614,10 +6616,10 @@
   "data_through": "2026-12-25",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 5.11,
+   "expected_margin": 5.28,
    "win_prob": {
-    "home": 63.8,
-    "away": 36.2
+    "home": 64.2,
+    "away": 35.8
    }
   },
   "returning_players": {
@@ -6648,8 +6650,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 4.55,
-   "p_home": 62.6
+   "margin": 4.85,
+   "p_home": 63.4
   },
   "transition_preview": {
    "team": "TOR",
@@ -6698,6 +6700,12 @@
     "pick": "ORL",
     "prob": 62.6,
     "reason": "Jase Richardson (ORL) now out"
+   },
+   {
+    "at": "2026-12-26T18:02-05:00",
+    "pick": "ORL",
+    "prob": 63.4,
+    "reason": "Jamison Battle (TOR) now out"
    }
   ]
  },
