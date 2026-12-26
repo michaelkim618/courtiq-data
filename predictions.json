@@ -5012,28 +5012,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 39.7,
-   "away": 60.3
+   "home": 35.9,
+   "away": 64.1
   },
   "win_prob_band": {
-   "low": 31.7,
-   "high": 39.7,
-   "gtd_count": 2
+   "low": 35.9,
+   "high": 35.9,
+   "gtd_count": 0
   },
-  "expected_margin": -3.68,
+  "expected_margin": -5.1,
   "expected_score": {
-   "home": 112.0,
-   "away": 115.7
+   "home": 111.3,
+   "away": 116.4
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -4.26,
-    "detail": "Projected minutes and player ratings (-3.05), latest comparable games (4 home, 5 away; up to five, 50% weight and capped at 3 points, -1.21 points)"
+    "points": -5.67,
+    "detail": "Projected minutes and player ratings (-4.49), latest comparable games (4 home, 5 away; up to five, 50% weight and capped at 3 points, -1.18 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.59,
+    "points": -0.6,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -5077,6 +5077,15 @@
      "cost": -0.45,
      "no_minutes": false,
      "ppg": 15.8
+    },
+    {
+     "player": "Jusuf Nurkic",
+     "mpg": 20.6,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 6.9
     },
     {
      "player": "Josh Green",
@@ -5137,22 +5146,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Lauri Markkanen",
-     "mpg": 28.1,
-     "value": 3.8,
-     "status": "Questionable",
-     "ppg": 16.4
-    },
-    {
-     "player": "Jusuf Nurkic",
-     "mpg": 20.6,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 6.9
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -5228,19 +5222,6 @@
      "apg": 1.7
     },
     {
-     "player": "Jusuf Nurkić",
-     "player_id": 203994,
-     "position": "C",
-     "starter": false,
-     "games": 12,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 21.1,
-     "ppg": 7.1,
-     "rpg": 8.0,
-     "apg": 6.8
-    },
-    {
      "player": "Brice Sensabaugh",
      "player_id": 1641729,
      "position": "F",
@@ -5265,6 +5246,19 @@
      "ppg": 6.8,
      "rpg": 2.1,
      "apg": 1.7
+    },
+    {
+     "player": "Mo Bamba",
+     "player_id": 1628964,
+     "position": "C",
+     "starter": false,
+     "games": 19,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 17.9,
+     "ppg": 6.9,
+     "rpg": 5.6,
+     "apg": 0.9
     }
    ],
    "away": [
@@ -5389,7 +5383,15 @@
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Lauri Markkanen",
+     "mpg": 31.9,
+     "ppg": 19.3,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": []
   },
   "creation_points": {
@@ -5416,8 +5418,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -3.68,
-   "p_home": 39.7
+   "margin": -5.1,
+   "p_home": 35.9
   },
   "transition_preview": {
    "team": "UTA",
@@ -5465,6 +5467,12 @@
     "pick": "IND",
     "prob": 60.3,
     "reason": "Braden Smith (IND) now out; Kobe Brown (IND) now out"
+   },
+   {
+    "at": "2026-12-26T16:17-05:00",
+    "pick": "IND",
+    "prob": 64.1,
+    "reason": "Jusuf Nurkic (UTA) now out; Lauri Markkanen (UTA) cleared to play"
    }
   ]
  },
