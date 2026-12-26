@@ -6680,7 +6680,7 @@
   },
   "tip_et": "2026-12-26T19:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "6:45 PM ET"
   },
   "pick_updates": [
    {
@@ -6814,28 +6814,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 52.8,
-   "away": 47.2
+   "home": 45.6,
+   "away": 54.4
   },
   "win_prob_band": {
-   "low": 50.1,
-   "high": 53.1,
-   "gtd_count": 2
+   "low": 45.6,
+   "high": 45.6,
+   "gtd_count": 0
   },
-  "expected_margin": 0.99,
+  "expected_margin": -1.55,
   "expected_score": {
-   "home": 113.5,
-   "away": 112.5
+   "home": 112.3,
+   "away": 113.8
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -2.69,
-    "detail": "Projected minutes and player ratings (-3.68), latest comparable games (3 home, 5 away; up to five, 50% weight and capped at 3 points, +0.99 points)"
+    "points": -5.6,
+    "detail": "Projected minutes and player ratings (-5.89), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, +0.29 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.48,
+    "points": -0.11,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -6846,7 +6846,7 @@
    {
     "label": "Back-to-Back",
     "points": 0.0,
-    "detail": "CHI: 3 days since last game, 1191 miles, top five averaged 21.8 min, fatigue -0.00 pts; DET: 3 days since last game, 589 miles, top five averaged 22.4 min, fatigue -0.00 pts"
+    "detail": "CHI: 3 days since last game, 1191 miles, top five averaged 17.8 min, fatigue -0.00 pts; DET: 3 days since last game, 589 miles, top five averaged 22.4 min, fatigue -0.00 pts"
    },
    {
     "label": "Missing Rotation Scorers",
@@ -6857,6 +6857,11 @@
     "label": "Tier 1 Absence Adjustment",
     "points": 1.12,
     "detail": "Additional Tier 1 cost after the rotation effect"
+   },
+   {
+    "label": "Returning Players",
+    "points": 0,
+    "detail": "Confirmed rotation minutes: Caleb Wilson 30.8 min"
    }
   ],
   "ratings": {
@@ -6949,21 +6954,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Caleb Wilson",
-     "mpg": 30.4,
-     "value": 4.6,
-     "status": "Probable",
-     "ppg": 18.1
-    },
-    {
-     "player": "Noa Essengue",
-     "status": "Probable",
-     "mpg": 16.32,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -7187,7 +7178,7 @@
   },
   "actual_score": null,
   "actual_winner": null,
-  "model_winner": "Chicago Bulls",
+  "model_winner": "Detroit Pistons",
   "model_correct": null,
   "model_version": "nba-v2.8",
   "data_through": "2026-12-25",
@@ -7200,7 +7191,15 @@
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Caleb Wilson",
+     "mpg": 30.8,
+     "ppg": 18.9,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": []
   },
   "creation_points": {
@@ -7213,7 +7212,7 @@
     "home": {
      "gap": 3,
      "travel_miles": 1191,
-     "prior_top5_minutes": 21.8,
+     "prior_top5_minutes": 17.8,
      "overtime": false,
      "penalty": 0.0
     },
@@ -7227,32 +7226,32 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 0.99,
-   "p_home": 52.8
+   "margin": -1.55,
+   "p_home": 45.6
   },
   "transition_preview": {
-   "team": "DET",
-   "opponent": "CHI",
+   "team": "CHI",
+   "opponent": "DET",
    "games": [
     30,
     30
    ],
-   "scored": 16.4,
-   "allowed": 16.0,
+   "scored": 14.5,
+   "allowed": 11.8,
    "league": 13.6,
-   "supported": true,
-   "steals": 9.3,
-   "stolen_from_opponent": 8.9,
-   "opponent_turnovers": 16.0,
+   "supported": false,
+   "steals": 8.0,
+   "stolen_from_opponent": 8.0,
+   "opponent_turnovers": 14.0,
    "creator": {
-    "player": "Ausar Thompson",
+    "player": "Josh Giddey",
     "guards": [
-     "Daniss Jenkins",
-     "Kevin Huerter"
+     "Norman Powell",
+     "Tre Jones"
     ],
-    "games": 28,
-    "minutes": 29.7,
-    "assists": 5.7
+    "games": 20,
+    "minutes": 28.1,
+    "assists": 7.9
    }
   },
   "tip_et": "2026-12-26T20:00-05:00",
@@ -7283,6 +7282,12 @@
     "pick": "CHI",
     "prob": 52.8,
     "reason": "Elijah Harkless (DET) now out"
+   },
+   {
+    "at": "2026-12-26T18:47-05:00",
+    "pick": "DET",
+    "prob": 54.4,
+    "reason": "Caleb Wilson (CHI) cleared to play; Noa Essengue (CHI) cleared to play; pick flipped to DET"
    }
   ]
  },
