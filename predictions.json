@@ -4283,28 +4283,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 61.6,
-   "away": 38.4
+   "home": 64.6,
+   "away": 35.4
   },
   "win_prob_band": {
-   "low": 61.6,
+   "low": 64.6,
    "high": 64.6,
-   "gtd_count": 1
+   "gtd_count": 0
   },
-  "expected_margin": 4.16,
+  "expected_margin": 5.31,
   "expected_score": {
-   "home": 111.9,
-   "away": 107.8
+   "home": 112.5,
+   "away": 107.2
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 2.45,
-    "detail": "Projected minutes and player ratings (+2.50), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.06 points)"
+    "points": 3.66,
+    "detail": "Projected minutes and player ratings (+3.71), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.06 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.2,
+    "points": 0.14,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -4315,7 +4315,7 @@
    {
     "label": "Back-to-Back",
     "points": 0.0,
-    "detail": "ATL: 3 days since last game, 0 miles, top five averaged 28.8 min, fatigue -0.00 pts; CHA: 3 days since last game, 402 miles, top five averaged 28.0 min, fatigue -0.00 pts"
+    "detail": "ATL: 3 days since last game, 0 miles, top five averaged 28.8 min, fatigue -0.00 pts; CHA: 3 days since last game, 402 miles, top five averaged 31.6 min, fatigue -0.00 pts"
    },
    {
     "label": "Missing Rotation Scorers",
@@ -4419,6 +4419,15 @@
      "ppg": 17.9
     },
     {
+     "player": "Grayson Allen",
+     "mpg": 28.4,
+     "nth_out": 1,
+     "value": 1.9,
+     "cost": -0.4,
+     "no_minutes": false,
+     "ppg": 14.5
+    },
+    {
      "player": "Moussa Diabate",
      "mpg": 28.9,
      "nth_out": 1,
@@ -4431,15 +4440,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Grayson Allen",
-     "mpg": 28.4,
-     "value": 1.9,
-     "status": "Questionable",
-     "ppg": 14.5
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -4607,23 +4608,10 @@
      "apg": 2.3
     },
     {
-     "player": "Grayson Allen",
-     "player_id": 1628960,
-     "position": "G",
-     "starter": true,
-     "games": 25,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 28.1,
-     "ppg": 14.0,
-     "rpg": 3.2,
-     "apg": 3.0
-    },
-    {
      "player": "Grant Williams",
      "player_id": 1629684,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 16,
      "starts": 0,
      "start_rate": 0,
@@ -4657,6 +4645,19 @@
      "ppg": 5.1,
      "rpg": 5.5,
      "apg": 1.5
+    },
+    {
+     "player": "Christian Anderson",
+     "player_id": 1643515,
+     "position": "G",
+     "starter": false,
+     "games": 28,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 16.5,
+     "ppg": 7.0,
+     "rpg": 2.0,
+     "apg": 2.4
     }
    ]
   },
@@ -4668,10 +4669,10 @@
   "data_through": "2026-12-25",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 8.24,
+   "expected_margin": 8.64,
    "win_prob": {
-    "home": 71.5,
-    "away": 28.5
+    "home": 72.4,
+    "away": 27.6
    }
   },
   "returning_players": {
@@ -4695,15 +4696,15 @@
     "away": {
      "gap": 3,
      "travel_miles": 402,
-     "prior_top5_minutes": 28.0,
+     "prior_top5_minutes": 31.6,
      "overtime": false,
      "penalty": 0.0
     }
    }
   },
   "v2_6_comparison": {
-   "margin": 4.16,
-   "p_home": 61.6
+   "margin": 5.31,
+   "p_home": 64.6
   },
   "transition_preview": {
    "team": "CHA",
@@ -4722,10 +4723,11 @@
    "creator": {
     "player": "Dennis Schröder",
     "guards": [
-     "Sion James"
+     "Sion James",
+     "Christian Anderson"
     ],
-    "games": 16,
-    "minutes": 25.1,
+    "games": 15,
+    "minutes": 25.4,
     "assists": 4.1
    }
   },
@@ -4745,6 +4747,12 @@
     "pick": "ATL",
     "prob": 61.6,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-26T14:00-05:00",
+    "pick": "ATL",
+    "prob": 64.6,
+    "reason": "Grayson Allen (CHA) now out"
    }
   ]
  },
@@ -5417,7 +5425,7 @@
    "home": {
     "net": -4.3,
     "off": 111.4,
-    "def": 115.7,
+    "def": 115.6,
     "pace": 97.9,
     "games": 30,
     "carry": 0.1,
@@ -6462,28 +6470,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 51.8,
-   "away": 48.2
+   "home": 52.8,
+   "away": 47.2
   },
   "win_prob_band": {
-   "low": 49.1,
-   "high": 52.0,
+   "low": 50.1,
+   "high": 53.1,
    "gtd_count": 2
   },
-  "expected_margin": 0.64,
+  "expected_margin": 0.99,
   "expected_score": {
-   "home": 113.4,
-   "away": 112.7
+   "home": 113.5,
+   "away": 112.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -3.06,
-    "detail": "Projected minutes and player ratings (-4.12), latest comparable games (3 home, 5 away; up to five, 50% weight and capped at 3 points, +1.06 points)"
+    "points": -2.69,
+    "detail": "Projected minutes and player ratings (-3.68), latest comparable games (3 home, 5 away; up to five, 50% weight and capped at 3 points, +0.99 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.5,
+    "points": -0.48,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -6494,7 +6502,7 @@
    {
     "label": "Back-to-Back",
     "points": 0.0,
-    "detail": "CHI: 3 days since last game, 1191 miles, top five averaged 21.8 min, fatigue -0.00 pts; DET: 3 days since last game, 589 miles, top five averaged 22.8 min, fatigue -0.00 pts"
+    "detail": "CHI: 3 days since last game, 1191 miles, top five averaged 21.8 min, fatigue -0.00 pts; DET: 3 days since last game, 589 miles, top five averaged 22.4 min, fatigue -0.00 pts"
    },
    {
     "label": "Missing Rotation Scorers",
@@ -6503,7 +6511,7 @@
    },
    {
     "label": "Tier 1 Absence Adjustment",
-    "points": 1.16,
+    "points": 1.12,
     "detail": "Additional Tier 1 cost after the rotation effect"
    }
   ],
@@ -6580,6 +6588,15 @@
      "player": "Isaac Jones",
      "status": "Out",
      "mpg": 2.73,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Elijah Harkless",
+     "status": "Out",
+     "mpg": 8.2,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -6859,15 +6876,15 @@
     "away": {
      "gap": 3,
      "travel_miles": 589,
-     "prior_top5_minutes": 22.8,
+     "prior_top5_minutes": 22.4,
      "overtime": false,
      "penalty": 0.0
     }
    }
   },
   "v2_6_comparison": {
-   "margin": 0.64,
-   "p_home": 51.8
+   "margin": 0.99,
+   "p_home": 52.8
   },
   "transition_preview": {
    "team": "DET",
@@ -6916,6 +6933,12 @@
     "pick": "CHI",
     "prob": 51.8,
     "reason": "Patrick Williams (CHI) now out"
+   },
+   {
+    "at": "2026-12-26T14:00-05:00",
+    "pick": "CHI",
+    "prob": 52.8,
+    "reason": "Elijah Harkless (DET) now out"
    }
   ]
  },
