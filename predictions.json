@@ -7632,24 +7632,24 @@
    "streak": -8
   },
   "win_prob": {
-   "home": 61.1,
-   "away": 38.9
+   "home": 61.7,
+   "away": 38.3
   },
   "win_prob_band": {
-   "low": 58.0,
+   "low": 59.5,
    "high": 61.7,
-   "gtd_count": 4
+   "gtd_count": 1
   },
-  "expected_margin": 3.97,
+  "expected_margin": 4.19,
   "expected_score": {
-   "home": 114.0,
-   "away": 110.0
+   "home": 114.1,
+   "away": 109.9
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 3.61,
-    "detail": "Projected minutes and player ratings (+3.60), latest comparable games (3 home, 0 away; up to five, 50% weight and capped at 3 points, +0.01 points)"
+    "points": 3.83,
+    "detail": "Projected minutes and player ratings (+3.85), latest comparable games (3 home, 0 away; up to five, 50% weight and capped at 3 points, -0.02 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -7701,8 +7701,7 @@
      "value": 9.4,
      "cost": -1.98,
      "no_minutes": false,
-     "ppg": 20.8,
-     "source": "espn"
+     "ppg": 20.8
     },
     {
      "player": "Franz Wagner",
@@ -7711,8 +7710,7 @@
      "value": 8.0,
      "cost": -1.69,
      "no_minutes": false,
-     "ppg": 23.0,
-     "source": "espn"
+     "ppg": 23.0
     },
     {
      "player": "Goga Bitadze",
@@ -7721,8 +7719,16 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 5.9,
-     "source": "espn"
+     "ppg": 5.9
+    },
+    {
+     "player": "Jase Richardson",
+     "mpg": 15.6,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.7
     },
     {
      "player": "Noah Penda",
@@ -7731,8 +7737,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 3.9,
-     "source": "espn"
+     "ppg": 3.9
     },
     {
      "player": "Jonathan Isaac",
@@ -7741,8 +7746,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 2.9,
-     "source": "espn"
+     "ppg": 2.9
     },
     {
      "player": "Izaiyah Nelson",
@@ -7750,8 +7754,7 @@
      "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
-     "no_minutes": true,
-     "source": "espn"
+     "no_minutes": true
     }
    ],
    "away": [
@@ -7807,33 +7810,11 @@
     {
      "player": "Kevin Porter Jr.",
      "status": "Questionable",
-     "source": "espn",
      "mpg": 17.48,
-     "value": 0.0
-    },
-    {
-     "player": "Jase Richardson",
-     "status": "Questionable",
-     "source": "espn",
-     "mpg": 5.62,
      "value": 0.0
     }
    ],
-   "away": [
-    {
-     "player": "Kel'el Ware",
-     "mpg": 23.2,
-     "value": 1.2,
-     "status": "Questionable",
-     "ppg": 11.5
-    },
-    {
-     "player": "Caris LeVert",
-     "status": "Probable",
-     "mpg": 13.57,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -7882,19 +7863,6 @@
      "apg": 5.0
     },
     {
-     "player": "Jase Richardson",
-     "player_id": 1642859,
-     "position": "G",
-     "starter": true,
-     "games": 19,
-     "starts": 6,
-     "start_rate": 32,
-     "mpg": 14.6,
-     "ppg": 4.3,
-     "rpg": 1.3,
-     "apg": 1.7
-    },
-    {
      "player": "Anthony Black",
      "player_id": 1641710,
      "position": "G",
@@ -7911,7 +7879,7 @@
      "player": "Tristan da Silva",
      "player_id": 1641783,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 26,
      "starts": 0,
      "start_rate": 0,
@@ -7945,6 +7913,19 @@
      "ppg": 4.5,
      "rpg": 1.1,
      "apg": 1.5
+    },
+    {
+     "player": "Jamal Cain",
+     "player_id": 1631288,
+     "position": "F",
+     "starter": false,
+     "games": 21,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 12.1,
+     "ppg": 4.0,
+     "rpg": 2.3,
+     "apg": 0.2
     }
    ],
    "away": [
@@ -8070,7 +8051,15 @@
   },
   "returning_players": {
    "home": [],
-   "away": []
+   "away": [
+    {
+     "player": "Kel'el Ware",
+     "mpg": 29.9,
+     "ppg": 14.6,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": 0.0,
@@ -8123,6 +8112,12 @@
     "pick": "ORL",
     "prob": 61.1,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-27T11:48-05:00",
+    "pick": "ORL",
+    "prob": 61.7,
+    "reason": "Caris LeVert (MIL) cleared to play; Kel'el Ware (MIL) cleared to play; Jase Richardson (ORL) now out"
    }
   ]
  },
