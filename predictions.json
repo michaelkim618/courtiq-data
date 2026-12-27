@@ -8442,28 +8442,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 26.9,
-   "away": 73.1
+   "home": 26.3,
+   "away": 73.7
   },
   "win_prob_band": {
-   "low": 26.9,
-   "high": 26.9,
+   "low": 26.3,
+   "high": 26.3,
    "gtd_count": 0
   },
-  "expected_margin": -8.7,
+  "expected_margin": -8.94,
   "expected_score": {
-   "home": 107.5,
-   "away": 116.2
+   "home": 107.4,
+   "away": 116.3
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -7.9,
-    "detail": "Projected minutes and player ratings (-7.97), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, +0.07 points)"
+    "points": -8.18,
+    "detail": "Projected minutes and player ratings (-8.13), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, -0.05 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.97,
+    "points": -1.93,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -8474,7 +8474,7 @@
    {
     "label": "Back-to-Back",
     "points": 0.0,
-    "detail": "LAC: 3 days since last game, 0 miles, top five averaged 25.4 min, fatigue -0.00 pts; MEM: 3 days since last game, 1607 miles, top five averaged 25.6 min, fatigue -0.00 pts"
+    "detail": "LAC: 3 days since last game, 0 miles, top five averaged 25.4 min, fatigue -0.00 pts; MEM: 3 days since last game, 1607 miles, top five averaged 25.2 min, fatigue -0.00 pts"
    },
    {
     "label": "Roster Transactions",
@@ -8584,6 +8584,15 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": true
+    },
+    {
+     "player": "Jahmai Mashack",
+     "status": "Out",
+     "mpg": 13.87,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ]
   },
@@ -8845,15 +8854,15 @@
     "away": {
      "gap": 3,
      "travel_miles": 1607,
-     "prior_top5_minutes": 25.6,
+     "prior_top5_minutes": 25.2,
      "overtime": false,
      "penalty": 0.0
     }
    }
   },
   "v2_6_comparison": {
-   "margin": -8.7,
-   "p_home": 26.9
+   "margin": -8.94,
+   "p_home": 26.3
   },
   "transition_preview": {
    "team": "LAC",
@@ -8896,6 +8905,12 @@
     "pick": "MEM",
     "prob": 73.1,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-26T21:47-05:00",
+    "pick": "MEM",
+    "prob": 73.7,
+    "reason": "Jahmai Mashack (MEM) now out"
    }
   ]
  }
