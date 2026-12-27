@@ -9854,28 +9854,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 56.4,
-   "away": 43.6
+   "home": 57.5,
+   "away": 42.5
   },
   "win_prob_band": {
-   "low": 56.4,
+   "low": 49.3,
    "high": 57.5,
    "gtd_count": 1
   },
-  "expected_margin": 2.29,
+  "expected_margin": 2.67,
   "expected_score": {
-   "home": 112.0,
-   "away": 109.7
+   "home": 112.2,
+   "away": 109.6
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -2.69,
-    "detail": "Projected minutes and player ratings (-3.03), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, +0.34 points)"
+    "points": -2.22,
+    "detail": "Projected minutes and player ratings (-2.56), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, +0.34 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.65,
+    "points": 0.56,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -9942,6 +9942,15 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 8.6
+    },
+    {
+     "player": "Jordan McLaughlin",
+     "mpg": 11.4,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 2.9
     },
     {
      "player": "Jayden Quaintance",
@@ -10020,10 +10029,11 @@
   "gtd": {
    "home": [
     {
-     "player": "Jordan McLaughlin",
-     "status": "Doubtful",
-     "mpg": 11.38,
-     "value": 0.0
+     "player": "Stephon Castle",
+     "mpg": 30.5,
+     "value": 3.8,
+     "status": "Questionable",
+     "ppg": 17.4
     }
    ],
    "away": []
@@ -10289,8 +10299,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 2.15,
-   "p_home": 56.0
+   "margin": 2.53,
+   "p_home": 57.1
   },
   "transition_preview": {
    "team": "ATL",
@@ -10339,6 +10349,12 @@
     "pick": "SAS",
     "prob": 56.4,
     "reason": "Corey Kispert (ATL) now out; Victor Wembanyama (SAS) now out; Jordan McLaughlin (SAS) now questionable"
+   },
+   {
+    "at": "2026-12-27T16:02-05:00",
+    "pick": "SAS",
+    "prob": 57.5,
+    "reason": "Jordan McLaughlin (SAS) now out; Stephon Castle (SAS) now questionable"
    }
   ]
  },
@@ -11624,28 +11640,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 34.0,
-   "away": 66.0
+   "home": 35.3,
+   "away": 64.7
   },
   "win_prob_band": {
-   "low": 34.0,
-   "high": 35.0,
+   "low": 35.3,
+   "high": 42.0,
    "gtd_count": 2
   },
-  "expected_margin": -5.81,
+  "expected_margin": -5.34,
   "expected_score": {
-   "home": 108.6,
-   "away": 114.4
+   "home": 108.9,
+   "away": 114.2
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -5.87,
-    "detail": "Projected minutes and player ratings (-5.49), latest comparable games (3 home, 0 away; up to five, 50% weight and capped at 3 points, -0.38 points)"
+    "points": -5.46,
+    "detail": "Projected minutes and player ratings (-5.08), latest comparable games (3 home, 0 away; up to five, 50% weight and capped at 3 points, -0.38 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.02,
+    "points": 0.08,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -11656,7 +11672,7 @@
    {
     "label": "Back-to-Back",
     "points": -1.14,
-    "detail": "LAC: 1 days since last game, 0 miles, top five averaged 24.6 min, fatigue -1.14 pts; PHI: 2 days since last game, 7 miles, top five averaged 25.2 min, fatigue -0.00 pts"
+    "detail": "LAC: 1 days since last game, 0 miles, top five averaged 24.6 min, fatigue -1.14 pts; PHI: 2 days since last game, 7 miles, top five averaged 25.8 min, fatigue -0.00 pts"
    },
    {
     "label": "Roster Transactions",
@@ -11717,6 +11733,15 @@
     }
    ],
    "away": [
+    {
+     "player": "LeBron James",
+     "mpg": 32.0,
+     "nth_out": 1,
+     "value": 2.9,
+     "cost": -0.61,
+     "no_minutes": false,
+     "ppg": 17.1
+    },
     {
      "player": "Ariel Hukporti",
      "mpg": 9.1,
@@ -11888,19 +11913,6 @@
      "apg": 4.5
     },
     {
-     "player": "LeBron James",
-     "player_id": 2544,
-     "position": "F",
-     "starter": true,
-     "games": 24,
-     "starts": 24,
-     "start_rate": 100,
-     "mpg": 32.8,
-     "ppg": 18.1,
-     "rpg": 6.6,
-     "apg": 6.5
-    },
-    {
      "player": "Jaylen Brown",
      "player_id": 1627759,
      "position": "G",
@@ -11930,7 +11942,7 @@
      "player": "Dean Wade",
      "player_id": 1629731,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 19,
      "starts": 19,
      "start_rate": 100,
@@ -11964,6 +11976,19 @@
      "ppg": 9.4,
      "rpg": 1.5,
      "apg": 1.2
+    },
+    {
+     "player": "Dominick Barlow",
+     "player_id": 1631230,
+     "position": "F",
+     "starter": false,
+     "games": 13,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 18.1,
+     "ppg": 8.2,
+     "rpg": 4.3,
+     "apg": 0.5
     }
    ]
   },
@@ -11975,10 +12000,10 @@
   "data_through": "2026-12-26",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -6.22,
+   "expected_margin": -5.61,
    "win_prob": {
-    "home": 33.4,
-    "away": 66.6
+    "home": 34.9,
+    "away": 65.1
    }
   },
   "returning_players": {
@@ -12002,15 +12027,15 @@
     "away": {
      "gap": 2,
      "travel_miles": 7,
-     "prior_top5_minutes": 25.2,
+     "prior_top5_minutes": 25.8,
      "overtime": false,
      "penalty": 0.0
     }
    }
   },
   "v2_6_comparison": {
-   "margin": -7.17,
-   "p_home": 30.6
+   "margin": -6.7,
+   "p_home": 31.8
   },
   "transition_preview": {
    "team": "LAC",
@@ -12053,6 +12078,12 @@
     "pick": "PHI",
     "prob": 66.0,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-27T16:02-05:00",
+    "pick": "PHI",
+    "prob": 64.7,
+    "reason": "LeBron James (PHI) now out"
    }
   ]
  },
@@ -12161,7 +12192,7 @@
   "win_prob_band": {
    "low": 44.2,
    "high": 56.5,
-   "gtd_count": 3
+   "gtd_count": 4
   },
   "expected_margin": -0.14,
   "expected_score": {
@@ -12220,8 +12251,7 @@
      "value": 9.0,
      "cost": -1.88,
      "no_minutes": false,
-     "ppg": 21.0,
-     "source": "espn"
+     "ppg": 21.0
     },
     {
      "player": "GG Jackson",
@@ -12230,8 +12260,7 @@
      "value": 1.5,
      "cost": -0.31,
      "no_minutes": false,
-     "ppg": 8.6,
-     "source": "espn"
+     "ppg": 8.6
     },
     {
      "player": "Quinten Post",
@@ -12240,8 +12269,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 4.2,
-     "source": "espn"
+     "ppg": 4.2
     },
     {
      "player": "Karim Lopez",
@@ -12250,8 +12278,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 1.5,
-     "source": "espn"
+     "ppg": 1.5
     },
     {
      "player": "Richie Saunders",
@@ -12259,8 +12286,7 @@
      "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
-     "no_minutes": true,
-     "source": "espn"
+     "no_minutes": true
     }
    ]
   },
@@ -12282,10 +12308,15 @@
    ],
    "away": [
     {
-     "player": "Lawson Lovering",
+     "player": "Scotty Pippen Jr.",
      "status": "Questionable",
-     "source": "espn",
-     "mpg": 1.73,
+     "mpg": 16.55,
+     "value": 0.0
+    },
+    {
+     "player": "Kris Murray",
+     "status": "Questionable",
+     "mpg": 26.38,
      "value": 0.0
     }
    ]
@@ -12603,6 +12634,12 @@
     "pick": "MEM",
     "prob": 50.4,
     "reason": "pick flipped to MEM"
+   },
+   {
+    "at": "2026-12-27T16:02-05:00",
+    "pick": "MEM",
+    "prob": 50.4,
+    "reason": "Kris Murray (MEM) now questionable; Scotty Pippen Jr. (MEM) now questionable; Lawson Lovering (MEM) cleared to play"
    }
   ]
  }
