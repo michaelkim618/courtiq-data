@@ -10441,28 +10441,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 74.8,
-   "away": 25.2
+   "home": 82.2,
+   "away": 17.8
   },
   "win_prob_band": {
-   "low": 74.8,
-   "high": 75.6,
-   "gtd_count": 1
+   "low": 82.2,
+   "high": 83.3,
+   "gtd_count": 3
   },
-  "expected_margin": 9.44,
+  "expected_margin": 14.11,
   "expected_score": {
-   "home": 118.9,
-   "away": 109.5
+   "home": 120.7,
+   "away": 106.6
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 6.79,
-    "detail": "Projected minutes and player ratings (+6.59), latest comparable games (3 home, 5 away; up to five, 50% weight and capped at 3 points, +0.20 points)"
+    "points": 10.61,
+    "detail": "Projected minutes and player ratings (+10.38), latest comparable games (3 home, 0 away; up to five, 50% weight and capped at 3 points, +0.22 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.48,
+    "points": -0.6,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -10472,8 +10472,18 @@
    },
    {
     "label": "Back-to-Back",
-    "points": 1.95,
-    "detail": "DEN: 2 days since last game, 945 miles, top five averaged 33.6 min, fatigue -0.00 pts; IND: 1 days since last game, 370 miles, top five averaged 32.6 min, fatigue -1.95 pts"
+    "points": 1.72,
+    "detail": "DEN: 2 days since last game, 945 miles, top five averaged 33.6 min, fatigue -0.00 pts; IND: 1 days since last game, 370 miles, top five averaged 25.2 min, fatigue -1.72 pts"
+   },
+   {
+    "label": "Ball Creation",
+    "points": 1.2,
+    "detail": "Multiple confirmed absences; estimated assists lost after replacement, adjusted for opponent steals and transition"
+   },
+   {
+    "label": "Win Probability Calibration",
+    "points": 0.0,
+    "detail": "Wider outcome range for multiple confirmed ball-creator absences"
    },
    {
     "label": "Roster Transactions",
@@ -10539,8 +10549,25 @@
      "value": 8.3,
      "cost": -1.74,
      "no_minutes": false,
-     "ppg": 19.4,
-     "source": "espn"
+     "ppg": 19.4
+    },
+    {
+     "player": "Pascal Siakam",
+     "mpg": 30.1,
+     "nth_out": 1,
+     "value": 7.5,
+     "cost": -1.57,
+     "no_minutes": false,
+     "ppg": 20.9
+    },
+    {
+     "player": "Aaron Nesmith",
+     "mpg": 28.1,
+     "nth_out": 1,
+     "value": 1.0,
+     "cost": -0.2,
+     "no_minutes": false,
+     "ppg": 13.4
     },
     {
      "player": "Ben Sheppard",
@@ -10549,8 +10576,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 7.0,
-     "source": "espn"
+     "ppg": 7.0
     },
     {
      "player": "Quenton Jackson",
@@ -10559,8 +10585,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 8.5,
-     "source": "espn"
+     "ppg": 8.5
     }
    ]
   },
@@ -10574,7 +10599,20 @@
      "ppg": 14.5
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Johnny Furphy",
+     "status": "Questionable",
+     "mpg": 9.6,
+     "value": 0.0
+    },
+    {
+     "player": "T.J. McConnell",
+     "status": "Questionable",
+     "mpg": 17.05,
+     "value": 0.0
+    }
+   ]
   },
   "lineups": {
    "season": "2026-27",
@@ -10703,19 +10741,6 @@
      "apg": 7.6
     },
     {
-     "player": "Pascal Siakam",
-     "player_id": 1627783,
-     "position": "F",
-     "starter": true,
-     "games": 30,
-     "starts": 30,
-     "start_rate": 100,
-     "mpg": 31.5,
-     "ppg": 21.9,
-     "rpg": 5.3,
-     "apg": 3.5
-    },
-    {
      "player": "Ivica Zubac",
      "player_id": 1627826,
      "position": "C",
@@ -10727,19 +10752,6 @@
      "ppg": 12.0,
      "rpg": 10.3,
      "apg": 1.8
-    },
-    {
-     "player": "Aaron Nesmith",
-     "player_id": 1630174,
-     "position": "G",
-     "starter": true,
-     "games": 28,
-     "starts": 19,
-     "start_rate": 68,
-     "mpg": 29.0,
-     "ppg": 13.6,
-     "rpg": 3.5,
-     "apg": 2.4
     },
     {
      "player": "Kelly Oubre Jr.",
@@ -10758,7 +10770,7 @@
      "player": "Jay Huff",
      "player_id": 1630643,
      "position": "C",
-     "starter": false,
+     "starter": true,
      "games": 24,
      "starts": 8,
      "start_rate": 33,
@@ -10771,7 +10783,7 @@
      "player": "Jarace Walker",
      "player_id": 1641716,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 23,
      "starts": 6,
      "start_rate": 26,
@@ -10792,6 +10804,32 @@
      "ppg": 11.6,
      "rpg": 4.0,
      "apg": 1.5
+    },
+    {
+     "player": "T.J. McConnell",
+     "player_id": 204456,
+     "position": "G",
+     "starter": false,
+     "games": 17,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 15.4,
+     "ppg": 7.7,
+     "rpg": 2.2,
+     "apg": 4.6
+    },
+    {
+     "player": "Braden Smith",
+     "player_id": 1643552,
+     "position": "G",
+     "starter": false,
+     "games": 17,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 14.3,
+     "ppg": 3.9,
+     "rpg": 1.5,
+     "apg": 3.0
     }
    ]
   },
@@ -10803,10 +10841,10 @@
   "data_through": "2026-12-26",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 7.08,
+   "expected_margin": 8.85,
    "win_prob": {
-    "home": 68.7,
-    "away": 31.3
+    "home": 72.9,
+    "away": 27.1
    }
   },
   "returning_players": {
@@ -10815,7 +10853,7 @@
   },
   "creation_points": {
    "home": 0.0,
-   "away": 0.0
+   "away": -1.1978064473648231
   },
   "rest_fatigue": {
    "legacy_points": 2.5,
@@ -10830,15 +10868,15 @@
     "away": {
      "gap": 1,
      "travel_miles": 370,
-     "prior_top5_minutes": 32.6,
+     "prior_top5_minutes": 25.2,
      "overtime": false,
-     "penalty": 1.9475143826999022
+     "penalty": 1.717297027556463
     }
    }
   },
   "v2_6_comparison": {
-   "margin": 9.99,
-   "p_home": 76.0
+   "margin": 14.89,
+   "p_home": 83.5
   },
   "transition_preview": {
    "team": "IND",
@@ -10857,11 +10895,11 @@
    "creator": {
     "player": "Andrew Nembhard",
     "guards": [
-     "Aaron Nesmith"
+     "Braden Smith"
     ],
-    "games": 24,
-    "minutes": 32.0,
-    "assists": 7.3
+    "games": 13,
+    "minutes": 32.8,
+    "assists": 7.8
    }
   },
   "tip_et": "2026-12-27T20:00-05:00",
@@ -10880,6 +10918,12 @@
     "pick": "DEN",
     "prob": 74.8,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-27T15:02-05:00",
+    "pick": "DEN",
+    "prob": 82.2,
+    "reason": "Aaron Nesmith (IND) now out; Pascal Siakam (IND) now out; Johnny Furphy (IND) now questionable; T.J. McConnell (IND) now questionable"
    }
   ]
  },
