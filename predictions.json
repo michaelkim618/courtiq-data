@@ -7390,28 +7390,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 51.6,
-   "away": 48.4
+   "home": 50.8,
+   "away": 49.2
   },
   "win_prob_band": {
-   "low": 51.6,
-   "high": 55.1,
-   "gtd_count": 2
+   "low": 50.8,
+   "high": 51.3,
+   "gtd_count": 1
   },
-  "expected_margin": 0.57,
+  "expected_margin": 0.27,
   "expected_score": {
-   "home": 113.1,
-   "away": 112.5
+   "home": 113.0,
+   "away": 112.7
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -0.83,
-    "detail": "Projected minutes and player ratings (-1.12), latest comparable games (4 home, 0 away; up to five, 50% weight and capped at 3 points, +0.28 points)"
+    "points": -1.09,
+    "detail": "Projected minutes and player ratings (-1.38), latest comparable games (4 home, 0 away; up to five, 50% weight and capped at 3 points, +0.28 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.23,
+    "points": 0.19,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7422,7 +7422,7 @@
    {
     "label": "Back-to-Back",
     "points": 0.0,
-    "detail": "DAL: 3 days since last game, 1437 miles, top five averaged 33.6 min, fatigue -0.00 pts; PHX: 3 days since last game, 883 miles, top five averaged 24.6 min, fatigue -0.00 pts"
+    "detail": "DAL: 3 days since last game, 1437 miles, top five averaged 33.6 min, fatigue -0.00 pts; PHX: 3 days since last game, 883 miles, top five averaged 22.6 min, fatigue -0.00 pts"
    }
   ],
   "ratings": {
@@ -7510,6 +7510,24 @@
      "cost": -0.07,
      "no_minutes": false,
      "ppg": 2.7
+    },
+    {
+     "player": "Drew Timme",
+     "status": "Out",
+     "mpg": 2.8,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Pat Spencer",
+     "status": "Out",
+     "mpg": 3.53,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ]
   },
@@ -7523,15 +7541,7 @@
      "ppg": 10.5
     }
    ],
-   "away": [
-    {
-     "player": "Collin Gillespie",
-     "mpg": 24.3,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 9.4
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -7768,7 +7778,15 @@
   },
   "returning_players": {
    "home": [],
-   "away": []
+   "away": [
+    {
+     "player": "Collin Gillespie",
+     "mpg": 27.5,
+     "ppg": 11.5,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": 0.0,
@@ -7787,15 +7805,15 @@
     "away": {
      "gap": 3,
      "travel_miles": 883,
-     "prior_top5_minutes": 24.6,
+     "prior_top5_minutes": 22.6,
      "overtime": false,
      "penalty": 0.0
     }
    }
   },
   "v2_6_comparison": {
-   "margin": 0.57,
-   "p_home": 51.6
+   "margin": 0.27,
+   "p_home": 50.8
   },
   "transition_preview": {
    "team": "PHX",
@@ -7815,11 +7833,11 @@
     "player": "Devin Booker",
     "guards": [
      "Jalen Green",
-     "Jordan Goodwin"
+     "Collin Gillespie"
     ],
-    "games": 16,
-    "minutes": 35,
-    "assists": 5.5
+    "games": 20,
+    "minutes": 34.8,
+    "assists": 5.2
    }
   },
   "tip_et": "2026-12-26T20:00-05:00",
@@ -7838,6 +7856,12 @@
     "pick": "DAL",
     "prob": 51.6,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-26T19:02-05:00",
+    "pick": "DAL",
+    "prob": 50.8,
+    "reason": "Drew Timme (PHX) now out; Pat Spencer (PHX) now out; Collin Gillespie (PHX) cleared to play"
    }
   ]
  },
