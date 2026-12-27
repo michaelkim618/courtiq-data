@@ -6537,9 +6537,9 @@
    "away": 22.1
   },
   "win_prob_band": {
-   "low": 74.5,
+   "low": 77.9,
    "high": 77.9,
-   "gtd_count": 1
+   "gtd_count": 0
   },
   "expected_margin": 10.84,
   "expected_score": {
@@ -6677,14 +6677,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Will Riley",
-     "status": "Questionable",
-     "mpg": 24.83,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -6997,6 +6990,12 @@
     "pick": "CLE",
     "prob": 77.9,
     "reason": "Kyshawn George (WAS) now out; Will Riley (WAS) now questionable; Anthony Davis (WAS) cleared to play"
+   },
+   {
+    "at": "2026-12-27T17:17-05:00",
+    "pick": "CLE",
+    "prob": 77.9,
+    "reason": "Will Riley (WAS) cleared to play"
    }
   ]
  },
@@ -9276,28 +9275,28 @@
    "streak": -3
   },
   "win_prob": {
-   "home": 65.6,
-   "away": 34.4
+   "home": 68.6,
+   "away": 31.4
   },
   "win_prob_band": {
-   "low": 65.6,
+   "low": 68.6,
    "high": 68.6,
-   "gtd_count": 1
+   "gtd_count": 0
   },
-  "expected_margin": 5.67,
+  "expected_margin": 6.86,
   "expected_score": {
-   "home": 113.2,
-   "away": 107.6
+   "home": 113.8,
+   "away": 107.0
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 4.12,
-    "detail": "Projected minutes and player ratings (+3.37), latest comparable games (5 home, 4 away; up to five, 50% weight and capped at 3 points, +0.76 points)"
+    "points": 5.23,
+    "detail": "Projected minutes and player ratings (+4.41), latest comparable games (5 home, 4 away; up to five, 50% weight and capped at 3 points, +0.82 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.03,
+    "points": 0.08,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -9317,7 +9316,7 @@
    },
    {
     "label": "Tier 1 Absence Adjustment",
-    "points": -1.01,
+    "points": -0.98,
     "detail": "Additional Tier 1 cost after the rotation effect"
    }
   ],
@@ -9369,6 +9368,15 @@
      "cost": -0.18,
      "no_minutes": false,
      "ppg": 12.1
+    },
+    {
+     "player": "Tolu Smith",
+     "mpg": 10.3,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 3.2
     },
     {
      "player": "Taurean Prince",
@@ -9429,14 +9437,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Tolu Smith",
-     "status": "Questionable",
-     "mpg": 18.15,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -9700,8 +9701,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 5.44,
-   "p_home": 65.0
+   "margin": 6.63,
+   "p_home": 68.1
   },
   "transition_preview": {
    "team": "POR",
@@ -9750,6 +9751,12 @@
     "pick": "DET",
     "prob": 65.6,
     "reason": "Chris Youngblood (POR) now out; Robert Williams III (POR) now out; John Collins (DET) now out; Tolu Smith (DET) now questionable"
+   },
+   {
+    "at": "2026-12-27T17:17-05:00",
+    "pick": "DET",
+    "prob": 68.6,
+    "reason": "Tolu Smith (DET) now out"
    }
   ]
  },
