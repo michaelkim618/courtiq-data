@@ -7395,8 +7395,8 @@
   },
   "win_prob_band": {
    "low": 50.8,
-   "high": 51.3,
-   "gtd_count": 1
+   "high": 50.8,
+   "gtd_count": 0
   },
   "expected_margin": 0.27,
   "expected_score": {
@@ -7466,6 +7466,15 @@
      "ppg": 3.0
     },
     {
+     "player": "Tobi Lawal",
+     "mpg": 7.8,
+     "nth_out": 1,
+     "value": 0.4,
+     "cost": -0.09,
+     "no_minutes": false,
+     "ppg": 3.9
+    },
+    {
      "player": "P.J. Washington",
      "mpg": 29.4,
      "nth_out": 1,
@@ -7532,15 +7541,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Naji Marshall",
-     "mpg": 22.4,
-     "value": 0.5,
-     "status": "Probable",
-     "ppg": 10.5
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -7770,10 +7771,10 @@
   "data_through": "2026-12-25",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 5.19,
+   "expected_margin": 5.09,
    "win_prob": {
-    "home": 64.0,
-    "away": 36.0
+    "home": 63.7,
+    "away": 36.3
    }
   },
   "returning_players": {
@@ -7862,6 +7863,12 @@
     "pick": "DAL",
     "prob": 50.8,
     "reason": "Drew Timme (PHX) now out; Pat Spencer (PHX) now out; Collin Gillespie (PHX) cleared to play"
+   },
+   {
+    "at": "2026-12-26T19:17-05:00",
+    "pick": "DAL",
+    "prob": 50.8,
+    "reason": "Tobi Lawal (DAL) now out; Naji Marshall (DAL) cleared to play"
    }
   ]
  },
