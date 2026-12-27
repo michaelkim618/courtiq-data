@@ -8479,28 +8479,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 59.5,
-   "away": 40.5
+   "home": 57.2,
+   "away": 42.8
   },
   "win_prob_band": {
-   "low": 59.5,
+   "low": 57.2,
    "high": 59.5,
-   "gtd_count": 0
+   "gtd_count": 1
   },
-  "expected_margin": 3.39,
+  "expected_margin": 2.55,
   "expected_score": {
-   "home": 112.2,
-   "away": 108.8
+   "home": 111.8,
+   "away": 109.2
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 2.09,
-    "detail": "Projected minutes and player ratings (+1.96), latest comparable games (5 home, 4 away; up to five, 50% weight and capped at 3 points, +0.13 points)"
+    "points": 1.71,
+    "detail": "Projected minutes and player ratings (+1.61), latest comparable games (5 home, 4 away; up to five, 50% weight and capped at 3 points, +0.10 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.05,
+    "points": -0.01,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -8520,7 +8520,7 @@
    },
    {
     "label": "Tier 1 Absence Adjustment",
-    "points": -0.94,
+    "points": -1.44,
     "detail": "Additional Tier 1 cost after the rotation effect"
    }
   ],
@@ -8564,16 +8564,6 @@
      "cost": -1.09,
      "no_minutes": false,
      "ppg": 17.4,
-     "source": "espn"
-    },
-    {
-     "player": "John Collins",
-     "mpg": 25.3,
-     "nth_out": 1,
-     "value": 0.8,
-     "cost": -0.16,
-     "no_minutes": false,
-     "ppg": 12.0,
      "source": "espn"
     },
     {
@@ -8621,7 +8611,15 @@
    ]
   },
   "gtd": {
-   "home": [],
+   "home": [
+    {
+     "player": "John Collins",
+     "mpg": 25.3,
+     "value": 0.8,
+     "status": "Questionable",
+     "ppg": 12.0
+    }
+   ],
    "away": []
   },
   "lineups": {
@@ -8658,6 +8656,19 @@
      "apg": 5.9
     },
     {
+     "player": "John Collins",
+     "player_id": 1628381,
+     "position": "F",
+     "starter": true,
+     "games": 29,
+     "starts": 29,
+     "start_rate": 100,
+     "mpg": 26.3,
+     "ppg": 12.7,
+     "rpg": 5.7,
+     "apg": 1.0
+    },
+    {
      "player": "Paul Reed",
      "player_id": 1630194,
      "position": "F",
@@ -8687,7 +8698,7 @@
      "player": "Kevin Huerter",
      "player_id": 1628989,
      "position": "G",
-     "starter": true,
+     "starter": false,
      "games": 28,
      "starts": 0,
      "start_rate": 0,
@@ -8721,19 +8732,6 @@
      "ppg": 6.8,
      "rpg": 2.7,
      "apg": 0.4
-    },
-    {
-     "player": "Ronald Holland II",
-     "player_id": 1641842,
-     "position": "F",
-     "starter": false,
-     "games": 26,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 16.5,
-     "ppg": 6.6,
-     "rpg": 3.5,
-     "apg": 1.7
     }
    ],
    "away": [
@@ -8851,10 +8849,10 @@
   "data_through": "2026-12-22",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 3.99,
+   "expected_margin": 4.15,
    "win_prob": {
-    "home": 60.8,
-    "away": 39.2
+    "home": 61.3,
+    "away": 38.7
    }
   },
   "returning_players": {
@@ -8900,6 +8898,12 @@
     "pick": "DET",
     "prob": 59.5,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-27T00:48-05:00",
+    "pick": "DET",
+    "prob": 57.2,
+    "reason": "John Collins (DET) no longer out; John Collins (DET) now questionable"
    }
   ]
  },
