@@ -7621,9 +7621,9 @@
    "away": 31.4
   },
   "win_prob_band": {
-   "low": 64.9,
+   "low": 68.6,
    "high": 68.6,
-   "gtd_count": 1
+   "gtd_count": 0
   },
   "expected_margin": 6.83,
   "expected_score": {
@@ -7715,15 +7715,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Landry Shamet",
-     "mpg": 26.7,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 11.1
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -8037,6 +8029,12 @@
     "pick": "NYK",
     "prob": 68.6,
     "reason": "Chaney Johnson (BKN) now out"
+   },
+   {
+    "at": "2026-12-27T16:32-05:00",
+    "pick": "NYK",
+    "prob": 68.6,
+    "reason": "Landry Shamet (NYK) cleared to play"
    }
   ]
  },
@@ -11640,28 +11638,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 35.3,
-   "away": 64.7
+   "home": 32.0,
+   "away": 68.0
   },
   "win_prob_band": {
-   "low": 35.3,
-   "high": 42.0,
+   "low": 32.0,
+   "high": 37.5,
    "gtd_count": 2
   },
-  "expected_margin": -5.34,
+  "expected_margin": -7.13,
   "expected_score": {
-   "home": 108.9,
-   "away": 114.2
+   "home": 107.2,
+   "away": 114.3
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -5.46,
-    "detail": "Projected minutes and player ratings (-5.08), latest comparable games (3 home, 0 away; up to five, 50% weight and capped at 3 points, -0.38 points)"
+    "points": -5.03,
+    "detail": "Projected minutes and player ratings (-5.03), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.08,
+    "points": -0.68,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -11671,8 +11669,18 @@
    },
    {
     "label": "Back-to-Back",
-    "points": -1.14,
-    "detail": "LAC: 1 days since last game, 0 miles, top five averaged 24.6 min, fatigue -1.14 pts; PHI: 2 days since last game, 7 miles, top five averaged 25.8 min, fatigue -0.00 pts"
+    "points": -1.04,
+    "detail": "LAC: 1 days since last game, 0 miles, top five averaged 19.8 min, fatigue -1.04 pts; PHI: 2 days since last game, 7 miles, top five averaged 25.8 min, fatigue -0.00 pts"
+   },
+   {
+    "label": "Ball Creation",
+    "points": -1.56,
+    "detail": "Multiple confirmed absences; estimated assists lost after replacement, adjusted for opponent steals and transition"
+   },
+   {
+    "label": "Win Probability Calibration",
+    "points": 0.0,
+    "detail": "Wider outcome range for multiple confirmed ball-creator absences"
    },
    {
     "label": "Roster Transactions",
@@ -11703,14 +11711,31 @@
   "absences": {
    "home": [
     {
+     "player": "Darius Garland",
+     "mpg": 30.9,
+     "nth_out": 1,
+     "value": 5.2,
+     "cost": -1.09,
+     "no_minutes": false,
+     "ppg": 18.9
+    },
+    {
+     "player": "Brandon Ingram",
+     "mpg": 29.8,
+     "nth_out": 1,
+     "value": 2.6,
+     "cost": -0.55,
+     "no_minutes": false,
+     "ppg": 15.8
+    },
+    {
      "player": "Jordan Miller",
      "mpg": 21.5,
      "nth_out": 1,
      "value": 0.2,
      "cost": -0.04,
      "no_minutes": false,
-     "ppg": 9.7,
-     "source": "espn"
+     "ppg": 9.7
     },
     {
      "player": "Isaiah Jackson",
@@ -11719,8 +11744,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 7.4,
-     "source": "espn"
+     "ppg": 7.4
     },
     {
      "player": "Bradley Beal",
@@ -11728,8 +11752,7 @@
      "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
-     "no_minutes": true,
-     "source": "espn"
+     "no_minutes": true
     }
    ],
    "away": [
@@ -11756,11 +11779,10 @@
   "gtd": {
    "home": [
     {
-     "player": "Darius Garland",
-     "mpg": 30.9,
-     "value": 5.2,
+     "player": "Baba Miller",
      "status": "Questionable",
-     "ppg": 18.9
+     "mpg": 20.6,
+     "value": 0.0
     }
    ],
    "away": [
@@ -11781,19 +11803,6 @@
    },
    "home": [
     {
-     "player": "Darius Garland",
-     "player_id": 1629636,
-     "position": "G",
-     "starter": true,
-     "games": 28,
-     "starts": 28,
-     "start_rate": 100,
-     "mpg": 31.3,
-     "ppg": 18.9,
-     "rpg": 2.0,
-     "apg": 6.8
-    },
-    {
      "player": "Aaron Gordon",
      "player_id": 203932,
      "position": "F",
@@ -11805,19 +11814,6 @@
      "ppg": 10.5,
      "rpg": 5.0,
      "apg": 2.5
-    },
-    {
-     "player": "Brandon Ingram",
-     "player_id": 1627742,
-     "position": "F",
-     "starter": true,
-     "games": 14,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 29.7,
-     "ppg": 16.1,
-     "rpg": 4.4,
-     "apg": 3.9
     },
     {
      "player": "Max Strus",
@@ -11849,7 +11845,7 @@
      "player": "Keaton Wagler",
      "player_id": 1643413,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 29,
      "starts": 0,
      "start_rate": 0,
@@ -11862,7 +11858,7 @@
      "player": "Kobe Sanders",
      "player_id": 1642920,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 29,
      "starts": 0,
      "start_rate": 0,
@@ -11883,6 +11879,32 @@
      "ppg": 6.2,
      "rpg": 3.2,
      "apg": 1.0
+    },
+    {
+     "player": "Yanic Konan Niederhäuser",
+     "player_id": 1642949,
+     "position": "C",
+     "starter": false,
+     "games": 9,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 14.7,
+     "ppg": 5.6,
+     "rpg": 4.1,
+     "apg": 0.4
+    },
+    {
+     "player": "Baba Miller",
+     "player_id": 1642394,
+     "position": "F",
+     "starter": false,
+     "games": 24,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 12.9,
+     "ppg": 5.4,
+     "rpg": 3.0,
+     "apg": 1.2
     }
    ],
    "away": [
@@ -12000,10 +12022,10 @@
   "data_through": "2026-12-26",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -5.61,
+   "expected_margin": -7.25,
    "win_prob": {
-    "home": 34.9,
-    "away": 65.1
+    "home": 30.9,
+    "away": 69.1
    }
   },
   "returning_players": {
@@ -12011,7 +12033,7 @@
    "away": []
   },
   "creation_points": {
-   "home": 0.0,
+   "home": -1.5641844084518421,
    "away": 0.0
   },
   "rest_fatigue": {
@@ -12020,9 +12042,9 @@
     "home": {
      "gap": 1,
      "travel_miles": 0,
-     "prior_top5_minutes": 24.6,
+     "prior_top5_minutes": 19.8,
      "overtime": false,
-     "penalty": 1.1375
+     "penalty": 1.0375
     },
     "away": {
      "gap": 2,
@@ -12034,8 +12056,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -6.7,
-   "p_home": 31.8
+   "margin": -8.59,
+   "p_home": 28.7
   },
   "transition_preview": {
    "team": "LAC",
@@ -12052,14 +12074,14 @@
    "stolen_from_opponent": 6.4,
    "opponent_turnovers": 12.1,
    "creator": {
-    "player": "Brandon Ingram",
+    "player": "Max Strus",
     "guards": [
-     "Max Strus",
-     "Keaton Wagler"
+     "Keaton Wagler",
+     "Kobe Sanders"
     ],
-    "games": 12,
-    "minutes": 29.7,
-    "assists": 4
+    "games": 21,
+    "minutes": 24.3,
+    "assists": 2.7
    }
   },
   "tip_et": "2026-12-27T21:00-05:00",
@@ -12084,6 +12106,12 @@
     "pick": "PHI",
     "prob": 64.7,
     "reason": "LeBron James (PHI) now out"
+   },
+   {
+    "at": "2026-12-27T16:32-05:00",
+    "pick": "PHI",
+    "prob": 68.0,
+    "reason": "Brandon Ingram (LAC) now out; Darius Garland (LAC) now out; Baba Miller (LAC) now questionable"
    }
   ]
  },
