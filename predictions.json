@@ -9657,8 +9657,7 @@
      "value": 13.5,
      "cost": -2.83,
      "no_minutes": false,
-     "ppg": 24.8,
-     "source": "espn"
+     "ppg": 24.8
     },
     {
      "player": "Jimmy Butler III",
@@ -9667,8 +9666,7 @@
      "value": 6.0,
      "cost": -1.27,
      "no_minutes": false,
-     "ppg": 19.5,
-     "source": "espn"
+     "ppg": 19.5
     },
     {
      "player": "Kristaps Porzingis",
@@ -9677,8 +9675,7 @@
      "value": 5.8,
      "cost": -1.22,
      "no_minutes": false,
-     "ppg": 16.4,
-     "source": "espn"
+     "ppg": 16.4
     },
     {
      "player": "Moses Moody",
@@ -9687,8 +9684,7 @@
      "value": 0.9,
      "cost": -0.19,
      "no_minutes": false,
-     "ppg": 12.2,
-     "source": "espn"
+     "ppg": 12.2
     },
     {
      "player": "Draymond Green",
@@ -9697,8 +9693,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 4.2,
-     "source": "espn"
+     "ppg": 4.2
     },
     {
      "player": "De'Anthony Melton",
@@ -9707,8 +9702,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 8.8,
-     "source": "espn"
+     "ppg": 8.8
     },
     {
      "player": "Al Horford",
@@ -9717,8 +9711,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 4.6,
-     "source": "espn"
+     "ppg": 4.6
     }
    ]
   },
@@ -10104,28 +10097,28 @@
    "streak": -3
   },
   "win_prob": {
-   "home": 68.3,
-   "away": 31.7
+   "home": 67.1,
+   "away": 32.9
   },
   "win_prob_band": {
-   "low": 66.0,
-   "high": 70.6,
-   "gtd_count": 5
+   "low": 67.1,
+   "high": 68.3,
+   "gtd_count": 1
   },
-  "expected_margin": 6.73,
+  "expected_margin": 6.24,
   "expected_score": {
-   "home": 117.1,
-   "away": 110.4
+   "home": 116.9,
+   "away": 110.6
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 3.58,
-    "detail": "Projected minutes and player ratings (+2.16), latest comparable games (3 home, 4 away; up to five, 50% weight and capped at 3 points, +1.42 points)"
+    "points": 2.54,
+    "detail": "Projected minutes and player ratings (+2.32), latest comparable games (3 home, 0 away; up to five, 50% weight and capped at 3 points, +0.22 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.52,
+    "points": 0.03,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -10167,14 +10160,22 @@
   "absences": {
    "home": [
     {
+     "player": "DeMar DeRozan",
+     "mpg": 20.7,
+     "nth_out": 1,
+     "value": 0.8,
+     "cost": -0.16,
+     "no_minutes": false,
+     "ppg": 10.0
+    },
+    {
      "player": "Spencer Jones",
      "mpg": 18.4,
      "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 3.8,
-     "source": "espn"
+     "ppg": 3.8
     },
     {
      "player": "Trevon Brazile",
@@ -10183,8 +10184,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 6.6,
-     "source": "espn"
+     "ppg": 6.6
     }
    ],
    "away": [
@@ -10195,18 +10195,34 @@
      "value": 11.9,
      "cost": -2.49,
      "no_minutes": false,
-     "ppg": 23.6,
-     "source": "espn"
+     "ppg": 23.6
     },
     {
-     "player": "Terrence Shannon Jr.",
+     "player": "Bones Hyland",
+     "mpg": 17.3,
+     "nth_out": 1,
+     "value": 4.5,
+     "cost": -0.95,
+     "no_minutes": false,
+     "ppg": 12.2
+    },
+    {
+     "player": "Terrence Shannon Jr",
      "mpg": 23.3,
      "nth_out": 1,
      "value": 2.2,
      "cost": -0.47,
      "no_minutes": false,
-     "ppg": 12.6,
-     "source": "espn"
+     "ppg": 12.6
+    },
+    {
+     "player": "Jonathan Kuminga",
+     "mpg": 30.7,
+     "nth_out": 1,
+     "value": 0.2,
+     "cost": -0.04,
+     "no_minutes": false,
+     "ppg": 13.8
     },
     {
      "player": "Joan Beringer",
@@ -10215,8 +10231,16 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 6.1,
-     "source": "espn"
+     "ppg": 6.1
+    },
+    {
+     "player": "Jaylen Clark",
+     "mpg": 13.8,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.7
     }
    ]
   },
@@ -10226,40 +10250,11 @@
      "player": "Rui Hachimura",
      "mpg": 28.4,
      "value": 1.7,
-     "status": "Questionable",
+     "status": "Doubtful",
      "ppg": 14.4
     }
    ],
-   "away": [
-    {
-     "player": "Jonathan Kuminga",
-     "mpg": 30.7,
-     "value": 0.2,
-     "status": "Questionable",
-     "ppg": 13.8
-    },
-    {
-     "player": "Donte DiVincenzo",
-     "mpg": 29.5,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 11.8
-    },
-    {
-     "player": "Bones Hyland",
-     "status": "Questionable",
-     "source": "espn",
-     "mpg": 24.96,
-     "value": 0.0
-    },
-    {
-     "player": "Jaylen Clark",
-     "status": "Questionable",
-     "source": "espn",
-     "mpg": 14.95,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -10347,19 +10342,6 @@
      "apg": 0.3
     },
     {
-     "player": "DeMar DeRozan",
-     "player_id": 201942,
-     "position": "G",
-     "starter": false,
-     "games": 24,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 21.4,
-     "ppg": 10.2,
-     "rpg": 2.3,
-     "apg": 2.2
-    },
-    {
      "player": "Julian Strawther",
      "player_id": 1631124,
      "position": "G",
@@ -10371,6 +10353,19 @@
      "ppg": 9.8,
      "rpg": 2.9,
      "apg": 2.1
+    },
+    {
+     "player": "Marvin Bagley III",
+     "player_id": 1628963,
+     "position": "F",
+     "starter": false,
+     "games": 26,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 12.7,
+     "ppg": 6.1,
+     "rpg": 3.5,
+     "apg": 0.4
     }
    ],
    "away": [
@@ -10386,19 +10381,6 @@
      "ppg": 17.3,
      "rpg": 6.6,
      "apg": 3.8
-    },
-    {
-     "player": "Jonathan Kuminga",
-     "player_id": 1630228,
-     "position": "F",
-     "starter": true,
-     "games": 29,
-     "starts": 29,
-     "start_rate": 100,
-     "mpg": 31.9,
-     "ppg": 14.1,
-     "rpg": 5.5,
-     "apg": 2.6
     },
     {
      "player": "Rudy Gobert",
@@ -10443,7 +10425,7 @@
      "player": "Trey Lyles",
      "player_id": 1626168,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 30,
      "starts": 0,
      "start_rate": 0,
@@ -10453,30 +10435,30 @@
      "apg": 1.2
     },
     {
-     "player": "Bones Hyland",
-     "player_id": 1630538,
-     "position": "G",
-     "starter": false,
-     "games": 28,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 17.9,
-     "ppg": 12.8,
-     "rpg": 2.2,
-     "apg": 3.5
-    },
-    {
-     "player": "Jaylen Clark",
-     "player_id": 1641740,
+     "player": "Zyon Pullin",
+     "player_id": 1642389,
      "position": "G",
      "starter": false,
      "games": 15,
      "starts": 0,
      "start_rate": 0,
-     "mpg": 13.9,
-     "ppg": 4.5,
-     "rpg": 1.9,
-     "apg": 0.9
+     "mpg": 11.4,
+     "ppg": 5.4,
+     "rpg": 1.3,
+     "apg": 1.6
+    },
+    {
+     "player": "Cody Williams",
+     "player_id": 1642262,
+     "position": "F",
+     "starter": false,
+     "games": 14,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 5.2,
+     "ppg": 0.1,
+     "rpg": 0.4,
+     "apg": 0.1
     }
    ]
   },
@@ -10488,10 +10470,10 @@
   "data_through": "2026-12-22",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -1.94,
+   "expected_margin": -1.12,
    "win_prob": {
-    "home": 44.7,
-    "away": 55.3
+    "home": 46.9,
+    "away": 53.1
    }
   },
   "returning_players": {
@@ -10519,11 +10501,12 @@
    "creator": {
     "player": "LaMelo Ball",
     "guards": [
-     "Ayo Dosunmu"
+     "Ayo Dosunmu",
+     "Zyon Pullin"
     ],
-    "games": 23,
-    "minutes": 30.7,
-    "assists": 6.4
+    "games": 10,
+    "minutes": 31.7,
+    "assists": 6.7
    }
   },
   "tip_et": "2026-12-28T22:30-05:00",
@@ -10548,6 +10531,12 @@
     "pick": "DEN",
     "prob": 68.3,
     "reason": "DeMar DeRozan (DEN) no longer out"
+   },
+   {
+    "at": "2026-12-28T15:03-05:00",
+    "pick": "DEN",
+    "prob": 67.1,
+    "reason": "Bones Hyland (MIN) now out; Jaylen Clark (MIN) now out; Jonathan Kuminga (MIN) now out; Terrence Shannon Jr (MIN) now out; Terrence Shannon Jr. (MIN) no longer out; Donte DiVincenzo (MIN) cleared to play; DeMar DeRozan (DEN) now out"
    }
   ]
  }
