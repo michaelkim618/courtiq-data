@@ -10640,28 +10640,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 82.2,
-   "away": 17.8
+   "home": 83.1,
+   "away": 16.9
   },
   "win_prob_band": {
-   "low": 82.2,
-   "high": 83.3,
-   "gtd_count": 3
+   "low": 83.1,
+   "high": 83.1,
+   "gtd_count": 0
   },
-  "expected_margin": 14.11,
+  "expected_margin": 14.6,
   "expected_score": {
-   "home": 120.7,
-   "away": 106.6
+   "home": 121.0,
+   "away": 106.4
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 10.61,
-    "detail": "Projected minutes and player ratings (+10.38), latest comparable games (3 home, 0 away; up to five, 50% weight and capped at 3 points, +0.22 points)"
+    "points": 10.74,
+    "detail": "Projected minutes and player ratings (+10.74), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.6,
+    "points": -0.04,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -10676,7 +10676,7 @@
    },
    {
     "label": "Ball Creation",
-    "points": 1.2,
+    "points": 1.0,
     "detail": "Multiple confirmed absences; estimated assists lost after replacement, adjusted for opponent steals and transition"
    },
    {
@@ -10712,6 +10712,15 @@
   },
   "absences": {
    "home": [
+    {
+     "player": "Rui Hachimura",
+     "mpg": 28.4,
+     "nth_out": 1,
+     "value": 1.9,
+     "cost": -0.39,
+     "no_minutes": false,
+     "ppg": 14.5
+    },
     {
      "player": "DeMar DeRozan",
      "mpg": 20.3,
@@ -10785,33 +10794,21 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 8.5
+    },
+    {
+     "player": "Johnny Furphy",
+     "mpg": 18.2,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 5.4
     }
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Rui Hachimura",
-     "mpg": 28.4,
-     "value": 1.9,
-     "status": "Doubtful",
-     "ppg": 14.5
-    }
-   ],
-   "away": [
-    {
-     "player": "Johnny Furphy",
-     "status": "Questionable",
-     "mpg": 9.6,
-     "value": 0.0
-    },
-    {
-     "player": "T.J. McConnell",
-     "status": "Questionable",
-     "mpg": 17.05,
-     "value": 0.0
-    }
-   ]
+   "home": [],
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -10860,19 +10857,6 @@
      "apg": 2.5
     },
     {
-     "player": "Rui Hachimura",
-     "player_id": 1629060,
-     "position": "F",
-     "starter": true,
-     "games": 25,
-     "starts": 25,
-     "start_rate": 100,
-     "mpg": 29.5,
-     "ppg": 14.1,
-     "rpg": 6.1,
-     "apg": 1.5
-    },
-    {
      "player": "Cameron Johnson",
      "player_id": 1629661,
      "position": "F",
@@ -10889,7 +10873,7 @@
      "player": "Derrick Jones Jr.",
      "player_id": 1627884,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 28,
      "starts": 28,
      "start_rate": 100,
@@ -10923,6 +10907,19 @@
      "ppg": 4.4,
      "rpg": 2.2,
      "apg": 0.3
+    },
+    {
+     "player": "Julian Strawther",
+     "player_id": 1631124,
+     "position": "G",
+     "starter": false,
+     "games": 13,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 18.5,
+     "ppg": 11.2,
+     "rpg": 3.2,
+     "apg": 2.0
     }
    ],
    "away": [
@@ -11040,10 +11037,10 @@
   "data_through": "2026-12-26",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 8.85,
+   "expected_margin": 8.46,
    "win_prob": {
-    "home": 72.9,
-    "away": 27.1
+    "home": 72.0,
+    "away": 28.0
    }
   },
   "returning_players": {
@@ -11052,7 +11049,7 @@
   },
   "creation_points": {
    "home": 0.0,
-   "away": -1.1978064473648231
+   "away": -1.0039461986782914
   },
   "rest_fatigue": {
    "legacy_points": 2.5,
@@ -11074,8 +11071,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 14.89,
-   "p_home": 83.5
+   "margin": 15.38,
+   "p_home": 84.3
   },
   "transition_preview": {
    "team": "IND",
@@ -11094,11 +11091,12 @@
    "creator": {
     "player": "Andrew Nembhard",
     "guards": [
+     "T.J. McConnell",
      "Braden Smith"
     ],
-    "games": 13,
-    "minutes": 32.8,
-    "assists": 7.8
+    "games": 6,
+    "minutes": 32.2,
+    "assists": 8.8
    }
   },
   "tip_et": "2026-12-27T20:00-05:00",
@@ -11123,6 +11121,12 @@
     "pick": "DEN",
     "prob": 82.2,
     "reason": "Aaron Nesmith (IND) now out; Pascal Siakam (IND) now out; Johnny Furphy (IND) now questionable; T.J. McConnell (IND) now questionable"
+   },
+   {
+    "at": "2026-12-27T19:02-05:00",
+    "pick": "DEN",
+    "prob": 83.1,
+    "reason": "Johnny Furphy (IND) now out; T.J. McConnell (IND) cleared to play; Rui Hachimura (DEN) now out"
    }
   ]
  },
@@ -12403,9 +12407,9 @@
    "away": 50.4
   },
   "win_prob_band": {
-   "low": 44.2,
+   "low": 32.6,
    "high": 56.5,
-   "gtd_count": 4
+   "gtd_count": 5
   },
   "expected_margin": -0.14,
   "expected_score": {
@@ -12513,8 +12517,15 @@
      "ppg": 34.6
     },
     {
-     "player": "Cameron Carr",
+     "player": "Austin Reaves",
+     "mpg": 34.9,
+     "value": 8.8,
      "status": "Questionable",
+     "ppg": 24.4
+    },
+    {
+     "player": "Cameron Carr",
+     "status": "Doubtful",
      "mpg": 8.1,
      "value": 0.0
     }
@@ -12821,14 +12832,13 @@
    "stolen_from_opponent": 7.9,
    "opponent_turnovers": 15.9,
    "creator": {
-    "player": "Austin Reaves",
+    "player": "Quentin Grimes",
     "guards": [
-     "Quentin Grimes",
      "Matisse Thybulle"
     ],
-    "games": 22,
-    "minutes": 36.5,
-    "assists": 5.0
+    "games": 27,
+    "minutes": 28.9,
+    "assists": 2.9
    }
   },
   "tip_et": "2026-12-27T21:00-05:00",
@@ -12853,6 +12863,12 @@
     "pick": "MEM",
     "prob": 50.4,
     "reason": "Kris Murray (MEM) now questionable; Scotty Pippen Jr. (MEM) now questionable; Lawson Lovering (MEM) cleared to play"
+   },
+   {
+    "at": "2026-12-27T19:02-05:00",
+    "pick": "MEM",
+    "prob": 50.4,
+    "reason": "Austin Reaves (LAL) now questionable"
    }
   ]
  }
