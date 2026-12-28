@@ -11233,9 +11233,9 @@
    "away": 57.9
   },
   "win_prob_band": {
-   "low": 29.5,
+   "low": 42.1,
    "high": 46.2,
-   "gtd_count": 2
+   "gtd_count": 1
   },
   "expected_margin": -2.83,
   "expected_score": {
@@ -11395,15 +11395,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Stephen Curry",
-     "mpg": 26.0,
-     "value": 13.8,
-     "status": "Probable",
-     "ppg": 25.4
-    }
-   ],
+   "home": [],
    "away": [
     {
      "player": "Jonathan Kuminga",
@@ -11648,7 +11640,15 @@
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Stephen Curry",
+     "mpg": 27.4,
+     "ppg": 26.7,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": []
   },
   "creation_points": {
@@ -11696,11 +11696,11 @@
     "player": "Draymond Green",
     "guards": [
      "Brandin Podziemski",
-     "Will Richard"
+     "Stephen Curry"
     ],
-    "games": 20,
-    "minutes": 26.1,
-    "assists": 5.7
+    "games": 13,
+    "minutes": 27.5,
+    "assists": 7.2
    }
   },
   "tip_et": "2026-12-27T20:30-05:00",
@@ -11725,6 +11725,12 @@
     "pick": "MIN",
     "prob": 57.9,
     "reason": "Rocco Zikarsky (MIN) now out"
+   },
+   {
+    "at": "2026-12-27T19:32-05:00",
+    "pick": "MIN",
+    "prob": 57.9,
+    "reason": "Stephen Curry (GSW) cleared to play"
    }
   ]
  },
@@ -11827,28 +11833,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 32.0,
-   "away": 68.0
+   "home": 35.1,
+   "away": 64.9
   },
   "win_prob_band": {
-   "low": 32.0,
-   "high": 37.5,
-   "gtd_count": 2
+   "low": 35.1,
+   "high": 40.8,
+   "gtd_count": 1
   },
-  "expected_margin": -7.13,
+  "expected_margin": -5.84,
   "expected_score": {
-   "home": 107.2,
-   "away": 114.3
+   "home": 107.8,
+   "away": 113.7
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -5.03,
-    "detail": "Projected minutes and player ratings (-5.03), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
+    "points": -4.02,
+    "detail": "Projected minutes and player ratings (-4.02), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.68,
+    "points": -0.4,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -11927,6 +11933,15 @@
      "ppg": 9.7
     },
     {
+     "player": "Baba Miller",
+     "mpg": 12.5,
+     "nth_out": 1,
+     "value": 0.2,
+     "cost": -0.03,
+     "no_minutes": false,
+     "ppg": 5.7
+    },
+    {
      "player": "Isaiah Jackson",
      "mpg": 16.7,
      "nth_out": 1,
@@ -11966,20 +11981,13 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Baba Miller",
-     "status": "Questionable",
-     "mpg": 20.6,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": [
     {
      "player": "Joel Embiid",
      "mpg": 31.4,
      "value": 5.3,
-     "status": "Doubtful",
+     "status": "Questionable",
      "ppg": 19.3
     }
    ]
@@ -12083,17 +12091,17 @@
      "apg": 0.4
     },
     {
-     "player": "Baba Miller",
-     "player_id": 1642394,
-     "position": "F",
+     "player": "Jalen Pickett",
+     "player_id": 1629618,
+     "position": "G",
      "starter": false,
-     "games": 24,
+     "games": 10,
      "starts": 0,
      "start_rate": 0,
-     "mpg": 12.9,
-     "ppg": 5.4,
-     "rpg": 3.0,
-     "apg": 1.2
+     "mpg": 10.4,
+     "ppg": 3.6,
+     "rpg": 0.8,
+     "apg": 2.5
     }
    ],
    "away": [
@@ -12211,10 +12219,10 @@
   "data_through": "2026-12-26",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -7.25,
+   "expected_margin": -7.28,
    "win_prob": {
-    "home": 30.9,
-    "away": 69.1
+    "home": 30.8,
+    "away": 69.2
    }
   },
   "returning_players": {
@@ -12222,7 +12230,7 @@
    "away": []
   },
   "creation_points": {
-   "home": -1.5641844084518421,
+   "home": -1.5609700018764006,
    "away": 0.0
   },
   "rest_fatigue": {
@@ -12245,8 +12253,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -8.59,
-   "p_home": 28.7
+   "margin": -7.3,
+   "p_home": 31.6
   },
   "transition_preview": {
    "team": "LAC",
@@ -12301,6 +12309,12 @@
     "pick": "PHI",
     "prob": 68.0,
     "reason": "Brandon Ingram (LAC) now out; Darius Garland (LAC) now out; Baba Miller (LAC) now questionable"
+   },
+   {
+    "at": "2026-12-27T19:32-05:00",
+    "pick": "PHI",
+    "prob": 64.9,
+    "reason": "Baba Miller (LAC) now out"
    }
   ]
  },
