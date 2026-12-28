@@ -9151,15 +9151,15 @@
   "gtd": {
    "home": [
     {
-     "player": "Amari Williams",
-     "status": "Questionable",
-     "mpg": 3.0,
-     "value": 0.0
-    },
-    {
      "player": "Dillon Mitchell",
      "status": "Questionable",
      "mpg": 6.4,
+     "value": 0.0
+    },
+    {
+     "player": "Amari Williams",
+     "status": "Questionable",
+     "mpg": 3.0,
      "value": 0.0
     }
    ],
@@ -10104,28 +10104,28 @@
    "streak": -3
   },
   "win_prob": {
-   "home": 68.8,
-   "away": 31.2
+   "home": 68.3,
+   "away": 31.7
   },
   "win_prob_band": {
-   "low": 68.2,
-   "high": 71.0,
+   "low": 66.0,
+   "high": 70.6,
    "gtd_count": 5
   },
-  "expected_margin": 6.91,
+  "expected_margin": 6.73,
   "expected_score": {
-   "home": 117.2,
-   "away": 110.3
+   "home": 117.1,
+   "away": 110.4
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 3.72,
-    "detail": "Projected minutes and player ratings (+2.30), latest comparable games (3 home, 4 away; up to five, 50% weight and capped at 3 points, +1.43 points)"
+    "points": 3.58,
+    "detail": "Projected minutes and player ratings (+2.16), latest comparable games (3 home, 4 away; up to five, 50% weight and capped at 3 points, +1.42 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.48,
+    "points": -0.52,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -10166,16 +10166,6 @@
   },
   "absences": {
    "home": [
-    {
-     "player": "DeMar DeRozan",
-     "mpg": 20.7,
-     "nth_out": 1,
-     "value": 0.8,
-     "cost": -0.16,
-     "no_minutes": false,
-     "ppg": 10.0,
-     "source": "espn"
-    },
     {
      "player": "Spencer Jones",
      "mpg": 18.4,
@@ -10357,6 +10347,19 @@
      "apg": 0.3
     },
     {
+     "player": "DeMar DeRozan",
+     "player_id": 201942,
+     "position": "G",
+     "starter": false,
+     "games": 24,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 21.4,
+     "ppg": 10.2,
+     "rpg": 2.3,
+     "apg": 2.2
+    },
+    {
      "player": "Julian Strawther",
      "player_id": 1631124,
      "position": "G",
@@ -10368,19 +10371,6 @@
      "ppg": 9.8,
      "rpg": 2.9,
      "apg": 2.1
-    },
-    {
-     "player": "Marvin Bagley III",
-     "player_id": 1628963,
-     "position": "F",
-     "starter": false,
-     "games": 26,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 12.7,
-     "ppg": 6.1,
-     "rpg": 3.5,
-     "apg": 0.4
     }
    ],
    "away": [
@@ -10498,10 +10488,10 @@
   "data_through": "2026-12-22",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -2.1,
+   "expected_margin": -1.94,
    "win_prob": {
-    "home": 44.2,
-    "away": 55.8
+    "home": 44.7,
+    "away": 55.3
    }
   },
   "returning_players": {
@@ -10552,6 +10542,12 @@
     "pick": "DEN",
     "prob": 68.8,
     "reason": "Bones Hyland (MIN) no longer out; Donte DiVincenzo (MIN) no longer out; Jaylen Clark (MIN) no longer out; Bones Hyland (MIN) now questionable; Donte DiVincenzo (MIN) now questionable; Jaylen Clark (MIN) now questionable; Rui Hachimura (DEN) no longer out; Rui Hachimura (DEN) now questionable"
+   },
+   {
+    "at": "2026-12-28T14:33-05:00",
+    "pick": "DEN",
+    "prob": 68.3,
+    "reason": "DeMar DeRozan (DEN) no longer out"
    }
   ]
  }
