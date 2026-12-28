@@ -11705,7 +11705,7 @@
   },
   "tip_et": "2026-12-27T20:30-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "8:15 PM ET"
   },
   "pick_updates": [
    {
@@ -12423,28 +12423,28 @@
    "streak": 3
   },
   "win_prob": {
-   "home": 44.8,
-   "away": 55.2
+   "home": 48.4,
+   "away": 51.6
   },
   "win_prob_band": {
-   "low": 32.6,
+   "low": 48.4,
    "high": 48.4,
-   "gtd_count": 3
+   "gtd_count": 0
   },
-  "expected_margin": -1.86,
+  "expected_margin": -0.57,
   "expected_score": {
-   "home": 112.3,
-   "away": 114.1
+   "home": 112.9,
+   "away": 113.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -3.87,
-    "detail": "Projected minutes and player ratings (-2.46), latest comparable games (4 home, 5 away; up to five, 50% weight and capped at 3 points, -1.41 points)"
+    "points": -2.64,
+    "detail": "Projected minutes and player ratings (-1.25), latest comparable games (4 home, 5 away; up to five, 50% weight and capped at 3 points, -1.39 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.33,
+    "points": -0.25,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -12454,8 +12454,8 @@
    },
    {
     "label": "Back-to-Back",
-    "points": 1.16,
-    "detail": "LAL: 2 days since last game, 0 miles, top five averaged 29.8 min, fatigue -0.00 pts; MEM: 1 days since last game, 7 miles, top five averaged 25.0 min, fatigue -1.16 pts"
+    "points": 1.14,
+    "detail": "LAL: 2 days since last game, 0 miles, top five averaged 29.8 min, fatigue -0.00 pts; MEM: 1 days since last game, 7 miles, top five averaged 24.2 min, fatigue -1.14 pts"
    }
   ],
   "ratings": {
@@ -12519,6 +12519,15 @@
      "ppg": 8.6
     },
     {
+     "player": "Kris Murray",
+     "mpg": 19.2,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.3
+    },
+    {
      "player": "Quinten Post",
      "mpg": 11.3,
      "nth_out": 1,
@@ -12547,29 +12556,8 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Austin Reaves",
-     "mpg": 34.9,
-     "value": 8.8,
-     "status": "Questionable",
-     "ppg": 24.4
-    }
-   ],
-   "away": [
-    {
-     "player": "Scotty Pippen Jr.",
-     "status": "Questionable",
-     "mpg": 16.55,
-     "value": 0.0
-    },
-    {
-     "player": "Kris Murray",
-     "status": "Questionable",
-     "mpg": 26.38,
-     "value": 0.0
-    }
-   ]
+   "home": [],
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -12776,17 +12764,17 @@
      "apg": 1.8
     },
     {
-     "player": "Kris Murray",
-     "player_id": 1631200,
-     "position": "F",
+     "player": "Javon Small",
+     "player_id": 1642914,
+     "position": "G",
      "starter": false,
-     "games": 29,
+     "games": 25,
      "starts": 0,
      "start_rate": 0,
-     "mpg": 20.1,
-     "ppg": 4.5,
-     "rpg": 3.2,
-     "apg": 1.6
+     "mpg": 18.0,
+     "ppg": 8.3,
+     "rpg": 2.8,
+     "apg": 4.2
     }
    ]
   },
@@ -12806,6 +12794,13 @@
   },
   "returning_players": {
    "home": [
+    {
+     "player": "Austin Reaves",
+     "mpg": 35.9,
+     "ppg": 26.6,
+     "games": 10,
+     "minutes_limit": null
+    },
     {
      "player": "Quentin Grimes",
      "mpg": 30.6,
@@ -12833,15 +12828,15 @@
     "away": {
      "gap": 1,
      "travel_miles": 7,
-     "prior_top5_minutes": 25.0,
+     "prior_top5_minutes": 24.2,
      "overtime": false,
-     "penalty": 1.1571383270267341
+     "penalty": 1.1403072240881633
     }
    }
   },
   "v2_6_comparison": {
-   "margin": -0.52,
-   "p_home": 48.5
+   "margin": 0.79,
+   "p_home": 52.2
   },
   "transition_preview": {
    "team": "LAL",
@@ -12858,14 +12853,14 @@
    "stolen_from_opponent": 7.9,
    "opponent_turnovers": 15.9,
    "creator": {
-    "player": "Quentin Grimes",
+    "player": "Austin Reaves",
     "guards": [
-     "Matisse Thybulle",
-     "Collin Sexton"
+     "Quentin Grimes",
+     "Matisse Thybulle"
     ],
-    "games": 27,
-    "minutes": 28.9,
-    "assists": 2.9
+    "games": 22,
+    "minutes": 36.5,
+    "assists": 5.0
    }
   },
   "tip_et": "2026-12-27T21:00-05:00",
@@ -12902,6 +12897,12 @@
     "pick": "MEM",
     "prob": 55.2,
     "reason": "Cameron Carr (LAL) now out; Luka Doncic (LAL) now out"
+   },
+   {
+    "at": "2026-12-27T20:17-05:00",
+    "pick": "MEM",
+    "prob": 51.6,
+    "reason": "Kris Murray (MEM) now out; Scotty Pippen Jr. (MEM) cleared to play; Austin Reaves (LAL) cleared to play"
    }
   ]
  }
