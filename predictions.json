@@ -11234,8 +11234,8 @@
   },
   "win_prob_band": {
    "low": 42.1,
-   "high": 46.2,
-   "gtd_count": 1
+   "high": 42.1,
+   "gtd_count": 0
   },
   "expected_margin": -2.83,
   "expected_score": {
@@ -11396,15 +11396,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Jonathan Kuminga",
-     "mpg": 30.7,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 13.6
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -11649,7 +11641,15 @@
      "minutes_limit": null
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Jonathan Kuminga",
+     "mpg": 33.6,
+     "ppg": 16.6,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": 0.0,
@@ -11731,6 +11731,12 @@
     "pick": "MIN",
     "prob": 57.9,
     "reason": "Stephen Curry (GSW) cleared to play"
+   },
+   {
+    "at": "2026-12-27T20:02-05:00",
+    "pick": "MIN",
+    "prob": 57.9,
+    "reason": "Jonathan Kuminga (MIN) cleared to play"
    }
   ]
  },
