@@ -9043,28 +9043,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 71.8,
-   "away": 28.2
+   "home": 70.4,
+   "away": 29.6
   },
   "win_prob_band": {
-   "low": 71.8,
-   "high": 75.5,
+   "low": 70.4,
+   "high": 74.1,
    "gtd_count": 2
   },
-  "expected_margin": 8.17,
+  "expected_margin": 7.57,
   "expected_score": {
-   "home": 116.0,
-   "away": 107.8
+   "home": 115.7,
+   "away": 108.1
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 5.03,
-    "detail": "Projected minutes and player ratings (+4.38), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +0.65 points)"
+    "points": 4.48,
+    "detail": "Projected minutes and player ratings (+3.79), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +0.69 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 1.96,
+    "points": 1.91,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -9108,8 +9108,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 8.0,
-     "source": "espn"
+     "ppg": 8.0
     },
     {
      "player": "Nae'Qwan Tomlin",
@@ -9118,23 +9117,49 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 5.4,
-     "source": "espn"
+     "ppg": 5.4
+    },
+    {
+     "player": "Zack Austin",
+     "status": "Out",
+     "mpg": 5.24,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Norchad Omier",
+     "status": "Out",
+     "mpg": 10.67,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Ernest Udeh Jr.",
+     "status": "Out",
+     "mpg": 1.12,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ]
   },
   "gtd": {
    "home": [
     {
-     "player": "Dillon Mitchell",
-     "status": "Questionable",
-     "mpg": 6.4,
-     "value": 0.0
-    },
-    {
      "player": "Amari Williams",
      "status": "Questionable",
      "mpg": 3.0,
+     "value": 0.0
+    },
+    {
+     "player": "Dillon Mitchell",
+     "status": "Questionable",
+     "mpg": 6.4,
      "value": 0.0
     }
    ],
@@ -9416,6 +9441,12 @@
     "pick": "BOS",
     "prob": 71.8,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-28T13:03-05:00",
+    "pick": "BOS",
+    "prob": 70.4,
+    "reason": "Ernest Udeh Jr. (CLE) now out; Norchad Omier (CLE) now out; Zack Austin (CLE) now out"
    }
   ]
  },
