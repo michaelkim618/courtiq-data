@@ -10596,7 +10596,7 @@
   },
   "tip_et": "2026-12-28T21:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "8:45 PM ET"
   },
   "pick_updates": [
    {
@@ -10712,28 +10712,28 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 73.7,
-   "away": 26.3
+   "home": 74.8,
+   "away": 25.2
   },
   "win_prob_band": {
-   "low": 73.7,
+   "low": 74.8,
    "high": 74.8,
-   "gtd_count": 1
+   "gtd_count": 0
   },
-  "expected_margin": 8.97,
+  "expected_margin": 9.46,
   "expected_score": {
-   "home": 117.7,
-   "away": 108.7
+   "home": 118.0,
+   "away": 108.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
     "points": 3.51,
-    "detail": "Projected minutes and player ratings (+3.31), latest comparable games (3 home, 0 away; up to five, 50% weight and capped at 3 points, +0.20 points)"
+    "detail": "Projected minutes and player ratings (+3.51), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.43,
+    "points": 0.92,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -10779,6 +10779,15 @@
   },
   "absences": {
    "home": [
+    {
+     "player": "Rui Hachimura",
+     "mpg": 28.4,
+     "nth_out": 1,
+     "value": 1.9,
+     "cost": -0.39,
+     "no_minutes": false,
+     "ppg": 14.5
+    },
     {
      "player": "DeMar DeRozan",
      "mpg": 20.3,
@@ -10865,15 +10874,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Rui Hachimura",
-     "mpg": 28.4,
-     "value": 1.9,
-     "status": "Doubtful",
-     "ppg": 14.5
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -10923,19 +10924,6 @@
      "apg": 2.4
     },
     {
-     "player": "Rui Hachimura",
-     "player_id": 1629060,
-     "position": "F",
-     "starter": true,
-     "games": 25,
-     "starts": 25,
-     "start_rate": 100,
-     "mpg": 29.5,
-     "ppg": 14.1,
-     "rpg": 6.1,
-     "apg": 1.5
-    },
-    {
      "player": "Cameron Johnson",
      "player_id": 1629661,
      "position": "F",
@@ -10952,7 +10940,7 @@
      "player": "Derrick Jones Jr.",
      "player_id": 1627884,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 29,
      "starts": 29,
      "start_rate": 100,
@@ -10986,6 +10974,19 @@
      "ppg": 4.4,
      "rpg": 2.6,
      "apg": 0.3
+    },
+    {
+     "player": "Julian Strawther",
+     "player_id": 1631124,
+     "position": "G",
+     "starter": false,
+     "games": 14,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 18.9,
+     "ppg": 11.6,
+     "rpg": 3.1,
+     "apg": 2.1
     }
    ],
    "away": [
@@ -11103,10 +11104,10 @@
   "data_through": "2026-12-27",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 1.96,
+   "expected_margin": 1.57,
    "win_prob": {
-    "home": 55.4,
-    "away": 44.6
+    "home": 54.3,
+    "away": 45.7
    }
   },
   "returning_players": {
@@ -11137,8 +11138,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 7.63,
-   "p_home": 70.5
+   "margin": 8.12,
+   "p_home": 71.7
   },
   "transition_preview": {
    "team": "MIN",
@@ -11181,6 +11182,12 @@
     "pick": "DEN",
     "prob": 73.7,
     "reason": "Jonathan Kuminga (MIN) now out; Terrence Shannon Jr (MIN) now out; Donte DiVincenzo (MIN) no longer out; Terrence Shannon Jr. (MIN) no longer out; Rui Hachimura (DEN) no longer out; Rui Hachimura (DEN) now questionable"
+   },
+   {
+    "at": "2026-12-28T20:47-05:00",
+    "pick": "DEN",
+    "prob": 74.8,
+    "reason": "Rui Hachimura (DEN) now out"
    }
   ]
  }
