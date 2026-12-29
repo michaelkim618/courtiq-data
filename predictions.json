@@ -3105,28 +3105,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 58.7,
-   "away": 41.3
+   "home": 59.1,
+   "away": 40.9
   },
   "win_prob_band": {
-   "low": 58.7,
+   "low": 59.1,
    "high": 59.1,
-   "gtd_count": 1
+   "gtd_count": 0
   },
-  "expected_margin": 3.09,
+  "expected_margin": 3.26,
   "expected_score": {
-   "home": 116.2,
-   "away": 113.1
+   "home": 116.3,
+   "away": 113.0
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 1.94,
-    "detail": "Projected minutes and player ratings (+1.89), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +0.06 points)"
+    "points": 2.1,
+    "detail": "Projected minutes and player ratings (+2.03), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +0.07 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.04,
+    "points": -0.03,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -3210,6 +3210,15 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": true
+    },
+    {
+     "player": "Rafael Castro",
+     "status": "Out",
+     "mpg": 4.23,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ],
    "away": [
@@ -3252,14 +3261,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Rafael Castro",
-     "status": "Doubtful",
-     "mpg": 4.23,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -3531,8 +3533,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 3.09,
-   "p_home": 58.7
+   "margin": 3.26,
+   "p_home": 59.1
   },
   "transition_preview": {
    "team": "CHI",
@@ -3581,6 +3583,12 @@
     "pick": "ATL",
     "prob": 58.7,
     "reason": "Nic Claxton (CHI) cleared to play; Zach Collins (CHI) cleared to play; CJ McCollum (ATL) cleared to play; Corey Kispert (ATL) cleared to play"
+   },
+   {
+    "at": "2026-12-29T18:02-05:00",
+    "pick": "ATL",
+    "prob": 59.1,
+    "reason": "Rafael Castro (ATL) now out"
    }
   ]
  },
