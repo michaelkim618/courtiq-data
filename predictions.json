@@ -2250,28 +2250,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 57.0,
-   "away": 43.0
+   "home": 56.5,
+   "away": 43.5
   },
   "win_prob_band": {
-   "low": 55.6,
-   "high": 59.8,
-   "gtd_count": 4
+   "low": 55.2,
+   "high": 60.5,
+   "gtd_count": 5
   },
-  "expected_margin": 2.48,
+  "expected_margin": 2.33,
   "expected_score": {
-   "home": 115.8,
-   "away": 113.3
+   "home": 115.7,
+   "away": 113.4
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 1.04,
-    "detail": "Projected minutes and player ratings (+1.39), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -0.36 points)"
+    "points": 1.12,
+    "detail": "Projected minutes and player ratings (+1.21), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -0.09 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.24,
+    "points": 0.01,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -2363,6 +2363,15 @@
      "ppg": 12.6
     },
     {
+     "player": "Dailyn Swain",
+     "status": "Out",
+     "mpg": 13.18,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
      "player": "Jaylin Sellers",
      "status": "Out",
      "mpg": 23.54,
@@ -2409,8 +2418,14 @@
      "player": "Nic Claxton",
      "mpg": 21.0,
      "value": 0.0,
-     "status": "Questionable",
+     "status": "Probable",
      "ppg": 8.1
+    },
+    {
+     "player": "Zach Collins",
+     "status": "Questionable",
+     "mpg": 12.09,
+     "value": 0.0
     }
    ]
   },
@@ -2690,6 +2705,12 @@
     "pick": "ATL",
     "prob": 57.0,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-29T11:33-05:00",
+    "pick": "ATL",
+    "prob": 56.5,
+    "reason": "Dailyn Swain (CHI) now out; Zach Collins (CHI) now questionable"
    }
   ]
  },
@@ -3472,15 +3493,15 @@
      "ppg": 19.0
     },
     {
-     "player": "Baba Miller",
-     "status": "Questionable",
-     "mpg": 20.87,
-     "value": 0.0
-    },
-    {
      "player": "Isaiah Jackson",
      "status": "Questionable",
      "mpg": 14.42,
+     "value": 0.0
+    },
+    {
+     "player": "Baba Miller",
+     "status": "Questionable",
+     "mpg": 20.87,
      "value": 0.0
     }
    ]
