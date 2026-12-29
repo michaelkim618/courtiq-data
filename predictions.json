@@ -3687,9 +3687,9 @@
    "away": 47.2
   },
   "win_prob_band": {
-   "low": 51.8,
+   "low": 52.8,
    "high": 52.8,
-   "gtd_count": 2
+   "gtd_count": 0
   },
   "expected_margin": 0.99,
   "expected_score": {
@@ -3821,22 +3821,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Naz Reid",
-     "mpg": 31.8,
-     "value": 2.6,
-     "status": "Probable",
-     "ppg": 16.8
-    },
-    {
-     "player": "Moussa Diabate",
-     "mpg": 28.9,
-     "value": 0.0,
-     "status": "Probable",
-     "ppg": 9.6
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -4073,7 +4058,15 @@
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Naz Reid",
+     "mpg": 35.9,
+     "ppg": 17.8,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": []
   },
   "creation_points": {
@@ -4144,6 +4137,12 @@
     "pick": "CHA",
     "prob": 52.8,
     "reason": "Jase Richardson (ORL) cleared to play"
+   },
+   {
+    "at": "2026-12-29T17:47-05:00",
+    "pick": "CHA",
+    "prob": 52.8,
+    "reason": "Moussa Diabate (CHA) cleared to play; Naz Reid (CHA) cleared to play"
    }
   ]
  },
@@ -4246,28 +4245,28 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 70.0,
-   "away": 30.0
+   "home": 67.5,
+   "away": 32.5
   },
   "win_prob_band": {
-   "low": 65.6,
-   "high": 70.0,
-   "gtd_count": 3
+   "low": 67.5,
+   "high": 67.5,
+   "gtd_count": 0
   },
-  "expected_margin": 7.43,
+  "expected_margin": 6.42,
   "expected_score": {
-   "home": 116.3,
-   "away": 108.8
+   "home": 115.8,
+   "away": 109.3
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 5.12,
-    "detail": "Projected minutes and player ratings (+4.99), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, +0.13 points)"
+    "points": 3.7,
+    "detail": "Projected minutes and player ratings (+3.58), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, +0.13 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 1.12,
+    "points": 1.53,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -4278,7 +4277,7 @@
    {
     "label": "Back-to-Back",
     "points": 0.0,
-    "detail": "IND: 2 days since last game, 999 miles, top five averaged 16.0 min, fatigue -0.00 pts; LAC: 2 days since last game, 1814 miles, top five averaged 19.4 min, fatigue -0.00 pts"
+    "detail": "IND: 2 days since last game, 999 miles, top five averaged 16.0 min, fatigue -0.00 pts; LAC: 2 days since last game, 1814 miles, top five averaged 25.4 min, fatigue -0.00 pts"
    },
    {
     "label": "Roster Transactions",
@@ -4338,6 +4337,15 @@
    ],
    "away": [
     {
+     "player": "Darius Garland",
+     "mpg": 30.9,
+     "nth_out": 1,
+     "value": 5.2,
+     "cost": -1.09,
+     "no_minutes": false,
+     "ppg": 18.9
+    },
+    {
      "player": "Jordan Miller",
      "mpg": 21.5,
      "nth_out": 1,
@@ -4367,27 +4375,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Darius Garland",
-     "mpg": 30.9,
-     "value": 5.2,
-     "status": "Doubtful",
-     "ppg": 18.9
-    },
-    {
-     "player": "Baba Miller",
-     "status": "Probable",
-     "mpg": 20.87,
-     "value": 0.0
-    },
-    {
-     "player": "Isaiah Jackson",
-     "status": "Probable",
-     "mpg": 14.42,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -4503,19 +4491,6 @@
    ],
    "away": [
     {
-     "player": "Darius Garland",
-     "player_id": 1629636,
-     "position": "G",
-     "starter": true,
-     "games": 28,
-     "starts": 28,
-     "start_rate": 100,
-     "mpg": 31.3,
-     "ppg": 18.9,
-     "rpg": 2.0,
-     "apg": 6.8
-    },
-    {
      "player": "Aaron Gordon",
      "player_id": 203932,
      "position": "F",
@@ -4571,7 +4546,7 @@
      "player": "Brook Lopez",
      "player_id": 201572,
      "position": "C",
-     "starter": false,
+     "starter": true,
      "games": 31,
      "starts": 0,
      "start_rate": 0,
@@ -4605,6 +4580,19 @@
      "ppg": 7.0,
      "rpg": 2.2,
      "apg": 1.6
+    },
+    {
+     "player": "Gradey Dick",
+     "player_id": 1641711,
+     "position": "G",
+     "starter": false,
+     "games": 24,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 15.5,
+     "ppg": 6.5,
+     "rpg": 3.2,
+     "apg": 0.9
     }
    ]
   },
@@ -4616,10 +4604,10 @@
   "data_through": "2026-12-28",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 7.8,
+   "expected_margin": 8.89,
    "win_prob": {
-    "home": 70.5,
-    "away": 29.5
+    "home": 73.0,
+    "away": 27.0
    }
   },
   "returning_players": {
@@ -4651,15 +4639,15 @@
     "away": {
      "gap": 2,
      "travel_miles": 1814,
-     "prior_top5_minutes": 19.4,
+     "prior_top5_minutes": 25.4,
      "overtime": false,
      "penalty": 0.0
     }
    }
   },
   "v2_6_comparison": {
-   "margin": 7.43,
-   "p_home": 70.0
+   "margin": 6.42,
+   "p_home": 67.5
   },
   "transition_preview": {
    "team": "LAC",
@@ -4708,6 +4696,12 @@
     "pick": "IND",
     "prob": 70.0,
     "reason": "Jarace Walker (IND) cleared to play; Pascal Siakam (IND) cleared to play"
+   },
+   {
+    "at": "2026-12-29T17:47-05:00",
+    "pick": "IND",
+    "prob": 67.5,
+    "reason": "Darius Garland (LAC) now out; Baba Miller (LAC) cleared to play; Isaiah Jackson (LAC) cleared to play"
    }
   ]
  },
