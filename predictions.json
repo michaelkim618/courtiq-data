@@ -3498,15 +3498,15 @@
      "ppg": 19.0
     },
     {
-     "player": "Isaiah Jackson",
-     "status": "Probable",
-     "mpg": 14.42,
-     "value": 0.0
-    },
-    {
      "player": "Baba Miller",
      "status": "Probable",
      "mpg": 20.87,
+     "value": 0.0
+    },
+    {
+     "player": "Isaiah Jackson",
+     "status": "Probable",
+     "mpg": 14.42,
      "value": 0.0
     }
    ]
@@ -4935,28 +4935,28 @@
    "streak": -8
   },
   "win_prob": {
-   "home": 73.1,
-   "away": 26.9
+   "home": 76.0,
+   "away": 24.0
   },
   "win_prob_band": {
-   "low": 73.1,
-   "high": 73.1,
+   "low": 76.0,
+   "high": 76.0,
    "gtd_count": 0
   },
-  "expected_margin": 8.71,
+  "expected_margin": 9.99,
   "expected_score": {
-   "home": 117.9,
-   "away": 109.2
+   "home": 118.6,
+   "away": 108.6
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 8.33,
-    "detail": "Projected minutes and player ratings (+7.76), latest comparable games (4 home, 3 away; up to five, 50% weight and capped at 3 points, +0.57 points)"
+    "points": 9.45,
+    "detail": "Projected minutes and player ratings (+9.42), latest comparable games (4 home, 0 away; up to five, 50% weight and capped at 3 points, +0.03 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 1.04,
+    "points": 1.2,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -5060,6 +5060,15 @@
      "cost": -0.38,
      "no_minutes": false,
      "ppg": 13.6
+    },
+    {
+     "player": "Ryan Rollins",
+     "mpg": 24.7,
+     "nth_out": 1,
+     "value": 1.3,
+     "cost": -0.27,
+     "no_minutes": false,
+     "ppg": 12.3
     },
     {
      "player": "Kyle Kuzma",
@@ -5221,19 +5230,6 @@
      "apg": 4.6
     },
     {
-     "player": "Ryan Rollins",
-     "player_id": 1631157,
-     "position": "G",
-     "starter": true,
-     "games": 29,
-     "starts": 29,
-     "start_rate": 100,
-     "mpg": 25.9,
-     "ppg": 12.6,
-     "rpg": 4.2,
-     "apg": 4.3
-    },
-    {
      "player": "Brayden Burries",
      "player_id": 1643415,
      "position": "G",
@@ -5276,7 +5272,7 @@
      "player": "Nate Ament",
      "player_id": 1643417,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 26,
      "starts": 0,
      "start_rate": 0,
@@ -5310,6 +5306,19 @@
      "ppg": 6.8,
      "rpg": 1.7,
      "apg": 1.3
+    },
+    {
+     "player": "Kasparas Jakučionis",
+     "player_id": 1642857,
+     "position": "G",
+     "starter": false,
+     "games": 21,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 16.8,
+     "ppg": 7.9,
+     "rpg": 2.5,
+     "apg": 2.9
     }
    ]
   },
@@ -5321,10 +5330,10 @@
   "data_through": "2026-12-22",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 12.72,
+   "expected_margin": 12.99,
    "win_prob": {
-    "home": 81.0,
-    "away": 19.0
+    "home": 81.5,
+    "away": 18.5
    }
   },
   "returning_players": {
@@ -5352,12 +5361,12 @@
    "creator": {
     "player": "Tyler Herro",
     "guards": [
-     "Ryan Rollins",
-     "Brayden Burries"
+     "Brayden Burries",
+     "AJ Green"
     ],
     "games": 22,
-    "minutes": 32.4,
-    "assists": 4.5
+    "minutes": 31.3,
+    "assists": 4.4
    }
   },
   "tip_et": "2026-12-29T20:00-05:00",
@@ -5376,6 +5385,12 @@
     "pick": "OKC",
     "prob": 73.1,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-29T13:03-05:00",
+    "pick": "OKC",
+    "prob": 76.0,
+    "reason": "Ryan Rollins (MIL) now out"
    }
   ]
  },
@@ -6002,9 +6017,9 @@
    "away": 66.4
   },
   "win_prob_band": {
-   "low": 33.6,
-   "high": 40.9,
-   "gtd_count": 2
+   "low": 32.9,
+   "high": 41.7,
+   "gtd_count": 3
   },
   "expected_margin": -5.98,
   "expected_score": {
@@ -6097,6 +6112,13 @@
   "gtd": {
    "home": [],
    "away": [
+    {
+     "player": "Jaylen Brown",
+     "mpg": 31.4,
+     "value": 6.4,
+     "status": "Questionable",
+     "ppg": 20.4
+    },
     {
      "player": "Joel Embiid",
      "mpg": 31.4,
@@ -6395,6 +6417,12 @@
     "pick": "PHI",
     "prob": 66.4,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-29T13:03-05:00",
+    "pick": "PHI",
+    "prob": 66.4,
+    "reason": "Jaylen Brown (PHI) now questionable"
    }
   ]
  },
