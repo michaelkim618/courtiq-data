@@ -10117,28 +10117,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 75.5,
-   "away": 24.5
+   "home": 75.9,
+   "away": 24.1
   },
   "win_prob_band": {
-   "low": 75.5,
-   "high": 75.5,
+   "low": 75.9,
+   "high": 75.9,
    "gtd_count": 0
   },
-  "expected_margin": 10.52,
+  "expected_margin": 10.72,
   "expected_score": {
-   "home": 117.2,
-   "away": 106.7
+   "home": 117.3,
+   "away": 106.6
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 4.11,
-    "detail": "Projected minutes and player ratings (+4.11), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
+    "points": 4.29,
+    "detail": "Projected minutes and player ratings (+4.29), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.57,
+    "points": 0.59,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -10215,6 +10215,24 @@
      "cost": -0.07,
      "no_minutes": false,
      "ppg": 2.7
+    },
+    {
+     "player": "Duop Reath",
+     "status": "Out",
+     "mpg": 2.41,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Drew Timme",
+     "status": "Out",
+     "mpg": 2.8,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ],
    "away": [
@@ -10548,8 +10566,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 10.93,
-   "p_home": 76.3
+   "margin": 11.13,
+   "p_home": 76.7
   },
   "transition_preview": {
    "team": "GSW",
@@ -10586,6 +10604,12 @@
     "pick": "PHX",
     "prob": 75.5,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-28T20:02-05:00",
+    "pick": "PHX",
+    "prob": 75.9,
+    "reason": "Drew Timme (PHX) now out; Duop Reath (PHX) now out"
    }
   ]
  },
