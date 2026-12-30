@@ -7312,28 +7312,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 60.9,
-   "away": 39.1
+   "home": 54.3,
+   "away": 45.7
   },
   "win_prob_band": {
    "low": 54.3,
-   "high": 61.5,
-   "gtd_count": 2
+   "high": 54.3,
+   "gtd_count": 0
   },
-  "expected_margin": 3.9,
+  "expected_margin": 1.65,
   "expected_score": {
-   "home": 113.2,
-   "away": 109.3
+   "home": 111.3,
+   "away": 109.7
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 5.03,
-    "detail": "Projected minutes and player ratings (+5.41), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.38 points)"
+    "points": 4.37,
+    "detail": "Projected minutes and player ratings (+4.37), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.41,
+    "points": 0.29,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7344,12 +7344,22 @@
    {
     "label": "Back-to-Back",
     "points": 0.0,
-    "detail": "TOR: 2 days since last game, 0 miles, top five averaged 28.4 min, fatigue -0.00 pts; WAS: 3 days since last game, 189 miles, top five averaged 27.0 min, fatigue -0.00 pts"
+    "detail": "TOR: 2 days since last game, 0 miles, top five averaged 28.2 min, fatigue -0.00 pts; WAS: 3 days since last game, 189 miles, top five averaged 27.0 min, fatigue -0.00 pts"
+   },
+   {
+    "label": "Ball Creation",
+    "points": -1.47,
+    "detail": "Multiple confirmed absences; estimated assists lost after replacement, adjusted for opponent steals and transition"
    },
    {
     "label": "Missing Rotation Scorers",
     "points": -2.72,
     "detail": "Confirmed absences outside the rated rotation"
+   },
+   {
+    "label": "Win Probability Calibration",
+    "points": 0.0,
+    "detail": "Wider outcome range for multiple confirmed ball-creator absences"
    }
   ],
   "ratings": {
@@ -7391,6 +7401,15 @@
      "cost": -2.51,
      "no_minutes": false,
      "ppg": 26.6
+    },
+    {
+     "player": "Immanuel Quickley",
+     "mpg": 30.8,
+     "nth_out": 1,
+     "value": 3.4,
+     "cost": -0.72,
+     "no_minutes": false,
+     "ppg": 17.1
     },
     {
      "player": "Trayce Jackson-Davis",
@@ -7460,21 +7479,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Immanuel Quickley",
-     "mpg": 30.8,
-     "value": 3.4,
-     "status": "Doubtful",
-     "ppg": 17.1
-    },
-    {
-     "player": "Nate Bittle",
-     "status": "Probable",
-     "mpg": 9.79,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -7496,19 +7501,6 @@
      "ppg": 20.0,
      "rpg": 6.0,
      "apg": 4.2
-    },
-    {
-     "player": "Immanuel Quickley",
-     "player_id": 1630193,
-     "position": "G",
-     "starter": true,
-     "games": 29,
-     "starts": 29,
-     "start_rate": 100,
-     "mpg": 32.2,
-     "ppg": 18.0,
-     "rpg": 3.8,
-     "apg": 7.1
     },
     {
      "player": "Jakob Poeltl",
@@ -7553,7 +7545,7 @@
      "player": "Jamal Shead",
      "player_id": 1642347,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 32,
      "starts": 0,
      "start_rate": 0,
@@ -7587,6 +7579,19 @@
      "ppg": 9.6,
      "rpg": 3.1,
      "apg": 0.5
+    },
+    {
+     "player": "Alijah Martin",
+     "player_id": 1642918,
+     "position": "G",
+     "starter": false,
+     "games": 30,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 13.8,
+     "ppg": 5.1,
+     "rpg": 2.2,
+     "apg": 0.8
     }
    ],
    "away": [
@@ -7704,10 +7709,10 @@
   "data_through": "2026-12-29",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 5.31,
+   "expected_margin": 4.6,
    "win_prob": {
-    "home": 64.3,
-    "away": 35.7
+    "home": 62.4,
+    "away": 37.6
    }
   },
   "returning_players": {
@@ -7715,7 +7720,7 @@
    "away": []
   },
   "creation_points": {
-   "home": 0.0,
+   "home": -1.474834503732956,
    "away": 0.0
   },
   "rest_fatigue": {
@@ -7724,7 +7729,7 @@
     "home": {
      "gap": 2,
      "travel_miles": 0,
-     "prior_top5_minutes": 28.4,
+     "prior_top5_minutes": 28.2,
      "overtime": false,
      "penalty": 0.0
     },
@@ -7738,8 +7743,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 3.9,
-   "p_home": 60.9
+   "margin": 1.65,
+   "p_home": 54.3
   },
   "transition_preview": {
    "team": "WAS",
@@ -7782,6 +7787,12 @@
     "pick": "TOR",
     "prob": 60.9,
     "reason": "Kyshawn George (WAS) now out; Will Riley (WAS) now out"
+   },
+   {
+    "at": "2026-12-30T18:17-05:00",
+    "pick": "TOR",
+    "prob": 54.3,
+    "reason": "Immanuel Quickley (TOR) now out; Nate Bittle (TOR) cleared to play"
    }
   ]
  },
