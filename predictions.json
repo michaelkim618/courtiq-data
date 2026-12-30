@@ -7360,6 +7360,11 @@
     "label": "Win Probability Calibration",
     "points": 0.0,
     "detail": "Wider outcome range for multiple confirmed ball-creator absences"
+   },
+   {
+    "label": "Roster Transactions",
+    "points": 0.0,
+    "detail": "Anthony Davis WAS to GSW, Draymond Green GSW to WAS, Kristaps Porzingis GSW to WAS, Moses Moody GSW to WAS"
    }
   ],
   "ratings": {
@@ -7714,6 +7719,34 @@
     "home": 62.4,
     "away": 37.6
    }
+  },
+  "pending_roster": {
+   "away": [
+    {
+     "player": "Draymond Green",
+     "source": "GSW",
+     "destination": "WAS",
+     "status": "Pending trade",
+     "eligible": false,
+     "projected_minutes": 0
+    },
+    {
+     "player": "Kristaps Porzingis",
+     "source": "GSW",
+     "destination": "WAS",
+     "status": "Pending trade",
+     "eligible": false,
+     "projected_minutes": 0
+    },
+    {
+     "player": "Moses Moody",
+     "source": "GSW",
+     "destination": "WAS",
+     "status": "Pending trade",
+     "eligible": false,
+     "projected_minutes": 0
+    }
+   ]
   },
   "returning_players": {
    "home": [],
@@ -9494,28 +9527,28 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 29.3,
-   "away": 70.7
+   "home": 32.1,
+   "away": 67.9
   },
   "win_prob_band": {
-   "low": 29.3,
-   "high": 40.9,
+   "low": 32.1,
+   "high": 43.8,
    "gtd_count": 4
   },
-  "expected_margin": -8.31,
+  "expected_margin": -7.09,
   "expected_score": {
-   "home": 108.0,
+   "home": 109.3,
    "away": 116.4
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -8.21,
-    "detail": "Projected minutes and player ratings (-8.05), latest comparable games (3 home, 0 away; up to five, 50% weight and capped at 3 points, -0.16 points)"
+    "points": -8.3,
+    "detail": "Projected minutes and player ratings (-8.14), latest comparable games (3 home, 0 away; up to five, 50% weight and capped at 3 points, -0.16 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.98,
+    "points": -0.99,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -9526,11 +9559,11 @@
    {
     "label": "Back-to-Back",
     "points": 1.67,
-    "detail": "GSW: 2 days since last game, 652 miles, top five averaged 28.6 min, fatigue -0.00 pts; HOU: 1 days since last game, 346 miles, top five averaged 24.8 min, fatigue -1.67 pts"
+    "detail": "GSW: 2 days since last game, 652 miles, top five averaged 27.2 min, fatigue -0.00 pts; HOU: 1 days since last game, 346 miles, top five averaged 24.8 min, fatigue -1.67 pts"
    },
    {
     "label": "Ball Creation",
-    "points": -0.7,
+    "points": 0.62,
     "detail": "Multiple confirmed absences; estimated assists lost after replacement, adjusted for opponent steals and transition"
    },
    {
@@ -9542,6 +9575,11 @@
     "label": "Win Probability Calibration",
     "points": 0.0,
     "detail": "Wider outcome range for multiple confirmed ball-creator absences"
+   },
+   {
+    "label": "Roster Transactions",
+    "points": 0.0,
+    "detail": "Anthony Davis WAS to GSW, Draymond Green GSW to WAS, Kristaps Porzingis GSW to WAS, Moses Moody GSW to WAS"
    }
   ],
   "ratings": {
@@ -9916,12 +9954,24 @@
     "away": 69.1
    }
   },
+  "pending_roster": {
+   "home": [
+    {
+     "player": "Anthony Davis",
+     "source": "WAS",
+     "destination": "GSW",
+     "status": "Pending trade",
+     "eligible": false,
+     "projected_minutes": 0
+    }
+   ]
+  },
   "returning_players": {
    "home": [],
    "away": []
   },
   "creation_points": {
-   "home": -1.3135216374727736,
+   "home": 0.0,
    "away": -0.6164186364655575
   },
   "rest_fatigue": {
@@ -9930,7 +9980,7 @@
     "home": {
      "gap": 2,
      "travel_miles": 652,
-     "prior_top5_minutes": 28.6,
+     "prior_top5_minutes": 27.2,
      "overtime": false,
      "penalty": 0.0
     },
@@ -9944,8 +9994,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -7.48,
-   "p_home": 31.2
+   "margin": -6.26,
+   "p_home": 34.1
   },
   "transition_preview": {
    "team": "GSW",
@@ -10006,6 +10056,12 @@
     "pick": "HOU",
     "prob": 70.7,
     "reason": "Fred VanVleet (HOU) now out; Julian Phillips (HOU) now out; Kevin Durant (HOU) now out; Alperen Sengun (HOU) now questionable"
+   },
+   {
+    "at": "2026-12-30T18:39-05:00",
+    "pick": "HOU",
+    "prob": 67.9,
+    "reason": "win probability moved with the latest report"
    }
   ]
  }
