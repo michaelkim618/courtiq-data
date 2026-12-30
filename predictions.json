@@ -5337,28 +5337,28 @@
    "streak": 5
   },
   "win_prob": {
-   "home": 41.7,
-   "away": 58.3
+   "home": 37.6,
+   "away": 62.4
   },
   "win_prob_band": {
-   "low": 39.7,
-   "high": 53.2,
-   "gtd_count": 2
+   "low": 37.6,
+   "high": 37.6,
+   "gtd_count": 0
   },
-  "expected_margin": -2.96,
+  "expected_margin": -4.46,
   "expected_score": {
-   "home": 109.0,
-   "away": 112.0
+   "home": 108.3,
+   "away": 112.7
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -1.59,
-    "detail": "Projected minutes and player ratings (-2.98), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +1.39 points)"
+    "points": -3.17,
+    "detail": "Projected minutes and player ratings (-4.21), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +1.04 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.68,
+    "points": -0.6,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -5369,7 +5369,7 @@
    {
     "label": "Back-to-Back",
     "points": 0.0,
-    "detail": "MEM: 2 days since last game, 1602 miles, top five averaged 23.4 min, fatigue -0.00 pts; SAS: 2 days since last game, 629 miles, top five averaged 21.2 min, fatigue -0.00 pts"
+    "detail": "MEM: 2 days since last game, 1602 miles, top five averaged 28.0 min, fatigue -0.00 pts; SAS: 2 days since last game, 629 miles, top five averaged 21.2 min, fatigue -0.00 pts"
    },
    {
     "label": "Missing Rotation Scorers",
@@ -5416,6 +5416,15 @@
      "cost": -0.31,
      "no_minutes": false,
      "ppg": 8.6
+    },
+    {
+     "player": "Kris Murray",
+     "mpg": 19.2,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.3
     },
     {
      "player": "Quinten Post",
@@ -5479,27 +5488,30 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": true
+    },
+    {
+     "player": "David Jones Garcia",
+     "status": "Out",
+     "mpg": 4.21,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Maliq Brown",
+     "status": "Out",
+     "mpg": 1.4,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Kris Murray",
-     "status": "Questionable",
-     "mpg": 26.27,
-     "value": 0.0
-    }
-   ],
-   "away": [
-    {
-     "player": "Victor Wembanyama",
-     "mpg": 30.6,
-     "value": 15.9,
-     "status": "Questionable",
-     "ppg": 29.5
-    }
-   ]
+   "home": [],
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -5600,17 +5612,17 @@
      "apg": 1.7
     },
     {
-     "player": "Kris Murray",
-     "player_id": 1631200,
-     "position": "F",
+     "player": "Javon Small",
+     "player_id": 1642914,
+     "position": "G",
      "starter": false,
-     "games": 29,
+     "games": 26,
      "starts": 0,
      "start_rate": 0,
-     "mpg": 20.1,
-     "ppg": 4.5,
-     "rpg": 3.2,
-     "apg": 1.6
+     "mpg": 17.8,
+     "ppg": 8.3,
+     "rpg": 2.7,
+     "apg": 4.2
     }
    ],
    "away": [
@@ -5736,7 +5748,15 @@
   },
   "returning_players": {
    "home": [],
-   "away": []
+   "away": [
+    {
+     "player": "Victor Wembanyama",
+     "mpg": 34.5,
+     "ppg": 33.7,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": 0.0,
@@ -5748,7 +5768,7 @@
     "home": {
      "gap": 2,
      "travel_miles": 1602,
-     "prior_top5_minutes": 23.4,
+     "prior_top5_minutes": 28.0,
      "overtime": false,
      "penalty": 0.0
     },
@@ -5762,8 +5782,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -2.96,
-   "p_home": 41.7
+   "margin": -4.46,
+   "p_home": 37.6
   },
   "transition_preview": {
    "team": "MEM",
@@ -5782,11 +5802,12 @@
    "creator": {
     "player": "Cam Spencer",
     "guards": [
-     "Cedric Coward"
+     "Cedric Coward",
+     "Javon Small"
     ],
-    "games": 30,
-    "minutes": 27.9,
-    "assists": 6.7
+    "games": 26,
+    "minutes": 28.5,
+    "assists": 6.6
    }
   },
   "tip_et": "2026-12-29T20:00-05:00",
@@ -5811,6 +5832,12 @@
     "pick": "SAS",
     "prob": 58.3,
     "reason": "Jahmai Mashack (MEM) now out"
+   },
+   {
+    "at": "2026-12-29T19:17-05:00",
+    "pick": "SAS",
+    "prob": 62.4,
+    "reason": "David Jones Garcia (SAS) now out; Maliq Brown (SAS) now out; Victor Wembanyama (SAS) cleared to play; Kris Murray (MEM) now out"
    }
   ]
  },
