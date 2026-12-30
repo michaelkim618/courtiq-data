@@ -6990,28 +6990,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 58.1,
-   "away": 41.9
+   "home": 60.9,
+   "away": 39.1
   },
   "win_prob_band": {
-   "low": 51.6,
-   "high": 62.3,
-   "gtd_count": 4
+   "low": 54.3,
+   "high": 61.5,
+   "gtd_count": 2
   },
-  "expected_margin": 2.89,
+  "expected_margin": 3.9,
   "expected_score": {
-   "home": 113.1,
-   "away": 110.2
+   "home": 113.6,
+   "away": 109.7
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 3.61,
-    "detail": "Projected minutes and player ratings (+3.99), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.38 points)"
+    "points": 5.03,
+    "detail": "Projected minutes and player ratings (+5.41), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.38 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.82,
+    "points": 0.41,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7100,6 +7100,15 @@
      "ppg": 9.1
     },
     {
+     "player": "Kyshawn George",
+     "mpg": 32.4,
+     "nth_out": 1,
+     "value": 2.4,
+     "cost": -0.51,
+     "no_minutes": false,
+     "ppg": 16.8
+    },
+    {
      "player": "Justin Champagnie",
      "mpg": 18.1,
      "nth_out": 1,
@@ -7116,6 +7125,15 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 7.2
+    },
+    {
+     "player": "Will Riley",
+     "mpg": 12.3,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.9
     }
    ]
   },
@@ -7135,21 +7153,7 @@
      "value": 0.0
     }
    ],
-   "away": [
-    {
-     "player": "Kyshawn George",
-     "mpg": 32.4,
-     "value": 2.4,
-     "status": "Questionable",
-     "ppg": 16.8
-    },
-    {
-     "player": "Will Riley",
-     "status": "Questionable",
-     "mpg": 24.88,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -7278,19 +7282,6 @@
      "apg": 9.0
     },
     {
-     "player": "Kyshawn George",
-     "player_id": 1642273,
-     "position": "F",
-     "starter": true,
-     "games": 29,
-     "starts": 29,
-     "start_rate": 100,
-     "mpg": 33.7,
-     "ppg": 17.3,
-     "rpg": 4.9,
-     "apg": 4.3
-    },
-    {
      "player": "Alex Sarr",
      "player_id": 1642259,
      "position": "C",
@@ -7333,7 +7324,7 @@
      "player": "Tre Johnson",
      "player_id": 1642848,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 27,
      "starts": 0,
      "start_rate": 0,
@@ -7367,6 +7358,19 @@
      "ppg": 3.5,
      "rpg": 1.8,
      "apg": 1.1
+    },
+    {
+     "player": "Deandre Ayton",
+     "player_id": 1629028,
+     "position": "C",
+     "starter": false,
+     "games": 23,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 12.7,
+     "ppg": 3.7,
+     "rpg": 4.1,
+     "apg": 0.6
     }
    ]
   },
@@ -7378,10 +7382,10 @@
   "data_through": "2026-12-22",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 5.94,
+   "expected_margin": 6.45,
    "win_prob": {
-    "home": 65.9,
-    "away": 34.1
+    "home": 67.2,
+    "away": 32.8
    }
   },
   "returning_players": {
@@ -7439,6 +7443,12 @@
     "pick": "TOR",
     "prob": 58.1,
     "reason": "Malachi Smith (TOR) no longer out; Tyreke Key (TOR) no longer out"
+   },
+   {
+    "at": "2026-12-30T12:48-05:00",
+    "pick": "TOR",
+    "prob": 60.9,
+    "reason": "Kyshawn George (WAS) now out; Will Riley (WAS) now out"
    }
   ]
  },
