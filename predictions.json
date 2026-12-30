@@ -7551,28 +7551,28 @@
    "streak": 10
   },
   "win_prob": {
-   "home": 27.9,
-   "away": 72.1
+   "home": 23.8,
+   "away": 76.2
   },
   "win_prob_band": {
    "low": 23.8,
-   "high": 27.9,
-   "gtd_count": 1
+   "high": 23.8,
+   "gtd_count": 0
   },
-  "expected_margin": -8.26,
+  "expected_margin": -10.09,
   "expected_score": {
-   "home": 108.1,
-   "away": 116.4
+   "home": 107.2,
+   "away": 117.3
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -8.33,
-    "detail": "Projected minutes and player ratings (-7.62), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -0.71 points)"
+    "points": -10.07,
+    "detail": "Projected minutes and player ratings (-9.56), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -0.51 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.11,
+    "points": -1.2,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7619,18 +7619,21 @@
      "source": "espn"
     }
    ],
-   "away": []
-  },
-  "gtd": {
-   "home": [],
    "away": [
     {
      "player": "Devin Carter",
-     "status": "Questionable",
-     "mpg": 5.16,
-     "value": 0.0
+     "mpg": 18.1,
+     "nth_out": 1,
+     "value": 0.5,
+     "cost": -0.1,
+     "no_minutes": false,
+     "ppg": 8.5
     }
    ]
+  },
+  "gtd": {
+   "home": [],
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -7859,10 +7862,10 @@
   "data_through": "2026-12-22",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -11.38,
+   "expected_margin": -11.28,
    "win_prob": {
-    "home": 21.6,
-    "away": 78.4
+    "home": 21.8,
+    "away": 78.2
    }
   },
   "returning_players": {
@@ -7914,6 +7917,12 @@
     "pick": "BOS",
     "prob": 72.1,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-30T13:18-05:00",
+    "pick": "BOS",
+    "prob": 76.2,
+    "reason": "Devin Carter (BOS) now out"
    }
   ]
  },
