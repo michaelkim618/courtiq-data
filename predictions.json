@@ -6479,28 +6479,28 @@
    "streak": -5
   },
   "win_prob": {
-   "home": 68.3,
-   "away": 31.7
+   "home": 69.1,
+   "away": 30.9
   },
   "win_prob_band": {
-   "low": 65.7,
-   "high": 71.0,
+   "low": 66.5,
+   "high": 71.8,
    "gtd_count": 3
   },
-  "expected_margin": 6.72,
+  "expected_margin": 7.06,
   "expected_score": {
-   "home": 115.0,
-   "away": 108.3
+   "home": 115.2,
+   "away": 108.1
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 7.06,
-    "detail": "Projected minutes and player ratings (+5.47), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +1.60 points)"
+    "points": 7.47,
+    "detail": "Projected minutes and player ratings (+6.08), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +1.39 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.34,
+    "points": 0.27,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -6569,7 +6569,17 @@
      "ppg": 2.0
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Saddiq Bey",
+     "mpg": 27.4,
+     "nth_out": 1,
+     "value": 1.4,
+     "cost": -0.3,
+     "no_minutes": false,
+     "ppg": 13.6
+    }
+   ]
   },
   "gtd": {
    "home": [
@@ -6589,11 +6599,11 @@
    ],
    "away": [
     {
-     "player": "Saddiq Bey",
-     "mpg": 27.4,
-     "value": 1.4,
+     "player": "Michael Porter Jr.",
+     "mpg": 32.4,
+     "value": 5.7,
      "status": "Questionable",
-     "ppg": 13.6
+     "ppg": 20.1
     }
    ]
   },
@@ -6789,19 +6799,6 @@
      "apg": 0.9
     },
     {
-     "player": "Saddiq Bey",
-     "player_id": 1630180,
-     "position": "F",
-     "starter": false,
-     "games": 31,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 28.6,
-     "ppg": 14.1,
-     "rpg": 4.3,
-     "apg": 2.4
-    },
-    {
      "player": "Herbert Jones",
      "player_id": 1630529,
      "position": "F",
@@ -6813,6 +6810,19 @@
      "ppg": 5.7,
      "rpg": 2.7,
      "apg": 1.5
+    },
+    {
+     "player": "Derik Queen",
+     "player_id": 1642852,
+     "position": "C",
+     "starter": false,
+     "games": 31,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 21.7,
+     "ppg": 11.3,
+     "rpg": 7.0,
+     "apg": 2.1
     }
    ]
   },
@@ -6824,10 +6834,10 @@
   "data_through": "2026-12-22",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 9.89,
+   "expected_margin": 10.18,
    "win_prob": {
-    "home": 75.2,
-    "away": 24.8
+    "home": 75.9,
+    "away": 24.1
    }
   },
   "returning_players": {
@@ -6872,6 +6882,12 @@
     "pick": "DET",
     "prob": 68.3,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-30T12:03-05:00",
+    "pick": "DET",
+    "prob": 69.1,
+    "reason": "Saddiq Bey (NOP) now out; Michael Porter Jr. (NOP) now questionable"
    }
   ]
  },
