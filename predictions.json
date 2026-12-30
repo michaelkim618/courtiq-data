@@ -6775,9 +6775,9 @@
    "away": 29.6
   },
   "win_prob_band": {
-   "low": 67.8,
-   "high": 72.7,
-   "gtd_count": 2
+   "low": 70.4,
+   "high": 70.4,
+   "gtd_count": 0
   },
   "expected_margin": 7.56,
   "expected_score": {
@@ -6883,21 +6883,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Jalen Duren",
-     "mpg": 27.5,
-     "value": 5.2,
-     "status": "Questionable",
-     "ppg": 17.4
-    },
-    {
-     "player": "Tolu Smith",
-     "status": "Questionable",
-     "mpg": 20.19,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -7134,7 +7120,15 @@
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Jalen Duren",
+     "mpg": 26.6,
+     "ppg": 17.5,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": []
   },
   "creation_points": {
@@ -7210,6 +7204,12 @@
     "pick": "DET",
     "prob": 70.4,
     "reason": "Michael Porter Jr. (NOP) now out"
+   },
+   {
+    "at": "2026-12-30T18:32-05:00",
+    "pick": "DET",
+    "prob": 70.4,
+    "reason": "Jalen Duren (DET) cleared to play; Tolu Smith (DET) cleared to play"
    }
   ]
  },
