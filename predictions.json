@@ -5337,24 +5337,24 @@
    "streak": 5
   },
   "win_prob": {
-   "home": 41.0,
-   "away": 59.0
+   "home": 41.7,
+   "away": 58.3
   },
   "win_prob_band": {
-   "low": 38.4,
-   "high": 52.8,
+   "low": 39.7,
+   "high": 53.2,
    "gtd_count": 2
   },
-  "expected_margin": -3.21,
+  "expected_margin": -2.96,
   "expected_score": {
-   "home": 108.9,
-   "away": 112.1
+   "home": 109.0,
+   "away": 112.0
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -1.84,
-    "detail": "Projected minutes and player ratings (-3.00), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +1.17 points)"
+    "points": -1.59,
+    "detail": "Projected minutes and player ratings (-2.98), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +1.39 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -5369,7 +5369,7 @@
    {
     "label": "Back-to-Back",
     "points": 0.0,
-    "detail": "MEM: 2 days since last game, 1602 miles, top five averaged 22.6 min, fatigue -0.00 pts; SAS: 2 days since last game, 629 miles, top five averaged 21.2 min, fatigue -0.00 pts"
+    "detail": "MEM: 2 days since last game, 1602 miles, top five averaged 23.4 min, fatigue -0.00 pts; SAS: 2 days since last game, 629 miles, top five averaged 21.2 min, fatigue -0.00 pts"
    },
    {
     "label": "Missing Rotation Scorers",
@@ -5442,6 +5442,15 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": true
+    },
+    {
+     "player": "Jahmai Mashack",
+     "status": "Out",
+     "mpg": 11.09,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ],
    "away": [
@@ -5739,7 +5748,7 @@
     "home": {
      "gap": 2,
      "travel_miles": 1602,
-     "prior_top5_minutes": 22.6,
+     "prior_top5_minutes": 23.4,
      "overtime": false,
      "penalty": 0.0
     },
@@ -5753,8 +5762,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -3.21,
-   "p_home": 41.0
+   "margin": -2.96,
+   "p_home": 41.7
   },
   "transition_preview": {
    "team": "MEM",
@@ -5796,6 +5805,12 @@
     "pick": "SAS",
     "prob": 59.0,
     "reason": "Jordan McLaughlin (SAS) cleared to play"
+   },
+   {
+    "at": "2026-12-29T19:03-05:00",
+    "pick": "SAS",
+    "prob": 58.3,
+    "reason": "Jahmai Mashack (MEM) now out"
    }
   ]
  },
@@ -6599,12 +6614,6 @@
      "ppg": 10.7
     },
     {
-     "player": "Branden Carlson",
-     "status": "Questionable",
-     "mpg": 6.59,
-     "value": 0.0
-    },
-    {
      "player": "Jayson Kent",
      "status": "Questionable",
      "mpg": 17.88,
@@ -6614,6 +6623,12 @@
      "player": "John Tonje",
      "status": "Questionable",
      "mpg": 2.97,
+     "value": 0.0
+    },
+    {
+     "player": "Branden Carlson",
+     "status": "Questionable",
+     "mpg": 6.59,
      "value": 0.0
     }
    ],
