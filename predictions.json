@@ -8971,28 +8971,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 18.0,
-   "away": 82.0
+   "home": 19.0,
+   "away": 81.0
   },
   "win_prob_band": {
    "low": 18.0,
-   "high": 21.3,
-   "gtd_count": 1
+   "high": 22.5,
+   "gtd_count": 2
   },
-  "expected_margin": -13.97,
+  "expected_margin": -13.37,
   "expected_score": {
-   "home": 105.7,
-   "away": 119.7
+   "home": 106.0,
+   "away": 119.4
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -11.15,
-    "detail": "Projected minutes and player ratings (-11.75), latest comparable games (3 home, 5 away; up to five, 50% weight and capped at 3 points, +0.60 points)"
+    "points": -10.35,
+    "detail": "Projected minutes and player ratings (-11.08), latest comparable games (3 home, 5 away; up to five, 50% weight and capped at 3 points, +0.73 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.43,
+    "points": -1.63,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -9098,18 +9098,7 @@
      "ppg": 8.8
     }
    ],
-   "away": [
-    {
-     "player": "Tari Eason",
-     "mpg": 23.6,
-     "nth_out": 1,
-     "value": 0.4,
-     "cost": -0.09,
-     "no_minutes": false,
-     "ppg": 10.9,
-     "source": "espn"
-    }
-   ]
+   "away": []
   },
   "gtd": {
    "home": [
@@ -9120,7 +9109,15 @@
      "value": 0.0
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Tari Eason",
+     "mpg": 23.6,
+     "value": 0.4,
+     "status": "Questionable",
+     "ppg": 10.9
+    }
+   ]
   },
   "lineups": {
    "season": "2026-27",
@@ -9314,6 +9311,19 @@
      "apg": 2.4
     },
     {
+     "player": "Tari Eason",
+     "player_id": 1631106,
+     "position": "F",
+     "starter": false,
+     "games": 29,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 24.1,
+     "ppg": 10.7,
+     "rpg": 5.7,
+     "apg": 1.7
+    },
+    {
      "player": "Marcus Smart",
      "player_id": 203935,
      "position": "G",
@@ -9325,19 +9335,6 @@
      "ppg": 7.2,
      "rpg": 2.7,
      "apg": 2.9
-    },
-    {
-     "player": "Steven Adams",
-     "player_id": 203500,
-     "position": "C",
-     "starter": false,
-     "games": 11,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 13.4,
-     "ppg": 4.0,
-     "rpg": 5.3,
-     "apg": 1.0
     }
    ]
   },
@@ -9349,10 +9346,10 @@
   "data_through": "2026-12-22",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -11.8,
+   "expected_margin": -11.89,
    "win_prob": {
-    "home": 20.8,
-    "away": 79.2
+    "home": 20.6,
+    "away": 79.4
    }
   },
   "returning_players": {
@@ -9397,6 +9394,12 @@
     "pick": "HOU",
     "prob": 82.0,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2026-12-30T01:48-05:00",
+    "pick": "HOU",
+    "prob": 81.0,
+    "reason": "Tari Eason (HOU) no longer out; Tari Eason (HOU) now questionable"
    }
   ]
  }
