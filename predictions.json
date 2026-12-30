@@ -7184,7 +7184,7 @@
   },
   "tip_et": "2026-12-30T19:00-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "6:45 PM ET"
   },
   "pick_updates": [
    {
@@ -9527,28 +9527,28 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 32.1,
-   "away": 67.9
+   "home": 33.0,
+   "away": 67.0
   },
   "win_prob_band": {
-   "low": 32.1,
-   "high": 43.8,
-   "gtd_count": 4
+   "low": 33.0,
+   "high": 44.7,
+   "gtd_count": 3
   },
-  "expected_margin": -7.09,
+  "expected_margin": -6.7,
   "expected_score": {
-   "home": 109.3,
-   "away": 116.4
+   "home": 109.5,
+   "away": 116.2
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -8.3,
-    "detail": "Projected minutes and player ratings (-8.14), latest comparable games (3 home, 0 away; up to five, 50% weight and capped at 3 points, -0.16 points)"
+    "points": -7.96,
+    "detail": "Projected minutes and player ratings (-7.83), latest comparable games (3 home, 0 away; up to five, 50% weight and capped at 3 points, -0.13 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.99,
+    "points": -0.94,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -9559,7 +9559,7 @@
    {
     "label": "Back-to-Back",
     "points": 1.67,
-    "detail": "GSW: 2 days since last game, 652 miles, top five averaged 27.2 min, fatigue -0.00 pts; HOU: 1 days since last game, 346 miles, top five averaged 24.8 min, fatigue -1.67 pts"
+    "detail": "GSW: 2 days since last game, 652 miles, top five averaged 28.6 min, fatigue -0.00 pts; HOU: 1 days since last game, 346 miles, top five averaged 24.8 min, fatigue -1.67 pts"
    },
    {
     "label": "Ball Creation",
@@ -9657,6 +9657,15 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 8.8
+    },
+    {
+     "player": "Gary Payton II",
+     "mpg": 14.9,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 5.1
     }
    ],
    "away": [
@@ -9691,12 +9700,6 @@
   },
   "gtd": {
    "home": [
-    {
-     "player": "Gary Payton II",
-     "status": "Questionable",
-     "mpg": 16.03,
-     "value": 0.0
-    },
     {
      "player": "Will Richard",
      "status": "Questionable",
@@ -9980,7 +9983,7 @@
     "home": {
      "gap": 2,
      "travel_miles": 652,
-     "prior_top5_minutes": 27.2,
+     "prior_top5_minutes": 28.6,
      "overtime": false,
      "penalty": 0.0
     },
@@ -9994,8 +9997,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -6.26,
-   "p_home": 34.1
+   "margin": -5.87,
+   "p_home": 35.0
   },
   "transition_preview": {
    "team": "GSW",
@@ -10062,6 +10065,12 @@
     "pick": "HOU",
     "prob": 67.9,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-30T18:47-05:00",
+    "pick": "HOU",
+    "prob": 67.0,
+    "reason": "Gary Payton II (GSW) now out"
    }
   ]
  }
