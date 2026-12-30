@@ -6771,28 +6771,28 @@
    "streak": -8
   },
   "win_prob": {
-   "home": 69.1,
-   "away": 30.9
+   "home": 70.4,
+   "away": 29.6
   },
   "win_prob_band": {
-   "low": 66.4,
-   "high": 71.7,
-   "gtd_count": 3
+   "low": 67.8,
+   "high": 72.7,
+   "gtd_count": 2
   },
-  "expected_margin": 7.03,
+  "expected_margin": 7.56,
   "expected_score": {
-   "home": 114.7,
-   "away": 107.7
+   "home": 115.0,
+   "away": 107.4
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 7.45,
-    "detail": "Projected minutes and player ratings (+6.05), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +1.39 points)"
+    "points": 7.5,
+    "detail": "Projected minutes and player ratings (+7.60), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.10 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.27,
+    "points": 0.75,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -6803,7 +6803,7 @@
    {
     "label": "Back-to-Back",
     "points": 0.0,
-    "detail": "DET: 3 days since last game, 0 miles, top five averaged 32.2 min, fatigue -0.00 pts; NOP: 2 days since last game, 206 miles, top five averaged 26.2 min, fatigue -0.00 pts"
+    "detail": "DET: 3 days since last game, 0 miles, top five averaged 32.2 min, fatigue -0.00 pts; NOP: 2 days since last game, 206 miles, top five averaged 25.4 min, fatigue -0.00 pts"
    },
    {
     "label": "Missing Rotation Scorers",
@@ -6863,6 +6863,15 @@
    ],
    "away": [
     {
+     "player": "Michael Porter Jr.",
+     "mpg": 32.2,
+     "nth_out": 1,
+     "value": 5.2,
+     "cost": -1.09,
+     "no_minutes": false,
+     "ppg": 19.5
+    },
+    {
      "player": "Saddiq Bey",
      "mpg": 27.4,
      "nth_out": 1,
@@ -6889,15 +6898,7 @@
      "value": 0.0
     }
    ],
-   "away": [
-    {
-     "player": "Michael Porter Jr.",
-     "mpg": 32.2,
-     "value": 5.2,
-     "status": "Questionable",
-     "ppg": 19.5
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -7126,10 +7127,10 @@
   "data_through": "2026-12-29",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 9.84,
+   "expected_margin": 10.93,
    "win_prob": {
-    "home": 75.1,
-    "away": 24.9
+    "home": 77.5,
+    "away": 22.5
    }
   },
   "returning_players": {
@@ -7153,15 +7154,15 @@
     "away": {
      "gap": 2,
      "travel_miles": 206,
-     "prior_top5_minutes": 26.2,
+     "prior_top5_minutes": 25.4,
      "overtime": false,
      "penalty": 0.0
     }
    }
   },
   "v2_6_comparison": {
-   "margin": 7.03,
-   "p_home": 69.1
+   "margin": 7.56,
+   "p_home": 70.4
   },
   "transition_preview": {
    "team": "NOP",
@@ -7203,6 +7204,12 @@
     "pick": "DET",
     "prob": 69.1,
     "reason": "Saddiq Bey (NOP) now out; Michael Porter Jr. (NOP) now questionable"
+   },
+   {
+    "at": "2026-12-30T17:02-05:00",
+    "pick": "DET",
+    "prob": 70.4,
+    "reason": "Michael Porter Jr. (NOP) now out"
    }
   ]
  },
@@ -9484,28 +9491,28 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 23.8,
-   "away": 76.2
+   "home": 29.3,
+   "away": 70.7
   },
   "win_prob_band": {
-   "low": 23.3,
-   "high": 27.6,
+   "low": 29.3,
+   "high": 40.9,
    "gtd_count": 4
   },
-  "expected_margin": -10.9,
+  "expected_margin": -8.31,
   "expected_score": {
-   "home": 107.1,
-   "away": 118.0
+   "home": 108.0,
+   "away": 116.4
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -9.99,
-    "detail": "Projected minutes and player ratings (-10.87), latest comparable games (3 home, 5 away; up to five, 50% weight and capped at 3 points, +0.88 points)"
+    "points": -8.21,
+    "detail": "Projected minutes and player ratings (-8.05), latest comparable games (3 home, 0 away; up to five, 50% weight and capped at 3 points, -0.16 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.46,
+    "points": -0.98,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -9515,12 +9522,12 @@
    },
    {
     "label": "Back-to-Back",
-    "points": 1.95,
-    "detail": "GSW: 2 days since last game, 652 miles, top five averaged 28.6 min, fatigue -0.00 pts; HOU: 1 days since last game, 346 miles, top five averaged 34.2 min, fatigue -1.95 pts"
+    "points": 1.67,
+    "detail": "GSW: 2 days since last game, 652 miles, top five averaged 28.6 min, fatigue -0.00 pts; HOU: 1 days since last game, 346 miles, top five averaged 24.8 min, fatigue -1.67 pts"
    },
    {
     "label": "Ball Creation",
-    "points": -1.31,
+    "points": -0.7,
     "detail": "Multiple confirmed absences; estimated assists lost after replacement, adjusted for opponent steals and transition"
    },
    {
@@ -9611,37 +9618,65 @@
      "ppg": 8.8
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Kevin Durant",
+     "mpg": 32.5,
+     "nth_out": 1,
+     "value": 6.5,
+     "cost": -1.37,
+     "no_minutes": false,
+     "ppg": 21.0
+    },
+    {
+     "player": "Fred VanVleet",
+     "mpg": 29.3,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 12.1
+    },
+    {
+     "player": "Julian Phillips",
+     "status": "Out",
+     "mpg": 2.92,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    }
+   ]
   },
   "gtd": {
    "home": [
-    {
-     "player": "Will Richard",
-     "status": "Questionable",
-     "mpg": 15.9,
-     "value": 0.0
-    },
     {
      "player": "Gary Payton II",
      "status": "Questionable",
      "mpg": 16.03,
      "value": 0.0
+    },
+    {
+     "player": "Will Richard",
+     "status": "Questionable",
+     "mpg": 15.9,
+     "value": 0.0
     }
    ],
    "away": [
+    {
+     "player": "Alperen Sengun",
+     "mpg": 32.7,
+     "value": 7.9,
+     "status": "Questionable",
+     "ppg": 22.5
+    },
     {
      "player": "Tari Eason",
      "mpg": 23.9,
      "value": 0.4,
      "status": "Questionable",
      "ppg": 11.0
-    },
-    {
-     "player": "Julian Phillips",
-     "status": "Questionable",
-     "source": "espn",
-     "mpg": 2.92,
-     "value": 0.0
     }
    ]
   },
@@ -9772,19 +9807,6 @@
      "apg": 7.2
     },
     {
-     "player": "Kevin Durant",
-     "player_id": 201142,
-     "position": "F",
-     "starter": true,
-     "games": 32,
-     "starts": 32,
-     "start_rate": 100,
-     "mpg": 33.3,
-     "ppg": 21.3,
-     "rpg": 4.7,
-     "apg": 3.8
-    },
-    {
      "player": "Amen Thompson",
      "player_id": 1641708,
      "position": "G",
@@ -9811,23 +9833,10 @@
      "apg": 1.8
     },
     {
-     "player": "Fred VanVleet",
-     "player_id": 1627832,
-     "position": "G",
-     "starter": true,
-     "games": 27,
-     "starts": 27,
-     "start_rate": 100,
-     "mpg": 29.5,
-     "ppg": 12.0,
-     "rpg": 2.6,
-     "apg": 5.5
-    },
-    {
      "player": "Reed Sheppard",
      "player_id": 1642263,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 29,
      "starts": 10,
      "start_rate": 34,
@@ -9840,7 +9849,7 @@
      "player": "Tari Eason",
      "player_id": 1631106,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 31,
      "starts": 0,
      "start_rate": 0,
@@ -9861,6 +9870,32 @@
      "ppg": 7.2,
      "rpg": 2.6,
      "apg": 2.8
+    },
+    {
+     "player": "Steven Adams",
+     "player_id": 203500,
+     "position": "C",
+     "starter": false,
+     "games": 14,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 12.8,
+     "ppg": 3.5,
+     "rpg": 4.8,
+     "apg": 0.8
+    },
+    {
+     "player": "Bogdan Bogdanović",
+     "player_id": 203992,
+     "position": "G",
+     "starter": false,
+     "games": 27,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 11.4,
+     "ppg": 4.3,
+     "rpg": 1.2,
+     "apg": 1.1
     }
    ]
   },
@@ -9872,10 +9907,10 @@
   "data_through": "2026-12-29",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -9.11,
+   "expected_margin": -7.22,
    "win_prob": {
-    "home": 26.5,
-    "away": 73.5
+    "home": 30.9,
+    "away": 69.1
    }
   },
   "returning_players": {
@@ -9884,7 +9919,7 @@
   },
   "creation_points": {
    "home": -1.3135216374727736,
-   "away": 0.0
+   "away": -0.6164186364655575
   },
   "rest_fatigue": {
    "legacy_points": 2.5,
@@ -9899,15 +9934,15 @@
     "away": {
      "gap": 1,
      "travel_miles": 346,
-     "prior_top5_minutes": 34.2,
+     "prior_top5_minutes": 24.8,
      "overtime": false,
-     "penalty": 1.9540853689143887
+     "penalty": 1.6679731809424998
     }
    }
   },
   "v2_6_comparison": {
-   "margin": -10.35,
-   "p_home": 24.9
+   "margin": -7.48,
+   "p_home": 31.2
   },
   "transition_preview": {
    "team": "GSW",
@@ -9962,6 +9997,12 @@
     "pick": "HOU",
     "prob": 76.2,
     "reason": "Gary Payton II (GSW) now questionable"
+   },
+   {
+    "at": "2026-12-30T17:02-05:00",
+    "pick": "HOU",
+    "prob": 70.7,
+    "reason": "Fred VanVleet (HOU) now out; Julian Phillips (HOU) now out; Kevin Durant (HOU) now out; Alperen Sengun (HOU) now questionable"
    }
   ]
  }
