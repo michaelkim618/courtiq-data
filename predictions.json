@@ -7551,28 +7551,28 @@
    "streak": 10
   },
   "win_prob": {
-   "home": 23.8,
-   "away": 76.2
+   "home": 24.1,
+   "away": 75.9
   },
   "win_prob_band": {
-   "low": 23.8,
-   "high": 23.8,
-   "gtd_count": 0
+   "low": 21.8,
+   "high": 24.1,
+   "gtd_count": 2
   },
-  "expected_margin": -10.09,
+  "expected_margin": -9.92,
   "expected_score": {
-   "home": 107.2,
-   "away": 117.3
+   "home": 107.3,
+   "away": 117.2
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -10.07,
-    "detail": "Projected minutes and player ratings (-9.56), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -0.51 points)"
+    "points": -10.2,
+    "detail": "Projected minutes and player ratings (-9.28), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -0.93 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.2,
+    "points": -0.9,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7615,8 +7615,34 @@
      "value": 1.8,
      "cost": -0.37,
      "no_minutes": false,
-     "ppg": 12.6,
-     "source": "espn"
+     "ppg": 12.6
+    },
+    {
+     "player": "Dailyn Swain",
+     "status": "Out",
+     "mpg": 9.44,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Jaylin Sellers",
+     "status": "Out",
+     "mpg": 20.78,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Tobe Awaka",
+     "status": "Out",
+     "mpg": 6.95,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ],
    "away": [
@@ -7632,7 +7658,21 @@
    ]
   },
   "gtd": {
-   "home": [],
+   "home": [
+    {
+     "player": "Nic Claxton",
+     "mpg": 21.0,
+     "value": 0.0,
+     "status": "Probable",
+     "ppg": 8.1
+    },
+    {
+     "player": "Zach Collins",
+     "status": "Probable",
+     "mpg": 13.16,
+     "value": 0.0
+    }
+   ],
    "away": []
   },
   "lineups": {
@@ -7923,6 +7963,12 @@
     "pick": "BOS",
     "prob": 76.2,
     "reason": "Devin Carter (BOS) now out"
+   },
+   {
+    "at": "2026-12-30T13:33-05:00",
+    "pick": "BOS",
+    "prob": 75.9,
+    "reason": "Dailyn Swain (CHI) now out; Jaylin Sellers (CHI) now out; Tobe Awaka (CHI) now out; Nic Claxton (CHI) now questionable; Zach Collins (CHI) now questionable"
    }
   ]
  },
@@ -8530,8 +8576,8 @@
   },
   "win_prob_band": {
    "low": 33.3,
-   "high": 33.3,
-   "gtd_count": 0
+   "high": 34.4,
+   "gtd_count": 1
   },
   "expected_margin": -6.6,
   "expected_score": {
@@ -8642,7 +8688,15 @@
    ]
   },
   "gtd": {
-   "home": [],
+   "home": [
+    {
+     "player": "Jaxson Hayes",
+     "mpg": 22.3,
+     "value": 0.0,
+     "status": "Questionable",
+     "ppg": 9.0
+    }
+   ],
    "away": []
   },
   "lineups": {
@@ -8926,6 +8980,12 @@
     "pick": "NYK",
     "prob": 66.7,
     "reason": "Landry Shamet (NYK) cleared to play"
+   },
+   {
+    "at": "2026-12-30T13:33-05:00",
+    "pick": "NYK",
+    "prob": 66.7,
+    "reason": "Jaxson Hayes (UTA) now questionable"
    }
   ]
  },
