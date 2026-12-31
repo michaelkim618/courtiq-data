@@ -4510,15 +4510,15 @@
    "streak": 6
   },
   "win_prob": {
-   "home": 32.4,
-   "away": 67.6
+   "home": 32.5,
+   "away": 67.5
   },
   "win_prob_band": {
-   "low": 32.4,
-   "high": 32.4,
+   "low": 32.5,
+   "high": 32.5,
    "gtd_count": 0
   },
-  "expected_margin": -6.46,
+  "expected_margin": -6.43,
   "expected_score": {
    "home": 104.8,
    "away": 111.2
@@ -4526,12 +4526,12 @@
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -5.15,
-    "detail": "Projected minutes and player ratings (-6.31), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +1.16 points)"
+    "points": -5.35,
+    "detail": "Projected minutes and player ratings (-6.62), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +1.27 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.64,
+    "points": -1.41,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -4626,6 +4626,24 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": true
+    },
+    {
+     "player": "David Jones Garcia",
+     "status": "Out",
+     "mpg": 5.15,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Maliq Brown",
+     "status": "Out",
+     "mpg": 2.32,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ]
   },
@@ -4894,8 +4912,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -6.46,
-   "p_home": 32.4
+   "margin": -6.43,
+   "p_home": 32.5
   },
   "transition_preview": {
    "team": "CHA",
@@ -4938,6 +4956,12 @@
     "pick": "SAS",
     "prob": 67.6,
     "reason": "Grant Williams (CHA) now out"
+   },
+   {
+    "at": "2026-12-31T12:02-05:00",
+    "pick": "SAS",
+    "prob": 67.5,
+    "reason": "David Jones Garcia (SAS) now out; Maliq Brown (SAS) now out"
    }
   ]
  },
@@ -5695,18 +5719,18 @@
      "ppg": 5.4
     },
     {
-     "player": "Norchad Omier",
+     "player": "Zack Austin",
      "status": "Out",
-     "mpg": 10.67,
+     "mpg": 7.13,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "Zack Austin",
+     "player": "Norchad Omier",
      "status": "Out",
-     "mpg": 7.13,
+     "mpg": 10.67,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -8862,7 +8886,7 @@
   "ratings": {
    "home": {
     "net": -1.2,
-    "off": 114.5,
+    "off": 114.4,
     "def": 115.6,
     "pace": 97.7,
     "games": 33,
