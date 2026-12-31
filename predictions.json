@@ -8610,28 +8610,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 23.1,
-   "away": 76.9
+   "home": 27.4,
+   "away": 72.6
   },
   "win_prob_band": {
-   "low": 11.8,
+   "low": 14.8,
    "high": 27.4,
-   "gtd_count": 4
+   "gtd_count": 3
   },
-  "expected_margin": -10.41,
+  "expected_margin": -8.47,
   "expected_score": {
-   "home": 108.5,
-   "away": 118.9
+   "home": 109.5,
+   "away": 117.9
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -8.57,
-    "detail": "Projected minutes and player ratings (-8.62), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, +0.05 points)"
+    "points": -6.55,
+    "detail": "Projected minutes and player ratings (-6.55), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.12,
+    "points": -1.2,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -8642,7 +8642,7 @@
    {
     "label": "Back-to-Back",
     "points": -1.91,
-    "detail": "NOP: 1 days since last game, 941 miles, top five averaged 15.8 min, fatigue -1.91 pts; LAL: 2 days since last game, 1671 miles, top five averaged 30.2 min, fatigue -0.00 pts"
+    "detail": "NOP: 1 days since last game, 941 miles, top five averaged 15.8 min, fatigue -1.91 pts; LAL: 2 days since last game, 1671 miles, top five averaged 28.4 min, fatigue -0.00 pts"
    }
   ],
   "ratings": {
@@ -8677,7 +8677,17 @@
      "ppg": 20.9
     }
    ],
-   "away": []
+   "away": [
+    {
+     "player": "Walker Kessler",
+     "mpg": 31.3,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 11.8
+    }
+   ]
   },
   "gtd": {
    "home": [
@@ -8703,15 +8713,7 @@
      "ppg": 5.4
     }
    ],
-   "away": [
-    {
-     "player": "Walker Kessler",
-     "mpg": 31.3,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 11.8
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -8853,19 +8855,6 @@
      "apg": 5.4
     },
     {
-     "player": "Walker Kessler",
-     "player_id": 1631117,
-     "position": "C",
-     "starter": true,
-     "games": 32,
-     "starts": 32,
-     "start_rate": 100,
-     "mpg": 31.8,
-     "ppg": 12.1,
-     "rpg": 11.4,
-     "apg": 2.0
-    },
-    {
      "player": "Matisse Thybulle",
      "player_id": 1629680,
      "position": "G",
@@ -8895,7 +8884,7 @@
      "player": "Quentin Grimes",
      "player_id": 1629656,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 31,
      "starts": 0,
      "start_rate": 0,
@@ -8929,6 +8918,19 @@
      "ppg": 7.9,
      "rpg": 3.9,
      "apg": 1.4
+    },
+    {
+     "player": "Collin Sexton",
+     "player_id": 1629012,
+     "position": "G",
+     "starter": false,
+     "games": 32,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 17.1,
+     "ppg": 10.1,
+     "rpg": 1.8,
+     "apg": 2.3
     }
    ]
   },
@@ -8940,10 +8942,10 @@
   "data_through": "2026-12-30",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -11.59,
+   "expected_margin": -12.37,
    "win_prob": {
-    "home": 21.2,
-    "away": 78.8
+    "home": 19.7,
+    "away": 80.3
    }
   },
   "returning_players": {
@@ -8975,15 +8977,15 @@
     "away": {
      "gap": 2,
      "travel_miles": 1671,
-     "prior_top5_minutes": 30.2,
+     "prior_top5_minutes": 28.4,
      "overtime": false,
      "penalty": 0.0
     }
    }
   },
   "v2_6_comparison": {
-   "margin": -11.0,
-   "p_home": 21.8
+   "margin": -9.06,
+   "p_home": 26.1
   },
   "transition_preview": {
    "team": "NOP",
@@ -9037,6 +9039,12 @@
     "pick": "LAL",
     "prob": 76.9,
     "reason": "Walker Kessler (LAL) now questionable; Cameron Carr (LAL) cleared to play"
+   },
+   {
+    "at": "2026-12-31T18:32-05:00",
+    "pick": "LAL",
+    "prob": 72.6,
+    "reason": "Walker Kessler (LAL) now out"
    }
   ]
  },
@@ -9139,15 +9147,15 @@
    "streak": -4
   },
   "win_prob": {
-   "home": 53.4,
-   "away": 46.6
+   "home": 53.3,
+   "away": 46.7
   },
   "win_prob_band": {
    "low": 53.3,
-   "high": 53.4,
-   "gtd_count": 1
+   "high": 53.3,
+   "gtd_count": 0
   },
-  "expected_margin": 1.22,
+  "expected_margin": 1.17,
   "expected_score": {
    "home": 115.1,
    "away": 113.9
@@ -9155,12 +9163,12 @@
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 2.3,
-    "detail": "Projected minutes and player ratings (+0.52), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +1.78 points)"
+    "points": 2.27,
+    "detail": "Projected minutes and player ratings (+0.56), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +1.71 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.42,
+    "points": -0.44,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -9248,6 +9256,15 @@
    ],
    "away": [
     {
+     "player": "Tim Hardaway Jr.",
+     "mpg": 14.0,
+     "nth_out": 1,
+     "value": 0.2,
+     "cost": -0.05,
+     "no_minutes": false,
+     "ppg": 6.5
+    },
+    {
      "player": "Tre Donaldson",
      "status": "Out",
      "mpg": 1.58,
@@ -9260,14 +9277,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Tim Hardaway Jr.",
-     "status": "Questionable",
-     "mpg": 14.39,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -9496,10 +9506,10 @@
   "data_through": "2026-12-30",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 3.75,
+   "expected_margin": 3.8,
    "win_prob": {
-    "home": 60.2,
-    "away": 39.8
+    "home": 60.3,
+    "away": 39.7
    }
   },
   "returning_players": {
@@ -9530,8 +9540,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 1.22,
-   "p_home": 53.4
+   "margin": 1.17,
+   "p_home": 53.3
   },
   "transition_preview": {
    "team": "MIA",
@@ -9580,6 +9590,12 @@
     "pick": "OKC",
     "prob": 53.4,
     "reason": "Tim Hardaway Jr. (MIA) now questionable"
+   },
+   {
+    "at": "2026-12-31T18:32-05:00",
+    "pick": "OKC",
+    "prob": 53.3,
+    "reason": "Tim Hardaway Jr. (MIA) now out"
    }
   ]
  },
