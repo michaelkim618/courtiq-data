@@ -5070,28 +5070,28 @@
    "streak": -11
   },
   "win_prob": {
-   "home": 72.5,
-   "away": 27.5
+   "home": 74.4,
+   "away": 25.6
   },
   "win_prob_band": {
-   "low": 72.5,
+   "low": 74.4,
    "high": 74.4,
-   "gtd_count": 3
+   "gtd_count": 0
   },
-  "expected_margin": 8.45,
+  "expected_margin": 9.28,
   "expected_score": {
-   "home": 117.6,
-   "away": 109.1
+   "home": 118.0,
+   "away": 108.7
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 6.39,
-    "detail": "Projected minutes and player ratings (+7.09), latest comparable games (5 home, 3 away; up to five, 50% weight and capped at 3 points, -0.70 points)"
+    "points": 7.48,
+    "detail": "Projected minutes and player ratings (+7.71), latest comparable games (5 home, 3 away; up to five, 50% weight and capped at 3 points, -0.23 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.87,
+    "points": 0.61,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -5153,6 +5153,15 @@
      "cost": -0.16,
      "no_minutes": false,
      "ppg": 7.3
+    },
+    {
+     "player": "Jock Landale",
+     "mpg": 15.9,
+     "nth_out": 1,
+     "value": 0.6,
+     "cost": -0.13,
+     "no_minutes": false,
+     "ppg": 7.7
     },
     {
      "player": "Mouhamed Gueye",
@@ -5221,26 +5230,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Jalen Wilson",
-     "status": "Questionable",
-     "mpg": 9.57,
-     "value": 0.0
-    },
-    {
-     "player": "RayJ Dennis",
-     "status": "Questionable",
-     "mpg": 13.44,
-     "value": 0.0
-    },
-    {
-     "player": "Rafael Castro",
-     "status": "Questionable",
-     "mpg": 4.23,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -5470,10 +5460,10 @@
   "data_through": "2026-12-30",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 13.22,
+   "expected_margin": 13.09,
    "win_prob": {
-    "home": 81.9,
-    "away": 18.1
+    "home": 81.7,
+    "away": 18.3
    }
   },
   "returning_players": {
@@ -5504,8 +5494,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 8.45,
-   "p_home": 72.5
+   "margin": 9.28,
+   "p_home": 74.4
   },
   "transition_preview": {
    "team": "MIL",
@@ -5548,6 +5538,12 @@
     "pick": "ATL",
     "prob": 72.5,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-31T14:02-05:00",
+    "pick": "ATL",
+    "prob": 74.4,
+    "reason": "Jock Landale (ATL) now out; Jalen Wilson (ATL) cleared to play; Rafael Castro (ATL) cleared to play; RayJ Dennis (ATL) cleared to play"
    }
   ]
  },
@@ -5650,28 +5646,28 @@
    "streak": -3
   },
   "win_prob": {
-   "home": 77.5,
-   "away": 22.5
+   "home": 75.3,
+   "away": 24.7
   },
   "win_prob_band": {
-   "low": 70.6,
-   "high": 77.5,
-   "gtd_count": 3
+   "low": 71.5,
+   "high": 75.3,
+   "gtd_count": 1
   },
-  "expected_margin": 10.66,
+  "expected_margin": 9.68,
   "expected_score": {
-   "home": 119.2,
-   "away": 108.5
+   "home": 118.7,
+   "away": 109.0
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 8.83,
-    "detail": "Projected minutes and player ratings (+9.17), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.33 points)"
+    "points": 7.94,
+    "detail": "Projected minutes and player ratings (+8.27), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.33 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.64,
+    "points": 0.55,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -5682,7 +5678,7 @@
    {
     "label": "Back-to-Back",
     "points": 0.0,
-    "detail": "CLE: 3 days since last game, 549 miles, top five averaged 33.0 min, fatigue -0.00 pts; LAC: 2 days since last game, 263 miles, top five averaged 23.2 min, fatigue -0.00 pts"
+    "detail": "CLE: 3 days since last game, 549 miles, top five averaged 33.0 min, fatigue -0.00 pts; LAC: 2 days since last game, 263 miles, top five averaged 23.6 min, fatigue -0.00 pts"
    },
    {
     "label": "Roster Transactions",
@@ -5731,18 +5727,18 @@
      "ppg": 5.4
     },
     {
-     "player": "Zack Austin",
+     "player": "Norchad Omier",
      "status": "Out",
-     "mpg": 7.13,
+     "mpg": 10.67,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "Norchad Omier",
+     "player": "Zack Austin",
      "status": "Out",
-     "mpg": 10.67,
+     "mpg": 7.13,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -5758,6 +5754,15 @@
      "cost": -0.04,
      "no_minutes": false,
      "ppg": 9.7
+    },
+    {
+     "player": "Baba Miller",
+     "mpg": 13.1,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.01,
+     "no_minutes": false,
+     "ppg": 5.9
     },
     {
      "player": "Bradley Beal",
@@ -5787,19 +5792,6 @@
      "value": 5.2,
      "status": "Questionable",
      "ppg": 18.9
-    },
-    {
-     "player": "Keaton Wagler",
-     "mpg": 22.0,
-     "value": 1.6,
-     "status": "Questionable",
-     "ppg": 11.4
-    },
-    {
-     "player": "Baba Miller",
-     "status": "Questionable",
-     "mpg": 20.68,
-     "value": 0.0
     }
    ]
   },
@@ -6030,7 +6022,7 @@
   "data_through": "2026-12-30",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 8.33,
+   "expected_margin": 8.34,
    "win_prob": {
     "home": 71.7,
     "away": 28.3
@@ -6057,15 +6049,15 @@
     "away": {
      "gap": 2,
      "travel_miles": 263,
-     "prior_top5_minutes": 23.2,
+     "prior_top5_minutes": 23.6,
      "overtime": false,
      "penalty": 0.0
     }
    }
   },
   "v2_6_comparison": {
-   "margin": 10.66,
-   "p_home": 77.5
+   "margin": 9.68,
+   "p_home": 75.3
   },
   "transition_preview": {
    "team": "LAC",
@@ -6085,11 +6077,11 @@
     "player": "Brandon Ingram",
     "guards": [
      "Max Strus",
-     "Kobe Sanders"
+     "Keaton Wagler"
     ],
     "games": 13,
-    "minutes": 30.2,
-    "assists": 3.9
+    "minutes": 30.1,
+    "assists": 4.2
    }
   },
   "tip_et": "2026-12-31T15:00-05:00",
@@ -6108,6 +6100,12 @@
     "pick": "CLE",
     "prob": 77.5,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-31T14:02-05:00",
+    "pick": "CLE",
+    "prob": 75.3,
+    "reason": "Baba Miller (LAC) now out; Keaton Wagler (LAC) cleared to play"
    }
   ]
  },
@@ -6214,9 +6212,9 @@
    "away": 44.3
   },
   "win_prob_band": {
-   "low": 54.7,
+   "low": 55.7,
    "high": 55.7,
-   "gtd_count": 1
+   "gtd_count": 0
   },
   "expected_margin": 2.01,
   "expected_score": {
@@ -6357,14 +6355,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "T.J. McConnell",
-     "status": "Questionable",
-     "mpg": 16.03,
-     "value": 0.0
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -6672,6 +6663,12 @@
     "pick": "IND",
     "prob": 55.7,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-31T14:02-05:00",
+    "pick": "IND",
+    "prob": 55.7,
+    "reason": "T.J. McConnell (IND) cleared to play"
    }
   ]
  },
@@ -7867,28 +7864,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 25.4,
-   "away": 74.6
+   "home": 23.1,
+   "away": 76.9
   },
   "win_prob_band": {
-   "low": 20.4,
-   "high": 25.4,
-   "gtd_count": 3
+   "low": 11.8,
+   "high": 23.1,
+   "gtd_count": 4
   },
-  "expected_margin": -9.34,
+  "expected_margin": -10.41,
   "expected_score": {
-   "home": 109.0,
-   "away": 118.4
+   "home": 108.5,
+   "away": 118.9
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -7.87,
-    "detail": "Projected minutes and player ratings (-6.46), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -1.41 points)"
+    "points": -8.57,
+    "detail": "Projected minutes and player ratings (-8.62), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, +0.05 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.66,
+    "points": -1.12,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7898,8 +7895,8 @@
    },
    {
     "label": "Back-to-Back",
-    "points": -2.0,
-    "detail": "NOP: 1 days since last game, 941 miles, top five averaged 18.0 min, fatigue -2.00 pts; LAL: 2 days since last game, 1671 miles, top five averaged 30.2 min, fatigue -0.00 pts"
+    "points": -1.91,
+    "detail": "NOP: 1 days since last game, 941 miles, top five averaged 15.8 min, fatigue -1.91 pts; LAL: 2 days since last game, 1671 miles, top five averaged 30.2 min, fatigue -0.00 pts"
    }
   ],
   "ratings": {
@@ -7923,7 +7920,17 @@
    }
   },
   "absences": {
-   "home": [],
+   "home": [
+    {
+     "player": "Zion Williamson",
+     "mpg": 31.9,
+     "nth_out": 1,
+     "value": 6.7,
+     "cost": -1.4,
+     "no_minutes": false,
+     "ppg": 20.9
+    }
+   ],
    "away": []
   },
   "gtd": {
@@ -7941,6 +7948,13 @@
      "value": 1.6,
      "status": "Questionable",
      "ppg": 13.8
+    },
+    {
+     "player": "Herbert Jones",
+     "mpg": 22.7,
+     "value": 0.0,
+     "status": "Questionable",
+     "ppg": 5.4
     }
    ],
    "away": [
@@ -7959,19 +7973,6 @@
     "away": 33
    },
    "home": [
-    {
-     "player": "Zion Williamson",
-     "player_id": 1629627,
-     "position": "F",
-     "starter": true,
-     "games": 31,
-     "starts": 31,
-     "start_rate": 100,
-     "mpg": 33.7,
-     "ppg": 22.2,
-     "rpg": 5.4,
-     "apg": 2.9
-    },
     {
      "player": "Trey Murphy III",
      "player_id": 1630530,
@@ -8028,7 +8029,7 @@
      "player": "DeAndre Jordan",
      "player_id": 201599,
      "position": "C",
-     "starter": false,
+     "starter": true,
      "games": 11,
      "starts": 11,
      "start_rate": 100,
@@ -8062,6 +8063,19 @@
      "ppg": 5.4,
      "rpg": 2.6,
      "apg": 1.4
+    },
+    {
+     "player": "Derik Queen",
+     "player_id": 1642852,
+     "position": "C",
+     "starter": false,
+     "games": 35,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 21.5,
+     "ppg": 11.0,
+     "rpg": 7.1,
+     "apg": 2.3
     }
    ],
    "away": [
@@ -8179,10 +8193,10 @@
   "data_through": "2026-12-30",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -10.19,
+   "expected_margin": -11.59,
    "win_prob": {
-    "home": 24.1,
-    "away": 75.9
+    "home": 21.2,
+    "away": 78.8
    }
   },
   "returning_players": {
@@ -8207,9 +8221,9 @@
     "home": {
      "gap": 1,
      "travel_miles": 941,
-     "prior_top5_minutes": 18.0,
+     "prior_top5_minutes": 15.8,
      "overtime": false,
-     "penalty": 2.0
+     "penalty": 1.9083333333333337
     },
     "away": {
      "gap": 2,
@@ -8221,8 +8235,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -9.84,
-   "p_home": 24.3
+   "margin": -11.0,
+   "p_home": 21.8
   },
   "transition_preview": {
    "team": "NOP",
@@ -8264,6 +8278,12 @@
     "pick": "LAL",
     "prob": 74.6,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-31T14:02-05:00",
+    "pick": "LAL",
+    "prob": 76.9,
+    "reason": "Zion Williamson (NOP) now out; Herbert Jones (NOP) now questionable"
    }
   ]
  },
