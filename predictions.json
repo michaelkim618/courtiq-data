@@ -8942,28 +8942,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 50.6,
-   "away": 49.4
+   "home": 59.2,
+   "away": 40.8
   },
   "win_prob_band": {
-   "low": 50.6,
-   "high": 50.6,
+   "low": 59.2,
+   "high": 65.6,
    "gtd_count": 1
   },
-  "expected_margin": 0.22,
+  "expected_margin": 3.3,
   "expected_score": {
-   "home": 110.3,
-   "away": 110.1
+   "home": 111.8,
+   "away": 108.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -2.5,
-    "detail": "Projected minutes and player ratings (-2.86), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +0.37 points)"
+    "points": 0.86,
+    "detail": "Projected minutes and player ratings (+1.18), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.32 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.43,
+    "points": 0.34,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -8973,8 +8973,8 @@
    },
    {
     "label": "Back-to-Back",
-    "points": 1.1,
-    "detail": "PHX: 1 days since last game, 0 miles, top five averaged 29.0 min, fatigue -1.23 pts; NYK: 1 days since last game, 506 miles, top five averaged 36.8 min, fatigue -2.33 pts"
+    "points": 0.91,
+    "detail": "PHX: 1 days since last game, 0 miles, top five averaged 29.0 min, fatigue -1.23 pts; NYK: 1 days since last game, 506 miles, top five averaged 31.4 min, fatigue -2.14 pts"
    }
   ],
   "ratings": {
@@ -9032,14 +9032,31 @@
    ],
    "away": [
     {
+     "player": "OG Anunoby",
+     "mpg": 31.7,
+     "nth_out": 1,
+     "value": 0.9,
+     "cost": -0.2,
+     "no_minutes": false,
+     "ppg": 15.0
+    },
+    {
+     "player": "Landry Shamet",
+     "mpg": 26.7,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 11.2
+    },
+    {
      "player": "Miles McBride",
      "mpg": 16.8,
      "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 6.4,
-     "source": "espn"
+     "ppg": 6.4
     },
     {
      "player": "Mohamed Diawara",
@@ -9048,8 +9065,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 3.9,
-     "source": "espn"
+     "ppg": 3.9
     }
    ]
   },
@@ -9057,11 +9073,11 @@
    "home": [],
    "away": [
     {
-     "player": "Tyler Nickel",
+     "player": "Jalen Brunson",
+     "mpg": 33.9,
+     "value": 9.6,
      "status": "Questionable",
-     "source": "espn",
-     "mpg": 1.45,
-     "value": 0.0
+     "ppg": 24.7
     }
    ]
   },
@@ -9192,19 +9208,6 @@
      "apg": 6.1
     },
     {
-     "player": "OG Anunoby",
-     "player_id": 1628384,
-     "position": "F",
-     "starter": true,
-     "games": 27,
-     "starts": 27,
-     "start_rate": 100,
-     "mpg": 33.5,
-     "ppg": 16.0,
-     "rpg": 5.5,
-     "apg": 2.2
-    },
-    {
      "player": "Karl-Anthony Towns",
      "player_id": 1626157,
      "position": "C",
@@ -9244,23 +9247,10 @@
      "apg": 2.9
     },
     {
-     "player": "Landry Shamet",
-     "player_id": 1629013,
-     "position": "G",
-     "starter": false,
-     "games": 29,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 28.1,
-     "ppg": 11.2,
-     "rpg": 2.4,
-     "apg": 1.8
-    },
-    {
      "player": "Jose Alvarado",
      "player_id": 1630631,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 25,
      "starts": 0,
      "start_rate": 0,
@@ -9281,6 +9271,32 @@
      "ppg": 3.4,
      "rpg": 6.6,
      "apg": 0.8
+    },
+    {
+     "player": "Tyler Kolek",
+     "player_id": 1642278,
+     "position": "G",
+     "starter": false,
+     "games": 27,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 11.9,
+     "ppg": 3.8,
+     "rpg": 1.6,
+     "apg": 3.3
+    },
+    {
+     "player": "Jordan Clarkson",
+     "player_id": 203903,
+     "position": "G",
+     "starter": false,
+     "games": 16,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 10.3,
+     "ppg": 4.8,
+     "rpg": 1.6,
+     "apg": 0.4
     }
    ]
   },
@@ -9292,10 +9308,10 @@
   "data_through": "2026-12-30",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -2.2,
+   "expected_margin": -2.0,
    "win_prob": {
-    "home": 44.0,
-    "away": 56.0
+    "home": 44.5,
+    "away": 55.5
    }
   },
   "returning_players": {
@@ -9319,15 +9335,15 @@
     "away": {
      "gap": 1,
      "travel_miles": 506,
-     "prior_top5_minutes": 36.8,
+     "prior_top5_minutes": 31.4,
      "overtime": false,
-     "penalty": 2.3303564882456116
+     "penalty": 2.1419743769203676
     }
    }
   },
   "v2_6_comparison": {
-   "margin": -0.88,
-   "p_home": 47.5
+   "margin": 2.39,
+   "p_home": 56.7
   },
   "transition_preview": {
    "team": "NYK",
@@ -9344,14 +9360,14 @@
    "stolen_from_opponent": 7.8,
    "opponent_turnovers": 13.9,
    "creator": {
-    "player": "Jalen Brunson",
+    "player": "Josh Hart",
     "guards": [
-     "Josh Hart",
-     "Mikal Bridges"
+     "Mikal Bridges",
+     "Jose Alvarado"
     ],
-    "games": 24,
-    "minutes": 36.6,
-    "assists": 6.6
+    "games": 19,
+    "minutes": 33.1,
+    "assists": 5.2
    }
   },
   "tip_et": "2026-12-31T21:00-05:00",
@@ -9370,6 +9386,12 @@
     "pick": "PHX",
     "prob": 50.6,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2026-12-31T15:02-05:00",
+    "pick": "PHX",
+    "prob": 59.2,
+    "reason": "Landry Shamet (NYK) now out; OG Anunoby (NYK) now out; Jalen Brunson (NYK) now questionable; Tyler Nickel (NYK) cleared to play"
    }
   ]
  }
