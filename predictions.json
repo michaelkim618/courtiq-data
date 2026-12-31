@@ -8451,24 +8451,24 @@
    "streak": 3
   },
   "win_prob": {
-   "home": 65.0,
-   "away": 35.0
+   "home": 65.3,
+   "away": 34.7
   },
   "win_prob_band": {
-   "low": 65.0,
-   "high": 65.0,
+   "low": 65.3,
+   "high": 65.3,
    "gtd_count": 0
   },
-  "expected_margin": 5.87,
+  "expected_margin": 5.99,
   "expected_score": {
-   "home": 114.2,
-   "away": 108.4
+   "home": 114.3,
+   "away": 108.3
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 1.33,
-    "detail": "Projected minutes and player ratings (+1.42), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.10 points)"
+    "points": 1.45,
+    "detail": "Projected minutes and player ratings (+1.55), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.09 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -8544,6 +8544,15 @@
      "cost": -0.07,
      "no_minutes": false,
      "ppg": 2.7
+    },
+    {
+     "player": "Duop Reath",
+     "status": "Out",
+     "mpg": 2.73,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ],
    "away": [
@@ -8841,8 +8850,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 6.54,
-   "p_home": 66.6
+   "margin": 6.66,
+   "p_home": 66.9
   },
   "transition_preview": {
    "team": "PHI",
@@ -8891,6 +8900,12 @@
     "pick": "PHX",
     "prob": 65.0,
     "reason": "Joel Embiid (PHI) now out; LeBron James (PHI) now out; Jaylen Brown (PHI) cleared to play"
+   },
+   {
+    "at": "2026-12-30T20:02-05:00",
+    "pick": "PHX",
+    "prob": 65.3,
+    "reason": "Duop Reath (PHX) now out"
    }
   ]
  },
@@ -8993,28 +9008,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 33.3,
-   "away": 66.7
+   "home": 34.4,
+   "away": 65.6
   },
   "win_prob_band": {
-   "low": 33.3,
+   "low": 34.4,
    "high": 34.4,
-   "gtd_count": 1
+   "gtd_count": 0
   },
-  "expected_margin": -6.6,
+  "expected_margin": -6.11,
   "expected_score": {
-   "home": 107.1,
-   "away": 113.7
+   "home": 107.4,
+   "away": 113.5
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -5.91,
-    "detail": "Projected minutes and player ratings (-6.19), latest comparable games (5 home, 4 away; up to five, 50% weight and capped at 3 points, +0.28 points)"
+    "points": -6.31,
+    "detail": "Projected minutes and player ratings (-6.09), latest comparable games (5 home, 4 away; up to five, 50% weight and capped at 3 points, -0.23 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.53,
+    "points": 0.23,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -9025,11 +9040,11 @@
    {
     "label": "Back-to-Back",
     "points": 0.0,
-    "detail": "UTA: 3 days since last game, 532 miles, top five averaged 32.6 min, fatigue -0.00 pts; NYK: 3 days since last game, 1968 miles, top five averaged 33.6 min, fatigue -0.00 pts"
+    "detail": "UTA: 3 days since last game, 532 miles, top five averaged 29.2 min, fatigue -0.00 pts; NYK: 3 days since last game, 1968 miles, top five averaged 33.6 min, fatigue -0.00 pts"
    },
    {
     "label": "Ball Creation",
-    "points": -1.34,
+    "points": -1.21,
     "detail": "Multiple confirmed absences; estimated assists lost after replacement, adjusted for opponent steals and transition"
    },
    {
@@ -9068,6 +9083,15 @@
      "cost": -0.45,
      "no_minutes": false,
      "ppg": 15.8
+    },
+    {
+     "player": "Jaxson Hayes",
+     "mpg": 22.5,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 9.4
     },
     {
      "player": "Jusuf Nurkic",
@@ -9110,15 +9134,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Jaxson Hayes",
-     "mpg": 22.5,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 9.4
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -9181,23 +9197,10 @@
      "apg": 1.8
     },
     {
-     "player": "Jaxson Hayes",
-     "player_id": 1629637,
-     "position": "C",
-     "starter": true,
-     "games": 29,
-     "starts": 10,
-     "start_rate": 34,
-     "mpg": 23.3,
-     "ppg": 9.9,
-     "rpg": 6.2,
-     "apg": 1.7
-    },
-    {
      "player": "Brice Sensabaugh",
      "player_id": 1641729,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 33,
      "starts": 0,
      "start_rate": 0,
@@ -9231,6 +9234,19 @@
      "ppg": 6.9,
      "rpg": 5.6,
      "apg": 0.9
+    },
+    {
+     "player": "Josh Okogie",
+     "player_id": 1629006,
+     "position": "G",
+     "starter": false,
+     "games": 32,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 16.0,
+     "ppg": 3.7,
+     "rpg": 2.6,
+     "apg": 1.0
     }
    ],
    "away": [
@@ -9359,7 +9375,7 @@
    "away": []
   },
   "creation_points": {
-   "home": -1.3397577224803474,
+   "home": -1.2143361325648965,
    "away": 0.0
   },
   "rest_fatigue": {
@@ -9368,7 +9384,7 @@
     "home": {
      "gap": 3,
      "travel_miles": 532,
-     "prior_top5_minutes": 32.6,
+     "prior_top5_minutes": 29.2,
      "overtime": false,
      "penalty": 0.0
     },
@@ -9382,8 +9398,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -6.6,
-   "p_home": 33.3
+   "margin": -6.11,
+   "p_home": 34.4
   },
   "transition_preview": {
    "team": "UTA",
@@ -9402,7 +9418,8 @@
    "creator": {
     "player": "Keyonte George",
     "guards": [
-     "Svi Mykhailiuk"
+     "Svi Mykhailiuk",
+     "Josh Okogie"
     ],
     "games": 24,
     "minutes": 33.8,
@@ -9425,6 +9442,12 @@
     "pick": "NYK",
     "prob": 66.7,
     "reason": "Landry Shamet (NYK) cleared to play; Jaxson Hayes (UTA) now questionable"
+   },
+   {
+    "at": "2026-12-30T20:02-05:00",
+    "pick": "NYK",
+    "prob": 65.6,
+    "reason": "Jaxson Hayes (UTA) now out"
    }
   ]
  },
