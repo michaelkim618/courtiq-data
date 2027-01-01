@@ -8531,28 +8531,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 25.4,
-   "away": 74.6
+   "home": 28.6,
+   "away": 71.4
   },
   "win_prob_band": {
-   "low": 24.1,
-   "high": 29.9,
-   "gtd_count": 2
+   "low": 28.6,
+   "high": 28.6,
+   "gtd_count": 0
   },
-  "expected_margin": -9.34,
+  "expected_margin": -7.99,
   "expected_score": {
-   "home": 108.3,
-   "away": 117.7
+   "home": 109.0,
+   "away": 117.0
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -6.9,
-    "detail": "Projected minutes and player ratings (-6.90), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
+    "points": -5.5,
+    "detail": "Projected minutes and player ratings (-5.50), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.15,
+    "points": -1.2,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -8563,7 +8563,7 @@
    {
     "label": "Back-to-Back",
     "points": -2.46,
-    "detail": "MIL: 1 days since last game, 670 miles, top five averaged 32.4 min, fatigue -2.46 pts; PHI: 2 days since last game, 1461 miles, top five averaged 20.6 min, fatigue -0.00 pts"
+    "detail": "MIL: 1 days since last game, 670 miles, top five averaged 32.4 min, fatigue -2.46 pts; PHI: 2 days since last game, 1461 miles, top five averaged 20.2 min, fatigue -0.00 pts"
    }
   ],
   "ratings": {
@@ -8636,6 +8636,24 @@
    ],
    "away": [
     {
+     "player": "VJ Edgecombe",
+     "mpg": 33.1,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 13.5
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "mpg": 22.4,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 5.7
+    },
+    {
      "player": "Ariel Hukporti",
      "mpg": 9.1,
      "nth_out": 1,
@@ -8648,22 +8666,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "VJ Edgecombe",
-     "mpg": 33.1,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 13.5
-    },
-    {
-     "player": "Kentavious Caldwell-Pope",
-     "mpg": 22.4,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 5.7
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -8792,19 +8795,6 @@
      "apg": 5.3
     },
     {
-     "player": "VJ Edgecombe",
-     "player_id": 1642845,
-     "position": "G",
-     "starter": true,
-     "games": 33,
-     "starts": 33,
-     "start_rate": 100,
-     "mpg": 33.9,
-     "ppg": 13.3,
-     "rpg": 5.5,
-     "apg": 4.4
-    },
-    {
      "player": "LeBron James",
      "player_id": 2544,
      "position": "F",
@@ -8847,7 +8837,7 @@
      "player": "Dean Wade",
      "player_id": 1629731,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 22,
      "starts": 22,
      "start_rate": 100,
@@ -8855,19 +8845,6 @@
      "ppg": 4.7,
      "rpg": 4.2,
      "apg": 1.7
-    },
-    {
-     "player": "Kentavious Caldwell-Pope",
-     "player_id": 203484,
-     "position": "G",
-     "starter": false,
-     "games": 34,
-     "starts": 8,
-     "start_rate": 24,
-     "mpg": 23.1,
-     "ppg": 5.9,
-     "rpg": 2.4,
-     "apg": 1.4
     },
     {
      "player": "Anfernee Simons",
@@ -8881,6 +8858,32 @@
      "ppg": 9.6,
      "rpg": 1.6,
      "apg": 1.2
+    },
+    {
+     "player": "Dominick Barlow",
+     "player_id": 1631230,
+     "position": "F",
+     "starter": false,
+     "games": 16,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 19.9,
+     "ppg": 8.8,
+     "rpg": 4.1,
+     "apg": 0.8
+    },
+    {
+     "player": "Adem Bona",
+     "player_id": 1641737,
+     "position": "F",
+     "starter": false,
+     "games": 26,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 14.9,
+     "ppg": 3.1,
+     "rpg": 4.6,
+     "apg": 0.6
     }
    ]
   },
@@ -8919,15 +8922,15 @@
     "away": {
      "gap": 2,
      "travel_miles": 1461,
-     "prior_top5_minutes": 20.6,
+     "prior_top5_minutes": 20.2,
      "overtime": false,
      "penalty": 0.0
     }
    }
   },
   "v2_6_comparison": {
-   "margin": -9.38,
-   "p_home": 25.3
+   "margin": -8.03,
+   "p_home": 28.5
   },
   "transition_preview": {
    "team": "MIL",
@@ -8982,6 +8985,12 @@
     "pick": "PHI",
     "prob": 74.6,
     "reason": "Ryan Rollins (MIL) now out"
+   },
+   {
+    "at": "2027-01-01T18:32-05:00",
+    "pick": "PHI",
+    "prob": 71.4,
+    "reason": "Kentavious Caldwell-Pope (PHI) now out; VJ Edgecombe (PHI) now out"
    }
   ]
  },
