@@ -7946,28 +7946,28 @@
    "streak": -4
   },
   "win_prob": {
-   "home": 58.4,
-   "away": 41.6
+   "home": 55.7,
+   "away": 44.3
   },
   "win_prob_band": {
-   "low": 49.6,
-   "high": 58.4,
-   "gtd_count": 2
+   "low": 55.7,
+   "high": 55.7,
+   "gtd_count": 0
   },
-  "expected_margin": 2.98,
+  "expected_margin": 2.04,
   "expected_score": {
-   "home": 112.8,
-   "away": 109.9
+   "home": 112.4,
+   "away": 110.3
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 3.19,
-    "detail": "Projected minutes and player ratings (+2.85), latest comparable games (5 home, 4 away; up to five, 50% weight and capped at 3 points, +0.34 points)"
+    "points": 2.0,
+    "detail": "Projected minutes and player ratings (+1.90), latest comparable games (5 home, 4 away; up to five, 50% weight and capped at 3 points, +0.10 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.04,
+    "points": 0.21,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -8041,6 +8041,15 @@
      "ppg": 5.1
     },
     {
+     "player": "Jakob Poeltl",
+     "mpg": 25.3,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 10.3
+    },
+    {
      "player": "Tyreke Key",
      "status": "Out",
      "mpg": 9.04,
@@ -8098,22 +8107,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Immanuel Quickley",
-     "mpg": 30.8,
-     "value": 3.4,
-     "status": "Questionable",
-     "ppg": 17.1
-    },
-    {
-     "player": "Jakob Poeltl",
-     "mpg": 25.3,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 10.3
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -8150,19 +8144,6 @@
      "apg": 7.1
     },
     {
-     "player": "Jakob Poeltl",
-     "player_id": 1627751,
-     "position": "C",
-     "starter": true,
-     "games": 28,
-     "starts": 28,
-     "start_rate": 100,
-     "mpg": 26.1,
-     "ppg": 11.0,
-     "rpg": 7.5,
-     "apg": 1.7
-    },
-    {
      "player": "Ja'Kobe Walter",
      "player_id": 1642266,
      "position": "G",
@@ -8192,7 +8173,7 @@
      "player": "Jamal Shead",
      "player_id": 1642347,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 33,
      "starts": 0,
      "start_rate": 0,
@@ -8226,6 +8207,19 @@
      "ppg": 9.6,
      "rpg": 3.2,
      "apg": 0.5
+    },
+    {
+     "player": "Alijah Martin",
+     "player_id": 1642918,
+     "position": "G",
+     "starter": false,
+     "games": 31,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 13.7,
+     "ppg": 4.9,
+     "rpg": 2.1,
+     "apg": 0.7
     }
    ],
    "away": [
@@ -8350,7 +8344,15 @@
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Immanuel Quickley",
+     "mpg": 31.6,
+     "ppg": 19.4,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": []
   },
   "creation_points": {
@@ -8377,8 +8379,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 4.1,
-   "p_home": 61.4
+   "margin": 3.16,
+   "p_home": 58.8
   },
   "transition_preview": {
    "team": "LAC",
@@ -8421,6 +8423,12 @@
     "pick": "TOR",
     "prob": 58.4,
     "reason": "Baba Miller (LAC) now out; Darius Garland (LAC) now out; Nick Martinelli (LAC) now out; Tyreke Key (TOR) now out"
+   },
+   {
+    "at": "2027-01-01T18:02-05:00",
+    "pick": "TOR",
+    "prob": 55.7,
+    "reason": "Jakob Poeltl (TOR) now out; Immanuel Quickley (TOR) cleared to play"
    }
   ]
  },
@@ -8523,28 +8531,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 28.9,
-   "away": 71.1
+   "home": 25.4,
+   "away": 74.6
   },
   "win_prob_band": {
-   "low": 25.4,
-   "high": 33.7,
-   "gtd_count": 3
+   "low": 24.1,
+   "high": 29.9,
+   "gtd_count": 2
   },
-  "expected_margin": -7.84,
+  "expected_margin": -9.34,
   "expected_score": {
-   "home": 109.1,
-   "away": 116.9
+   "home": 108.3,
+   "away": 117.7
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -5.82,
-    "detail": "Projected minutes and player ratings (-5.62), latest comparable games (3 home, 0 away; up to five, 50% weight and capped at 3 points, -0.20 points)"
+    "points": -6.9,
+    "detail": "Projected minutes and player ratings (-6.90), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.93,
+    "points": -1.15,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -8554,8 +8562,8 @@
    },
    {
     "label": "Back-to-Back",
-    "points": -2.26,
-    "detail": "MIL: 1 days since last game, 670 miles, top five averaged 27.2 min, fatigue -2.26 pts; PHI: 2 days since last game, 1461 miles, top five averaged 20.6 min, fatigue -0.00 pts"
+    "points": -2.46,
+    "detail": "MIL: 1 days since last game, 670 miles, top five averaged 32.4 min, fatigue -2.46 pts; PHI: 2 days since last game, 1461 miles, top five averaged 20.6 min, fatigue -0.00 pts"
    }
   ],
   "ratings": {
@@ -8588,6 +8596,15 @@
      "cost": -0.38,
      "no_minutes": false,
      "ppg": 13.6
+    },
+    {
+     "player": "Ryan Rollins",
+     "mpg": 25.3,
+     "nth_out": 1,
+     "value": 1.5,
+     "cost": -0.31,
+     "no_minutes": false,
+     "ppg": 12.8
     },
     {
      "player": "Kyle Kuzma",
@@ -8630,15 +8647,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Ryan Rollins",
-     "mpg": 25.3,
-     "value": 1.5,
-     "status": "Questionable",
-     "ppg": 12.8
-    }
-   ],
+   "home": [],
    "away": [
     {
      "player": "VJ Edgecombe",
@@ -8675,19 +8684,6 @@
      "ppg": 20.4,
      "rpg": 4.2,
      "apg": 4.6
-    },
-    {
-     "player": "Ryan Rollins",
-     "player_id": 1631157,
-     "position": "G",
-     "starter": true,
-     "games": 31,
-     "starts": 31,
-     "start_rate": 100,
-     "mpg": 26.2,
-     "ppg": 12.7,
-     "rpg": 4.2,
-     "apg": 4.4
     },
     {
      "player": "Brayden Burries",
@@ -8732,7 +8728,7 @@
      "player": "Nate Ament",
      "player_id": 1643417,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 29,
      "starts": 0,
      "start_rate": 0,
@@ -8766,6 +8762,19 @@
      "ppg": 5.9,
      "rpg": 2.9,
      "apg": 3.4
+    },
+    {
+     "player": "Kasparas Jakučionis",
+     "player_id": 1642857,
+     "position": "G",
+     "starter": false,
+     "games": 24,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 17.3,
+     "ppg": 8.5,
+     "rpg": 2.7,
+     "apg": 2.9
     }
    ],
    "away": [
@@ -8883,10 +8892,10 @@
   "data_through": "2026-12-31",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -11.42,
+   "expected_margin": -11.73,
    "win_prob": {
-    "home": 21.6,
-    "away": 78.4
+    "home": 20.9,
+    "away": 79.1
    }
   },
   "returning_players": {
@@ -8903,9 +8912,9 @@
     "home": {
      "gap": 1,
      "travel_miles": 670,
-     "prior_top5_minutes": 27.2,
+     "prior_top5_minutes": 32.4,
      "overtime": false,
-     "penalty": 2.2555889983361603
+     "penalty": 2.4606425436394472
     },
     "away": {
      "gap": 2,
@@ -8917,8 +8926,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -8.08,
-   "p_home": 28.4
+   "margin": -9.38,
+   "p_home": 25.3
   },
   "transition_preview": {
    "team": "MIL",
@@ -8967,6 +8976,12 @@
     "pick": "PHI",
     "prob": 71.1,
     "reason": "Kam Jones (MIL) now out"
+   },
+   {
+    "at": "2027-01-01T18:02-05:00",
+    "pick": "PHI",
+    "prob": 74.6,
+    "reason": "Ryan Rollins (MIL) now out"
    }
   ]
  },
