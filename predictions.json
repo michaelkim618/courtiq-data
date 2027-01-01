@@ -8735,28 +8735,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 27.4,
-   "away": 72.6
+   "home": 18.1,
+   "away": 81.9
   },
   "win_prob_band": {
    "low": 14.8,
-   "high": 27.4,
-   "gtd_count": 3
+   "high": 18.1,
+   "gtd_count": 1
   },
-  "expected_margin": -8.47,
+  "expected_margin": -12.87,
   "expected_score": {
-   "home": 109.5,
-   "away": 117.9
+   "home": 107.3,
+   "away": 120.1
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -6.55,
-    "detail": "Projected minutes and player ratings (-6.55), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
+    "points": -10.96,
+    "detail": "Projected minutes and player ratings (-10.96), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -1.2,
+    "points": -0.97,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -8766,8 +8766,8 @@
    },
    {
     "label": "Back-to-Back",
-    "points": -1.91,
-    "detail": "NOP: 1 days since last game, 941 miles, top five averaged 15.8 min, fatigue -1.91 pts; LAL: 2 days since last game, 1671 miles, top five averaged 28.4 min, fatigue -0.00 pts"
+    "points": -2.13,
+    "detail": "NOP: 1 days since last game, 941 miles, top five averaged 21.2 min, fatigue -2.13 pts; LAL: 2 days since last game, 1671 miles, top five averaged 28.4 min, fatigue -0.00 pts"
    }
   ],
   "ratings": {
@@ -8800,6 +8800,24 @@
      "cost": -1.4,
      "no_minutes": false,
      "ppg": 20.9
+    },
+    {
+     "player": "Michael Porter Jr.",
+     "mpg": 32.2,
+     "nth_out": 1,
+     "value": 5.2,
+     "cost": -1.09,
+     "no_minutes": false,
+     "ppg": 19.5
+    },
+    {
+     "player": "Herbert Jones",
+     "mpg": 22.7,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 5.4
     }
    ],
    "away": [
@@ -8817,25 +8835,11 @@
   "gtd": {
    "home": [
     {
-     "player": "Michael Porter Jr.",
-     "mpg": 32.2,
-     "value": 5.2,
-     "status": "Questionable",
-     "ppg": 19.5
-    },
-    {
      "player": "Saddiq Bey",
      "mpg": 27.4,
      "value": 1.6,
      "status": "Questionable",
      "ppg": 13.8
-    },
-    {
-     "player": "Herbert Jones",
-     "mpg": 22.7,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 5.4
     }
    ],
    "away": []
@@ -8926,19 +8930,6 @@
      "apg": 2.3
     },
     {
-     "player": "Herbert Jones",
-     "player_id": 1630529,
-     "position": "F",
-     "starter": false,
-     "games": 33,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 23.2,
-     "ppg": 5.4,
-     "rpg": 2.6,
-     "apg": 1.4
-    },
-    {
      "player": "Derik Queen",
      "player_id": 1642852,
      "position": "C",
@@ -8949,6 +8940,19 @@
      "mpg": 21.5,
      "ppg": 11.0,
      "rpg": 7.1,
+     "apg": 2.3
+    },
+    {
+     "player": "Jordan Poole",
+     "player_id": 1629673,
+     "position": "G",
+     "starter": false,
+     "games": 29,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 19.2,
+     "ppg": 10.8,
+     "rpg": 1.6,
      "apg": 2.3
     }
    ],
@@ -9067,10 +9071,10 @@
   "data_through": "2026-12-30",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -12.37,
+   "expected_margin": -13.47,
    "win_prob": {
-    "home": 19.7,
-    "away": 80.3
+    "home": 17.7,
+    "away": 82.3
    }
   },
   "returning_players": {
@@ -9095,9 +9099,9 @@
     "home": {
      "gap": 1,
      "travel_miles": 941,
-     "prior_top5_minutes": 15.8,
+     "prior_top5_minutes": 21.2,
      "overtime": false,
-     "penalty": 1.9083333333333337
+     "penalty": 2.1333333333333333
     },
     "away": {
      "gap": 2,
@@ -9109,8 +9113,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -9.06,
-   "p_home": 26.1
+   "margin": -13.24,
+   "p_home": 17.4
   },
   "transition_preview": {
    "team": "NOP",
@@ -9125,16 +9129,7 @@
    "supported": true,
    "steals": 8.9,
    "stolen_from_opponent": 8.8,
-   "opponent_turnovers": 16.2,
-   "creator": {
-    "player": "Jeremiah Fears",
-    "guards": [
-     "Dejounte Murray"
-    ],
-    "games": 5,
-    "minutes": 31.2,
-    "assists": 5
-   }
+   "opponent_turnovers": 16.2
   },
   "tip_et": "2026-12-31T20:00-05:00",
   "injury_report": {
@@ -9170,6 +9165,12 @@
     "pick": "LAL",
     "prob": 72.6,
     "reason": "Walker Kessler (LAL) now out"
+   },
+   {
+    "at": "2026-12-31T19:17-05:00",
+    "pick": "LAL",
+    "prob": 81.9,
+    "reason": "Herbert Jones (NOP) now out; Michael Porter Jr. (NOP) now out"
    }
   ]
  },
@@ -9828,8 +9829,8 @@
   },
   "win_prob_band": {
    "low": 59.2,
-   "high": 59.2,
-   "gtd_count": 0
+   "high": 61.1,
+   "gtd_count": 1
   },
   "expected_margin": 3.3,
   "expected_score": {
@@ -9948,7 +9949,15 @@
    ]
   },
   "gtd": {
-   "home": [],
+   "home": [
+    {
+     "player": "Dejounte Murray",
+     "mpg": 27.1,
+     "value": 0.0,
+     "status": "Questionable",
+     "ppg": 12.1
+    }
+   ],
    "away": []
   },
   "lineups": {
@@ -10276,6 +10285,12 @@
     "pick": "PHX",
     "prob": 59.2,
     "reason": "Jalen Brunson (NYK) cleared to play"
+   },
+   {
+    "at": "2026-12-31T19:17-05:00",
+    "pick": "PHX",
+    "prob": 59.2,
+    "reason": "Dejounte Murray (PHX) now questionable"
    }
   ]
  }
