@@ -9828,8 +9828,8 @@
   },
   "win_prob_band": {
    "low": 59.2,
-   "high": 65.6,
-   "gtd_count": 1
+   "high": 59.2,
+   "gtd_count": 0
   },
   "expected_margin": 3.3,
   "expected_score": {
@@ -9949,15 +9949,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Jalen Brunson",
-     "mpg": 33.9,
-     "value": 9.6,
-     "status": "Questionable",
-     "ppg": 24.7
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -10194,7 +10186,15 @@
   },
   "returning_players": {
    "home": [],
-   "away": []
+   "away": [
+    {
+     "player": "Jalen Brunson",
+     "mpg": 37.5,
+     "ppg": 26.4,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ]
   },
   "creation_points": {
    "home": 0.0,
@@ -10238,14 +10238,14 @@
    "stolen_from_opponent": 7.8,
    "opponent_turnovers": 13.9,
    "creator": {
-    "player": "Josh Hart",
+    "player": "Jalen Brunson",
     "guards": [
-     "Mikal Bridges",
-     "Jose Alvarado"
+     "Josh Hart",
+     "Mikal Bridges"
     ],
-    "games": 19,
-    "minutes": 33.1,
-    "assists": 5.2
+    "games": 24,
+    "minutes": 36.6,
+    "assists": 6.6
    }
   },
   "tip_et": "2026-12-31T21:00-05:00",
@@ -10270,6 +10270,12 @@
     "pick": "PHX",
     "prob": 59.2,
     "reason": "Landry Shamet (NYK) now out; OG Anunoby (NYK) now out; Jalen Brunson (NYK) now questionable; Tyler Nickel (NYK) cleared to play"
+   },
+   {
+    "at": "2026-12-31T19:02-05:00",
+    "pick": "PHX",
+    "prob": 59.2,
+    "reason": "Jalen Brunson (NYK) cleared to play"
    }
   ]
  }
