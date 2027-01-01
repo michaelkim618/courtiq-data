@@ -8522,7 +8522,7 @@
    "high": 33.7,
    "gtd_count": 3
   },
-  "expected_margin": -7.86,
+  "expected_margin": -7.84,
   "expected_score": {
    "home": 109.1,
    "away": 116.9
@@ -8530,12 +8530,12 @@
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -5.85,
-    "detail": "Projected minutes and player ratings (-5.65), latest comparable games (3 home, 0 away; up to five, 50% weight and capped at 3 points, -0.20 points)"
+    "points": -5.82,
+    "detail": "Projected minutes and player ratings (-5.62), latest comparable games (3 home, 0 away; up to five, 50% weight and capped at 3 points, -0.20 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.92,
+    "points": -0.93,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -8578,8 +8578,7 @@
      "value": 1.8,
      "cost": -0.38,
      "no_minutes": false,
-     "ppg": 13.6,
-     "source": "espn"
+     "ppg": 13.6
     },
     {
      "player": "Kyle Kuzma",
@@ -8588,8 +8587,7 @@
      "value": 0.2,
      "cost": -0.05,
      "no_minutes": false,
-     "ppg": 12.2,
-     "source": "espn"
+     "ppg": 12.2
     },
     {
      "player": "Myles Turner",
@@ -8598,8 +8596,16 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 8.2,
-     "source": "espn"
+     "ppg": 8.2
+    },
+    {
+     "player": "Kam Jones",
+     "status": "Out",
+     "mpg": 1.25,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
     }
    ],
    "away": [
@@ -8902,8 +8908,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -8.1,
-   "p_home": 28.3
+   "margin": -8.08,
+   "p_home": 28.4
   },
   "transition_preview": {
    "team": "MIL",
@@ -8946,6 +8952,12 @@
     "pick": "PHI",
     "prob": 71.1,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2027-01-01T14:02-05:00",
+    "pick": "PHI",
+    "prob": 71.1,
+    "reason": "Kam Jones (MIL) now out"
    }
   ]
  },
@@ -9106,18 +9118,18 @@
   "absences": {
    "home": [
     {
-     "player": "Quadir Copeland",
+     "player": "Julian Phillips",
      "status": "Out",
-     "mpg": 4.82,
+     "mpg": 2.92,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
      "no_minutes": false
     },
     {
-     "player": "Julian Phillips",
+     "player": "Quadir Copeland",
      "status": "Out",
-     "mpg": 2.92,
+     "mpg": 4.82,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -9744,15 +9756,15 @@
      "ppg": 26.7
     },
     {
-     "player": "Mitchell Robinson",
-     "status": "Questionable",
-     "mpg": 21.55,
-     "value": 0.0
-    },
-    {
      "player": "Devin Carter",
      "status": "Doubtful",
      "mpg": 5.16,
+     "value": 0.0
+    },
+    {
+     "player": "Mitchell Robinson",
+     "status": "Questionable",
+     "mpg": 21.55,
      "value": 0.0
     }
    ]
