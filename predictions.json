@@ -9822,28 +9822,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 59.2,
-   "away": 40.8
+   "home": 61.1,
+   "away": 38.9
   },
   "win_prob_band": {
-   "low": 59.2,
+   "low": 61.1,
    "high": 61.1,
-   "gtd_count": 1
+   "gtd_count": 0
   },
-  "expected_margin": 3.3,
+  "expected_margin": 3.99,
   "expected_score": {
-   "home": 111.8,
-   "away": 108.5
+   "home": 112.2,
+   "away": 108.2
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 0.86,
-    "detail": "Projected minutes and player ratings (+1.18), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.32 points)"
+    "points": 2.06,
+    "detail": "Projected minutes and player ratings (+2.09), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.03 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.34,
+    "points": -0.17,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -9905,6 +9905,15 @@
      "cost": -0.07,
      "no_minutes": false,
      "ppg": 2.7
+    },
+    {
+     "player": "Dejounte Murray",
+     "mpg": 27.1,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.01,
+     "no_minutes": false,
+     "ppg": 12.1
     }
    ],
    "away": [
@@ -9947,15 +9956,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Dejounte Murray",
-     "mpg": 27.1,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 12.1
-    }
-   ],
+   "home": [],
    "away": []
   },
   "lineups": {
@@ -10185,7 +10186,7 @@
   "data_through": "2026-12-30",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -2.0,
+   "expected_margin": -2.01,
    "win_prob": {
     "home": 44.5,
     "away": 55.5
@@ -10227,8 +10228,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 2.39,
-   "p_home": 56.7
+   "margin": 3.08,
+   "p_home": 58.6
   },
   "transition_preview": {
    "team": "NYK",
@@ -10289,6 +10290,12 @@
     "pick": "PHX",
     "prob": 59.2,
     "reason": "Dejounte Murray (PHX) now questionable"
+   },
+   {
+    "at": "2026-12-31T20:17-05:00",
+    "pick": "PHX",
+    "prob": 61.1,
+    "reason": "Dejounte Murray (PHX) now out"
    }
   ]
  }
