@@ -79614,6 +79614,11 @@
   "2026-12-31_LAL@NOP": {
    "away": "LAL",
    "date": "2026-12-31",
+   "final_check": {
+    "at": "2026-12-31T19:47-05:00",
+    "label": "7:45 PM ET",
+    "report": "2026-12-31T19:45-05:00"
+   },
    "home": "NOP",
    "late": false,
    "locked_at": null,
@@ -79788,12 +79793,44 @@
       "away": 81.9,
       "home": 18.1
      }
+    },
+    {
+     "at": "2026-12-31T19:47-05:00",
+     "expected_margin": -12.87,
+     "gtd": {
+      "away": [],
+      "home": []
+     },
+     "model": "nba-v2.8",
+     "out": {
+      "away": [
+       "Walker Kessler"
+      ],
+      "home": [
+       "Zion Williamson",
+       "Michael Porter Jr.",
+       "Herbert Jones"
+      ]
+     },
+     "pick": "Los Angeles Lakers",
+     "pick_code": "LAL",
+     "reason": "Saddiq Bey (NOP) cleared to play",
+     "report": "2026-12-31T19:45-05:00",
+     "win_prob": {
+      "away": 81.9,
+      "home": 18.1
+     }
     }
    ]
   },
   "2026-12-31_MIA@OKC": {
    "away": "MIA",
    "date": "2026-12-31",
+   "final_check": {
+    "at": "2026-12-31T19:47-05:00",
+    "label": "7:45 PM ET",
+    "report": "2026-12-31T19:45-05:00"
+   },
    "home": "OKC",
    "late": false,
    "locked_at": null,
