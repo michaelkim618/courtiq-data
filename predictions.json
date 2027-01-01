@@ -6319,28 +6319,28 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 16.6,
-   "away": 83.4
+   "home": 20.3,
+   "away": 79.7
   },
   "win_prob_band": {
-   "low": 16.6,
-   "high": 18.3,
-   "gtd_count": 3
+   "low": 20.2,
+   "high": 21.8,
+   "gtd_count": 2
   },
-  "expected_margin": -13.68,
+  "expected_margin": -12.69,
   "expected_score": {
-   "home": 104.2,
-   "away": 117.9
+   "home": 103.9,
+   "away": 116.6
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -12.51,
-    "detail": "Projected minutes and player ratings (-12.60), latest comparable games (0 home, 5 away; up to five, 50% weight and capped at 3 points, +0.09 points)"
+    "points": -13.54,
+    "detail": "Projected minutes and player ratings (-13.54), latest comparable games (0 home, 0 away; up to five, 50% weight and capped at 3 points, +0.00 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -2.36,
+    "points": -1.97,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -6352,6 +6352,16 @@
     "label": "Back-to-Back",
     "points": 0.0,
     "detail": "Both teams rested"
+   },
+   {
+    "label": "Ball Creation",
+    "points": 1.63,
+    "detail": "Multiple confirmed absences; estimated assists lost after replacement, adjusted for opponent steals and transition"
+   },
+   {
+    "label": "Win Probability Calibration",
+    "points": 0.0,
+    "detail": "Wider outcome range for multiple confirmed ball-creator absences"
    }
   ],
   "ratings": {
@@ -6451,14 +6461,31 @@
    ],
    "away": [
     {
+     "player": "Stephon Castle",
+     "mpg": 30.5,
+     "nth_out": 1,
+     "value": 3.7,
+     "cost": -0.78,
+     "no_minutes": false,
+     "ppg": 17.3
+    },
+    {
      "player": "De'Aaron Fox",
      "mpg": 28.9,
      "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 12.7,
-     "source": "espn"
+     "ppg": 12.7
+    },
+    {
+     "player": "Julian Champagnie",
+     "mpg": 27.6,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 10.6
     },
     {
      "player": "Keldon Johnson",
@@ -6467,8 +6494,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 8.6,
-     "source": "espn"
+     "ppg": 8.6
     },
     {
      "player": "Jayden Quaintance",
@@ -6476,8 +6502,7 @@
      "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
-     "no_minutes": true,
-     "source": "espn"
+     "no_minutes": true
     }
    ]
   },
@@ -6497,15 +6522,7 @@
      "value": 0.0
     }
    ],
-   "away": [
-    {
-     "player": "Maliq Brown",
-     "status": "Questionable",
-     "source": "espn",
-     "mpg": 2.32,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -6634,19 +6651,6 @@
      "apg": 3.0
     },
     {
-     "player": "Stephon Castle",
-     "player_id": 1642264,
-     "position": "G",
-     "starter": true,
-     "games": 31,
-     "starts": 31,
-     "start_rate": 100,
-     "mpg": 31.6,
-     "ppg": 17.9,
-     "rpg": 5.3,
-     "apg": 6.8
-    },
-    {
      "player": "Devin Vassell",
      "player_id": 1630170,
      "position": "G",
@@ -6673,23 +6677,10 @@
      "apg": 4.6
     },
     {
-     "player": "Julian Champagnie",
-     "player_id": 1630577,
-     "position": "F",
-     "starter": true,
-     "games": 32,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 28.6,
-     "ppg": 10.5,
-     "rpg": 4.8,
-     "apg": 1.7
-    },
-    {
      "player": "Tobias Harris",
      "player_id": 202699,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 4,
      "starts": 0,
      "start_rate": 0,
@@ -6702,7 +6693,7 @@
      "player": "Carter Bryant",
      "player_id": 1642868,
      "position": "F",
-     "starter": false,
+     "starter": true,
      "games": 31,
      "starts": 0,
      "start_rate": 0,
@@ -6723,6 +6714,32 @@
      "ppg": 3.7,
      "rpg": 3.7,
      "apg": 1.2
+    },
+    {
+     "player": "Harrison Barnes",
+     "player_id": 203084,
+     "position": "F",
+     "starter": false,
+     "games": 28,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 14.0,
+     "ppg": 4.2,
+     "rpg": 1.2,
+     "apg": 0.8
+    },
+    {
+     "player": "Jordan McLaughlin",
+     "player_id": 1629162,
+     "position": "G",
+     "starter": false,
+     "games": 24,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 11.0,
+     "ppg": 2.6,
+     "rpg": 1.8,
+     "apg": 1.4
     }
    ]
   },
@@ -6734,10 +6751,10 @@
   "data_through": "2026-12-22",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -15.37,
+   "expected_margin": -14.59,
    "win_prob": {
-    "home": 14.5,
-    "away": 85.5
+    "home": 15.7,
+    "away": 84.3
    }
   },
   "returning_players": {
@@ -6746,7 +6763,7 @@
   },
   "creation_points": {
    "home": 0.0,
-   "away": 0.0
+   "away": -1.6321013633192465
   },
   "transition_preview": {
    "team": "WAS",
@@ -6789,6 +6806,12 @@
     "pick": "SAS",
     "prob": 83.4,
     "reason": "Anthony Gill (WAS) now out; Draymond Green (WAS) now out; Kristaps Porzingis (WAS) now out; Moses Moody (WAS) now out; Anthony Davis (WAS) no longer out"
+   },
+   {
+    "at": "2027-01-01T12:18-05:00",
+    "pick": "SAS",
+    "prob": 79.7,
+    "reason": "Julian Champagnie (SAS) now out; Stephon Castle (SAS) now out; Maliq Brown (SAS) cleared to play"
    }
   ]
  },
