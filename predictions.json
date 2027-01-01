@@ -8477,24 +8477,24 @@
    "streak": 2
   },
   "win_prob": {
-   "home": 68.8,
-   "away": 31.2
+   "home": 68.9,
+   "away": 31.1
   },
   "win_prob_band": {
-   "low": 66.8,
-   "high": 85.0,
-   "gtd_count": 4
+   "low": 65.6,
+   "high": 85.1,
+   "gtd_count": 5
   },
-  "expected_margin": 6.92,
+  "expected_margin": 6.98,
   "expected_score": {
-   "home": 116.8,
+   "home": 116.9,
    "away": 109.9
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 4.71,
-    "detail": "Projected minutes and player ratings (+6.99), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -2.28 points)"
+    "points": 4.77,
+    "detail": "Projected minutes and player ratings (+7.06), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -2.29 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -8538,6 +8538,15 @@
      "player": "Julian Phillips",
      "status": "Out",
      "mpg": 2.92,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": 0.0,
+     "no_minutes": false
+    },
+    {
+     "player": "Quadir Copeland",
+     "status": "Out",
+     "mpg": 4.82,
      "nth_out": 1,
      "value": 0.0,
      "cost": 0.0,
@@ -8599,6 +8608,13 @@
      "value": 0.4,
      "status": "Questionable",
      "ppg": 10.9
+    },
+    {
+     "player": "Marcus Smart",
+     "mpg": 22.0,
+     "value": 0.0,
+     "status": "Questionable",
+     "ppg": 7.6
     }
    ],
    "away": [
@@ -8900,6 +8916,12 @@
     "pick": "HOU",
     "prob": 68.8,
     "reason": "Opening pick"
+   },
+   {
+    "at": "2027-01-01T12:33-05:00",
+    "pick": "HOU",
+    "prob": 68.9,
+    "reason": "Quadir Copeland (HOU) now out; Marcus Smart (HOU) now questionable"
    }
   ]
  },
