@@ -7830,7 +7830,7 @@
   },
   "tip_et": "2027-01-01T19:30-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:15 PM ET"
   },
   "pick_updates": [
    {
@@ -8409,7 +8409,7 @@
   },
   "tip_et": "2027-01-01T19:30-05:00",
   "injury_report": {
-   "final_check": null
+   "final_check": "7:15 PM ET"
   },
   "pick_updates": [
    {
@@ -9093,28 +9093,28 @@
    "streak": 5
   },
   "win_prob": {
-   "home": 68.9,
-   "away": 31.1
+   "home": 65.5,
+   "away": 34.5
   },
   "win_prob_band": {
    "low": 65.5,
-   "high": 85.1,
-   "gtd_count": 5
+   "high": 82.8,
+   "gtd_count": 3
   },
-  "expected_margin": 6.96,
+  "expected_margin": 5.63,
   "expected_score": {
-   "home": 116.7,
-   "away": 109.8
+   "home": 116.1,
+   "away": 110.4
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 4.77,
-    "detail": "Projected minutes and player ratings (+7.06), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -2.29 points)"
+    "points": 3.49,
+    "detail": "Projected minutes and player ratings (+5.64), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -2.15 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 1.02,
+    "points": 0.97,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -9150,6 +9150,15 @@
   },
   "absences": {
    "home": [
+    {
+     "player": "Marcus Smart",
+     "mpg": 21.8,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 7.4
+    },
     {
      "player": "Julian Phillips",
      "status": "Out",
@@ -9217,22 +9226,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Tari Eason",
-     "mpg": 23.9,
-     "value": 0.4,
-     "status": "Questionable",
-     "ppg": 11.0
-    },
-    {
-     "player": "Marcus Smart",
-     "mpg": 21.8,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 7.4
-    }
-   ],
+   "home": [],
    "away": [
     {
      "player": "Cooper Flagg",
@@ -9356,17 +9350,17 @@
      "apg": 1.6
     },
     {
-     "player": "Marcus Smart",
-     "player_id": 203935,
-     "position": "G",
+     "player": "Steven Adams",
+     "player_id": 203500,
+     "position": "C",
      "starter": false,
-     "games": 27,
+     "games": 14,
      "starts": 0,
      "start_rate": 0,
-     "mpg": 22.5,
-     "ppg": 7.3,
-     "rpg": 2.6,
-     "apg": 2.8
+     "mpg": 12.8,
+     "ppg": 3.5,
+     "rpg": 4.8,
+     "apg": 0.8
     }
    ],
    "away": [
@@ -9518,8 +9512,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 6.96,
-   "p_home": 68.9
+   "margin": 5.63,
+   "p_home": 65.5
   },
   "transition_preview": {
    "team": "DAL",
@@ -9561,6 +9555,12 @@
     "pick": "HOU",
     "prob": 68.9,
     "reason": "Quadir Copeland (HOU) now out; Marcus Smart (HOU) now questionable"
+   },
+   {
+    "at": "2027-01-01T19:17-05:00",
+    "pick": "HOU",
+    "prob": 65.5,
+    "reason": "Marcus Smart (HOU) now out; Tari Eason (HOU) cleared to play"
    }
   ]
  },
