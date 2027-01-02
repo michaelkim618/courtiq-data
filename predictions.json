@@ -7483,28 +7483,28 @@
    "streak": 3
   },
   "win_prob": {
-   "home": 39.6,
-   "away": 60.4
+   "home": 39.7,
+   "away": 60.3
   },
   "win_prob_band": {
-   "low": 35.3,
-   "high": 45.6,
+   "low": 35.1,
+   "high": 44.9,
    "gtd_count": 2
   },
-  "expected_margin": -3.73,
+  "expected_margin": -3.68,
   "expected_score": {
-   "home": 113.3,
-   "away": 117.1
+   "home": 113.4,
+   "away": 117.0
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -5.23,
-    "detail": "Projected minutes and player ratings (-3.95), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -1.28 points)"
+    "points": -4.66,
+    "detail": "Projected minutes and player ratings (-3.97), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -0.69 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.33,
+    "points": -0.19,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -7551,21 +7551,12 @@
     },
     {
      "player": "Dailyn Swain",
-     "status": "Out",
-     "mpg": 9.44,
+     "mpg": 12.4,
      "nth_out": 1,
      "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
-    },
-    {
-     "player": "Jaylin Sellers",
-     "status": "Out",
-     "mpg": 20.78,
-     "nth_out": 1,
-     "value": 0.0,
-     "cost": 0.0,
-     "no_minutes": false
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.1
     },
     {
      "player": "Tobe Awaka",
@@ -7585,7 +7576,7 @@
      "player": "Josh Giddey",
      "mpg": 27.8,
      "value": 0.0,
-     "status": "Questionable",
+     "status": "Doubtful",
      "ppg": 10.3
     }
    ],
@@ -7868,8 +7859,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -3.73,
-   "p_home": 39.6
+   "margin": -3.68,
+   "p_home": 39.7
   },
   "transition_preview": {
    "team": "CHI",
@@ -7911,6 +7902,12 @@
     "pick": "LAL",
     "prob": 60.4,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2027-01-02T12:32-05:00",
+    "pick": "LAL",
+    "prob": 60.3,
+    "reason": "Jaylin Sellers (CHI) no longer out"
    }
   ]
  },
