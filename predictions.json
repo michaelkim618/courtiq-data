@@ -6848,28 +6848,28 @@
    "streak": 6
   },
   "win_prob": {
-   "home": 60.1,
-   "away": 39.9
+   "home": 57.4,
+   "away": 42.6
   },
   "win_prob_band": {
-   "low": 60.1,
+   "low": 57.4,
    "high": 75.7,
-   "gtd_count": 6
+   "gtd_count": 7
   },
-  "expected_margin": 3.6,
+  "expected_margin": 2.62,
   "expected_score": {
-   "home": 114.7,
-   "away": 111.1
+   "home": 114.2,
+   "away": 111.6
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 0.71,
-    "detail": "Projected minutes and player ratings (+2.32), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -1.62 points)"
+    "points": -0.22,
+    "detail": "Projected minutes and player ratings (+1.32), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -1.54 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.26,
+    "points": -0.31,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -6970,24 +6970,13 @@
    ],
    "away": [
     {
-     "player": "Kyrie Irving",
-     "mpg": 30.5,
-     "nth_out": 1,
-     "value": 6.3,
-     "cost": -1.33,
-     "no_minutes": false,
-     "ppg": 19.9,
-     "source": "espn"
-    },
-    {
      "player": "Jett Howard",
      "mpg": 5.6,
      "nth_out": 1,
      "value": 0.5,
      "cost": -0.11,
      "no_minutes": false,
-     "ppg": 3.0,
-     "source": "espn"
+     "ppg": 3.0
     },
     {
      "player": "Tobi Lawal",
@@ -6996,8 +6985,7 @@
      "value": 0.4,
      "cost": -0.09,
      "no_minutes": false,
-     "ppg": 3.9,
-     "source": "espn"
+     "ppg": 3.9
     },
     {
      "player": "P.J. Washington",
@@ -7006,8 +6994,7 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 13.0,
-     "source": "espn"
+     "ppg": 13.0
     },
     {
      "player": "Dereck Lively II",
@@ -7015,8 +7002,7 @@
      "nth_out": 1,
      "value": 0.0,
      "cost": -0.0,
-     "no_minutes": true,
-     "source": "espn"
+     "no_minutes": true
     }
    ]
   },
@@ -7050,17 +7036,24 @@
      "ppg": 26.9
     },
     {
+     "player": "Kyrie Irving",
+     "mpg": 30.5,
+     "value": 6.3,
+     "status": "Doubtful",
+     "ppg": 19.9
+    },
+    {
      "player": "Daniel Gafford",
      "mpg": 23.8,
      "value": 0.0,
-     "status": "Questionable",
+     "status": "Probable",
      "ppg": 10.2
     },
     {
      "player": "Caleb Martin",
      "mpg": 23.0,
      "value": 0.0,
-     "status": "Questionable",
+     "status": "Probable",
      "ppg": 7.4
     }
    ]
@@ -7192,6 +7185,19 @@
      "apg": 8.2
     },
     {
+     "player": "Kyrie Irving",
+     "player_id": 202681,
+     "position": "G",
+     "starter": true,
+     "games": 20,
+     "starts": 20,
+     "start_rate": 100,
+     "mpg": 30.7,
+     "ppg": 19.4,
+     "rpg": 3.6,
+     "apg": 5.0
+    },
+    {
      "player": "Daniel Gafford",
      "player_id": 1629655,
      "position": "F",
@@ -7234,7 +7240,7 @@
      "player": "Zaccharie Risacher",
      "player_id": 1642258,
      "position": "F",
-     "starter": true,
+     "starter": false,
      "games": 32,
      "starts": 8,
      "start_rate": 25,
@@ -7268,19 +7274,6 @@
      "ppg": 7.5,
      "rpg": 5.5,
      "apg": 1.6
-    },
-    {
-     "player": "Santi Aldama",
-     "player_id": 1630583,
-     "position": "F",
-     "starter": false,
-     "games": 23,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 18.8,
-     "ppg": 9.0,
-     "rpg": 3.8,
-     "apg": 1.6
     }
    ]
   },
@@ -7292,10 +7285,10 @@
   "data_through": "2027-01-01",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 2.91,
+   "expected_margin": -0.04,
    "win_prob": {
-    "home": 57.9,
-    "away": 42.1
+    "home": 49.9,
+    "away": 50.1
    }
   },
   "returning_players": {
@@ -7326,8 +7319,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 4.12,
-   "p_home": 61.5
+   "margin": 3.14,
+   "p_home": 58.8
   },
   "transition_preview": {
    "team": "DAL",
@@ -7381,6 +7374,12 @@
     "pick": "ATL",
     "prob": 60.1,
     "reason": "Corey Kispert (ATL) now out"
+   },
+   {
+    "at": "2027-01-02T13:02-05:00",
+    "pick": "ATL",
+    "prob": 57.4,
+    "reason": "Kyrie Irving (DAL) no longer out; Kyrie Irving (DAL) now questionable"
    }
   ]
  },
@@ -9790,12 +9789,6 @@
      "ppg": 17.4
     },
     {
-     "player": "Branden Carlson",
-     "status": "Questionable",
-     "mpg": 7.97,
-     "value": 0.0
-    },
-    {
      "player": "John Tonje",
      "status": "Questionable",
      "mpg": 3.21,
@@ -9805,6 +9798,12 @@
      "player": "Jayson Kent",
      "status": "Questionable",
      "mpg": 19.08,
+     "value": 0.0
+    },
+    {
+     "player": "Branden Carlson",
+     "status": "Questionable",
+     "mpg": 7.97,
      "value": 0.0
     }
    ],
@@ -9824,17 +9823,17 @@
      "ppg": 18.2
     },
     {
-     "player": "Mitchell Robinson",
-     "status": "Questionable",
-     "source": "espn",
-     "mpg": 21.03,
-     "value": 0.0
-    },
-    {
      "player": "Devin Carter",
      "status": "Questionable",
      "source": "espn",
      "mpg": 5.16,
+     "value": 0.0
+    },
+    {
+     "player": "Mitchell Robinson",
+     "status": "Questionable",
+     "source": "espn",
+     "mpg": 21.03,
      "value": 0.0
     }
    ]
