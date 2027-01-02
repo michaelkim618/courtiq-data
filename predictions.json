@@ -6338,9 +6338,9 @@
    "away": 61.6
   },
   "win_prob_band": {
-   "low": 38.2,
-   "high": 39.3,
-   "gtd_count": 2
+   "low": 37.7,
+   "high": 38.4,
+   "gtd_count": 1
   },
   "expected_margin": -4.17,
   "expected_score": {
@@ -6407,16 +6407,9 @@
    "home": [],
    "away": [
     {
-     "player": "Pelle Larsson",
-     "mpg": 26.5,
-     "value": 0.0,
+     "player": "Simone Fontecchio",
      "status": "Probable",
-     "ppg": 11.1
-    },
-    {
-     "player": "Tim Hardaway Jr.",
-     "status": "Questionable",
-     "mpg": 14.39,
+     "mpg": 7.36,
      "value": 0.0
     }
    ]
@@ -6746,6 +6739,12 @@
     "pick": "MIA",
     "prob": 61.6,
     "reason": "Herbert Jones (NOP) cleared to play; Michael Porter Jr. (NOP) cleared to play; Saddiq Bey (NOP) cleared to play; Zion Williamson (NOP) cleared to play"
+   },
+   {
+    "at": "2027-01-02T14:02-05:00",
+    "pick": "MIA",
+    "prob": 61.6,
+    "reason": "Simone Fontecchio (MIA) now questionable; Pelle Larsson (MIA) cleared to play; Tim Hardaway Jr. (MIA) cleared to play"
    }
   ]
  },
@@ -7015,15 +7014,15 @@
      "value": 0.0
     },
     {
-     "player": "RayJ Dennis",
-     "status": "Doubtful",
-     "mpg": 13.44,
-     "value": 0.0
-    },
-    {
      "player": "Rafael Castro",
      "status": "Questionable",
      "mpg": 4.23,
+     "value": 0.0
+    },
+    {
+     "player": "RayJ Dennis",
+     "status": "Doubtful",
+     "mpg": 13.44,
      "value": 0.0
     }
    ],
@@ -7584,7 +7583,7 @@
      "player": "Walker Kessler",
      "mpg": 31.3,
      "value": 0.0,
-     "status": "Questionable",
+     "status": "Probable",
      "ppg": 11.8
     }
    ]
@@ -8009,24 +8008,24 @@
    "streak": -2
   },
   "win_prob": {
-   "home": 73.9,
-   "away": 26.1
+   "home": 75.2,
+   "away": 24.8
   },
   "win_prob_band": {
-   "low": 73.4,
-   "high": 75.4,
-   "gtd_count": 4
+   "low": 74.3,
+   "high": 75.2,
+   "gtd_count": 1
   },
-  "expected_margin": 9.79,
+  "expected_margin": 10.41,
   "expected_score": {
-   "home": 117.2,
-   "away": 107.5
+   "home": 117.7,
+   "away": 107.3
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": 6.01,
-    "detail": "Projected minutes and player ratings (+6.04), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -0.03 points)"
+    "points": 6.69,
+    "detail": "Projected minutes and player ratings (+7.02), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, -0.33 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -8040,12 +8039,12 @@
    },
    {
     "label": "Back-to-Back",
-    "points": 2.23,
-    "detail": "OKC: 2 days since last game, 0 miles, top five averaged 30.2 min, fatigue -0.00 pts; UTA: 1 days since last game, 862 miles, top five averaged 23.6 min, fatigue -2.23 pts"
+    "points": 2.4,
+    "detail": "OKC: 2 days since last game, 0 miles, top five averaged 30.2 min, fatigue -0.00 pts; UTA: 1 days since last game, 862 miles, top five averaged 27.6 min, fatigue -2.40 pts"
    },
    {
     "label": "Ball Creation",
-    "points": 1.37,
+    "points": 1.14,
     "detail": "Multiple confirmed absences; estimated assists lost after replacement, adjusted for opponent steals and transition"
    },
    {
@@ -8134,8 +8133,16 @@
      "value": 2.1,
      "cost": -0.45,
      "no_minutes": false,
-     "ppg": 15.8,
-     "source": "espn"
+     "ppg": 15.8
+    },
+    {
+     "player": "Ace Bailey",
+     "mpg": 29.9,
+     "nth_out": 1,
+     "value": 1.0,
+     "cost": -0.2,
+     "no_minutes": false,
+     "ppg": 14.3
     },
     {
      "player": "Jusuf Nurkic",
@@ -8144,18 +8151,16 @@
      "value": 0.0,
      "cost": -0.0,
      "no_minutes": false,
-     "ppg": 6.9,
-     "source": "espn"
+     "ppg": 6.9
     },
     {
-     "player": "Josh Green",
-     "mpg": 19.2,
+     "player": "Chucky Hepburn",
+     "status": "Out",
+     "mpg": 1.53,
      "nth_out": 1,
      "value": 0.0,
-     "cost": -0.0,
-     "no_minutes": false,
-     "ppg": 4.3,
-     "source": "espn"
+     "cost": 0.0,
+     "no_minutes": false
     }
    ]
   },
@@ -8163,32 +8168,11 @@
    "home": [],
    "away": [
     {
-     "player": "Ace Bailey",
-     "mpg": 29.9,
-     "value": 1.0,
-     "status": "Questionable",
-     "ppg": 14.3
-    },
-    {
      "player": "Jaxson Hayes",
      "mpg": 22.5,
      "value": 0.0,
      "status": "Questionable",
      "ppg": 9.4
-    },
-    {
-     "player": "Chucky Hepburn",
-     "status": "Questionable",
-     "source": "espn",
-     "mpg": 1.53,
-     "value": 0.0
-    },
-    {
-     "player": "Harrison Ingram",
-     "status": "Questionable",
-     "source": "espn",
-     "mpg": 1.53,
-     "value": 0.0
     }
    ]
   },
@@ -8345,19 +8329,6 @@
      "apg": 1.8
     },
     {
-     "player": "Ace Bailey",
-     "player_id": 1642846,
-     "position": "F",
-     "starter": true,
-     "games": 34,
-     "starts": 26,
-     "start_rate": 76,
-     "mpg": 30.8,
-     "ppg": 14.8,
-     "rpg": 5.4,
-     "apg": 1.9
-    },
-    {
      "player": "Jaxson Hayes",
      "player_id": 1629637,
      "position": "C",
@@ -8374,7 +8345,7 @@
      "player": "Svi Mykhailiuk",
      "player_id": 1629004,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 30,
      "starts": 0,
      "start_rate": 0,
@@ -8395,6 +8366,19 @@
      "ppg": 11.6,
      "rpg": 3.7,
      "apg": 1.6
+    },
+    {
+     "player": "Josh Green",
+     "player_id": 1630182,
+     "position": "G",
+     "starter": false,
+     "games": 20,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 19.8,
+     "ppg": 4.4,
+     "rpg": 1.8,
+     "apg": 0.9
     },
     {
      "player": "Mo Bamba",
@@ -8419,10 +8403,10 @@
   "data_through": "2027-01-01",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 11.83,
+   "expected_margin": 12.03,
    "win_prob": {
-    "home": 79.3,
-    "away": 20.7
+    "home": 79.7,
+    "away": 20.3
    }
   },
   "returning_players": {
@@ -8431,7 +8415,7 @@
   },
   "creation_points": {
    "home": 0.0,
-   "away": -1.3709248684353128
+   "away": -1.1417109414946085
   },
   "rest_fatigue": {
    "legacy_points": 2.5,
@@ -8446,15 +8430,15 @@
     "away": {
      "gap": 1,
      "travel_miles": 862,
-     "prior_top5_minutes": 23.6,
+     "prior_top5_minutes": 27.6,
      "overtime": false,
-     "penalty": 2.2333333333333334
+     "penalty": 2.4
     }
    }
   },
   "v2_6_comparison": {
-   "margin": 10.06,
-   "p_home": 74.5
+   "margin": 10.51,
+   "p_home": 75.4
   },
   "transition_preview": {
    "team": "UTA",
@@ -8473,11 +8457,12 @@
    "creator": {
     "player": "Keyonte George",
     "guards": [
-     "Svi Mykhailiuk"
+     "Svi Mykhailiuk",
+     "Josh Green"
     ],
-    "games": 24,
+    "games": 14,
     "minutes": 33.5,
-    "assists": 7.6
+    "assists": 6.6
    }
   },
   "tip_et": "2027-01-02T20:00-05:00",
@@ -8502,6 +8487,12 @@
     "pick": "OKC",
     "prob": 73.9,
     "reason": "Chucky Hepburn (UTA) now questionable; Harrison Ingram (UTA) now questionable"
+   },
+   {
+    "at": "2027-01-02T14:02-05:00",
+    "pick": "OKC",
+    "prob": 75.2,
+    "reason": "Ace Bailey (UTA) now out; Chucky Hepburn (UTA) now out; Josh Green (UTA) no longer out; Harrison Ingram (UTA) cleared to play"
    }
   ]
  },
@@ -9823,17 +9814,17 @@
      "ppg": 18.2
     },
     {
-     "player": "Devin Carter",
-     "status": "Questionable",
-     "source": "espn",
-     "mpg": 5.16,
-     "value": 0.0
-    },
-    {
      "player": "Mitchell Robinson",
      "status": "Questionable",
      "source": "espn",
      "mpg": 21.03,
+     "value": 0.0
+    },
+    {
+     "player": "Devin Carter",
+     "status": "Questionable",
+     "source": "espn",
+     "mpg": 5.16,
      "value": 0.0
     }
    ]
