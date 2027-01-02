@@ -4671,28 +4671,28 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 46.0,
-   "away": 54.0
+   "home": 47.3,
+   "away": 52.7
   },
   "win_prob_band": {
-   "low": 44.4,
-   "high": 49.0,
-   "gtd_count": 3
+   "low": 47.3,
+   "high": 47.3,
+   "gtd_count": 0
   },
-  "expected_margin": -1.41,
+  "expected_margin": -0.97,
   "expected_score": {
-   "home": 110.7,
-   "away": 112.1
+   "home": 110.9,
+   "away": 111.9
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -1.97,
-    "detail": "Projected minutes and player ratings (-2.66), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +0.69 points)"
+    "points": -1.16,
+    "detail": "Projected minutes and player ratings (-1.25), latest comparable games (5 home, 0 away; up to five, 50% weight and capped at 3 points, +0.10 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.24,
+    "points": -0.13,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -4703,7 +4703,7 @@
    {
     "label": "Back-to-Back",
     "points": 0.0,
-    "detail": "CHA: 2 days since last game, 0 miles, top five averaged 31.2 min, fatigue -0.00 pts; CLE: 2 days since last game, 436 miles, top five averaged 32.8 min, fatigue -0.00 pts"
+    "detail": "CHA: 2 days since last game, 0 miles, top five averaged 31.2 min, fatigue -0.00 pts; CLE: 2 days since last game, 436 miles, top five averaged 32.4 min, fatigue -0.00 pts"
    },
    {
     "label": "Missing Rotation Scorers",
@@ -4763,6 +4763,15 @@
    ],
    "away": [
     {
+     "player": "Jarrett Allen",
+     "mpg": 27.6,
+     "nth_out": 1,
+     "value": 0.1,
+     "cost": -0.02,
+     "no_minutes": false,
+     "ppg": 12.4
+    },
+    {
      "player": "Nae'Qwan Tomlin",
      "mpg": 14.5,
      "nth_out": 1,
@@ -4770,6 +4779,15 @@
      "cost": -0.0,
      "no_minutes": false,
      "ppg": 5.4
+    },
+    {
+     "player": "Craig Porter Jr.",
+     "mpg": 13.7,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 2.6
     },
     {
      "player": "Norchad Omier",
@@ -4793,28 +4811,7 @@
   },
   "gtd": {
    "home": [],
-   "away": [
-    {
-     "player": "Jarrett Allen",
-     "mpg": 27.6,
-     "value": 0.1,
-     "status": "Questionable",
-     "ppg": 12.4
-    },
-    {
-     "player": "Jaylon Tyson",
-     "mpg": 23.4,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 8.0
-    },
-    {
-     "player": "Craig Porter Jr.",
-     "status": "Questionable",
-     "mpg": 20.53,
-     "value": 0.0
-    }
-   ]
+   "away": []
   },
   "lineups": {
    "season": "2026-27",
@@ -4969,19 +4966,6 @@
      "apg": 3.4
     },
     {
-     "player": "Jarrett Allen",
-     "player_id": 1628386,
-     "position": "C",
-     "starter": true,
-     "games": 31,
-     "starts": 31,
-     "start_rate": 100,
-     "mpg": 28.2,
-     "ppg": 13.0,
-     "rpg": 8.3,
-     "apg": 1.9
-    },
-    {
      "player": "Peyton Watson",
      "player_id": 1631212,
      "position": "G",
@@ -4998,7 +4982,7 @@
      "player": "Sam Merrill",
      "player_id": 1630241,
      "position": "G",
-     "starter": false,
+     "starter": true,
      "games": 28,
      "starts": 0,
      "start_rate": 0,
@@ -5032,6 +5016,19 @@
      "ppg": 10.9,
      "rpg": 2.6,
      "apg": 1.7
+    },
+    {
+     "player": "Tyrese Proctor",
+     "player_id": 1642878,
+     "position": "G",
+     "starter": false,
+     "games": 29,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 17.2,
+     "ppg": 6.6,
+     "rpg": 2.3,
+     "apg": 1.9
     }
    ]
   },
@@ -5043,10 +5040,10 @@
   "data_through": "2027-01-01",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -2.23,
+   "expected_margin": -2.2,
    "win_prob": {
-    "home": 43.9,
-    "away": 56.1
+    "home": 44.0,
+    "away": 56.0
    }
   },
   "returning_players": {
@@ -5070,15 +5067,15 @@
     "away": {
      "gap": 2,
      "travel_miles": 436,
-     "prior_top5_minutes": 32.8,
+     "prior_top5_minutes": 32.4,
      "overtime": false,
      "penalty": 0.0
     }
    }
   },
   "v2_6_comparison": {
-   "margin": -1.41,
-   "p_home": 46.0
+   "margin": -0.97,
+   "p_home": 47.3
   },
   "transition_preview": {
    "team": "CHA",
@@ -5127,6 +5124,12 @@
     "pick": "CLE",
     "prob": 54.0,
     "reason": "Ryan Kalkbrenner (CHA) now out"
+   },
+   {
+    "at": "2027-01-02T12:17-05:00",
+    "pick": "CLE",
+    "prob": 52.7,
+    "reason": "Craig Porter Jr. (CLE) now out; Jarrett Allen (CLE) now out; Jaylon Tyson (CLE) cleared to play"
    }
   ]
  },
