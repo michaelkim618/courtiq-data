@@ -4671,24 +4671,24 @@
    "streak": 1
   },
   "win_prob": {
-   "home": 45.6,
-   "away": 54.4
+   "home": 46.0,
+   "away": 54.0
   },
   "win_prob_band": {
-   "low": 44.0,
-   "high": 48.4,
+   "low": 44.4,
+   "high": 49.0,
    "gtd_count": 3
   },
-  "expected_margin": -1.55,
+  "expected_margin": -1.41,
   "expected_score": {
-   "home": 110.6,
-   "away": 112.2
+   "home": 110.7,
+   "away": 112.1
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -2.11,
-    "detail": "Projected minutes and player ratings (-2.93), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +0.82 points)"
+    "points": -1.97,
+    "detail": "Projected minutes and player ratings (-2.66), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, +0.69 points)"
    },
    {
     "label": "Comparable Rotation Form",
@@ -4703,7 +4703,7 @@
    {
     "label": "Back-to-Back",
     "points": 0.0,
-    "detail": "CHA: 2 days since last game, 0 miles, top five averaged 31.8 min, fatigue -0.00 pts; CLE: 2 days since last game, 436 miles, top five averaged 32.8 min, fatigue -0.00 pts"
+    "detail": "CHA: 2 days since last game, 0 miles, top five averaged 31.2 min, fatigue -0.00 pts; CLE: 2 days since last game, 436 miles, top five averaged 32.8 min, fatigue -0.00 pts"
    },
    {
     "label": "Missing Rotation Scorers",
@@ -4750,6 +4750,15 @@
      "cost": -0.85,
      "no_minutes": false,
      "ppg": 17.9
+    },
+    {
+     "player": "Ryan Kalkbrenner",
+     "mpg": 18.4,
+     "nth_out": 1,
+     "value": 0.0,
+     "cost": -0.0,
+     "no_minutes": false,
+     "ppg": 4.8
     }
    ],
    "away": [
@@ -4906,17 +4915,17 @@
      "apg": 0.7
     },
     {
-     "player": "Ryan Kalkbrenner",
-     "player_id": 1641750,
-     "position": "C",
+     "player": "Royce O'Neale",
+     "player_id": 1626220,
+     "position": "F",
      "starter": false,
-     "games": 32,
+     "games": 21,
      "starts": 0,
      "start_rate": 0,
-     "mpg": 18.6,
+     "mpg": 17.9,
      "ppg": 4.8,
-     "rpg": 5.2,
-     "apg": 1.6
+     "rpg": 2.6,
+     "apg": 0.7
     }
    ],
    "away": [
@@ -5054,7 +5063,7 @@
     "home": {
      "gap": 2,
      "travel_miles": 0,
-     "prior_top5_minutes": 31.8,
+     "prior_top5_minutes": 31.2,
      "overtime": false,
      "penalty": 0.0
     },
@@ -5068,8 +5077,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": -1.55,
-   "p_home": 45.6
+   "margin": -1.41,
+   "p_home": 46.0
   },
   "transition_preview": {
    "team": "CHA",
@@ -5112,6 +5121,12 @@
     "pick": "CLE",
     "prob": 54.4,
     "reason": "Craig Porter Jr. (CLE) now questionable"
+   },
+   {
+    "at": "2027-01-02T12:02-05:00",
+    "pick": "CLE",
+    "prob": 54.0,
+    "reason": "Ryan Kalkbrenner (CHA) now out"
    }
   ]
  },
@@ -6320,9 +6335,9 @@
    "away": 61.6
   },
   "win_prob_band": {
-   "low": 20.1,
+   "low": 38.2,
    "high": 39.3,
-   "gtd_count": 6
+   "gtd_count": 2
   },
   "expected_margin": -4.17,
   "expected_score": {
@@ -6386,36 +6401,7 @@
    ]
   },
   "gtd": {
-   "home": [
-    {
-     "player": "Zion Williamson",
-     "mpg": 31.9,
-     "value": 6.7,
-     "status": "Probable",
-     "ppg": 20.9
-    },
-    {
-     "player": "Michael Porter Jr.",
-     "mpg": 32.2,
-     "value": 5.2,
-     "status": "Questionable",
-     "ppg": 19.5
-    },
-    {
-     "player": "Saddiq Bey",
-     "mpg": 27.3,
-     "value": 1.7,
-     "status": "Probable",
-     "ppg": 13.8
-    },
-    {
-     "player": "Herbert Jones",
-     "mpg": 22.7,
-     "value": 0.0,
-     "status": "Questionable",
-     "ppg": 5.4
-    }
-   ],
+   "home": [],
    "away": [
     {
      "player": "Pelle Larsson",
@@ -6666,7 +6652,22 @@
    }
   },
   "returning_players": {
-   "home": [],
+   "home": [
+    {
+     "player": "Zion Williamson",
+     "mpg": 35.0,
+     "ppg": 20.9,
+     "games": 10,
+     "minutes_limit": null
+    },
+    {
+     "player": "Michael Porter Jr.",
+     "mpg": 31.7,
+     "ppg": 16.4,
+     "games": 10,
+     "minutes_limit": null
+    }
+   ],
    "away": []
   },
   "creation_points": {
@@ -6736,6 +6737,12 @@
     "pick": "MIA",
     "prob": 61.6,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2027-01-02T12:02-05:00",
+    "pick": "MIA",
+    "prob": 61.6,
+    "reason": "Herbert Jones (NOP) cleared to play; Michael Porter Jr. (NOP) cleared to play; Saddiq Bey (NOP) cleared to play; Zion Williamson (NOP) cleared to play"
    }
   ]
  },
@@ -6838,28 +6845,28 @@
    "streak": 6
   },
   "win_prob": {
-   "home": 57.6,
-   "away": 42.4
+   "home": 60.1,
+   "away": 39.9
   },
   "win_prob_band": {
-   "low": 57.6,
-   "high": 73.8,
+   "low": 60.1,
+   "high": 75.7,
    "gtd_count": 6
   },
-  "expected_margin": 2.71,
+  "expected_margin": 3.6,
   "expected_score": {
-   "home": 114.3,
-   "away": 111.6
+   "home": 114.7,
+   "away": 111.1
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -0.13,
-    "detail": "Projected minutes and player ratings (+1.39), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -1.53 points)"
+    "points": 0.71,
+    "detail": "Projected minutes and player ratings (+2.32), latest comparable games (5 home, 5 away; up to five, 50% weight and capped at 3 points, -1.62 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": -0.31,
+    "points": -0.26,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -6912,6 +6919,15 @@
      "cost": -0.55,
      "no_minutes": false,
      "ppg": 13.9
+    },
+    {
+     "player": "Corey Kispert",
+     "mpg": 17.6,
+     "nth_out": 1,
+     "value": 1.6,
+     "cost": -0.34,
+     "no_minutes": false,
+     "ppg": 9.4
     },
     {
      "player": "Asa Newell",
@@ -7011,7 +7027,7 @@
     },
     {
      "player": "RayJ Dennis",
-     "status": "Questionable",
+     "status": "Doubtful",
      "mpg": 13.44,
      "value": 0.0
     },
@@ -7132,19 +7148,6 @@
      "apg": 1.3
     },
     {
-     "player": "Corey Kispert",
-     "player_id": 1630557,
-     "position": "F",
-     "starter": false,
-     "games": 25,
-     "starts": 0,
-     "start_rate": 0,
-     "mpg": 17.5,
-     "ppg": 9.8,
-     "rpg": 3.1,
-     "apg": 1.4
-    },
-    {
      "player": "Zuby Ejiofor",
      "player_id": 1643544,
      "position": "F",
@@ -7156,6 +7159,19 @@
      "ppg": 6.4,
      "rpg": 4.2,
      "apg": 1.1
+    },
+    {
+     "player": "RayJ Dennis",
+     "player_id": 1642484,
+     "position": "G",
+     "starter": false,
+     "games": 11,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 11.5,
+     "ppg": 4.7,
+     "rpg": 2.0,
+     "apg": 2.0
     }
    ],
    "away": [
@@ -7273,10 +7289,10 @@
   "data_through": "2027-01-01",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": 3.24,
+   "expected_margin": 2.91,
    "win_prob": {
-    "home": 58.9,
-    "away": 41.1
+    "home": 57.9,
+    "away": 42.1
    }
   },
   "returning_players": {
@@ -7307,8 +7323,8 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 3.23,
-   "p_home": 59.0
+   "margin": 4.12,
+   "p_home": 61.5
   },
   "transition_preview": {
    "team": "DAL",
@@ -7356,6 +7372,12 @@
     "pick": "ATL",
     "prob": 57.6,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2027-01-02T12:02-05:00",
+    "pick": "ATL",
+    "prob": 60.1,
+    "reason": "Corey Kispert (ATL) now out"
    }
   ]
  },
@@ -9768,9 +9790,9 @@
      "ppg": 17.4
     },
     {
-     "player": "Jayson Kent",
+     "player": "Branden Carlson",
      "status": "Questionable",
-     "mpg": 19.08,
+     "mpg": 7.97,
      "value": 0.0
     },
     {
@@ -9780,9 +9802,9 @@
      "value": 0.0
     },
     {
-     "player": "Branden Carlson",
+     "player": "Jayson Kent",
      "status": "Questionable",
-     "mpg": 7.97,
+     "mpg": 19.08,
      "value": 0.0
     }
    ],
@@ -9802,17 +9824,17 @@
      "ppg": 18.2
     },
     {
-     "player": "Devin Carter",
-     "status": "Questionable",
-     "source": "espn",
-     "mpg": 5.16,
-     "value": 0.0
-    },
-    {
      "player": "Mitchell Robinson",
      "status": "Questionable",
      "source": "espn",
      "mpg": 21.03,
+     "value": 0.0
+    },
+    {
+     "player": "Devin Carter",
+     "status": "Questionable",
+     "source": "espn",
+     "mpg": 5.16,
      "value": 0.0
     }
    ]
