@@ -5787,28 +5787,28 @@
    "streak": -1
   },
   "win_prob": {
-   "home": 50.9,
-   "away": 49.1
+   "home": 39.1,
+   "away": 60.9
   },
   "win_prob_band": {
-   "low": 48.1,
-   "high": 50.9,
+   "low": 36.6,
+   "high": 39.1,
    "gtd_count": 1
   },
-  "expected_margin": 0.31,
+  "expected_margin": -4.24,
   "expected_score": {
-   "home": 112.9,
-   "away": 112.6
+   "home": 110.0,
+   "away": 114.2
   },
   "margin_breakdown": [
    {
     "label": "Available Rotation",
-    "points": -3.44,
-    "detail": "Projected minutes and player ratings (-3.08), latest comparable games (5 home, 3 away; up to five, 50% weight and capped at 3 points, -0.36 points)"
+    "points": -6.35,
+    "detail": "Projected minutes and player ratings (-6.51), latest comparable games (0 home, 3 away; up to five, 50% weight and capped at 3 points, +0.16 points)"
    },
    {
     "label": "Comparable Rotation Form",
-    "points": 0.09,
+    "points": -0.27,
     "detail": "Performance of similar rotations, adjusted for opponent, home court, rest and sample size"
    },
    {
@@ -5819,12 +5819,22 @@
    {
     "label": "Back-to-Back",
     "points": 0.0,
-    "detail": "IND: 2 days since last game, 0 miles, top five averaged 25.4 min, fatigue -0.00 pts; MIN: 2 days since last game, 511 miles, top five averaged 31.0 min, fatigue -0.00 pts"
+    "detail": "IND: 2 days since last game, 0 miles, top five averaged 24.0 min, fatigue -0.00 pts; MIN: 2 days since last game, 511 miles, top five averaged 31.0 min, fatigue -0.00 pts"
+   },
+   {
+    "label": "Ball Creation",
+    "points": -1.28,
+    "detail": "Multiple confirmed absences; estimated assists lost after replacement, adjusted for opponent steals and transition"
    },
    {
     "label": "Missing Rotation Scorers",
     "points": 2.49,
     "detail": "Confirmed absences outside the rated rotation"
+   },
+   {
+    "label": "Win Probability Calibration",
+    "points": 0.0,
+    "detail": "Wider outcome range for multiple confirmed ball-creator absences"
    }
   ],
   "ratings": {
@@ -5857,6 +5867,15 @@
      "cost": -1.74,
      "no_minutes": false,
      "ppg": 19.4
+    },
+    {
+     "player": "Pascal Siakam",
+     "mpg": 30.3,
+     "nth_out": 1,
+     "value": 7.5,
+     "cost": -1.58,
+     "no_minutes": false,
+     "ppg": 21.0
     },
     {
      "player": "Ben Sheppard",
@@ -5958,19 +5977,6 @@
      "apg": 7.5
     },
     {
-     "player": "Pascal Siakam",
-     "player_id": 1627783,
-     "position": "F",
-     "starter": true,
-     "games": 32,
-     "starts": 32,
-     "start_rate": 100,
-     "mpg": 31.4,
-     "ppg": 21.6,
-     "rpg": 5.2,
-     "apg": 3.4
-    },
-    {
      "player": "Ivica Zubac",
      "player_id": 1627826,
      "position": "C",
@@ -6013,7 +6019,7 @@
      "player": "Jay Huff",
      "player_id": 1630643,
      "position": "C",
-     "starter": false,
+     "starter": true,
      "games": 27,
      "starts": 9,
      "start_rate": 33,
@@ -6047,6 +6053,19 @@
      "ppg": 11.6,
      "rpg": 4.0,
      "apg": 1.6
+    },
+    {
+     "player": "T.J. McConnell",
+     "player_id": 204456,
+     "position": "G",
+     "starter": false,
+     "games": 20,
+     "starts": 0,
+     "start_rate": 0,
+     "mpg": 15.2,
+     "ppg": 7.3,
+     "rpg": 2.3,
+     "apg": 4.5
     }
    ],
    "away": [
@@ -6158,16 +6177,16 @@
   },
   "actual_score": null,
   "actual_winner": null,
-  "model_winner": "Indiana Pacers",
+  "model_winner": "Minnesota Timberwolves",
   "model_correct": null,
   "model_version": "nba-v2.8",
   "data_through": "2027-01-01",
   "team_model": {
    "model_version": "nba-v1.8",
-   "expected_margin": -2.45,
+   "expected_margin": -4.03,
    "win_prob": {
-    "home": 43.3,
-    "away": 56.7
+    "home": 39.1,
+    "away": 60.9
    }
   },
   "returning_players": {
@@ -6175,7 +6194,7 @@
    "away": []
   },
   "creation_points": {
-   "home": 0.0,
+   "home": -1.2793810074794894,
    "away": 0.0
   },
   "rest_fatigue": {
@@ -6184,7 +6203,7 @@
     "home": {
      "gap": 2,
      "travel_miles": 0,
-     "prior_top5_minutes": 25.4,
+     "prior_top5_minutes": 24.0,
      "overtime": false,
      "penalty": 0.0
     },
@@ -6198,23 +6217,33 @@
    }
   },
   "v2_6_comparison": {
-   "margin": 0.31,
-   "p_home": 50.9
+   "margin": -4.24,
+   "p_home": 39.1
   },
   "transition_preview": {
-   "team": "MIN",
-   "opponent": "IND",
+   "team": "IND",
+   "opponent": "MIN",
    "games": [
     30,
     30
    ],
-   "scored": 17.7,
-   "allowed": 10.6,
+   "scored": 12.5,
+   "allowed": 14.5,
    "league": 13.4,
    "supported": false,
-   "steals": 7.9,
-   "stolen_from_opponent": 7.0,
-   "opponent_turnovers": 13.6
+   "steals": 7.4,
+   "stolen_from_opponent": 8.7,
+   "opponent_turnovers": 15.8,
+   "creator": {
+    "player": "Andrew Nembhard",
+    "guards": [
+     "Aaron Nesmith",
+     "T.J. McConnell"
+    ],
+    "games": 17,
+    "minutes": 31.2,
+    "assists": 7.7
+   }
   },
   "tip_et": "2027-01-02T19:00-05:00",
   "injury_report": {
@@ -6232,6 +6261,12 @@
     "pick": "IND",
     "prob": 50.9,
     "reason": "win probability moved with the latest report"
+   },
+   {
+    "at": "2027-01-02T14:36-05:00",
+    "pick": "MIN",
+    "prob": 60.9,
+    "reason": "Pascal Siakam (IND) now out; pick flipped to MIN"
    }
   ]
  },
